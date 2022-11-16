@@ -9,7 +9,7 @@ However, there are cases where the Web Audio API specification does not allow fo
 * js, txt format (with encoding) is the data encoded with the music data.   
 [the Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64) can create text data encoded with music files.
 
-|    |mp3, ogg形式|js, txt形式(エンコード有)|
+|    |mp3, ogg format|js, txt format (with encoding)|
 |----|----|----|
 |Local file (How to open html directly)|:x:|:heavy_check_mark:|
 |Local server ([How to set up a server using Xampp](HowToLocalPlay))|:heavy_check_mark:|:heavy_check_mark:|
