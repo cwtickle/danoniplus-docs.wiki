@@ -10,7 +10,7 @@
 |<kbd>/ ?</kbd> or <kbd>F1</kbd>|About game system (external link)|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Transition to the next screen|
 
-## Settings / 設定画面
+## Settings
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/shortcut_settings.png" width="70%">
 
 |Corresponding key|Action when shortcut key is pressed|
