@@ -27,7 +27,7 @@
 At a minimum, the following description is required. (Copy and paste available)    
 Place the save destination in the [danoni] folder or any folder in the same hierarchy.  
 Detailed settings are possible in the charts header.  
-See [Charts Header Specification](dos_header-En) for details.  
+See [Charts Header Specification](dos_header) for details.  
 ```html
 <!DOCTYPE html>
 <html>
