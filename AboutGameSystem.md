@@ -4,13 +4,13 @@
 ## GameTitle
 - Press Click Here !! to start the game.
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/01game-title-1_v28.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/01game-title-1_v28.png" width="70%">
 
 ## Settings / 設定画面
 - You can change the charts (Difficulty) and the speed of the sequences. In *Dan Oni*, we call the sequences "arrows".  
 - Press the PLAY button to start the game. If the timing of the score shifts, try moving the Adjustment setting up or down.
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/11game-setting1-1_v28.png" width="90%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/11game-setting1-1_v28.png" width="90%">
 
 ### Difficulty (Charts)
 - Set the charts if the works have multiple charts.
@@ -127,7 +127,7 @@
 - Set the in-game volume.
 
 ## Display Settings
-<img src="https://github.com/cwtickle/danoniplus/wiki/12game-setting2-1_v28.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/12game-setting2-1_v28.png" width="70%">
 
 ### Display (Show and hide objects, etc.)
 - Switch between showing and hiding what exists on the play screen.
@@ -168,7 +168,7 @@
 ## KeyConfig（Key assignments corresponding to arrows）
 - By pressing the corresponding key while the screen is displayed, you can change the key assigned. The changed key is displayed in "yellow". Also, if "Data Save" is set to "ON" on the setting screen, From the next time, the set key configuration will be saved as a whole pattern. Saved keys are displayed in "blue".
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/21game-keyconfig1-1_v23.png" width="90%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
 
 ### ConfigType
 - Switches sequences for key configuration. *Dan Oni* may be able to assign more than one key per sequence, in this case, you can change it by setting "ConfigType" on the top left to "Replaced" or "ALL".
@@ -221,18 +221,18 @@
 ## Main (Playing window)
 - The game starts after "Ready?".
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/31game-main1.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/31game-main1.png" width="70%">
 
 - When you press the keyboard with good timing :D Perfect!!, :) O.K. and life will go up. On the other hand, if you remove the timing :( Bad, :_( Miss, :( N.G. will be, life falls. If the life of the life gauge remains by the end of the game or it is over the quota, the game is cleared.
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/howtoplay2.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/howtoplay2.png" width="70%">
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/32game-main2.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/32game-main2.png" width="70%">
 
 ## Result
 - When the game is over, the screen shifts to the result screen. The final judgment, rank, high score diffs, fast and slow values are displayed on the screen. You can post to Twitter by pressing the "Tweet" button.
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/41game-resultView1_v24.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/41game-resultView1_v24.png" width="70%">
 
 ### Rank
 - Ranks will be determined based on the following criteria. Scores may contain unique specifications depending on the work.
