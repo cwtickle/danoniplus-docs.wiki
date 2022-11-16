@@ -18,7 +18,7 @@ However, there are cases where the Web Audio API specification does not allow fo
 ## Limitations when using the Audio element in HTML
 - HTML Audio is more limited in functionality than the Web Audio API.
 
-- :heavy_check_mark: No issue / :warning: Some functions not available / :x: not available
+- :heavy_check_mark: No issue / :warning: Some functions not available / :x: Not available
 
 ||Web Audio API|HTML Audio|
 |----|----|----|
