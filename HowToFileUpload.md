@@ -12,3 +12,40 @@
 ### File Transfer Software
 - The following is a list of items that are likely to be used frequently. Any of these will do.
 1. [WinSCP](https://winscp.net/eng/index.php)
+2. [FFFTP](https://github.com/ffftp/ffftp)
+
+### Complete Directory of Works
+- The files under the [danoniplus] folder are the target files. The first time, all files under the folder must be uploaded to the server. After the second time, "page files (html)" and "music files (mp3, wav, ogg)" (or score files (txt) if the files are separated) will be fine. (or score files (txt) if the files are separated).
+
+## Publication Procedure
+- This section shows the procedure when "WinSCP" is used as the file transfer software.
+The procedure is basically the same for "FFFTP" and other file transfer software.
+
+### 0. Install WinSCP (first time only)
+- Once the installer launches, click [Permissions -> Standard Installation -> Commander -> Install.  
+No special settings are required. 
+
+### 1. WinSCP setup (first time only)
+- From the rental server's website, confirm the "FTP Host Name," "FTP User Name," and "FTP Password" in advance and Add them to the WinSCP settings (the same applies to other file transfer software).
+
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload2.png" width="70%">
+
+### 2. Login to the server from WinSCP
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload3.png" width="70%">
+
+### 3. File upload
+- The left side represents the computer and the right side represents the server side. Basically, files and folders on the left side can be dragged and dropped to the right side. Drag and drop (select a file or folder with the mouse, move it to the right, and release it at the destination), and it will be reflected on the Web.
+- Moving folders is almost the same as using Explorer.
+
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload4.png" width="90%">
+
+- For *Dancing Onigiri* "CW Edition" The folder hierarchy must be the same as on the computer as shown below.
+
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload5.png" width="80%">
+
+### 4. Confirmation that the work is reflected on the server
+- Finally, access the site and verify that the work can be displayed.
+
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload6.png" width="80%">
+
+
