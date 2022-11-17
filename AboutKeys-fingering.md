@@ -71,7 +71,7 @@ In a sense, it can be said to be versatile.
 - By setting the scroll to Alternate, the keys can be separated into 9key+9key, which, combined with the visibility of the keys, makes it one of the keys that has attracted much attention.
 
 ## 23key
-[ Multikeys' database : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key下段)](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29) ]
+[ Multikeys' database : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key(lower column))](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key23_01.png" width="40%">
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key23_02.png" width="40%">
