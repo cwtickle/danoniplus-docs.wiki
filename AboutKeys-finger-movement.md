@@ -23,7 +23,7 @@ It does not depend on the difficulty of the chart, but rather on the technique r
 
 - The 11key has a form that is a combination of the 5key and 7key. 
 Since both can be used for both expressions, expressions such as switching between 5key and 7key depending on the situation can also be used. 
-Right-hand movement," in which the 5-key section (arrow keys) and the right side of the 7-key (J K L) are handled by the right hand The "left-hand move" or "cross move" that takes both the 5-key section and the right side of the 7-key section with the right hand allows for dynamic expression.  
+Right-hand movement," in which the 5key section (arrow keys) and the right side of the 7key (J K L) are handled by the right hand The "left-hand move" or "cross move" that takes both the 5key section and the right side of the 7key section with the right hand allows for dynamic expression.  
 
 ## 11Lkey
 [ Difficulty level chart : [Normal](http://dodl4.g3.xrea.com/normal11/) / [Insane](http://dodl4.g3.xrea.com/insane11/) ]
