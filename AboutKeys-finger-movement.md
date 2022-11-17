@@ -35,7 +35,7 @@ Right-hand movement," in which the 5key section (arrow keys) and the right side 
 The keys on the left hand side are all adjacent to each other and within easy reach if you need to move around a bit. 
 Taking advantage of this, simultaneous pressing across the top and bottom (two-dimensional placement) is effective in creating a strong impression, which is a characteristic of this key.  
 
-- Compared to the 11-key key, it is easier to move the fingers, so there are many charts that make full use of the entire 11 keys, rather than changing according to the situation.
+- Compared to the 11key, it is easier to move the fingers, so there are many charts that make full use of the entire 11 keys, rather than changing according to the situation.
 
 ## 13key [TriplePlay]
 [ Multikeys' database : [13key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=13) ]
