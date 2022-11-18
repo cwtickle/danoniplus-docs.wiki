@@ -26,8 +26,8 @@
 
 |Version|What is changed|
 |----|----|
-|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・Changed so that 7ikey can be played as a separate key in 7key.|
-|[v19.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1)|・Changed so that 12 keys can be played as a separate key on 8 keys.|
-|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・Changed some color schemes for 9A/9Bkeys in alternate key mode.|
-|[v15.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.6.0)|・Changed so that 12key can be played as a separate key in 7, 11, 11L, and 11Wkey.|
-|[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|・Initial implementation (9A, 9B, 11, 11Lkey)|
+|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|- Changed so that 7ikey can be played as a separate key in 7key.|
+|[v19.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1)|- Changed so that 12 keys can be played as a separate key on 8 keys.|
+|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Changed some color schemes for 9A/9Bkeys in alternate key mode.|
+|[v15.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.6.0)|- Changed so that 12key can be played as a separate key in 7, 11, 11L, and 11Wkey.|
+|[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|- Initial implementation (9A, 9B, 11, 11Lkey)|
