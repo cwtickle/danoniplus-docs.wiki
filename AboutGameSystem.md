@@ -1,4 +1,3 @@
-# About Game System
 - See also [the shortcuts page](Shortcut).
 
 ## GameTitle
