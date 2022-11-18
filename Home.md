@@ -8,7 +8,7 @@
 Many works have been published since O-Toro published as Flash source in 2003.  
 
 The source published here is its **HTML5 (HTML Living Standard)** version.  
-Compared to the previous version, we have made various enhancements. Click [here](DifferenceFromFlashVer) for details.
+Compared to the previous version, we have made various enhancements. 
 
 ## How to Play, How to Make 
 See also the sidebars for details.
