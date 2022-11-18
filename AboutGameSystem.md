@@ -6,7 +6,7 @@
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/01game-title-1_v28.png" width="70%">
 
-## Settings / 設定画面
+## Settings
 - You can change the charts (Difficulty) and the speed of the sequences. In *Dan Oni*, we call the sequences "arrows".  
 - Press the PLAY button to start the game. If the timing of the score shifts, try moving the Adjustment setting up or down.
 
