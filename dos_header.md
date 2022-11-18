@@ -1,0 +1,124 @@
+# Chart Header Specification (default setting)
+(🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by score / (◆)Split format by score / (★)Items shared with ParaFla sources  
+Items that are frequently used or may be used at key points are bolded. 
+
+## 🎶 Music &amp; chart information
+- [**musicTitle**](dos-h0001-musicTitle) (🌎, ★) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
+- [**difData**](dos-h0002-difData) ([🔧](dos-s0003-initialGauge), ◇, ★) [:pencil:](dos-h0002-difData/_edit) Chart information 
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
+- [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
+- [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) Music file directory location
+- [dummyId](dos-h0042-dummyId) (◇) [:pencil:](dos-h0042-dummyId/_edit) Specify chart number to assign to dummy chart
+
+## ⏳ Play time control &amp; music position adjustment
+- [startFrame](dos-h0005-startFrame) (◇, ★) [:pencil:](dos-h0005-startFrame/_edit) Number of frames to start playing
+- [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) Number of blank frames until the start of the music
+- [**endFrame**](dos-h0007-endFrame) (◇) [:pencil:](dos-h0007-endFrame/_edit) Number of frames out of play
+- [**fadeFrame**](dos-h0008-fadeFrame) (◇) [:pencil:](dos-h0008-fadeFrame/_edit) Number of fade-out start frames
+- [**adjustment**](dos-h0009-adjustment) (◇) [:pencil:](dos-h0009-adjustment/_edit) Initial adjustment of chart position
+- [**playbackRate**](dos-h0010-playbackRate) [:pencil:](dos-h0010-playbackRate/_edit) Music playback speed (mainly for test play)
+- [unStockCategory](dos-h0084-unStockCategory) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0084-unStockCategory/_edit) List of types that do not retain data before fade-in
+- [word/back/maskStockForceDel](dos-h0085-stockForceDel) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0085-stockForceDel/_edit) Set pattern to not retain data before fade-in
+
+## 🛠 Initial settings in settings screen
+- [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) Minimum speed that can be set
+- [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) Maximum speed that can be set
+- [difSelectorUse](dos-h0051-difSelectorUse) [:pencil:](dos-h0051-difSelectorUse/_edit) Use of chart selection selector or not
+- [scoreDetailUse](dos-h0060-scoreDetailUse) [:pencil:](dos-h0060-scoreDetailUse/_edit) Use or not use of chart details display
+- [**settingUse**](dos-h0035-settingUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
+   - motionUse, scrollUse, shuffleUse, ... etc
+- [displayUse](dos-h0057-displayUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0057-displayUse/_edit) Use or not of Display item, initial value setting
+   - stepZoneUse, judgmentUse, fastSlowUse, ... etc
+- [displayChainOFF](dos-h0064-displayChainOFF) [:pencil:](dos-h0064-displayChainOFF/_edit) Linkage OFF setting of Display item
+   - backgroundChainOFF, arrowEffectChainOFF, specialChainOFF, ... etc
+- [transKeyUse](dos-h0024-transKeyUse) (◇) [:pencil:](dos-h0024-transKeyUse/_edit) Whether another key mode is used or not
+- [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) General screen fonts
+- [**customGauge**](dos-h0053-customGauge) ([🔧](dos-s0003-initialGauge), ◆) [:pencil:](dos-h0053-customGauge/_edit) Custom Gauge Settings
+- [**gaugeX**](dos-h0022-gaugeX) ([🔧](dos-s0003-initialGauge), ◇, ◆) [:pencil:](dos-h0022-gaugeX/_edit) Gauge Setting Details
+   - gaugeEasy, gaugeHard, gaugeLight, ... etc
+- [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) Color change past compatibility setting
+- [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) Zero padding for initial arrow color and freeze-arrow color
+
+## ⏯ Initial settings during play
+### Arrow and freeze arrow color settings
+- [**setColor**](dos-h0003-setColor) (◆, ★) [:pencil:](dos-h0003-setColor/_edit) Arrow color
+- [**frzColor**](dos-h0004-frzColor) (◆, ★) [:pencil:](dos-h0004-frzColor/_edit) freeze-arrow color
+- [setShadowColor](dos-h0041-setShadowColor) (◆) [:pencil:](dos-h0041-setShadowColor/_edit) Fill settings and color settings for the inside of the arrow
+- [frzShadowColor](dos-h0062-frzShadowColor) (◆) [:pencil:](dos-h0062-frzShadowColor/_edit) Fill and color settings for the inside of the freeze-arrow arrow
+- [**defaultColorgrd**](dos-h0061-defaultColorgrd) [:pencil:](dos-h0061-defaultColorgrd/_edit) Automatic gradient setting
+- [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) ([🔧](dos-s0004-frzArrow)) [:pencil:](dos-h0063-defaultFrzColorUse/_edit) Whether to use the default set when the initial color of the freeze arrow is unspecified
+- [frzScopeFromAC](dos-h0088-frzScopeFromAC) ([🔧](dos-s0004-frzArrow)) [:pencil:](dos-h0088-frzScopeFromAC/_edit) Setting the range within which the arrow color change is automatically applied to the freeze-arrow color change
+
+### Setting the play screen position
+- [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) X coordinate of game display area
+- [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of game display area
+- [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of custom credit area
+- [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) Y coordinate position of step zone
+- [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) Difference from the current Y coordinate position of the step zone (bottom)
+- [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) Y coordinate position of judgment character
+- [jdgPosReset](dos-h0065-jdgPosReset) [:pencil:](dos-h0065-jdgPosReset/_edit) Reset judgment character position setting (when Background:OFF)
+- [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) Setting to link the bottom lyric display position to the step zone position
+- [wordAutoReverse](dos-h0069-wordAutoReverse) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0069-wordAutoReverse/_edit) Setting for conditional reversal of lyrics display at reverse
+
+### Life gauge and judgment related settings
+- [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) Maximum life value
+- [frzStartjdgUse](dos-h0037-frzStartjdgUse) ([🔧](dos-s0004-frzArrow)) [:pencil:](dos-h0037-frzStartjdgUse/_edit) freezeArrow Whether or not to set the start judgment.
+- [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) Number of frames allowed for freeze-arrow hit
+
+### Screen Display/Key Controls
+- [readyDelayFrame](dos-h0052-readyDelayFrame) [:pencil:](dos-h0052-readyDelayFrame/_edit) Number of delayed frames until Ready?
+- [readyAnimationFrame](dos-h0073-readyAnimationFrame) [:pencil:](dos-h0073-readyAnimationFrame/_edit) Number of animation frames for Ready?
+- [readyAnimationName](dos-h0074-readyAnimationName) [:pencil:](dos-h0074-readyAnimationName/_edit) Ready?
+- [readyColor](dos-h0075-readyColor) [:pencil:](dos-h0075-readyColor/_edit) First color setting for Ready?
+- [readyHtml](dos-h0080-readyHtml) [:pencil:](dos-h0080-readyHtml/_edit) Text setting for Ready?
+- [finishView](dos-h0023-finishView) [:pencil:](dos-h0023-finishView/_edit) Full Combo Staging
+- [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) Key code of shortcut key for retry
+- [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) Key code for shortcut key to perform title back
+
+## ⚓️ Initial settings for title and result screens
+- [**commentVal**](dos-h0066-commentVal) (🌎) [:pencil:](dos-h0066-commentVal/_edit) display comments
+- [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) Setting to automatically insert line break tags when displaying comments
+- [commentExternal](dos-h0068-commentExternal) [:pencil:](dos-h0068-commentExternal/_edit) Setting to place comments outside of the body
+- [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) Enable/disable a set of buttons on the title screen
+- [resultDelayFrame](dos-h0076-resultDelayFrame) [:pencil:](dos-h0076-readyDelayFrame/_edit) Number of delay frames until CLEARED/FAILED is displayed
+- [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) Enable/disable a group of buttons on result screen
+- [resultMotionSet](dos-h0048-resultMotionSet) [:pencil:](dos-h0048-resultMotionSet/_edit) ON/OFF setting of result motion
+- [**resultFormat**](dos-h0072-resultFormat) ([🔧](dos-s0008-resultVals)) [:pencil:](dos-h0072-resultFormat/_edit) Result data Format setting
+
+## 🏙 Importing custom data
+- [**customjs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0019-customjs/_edit) specify custom js file
+- [customcss](dos-h0086-customcss) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0086-customcss/_edit) Specify custom css file
+- [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) Preload image file settings
+- [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) Auto loading settings for image files
+- [**skinType**](dos-h0054-skinType) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0054-skinType/_edit) Skin setting
+- [**settingType**](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) common setting name
+- [imgType](dos-h0082-imgType) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0082-imgType/_edit) Basic image set names and settings for arrows, freeze arrows, etc.
+- [baseBright](dos-h0081-baseBright) [:pencil:](dos-h0081-baseBright/_edit) Lightness/darkness status of background
+- [syncBackPath](dos-h0087-syncBackPath) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0087-syncBackPath/_edit) Set the reference folder for background and mask motion Setting the base folder for the image path to be used.
+
+## 🍂 Use of default design
+- [**customTitleUse**](dos-h0025-customTitleUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0025-customTitleUse/_edit) Title characters
+- [customTitleArrowUse](dos-h0026-customTitleArrowUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0026-customTitleArrowUse/_edit) Title background arrow
+- [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0078-customTitleAnimationUse/_edit) Title animation setting
+- [customBackUse](dos-h0027-customBackUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0027-customBackUse/_edit) Background (play screen)
+- [customBackMainUse](dos-h0028-customBackMainUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0028-customBackMainUse/_edit) Background (play screen)
+- [customReadyUse](dos-h0029-customReadyUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0029-customReadyUse/_edit) Play Direction at start
+
+## 🌟 Title text effect (default design) 
+- [**titlesize**](dos-h0030-titlesize) (🌎) [:pencil:](dos-h0030-titlesize/_edit) Font size
+- [**titlefont**](dos-h0031-titlefont) (🌎) [:pencil:](dos-h0031-titlefont/_edit) font name
+- [titlegrd / titlearrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) Text gradation
+- [titlepos](dos-h0033-titlepos) (🌎) [:pencil:](dos-h0033-titlepos/_edit) X, Y coordinate position
+- [**titlelineheight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) Line spacing for multiple lines
+- [**titleanimation**](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) Animation setting
+- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) Animation class setting
+
+## 📋 Credit related, common settings
+- [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
+- [**windowWidth**](dos-h0090-windowWidth) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0090-windowWidth/_edit) Screen window width
+- [**windowAlign**](dos-h0091-windowAlign) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0091-windowAlign/_edit) Screen window position
+- [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo)[🔧](dos-s0001-makerInfo), 🌎, ★) [:pencil:](dos-h0017-tuning/_edit) Producer Credits
+- [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) Display setting of producer's name by score 
+- [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) Hash Tag
+- [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) Work release date
+
