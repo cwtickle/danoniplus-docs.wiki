@@ -22,9 +22,9 @@
 - [Keys' specification](keys)
 - [About Game System](AboutGameSystem)
 
-### History
+### Changelog
 
-|Version|What is changed|
+|Version|Change details|
 |----|----|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|- Changed so that 7ikey can be played as a separate key in 7key.|
 |[v19.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1)|- Changed so that 12 keys can be played as a separate key on 8 keys.|
