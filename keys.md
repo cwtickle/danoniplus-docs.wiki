@@ -1,0 +1,221 @@
+# Keys' Specification
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys1.png" width="400">
+
+Each key in *Dancing Onigiri* "CW Edition" consists of a combination of a key and a pattern.  
+The following indicates that the pattern is the 1st (0th) of 11 keys.
+<pre>
+pos<b>11</b>_<b>0</b>
+</pre>
+
+The pattern setups belonging to the same key are similar, but they are They are treated as completely different keys. Settings can also be changed individually. 
+The order in which the arrays are listed must always be listed **left to right, top to bottom**.  
+
+|Settings|Meaning|Details|
+|----|----|----|
+|keyNameX|Key Number Name|Name of the number of keys. If unspecified, it will be X.|
+|minWidthX|Minimum width|The minimum width in pixels that the corresponding key will reserve. Default is 600px.|
+|charaX_Y|Read variable prefix|Represents a string that precedes _data, such as left_data, down_data, etc.|
+|colorX_Y|Arrow color assignment|Assign the color code described in "setColor" in the score data. Normally, 0 to 4 are available, and the color corresponding to the number in the "setColor" array is assigned as the initial color.|
+|stepRtnX_Y|Angle/AA Type|Indicates how many degrees the rotated arrow should be placed with respect to the left-facing arrow. Or, specify the target ASCII art (AA). There are six types of AA that can be specified: "onigiri", "giko", "iyo", "c", "morara", and "monar".|
+|posX_Y|Step zone position|A number indicating where the step zones would be placed if they were equally spaced. See image above. If you do not want to place them equally spaced, you can skip the number as in the example above to avoid placing step zones.|
+|divX_Y|Upper fold position|Specifies the position to wrap the top of the step zone. Use the value of posX_Y to specify the target. Specify the number that will be the first lower step. If there is no upper/lower bracketing, specify the last number +1.|
+|divMaxX_Y|Bottom fold position|Specifies the final position of the lower step zone; conforms to the value of posX_Y as well as divX_Y. If not specified, specify the last number +1.|
+|blankX_Y|Step zone interval (X coordinate)|Specify the step zone spacing. If not specified, it is normally 55px.|
+|scaleX_Y|Expansion and reduction of arrow drawing area|Specifies the magnification factor of the arrow drawing area. If not specified, it is 1x.|
+|keyCtrlX_Y|Key configuration|Specify the key code corresponding to each step. It is represented as a multidimensional array. Multiple keys can be assigned to the same step.|
+|shuffleX_Y|Shuffle group|When Mirror, Random, or S-Random is used, the same groups are swapped with each other. The same number will be in the same group.|
+|transKeyX_Y|Set another key mode|If the specified key pattern is for a different key, specify the name of that key. If it is the same key, it is not specified. If specified, the key specified here will be displayed as supplementary information on the results screen. Also, high scores and key configurations are not saved while playing in alternate key mode.|
+|keyRetryX_Y|Retry key|Specify the key code of the key on which retries can be performed in the playing shortcut. Default is 8 (BackSpace).|
+|keyTitleBackX_Y|Title-back key|Specify the key code of the key on which the title back can be performed in the playing shortcut. Default is 46 (Delete).|
+|scrollDirX_Y|Scroll Extension Direction Setting|Direction setting for each arrow. 1" flows from bottom to top, "-1" flows from top to bottom.|
+|assistPosX_Y|Set keys to assist|Assist setting for each arrow. "1" is for auto play, "0" is not for auto play.|
+
+## Example (11key case)
+
+Let's look specifically at an example of pattern 0 (first) of 11 keys. 
+The set values look like this. The order is left to right, top to bottom.  
+  
+|Settings|Value|
+|----|----|
+|chara11_0|["sleft", "sdown", "sup", "sright", "left", "leftdia", "down", "space", "up", "rightdia", "right"]|
+
+In this case, you can load the following chart format. (numbers are omitted)
+<pre>
+|sleft_data=...|sdown_data=...|...|right_data=...|
+</pre>
+
+|Settings|Value|
+|----|----|
+|color11_0|[3, 3, 3, 3, 0, 1, 0, 2, 0, 1, 0]|
+|setColor|#cc99ff, #ffccff, #ffffff, #ffff99, #ff9966|
+
+In the top image, the upper row is 3 (=#ffff99, yellow), the The odd-numbered ones in the bottom row are 0 (=#cc99ff, purple), the even-numbered ones are 1 (=#ffccff, pink), and the rice balls are 2 (=#ffffff, white).  
+
+
+|Settings|Value|
+|----|----|
+|stepRtn11_0|[0, -90, 90, 180, 0, -45, -90, "onigiri", 90, 135, 180]|
+
+In the top image, the left arrow is the reference. -90° is the down arrow, 90° is the up arrow, and 180° is the right arrow. The "onigiri" part is an onigiri, rice ball.  
+
+|Settings|Value|
+|----|----|
+|pos11_0|[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]|
+|div11_0|6|
+
+The numbers are in yellow letters in the top image. 
+The numbers wrap from where it says 6 to the bottom. 
+0 and 1 are not specified, so no arrows are shown.  
+
+|Settings|Value|
+|----|----|
+|keyCtrl11_0|[ [37], [40], [38, 0], [39], [83], [68], [70], [32], [74], [75], [76] ]|
+
+The key code is written. 
+This alone doesn't ring a bell, but you can see that only the third has two elements. 
+This part indicates that there is an alternate key. 
+ 
+### Current Key Configuration Specifications
+In the example in this image, only the third has an alternate key, but The current version assigns at least one alternate key to every key. 
+The number specified here is the value of [KeyboardEvent.keyCode](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/keycode). 0 means unassigned. 
+Note that KeyCode is deprecated and internally converted to [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code).
+```javascript
+keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32, 0], [74, 0], [75, 0], [76, 0]],
+```
+
+## Custom Keys
+
+If you want to publish your own key, you need to describe it in the score data. 
+The basic idea is exactly the same as above, but the description method is slightly different. 
+If necessary, please also refer to [custom key templates](tips-0004-extrakeys).
+
+### keyExtraList
+List of keys to add. You can add as many keys as you like, separated by commas. 
+Since ver 26.2.0, only the settings for each work are optional.
+<pre>
+|keyExtraList=6|
+</pre>
+
+### keyNameX, minWidthX
+No delimiter. Specify concrete values as they are.
+
+### appendX
+Specify `true` to use the notation to append the key pattern to an existing key.  
+This is not normally used for custom keys.  
+See also "About setting pattern appending for existing keys" below.
+
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX
+Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, and shuffleX_Y.
+If there are multiple key patterns, separate them with "$". 
+In the case of keyCtrl, the alternate key designations are separated by a slash (/). 
+
+#### colorX, shuffleX の複数パターン指定
+Since ver 28.2.0, multiple patterns can be created with the same key pattern separated by a slash (/).
+```
+|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0|  <- Slash to pluralize
+|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0| <- Pluralization & specify for each key pattern ($ delimited)
+|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$8i_0| <- Multiple & specify for each key pattern ($ delimited, abbreviated specification)
+```
+
+### divX
+This format specifies divX_Y and divMaxX_Y as a set. 
+Specify divX_Y, divMaxX_Y in this order, separated by commas. 
+If omitted, the maximum value of posX is applied. 
+If there are multiple key patterns, separate them with "$".
+
+### scrollX, assistX
+Two colons are connected to each other so that the first colon is the name and the second colon is the setting for each arrow. 
+To add more settings, separate them with a slash (/). 
+If there are multiple key patterns, separate them with "$".  
+
+|Specified name with custom key|Variable name in normal key|
+|----|----|
+|scrollX|scrollDirX_Y|
+|assistX|assistPosX_Y|
+
+### Examples of Use
+
+|Settings|How to specify|
+|----|----|
+|keyNameX|keyName6=6j|
+|minWidthX|minWidth6=500|
+|colorX|color6=0,1,0,1,0,2$0,1,0,1,0,2|
+|charaX|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
+|divX|div6=6$3|
+|stepRtnX|stepRtn6=0,45,-90,135,180,onigiri$0,45,-90,135,180,onigiri|
+|keyCtrlX|keyCtrl6=75,79,76,80,187,32/0$75,79,76,80,187,32/0|
+|blankX|blank6=60$60|
+|scaleX|scale6=1$0.8|
+|shuffleX|shuffle6=0,0,0,0,0,1$0,0,0,0,0,1|
+|transKeyX|transKey6=$6i|
+|keyRetryX|keyRetry6=9|
+|keyTitleBackX|keyTitleBack6=46|
+|scrollX|scroll6=Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1$Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1|
+|assistX|assist6=Onigiri::0,0,0,0,0,1/AA::0,0,0,1,1,1$...|
+
+### Abbreviations in Custom Keys
+Since ver24.3.0 or later, we have added a setting that allows you to bring in the entire specification of another pattern, provided that the settings are exactly the same. 
+Specify in the format `(number of target keys)_(pattern number - 1)`. 
+However, **blank** and **transKey** are not supported for abbreviation. They must be specified as before.
+
+In the example below, `6_0` represents bringing the same settings as pattern 1 of 6key.
+```
+|color6=0,1,0,1,0,2$6_0|
+|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$6_0|
+|div6=6$3|
+|stepRtn6=0,45,-90,135,180,onigiri$6_0|
+|keyCtrl6=75,79,76,80,187,32/0$6_0|
+```
+If written without abbreviation, it is equivalent to the following.
+```
+|color6=0,1,0,1,0,2$0,1,0,1,0,2|
+|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
+|div6=6$3|
+|stepRtn6=0,45,-90,135,180,onigiri$0,45,-90,135,180,onigiri|
+|keyCtrl6=75,79,76,80,187,32/0$75,79,76,80,187,32/0|
+```
+
+### About setting up additional patterns for existing keys
+Since ver. 27.6.0, it is possible to add a key pattern to an existing key while maintaining its settings. 
+The key pattern description for existing keys can be omitted by specifying |appendX=true| (where X is an existing key).
+
+For abbreviated designations, the numbering of existing patterns must be considered. 
+In the following case, there are already 4 patterns from 12_0 to 12_3, so if you want to copy the first original designation, you need to specify `12_4`.
+```
+|keyExtraList=12|
+|minWidth12=675|
+|append12=true|
+|chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_4|
+|color12=1,0,1,0,3,3,3,3,0,1,0,1$12_4|
+|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_4|
+|div12=12$12|
+|stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_4|
+|keyCtrl12=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
+|shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_4|
+|blank12=50$50|
+|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_4|
+|transKey12=12i$12i|
+```
+
+## Related Pages
+- [Custom key template](tips-0004-extrakeys)
+- [Overwrite key pattern of existing key](tips-0006-keypattern-update)
+
+## Changelog
+
+|Version|Change details|
+|----|----|
+|[v28.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0)|- Support for multiple custom key definitions (colorX,shuffleX) with the same key pattern.|
+|[v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0)|- Added key pattern append setting (appendX)|
+|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Some custom key definitions (colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX) support newline delimitation as an alternative to $ delimitation.|
+|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|- Added minimum width by key (minWidthX).|
+|[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|- Optional keyExtraList items only for custom key definitions by work.|
+|[v24.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0)|- Abolished scroll extension and key assist name settings (scrollNameX, assistNameX)<br>- Added another pattern abbreviation specification in custom key settings.|
+|[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|- Added key number name setting (keyNameX).|
+|[v15.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|- Added key assist settings (assistNameX, assistPosX_Y).|
+|[v12.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.0)|- Added a setting (scaleX_Y) to reduce the size of the arrow drawing area.|
+|[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Added scroll extension settings (scrollNameX, scrollDirX_Y).|
+|[v5.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.11.0)|- Added shortcut key settings (keyRetryX_Y, keyTtitleBackX_Y) for title back and retry.|
+|[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|- Added a setting (transKeyX_Y) for a mode that can be played as a separate key|
+|[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|- Added mirror and random settings (shuffleX_Y)|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initially implemented|
