@@ -153,16 +153,16 @@
 
 |Version|Change details|
 |----|----|
-|[v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)|・Restore shortcut keys to toggle speed change, score density graph, and score level display on the score details screen (also hides the screen).|
-|[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|・Assigned shortcut keys to move to velocity change graph, density graph, and music level display on the score details screen.<br>・Eliminated shortcut keys for switching pages on the score details screen.|
-|[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|・Assign shortcut keys to the Play button on the Key Configuration screen.|
-|[v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1)|・Change Reverse to R key and Scroll to Up/Down key.|
-|[v23.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0)|・Changed Adjustment shortcut assignment specifications<br>( <kbd>Shift</kbd>+<kbd>+ / -</kbd> ±5frame / <kbd>+ / -</kbd> ±1frame / <kbd>Alt</kbd>+<kbd>+ / -</kbd> ±0.5frame / <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>+ / -</kbd> ±0.1frame)|
-|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・Assign shortcut keys in ±0.05x increments for Speed.<br>・Numeric keypad support for operations assigned to the Enter key.|
-|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・Changed Adjustment shortcut assignment specifications.<br>( <kbd>Shift</kbd>+<kbd>+ / -</kbd> ±3frame / <kbd>+ / -</kbd> ±0.5frame / <kbd>Alt</kbd>+<kbd>+ / -</kbd> ±0.1frame)|
-|[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・Assign shortcut keys for reverse rotation of chart notation details display.<br>・Assigned an empty shortcut key so that "Ctrl+C" (copy) works on the title and results screens.|
-|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・Added shortcut key assignments related to the chart selector.|
-|[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・Added shortcut key assignments for title screen and load screen.|
-|[v20.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0)|・Some shortcut keys changed to fit MacOS/iPad.|
-|[v20.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2)|・Assign numeric keypad to Adjustment shortcut keys.|
-|[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|・Expanded shortcut keys.|
+|[v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)|- Restore shortcut keys to toggle speed change, score density graph, and score level display on the score details screen (also hides the screen).|
+|[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|- Assigned shortcut keys to move to velocity change graph, density graph, and music level display on the score details screen.<br>- Eliminated shortcut keys for switching pages on the score details screen.|
+|[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|- Assign shortcut keys to the Play button on the Key Configuration screen.|
+|[v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1)|- Change Reverse to R key and Scroll to Up/Down key.|
+|[v23.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0)|- Changed Adjustment shortcut assignment specifications<br>( <kbd>Shift</kbd>+<kbd>+ / -</kbd> ±5frame / <kbd>+ / -</kbd> ±1frame / <kbd>Alt</kbd>+<kbd>+ / -</kbd> ±0.5frame / <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>+ / -</kbd> ±0.1frame)|
+|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|- Assign shortcut keys in ±0.05x increments for Speed.<br>- Numeric keypad support for operations assigned to the Enter key.|
+|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|- Changed Adjustment shortcut assignment specifications.<br>( <kbd>Shift</kbd>+<kbd>+ / -</kbd> ±3frame / <kbd>+ / -</kbd> ±0.5frame / <kbd>Alt</kbd>+<kbd>+ / -</kbd> ±0.1frame)|
+|[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|- Assign shortcut keys for reverse rotation of chart notation details display.<br>・Assigned an empty shortcut key so that "Ctrl+C" (copy) works on the title and results screens.|
+|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|- Added shortcut key assignments related to the chart selector.|
+|[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|- Added shortcut key assignments for title screen and load screen.|
+|[v20.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0)|- Some shortcut keys changed to fit MacOS/iPad.|
+|[v20.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2)|- Assign numeric keypad to Adjustment shortcut keys.|
+|[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|- Expanded shortcut keys.|
