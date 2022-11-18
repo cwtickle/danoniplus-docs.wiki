@@ -19,7 +19,7 @@
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
 
 ### Related Pages
-- [Keys' specification](keys)
+- [Keys' Specification](keys)
 - [About Game System](AboutGameSystem)
 
 ### Changelog
