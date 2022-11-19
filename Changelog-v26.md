@@ -13,7 +13,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## [Warning] Defect information after the completion of the update
-- [Defect information after the completion of the update#v26](DeprecatedVersionBugs#v26) を参照
+- See [Defect information after the completion of the update#v26](DeprecatedVersionBugs#v26).
 
 ## v26.7.6 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.6/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.6...support/v26#files_bucket) 
