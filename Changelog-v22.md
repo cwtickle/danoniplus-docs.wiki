@@ -93,7 +93,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.3.2/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.3.2...support/v22#files_bucket) 
 - ⭐ Implemented the ability to temporarily change shuffle group numbers. ( PR [#1075](https://github.com/cwtickle/danoniplus/pull/1075), [#1079](https://github.com/cwtickle/danoniplus/pull/1079), [#1081](https://github.com/cwtickle/danoniplus/pull/1081) )
 - ⭐ Added shuffle group for 9A/11ikey. ( PR [#1074](https://github.com/cwtickle/danoniplus/pull/1074) )
-- 🛠️ Review code for key configuration settings and cursor handling. ( PR [#1076](https://github.com/cwtickle/danoniplus/pull/1076), [#1077](https://github.com/cwtickle/danoniplus/pull/1077) )
+- 🛠️ Refactor the source code for key configuration settings and cursor handling. ( PR [#1076](https://github.com/cwtickle/danoniplus/pull/1076), [#1077](https://github.com/cwtickle/danoniplus/pull/1077) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.3.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.2.0...v22.3.2#files_bucket)
@@ -131,7 +131,7 @@
 - ⭐ Implemented the ability to temporarily change the initial arrow color assignment. ( PR [#1060](https://github.com/cwtickle/danoniplus/pull/1060) )
 - ⭐ Changed the on-mouse explanation for the setting buttons in the key configuration screen. ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
 - 🛠️ Changed to display the shuffle group when shuffle is enabled on the key configuration screen. ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
-- 🛠️ Review of code for common system processing ( PR [#1061](https://github.com/cwtickle/danoniplus/pull/1061) )
+- 🛠️ Refactor the source code for common system processing ( PR [#1061](https://github.com/cwtickle/danoniplus/pull/1061) )
 - 🛠️ Move deprecated functions to danoni_legacy_function.js ( PR [#1062](https://github.com/cwtickle/danoniplus/pull/1062) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.0.0)
