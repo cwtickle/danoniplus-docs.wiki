@@ -3,7 +3,7 @@
 [ < Default design and image settings ](dos-s0005-defaultDesign) | Option Enable | [Play screen control > ](dos-s0007-viewControl)
 
 ## Option Enable
-### settingUse - Option Enable Setting
+### g_presetObj.settingUse - Option Enable Setting
 -> Priority chart header if specified : [settingUse](dos-h0035-settingUse), [displayUse](dos-h0057-displayUse)
 - Set to disable the option by default. 
 Specify the option name and disable it with `false`. 
