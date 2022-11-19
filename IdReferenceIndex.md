@@ -1,0 +1,399 @@
+# ID Reference
+
+## Title screen
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
+
+- divBack
+- lblArrow
+- backTitleSprite - background motion (title)
+  - backTitleSprite*N*
+- lblTitle
+- lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - music title
+  - lblmusicTitle1 - song title (first line)
+  - lblmusicTitle2 - song title (second line)
+- lblWarning - Warning message area
+- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - start button
+  - scStart
+- btnReset - button to clear data from local storage
+- btnReload - Reload button
+- btnHelp - Link button to game screen description *since ver 18.8.0
+- lnkMaker [[tuning](dos-h0017-tuning)] - link to creator
+- lnkArtist [[musicTitle](dos-h0001-musicTitle)]- artist link
+- lnkVersion [[releaseDate](dos-h0036-releaseDate)]- version number, GitHub link
+- lnkComparison - security policy link
+- lblComment [[commentVal](dos-h0066-commentVal)] - comment area
+- btnComment [[lbl.comment](obj-v0015-g_lblNameObj)] - button to show or hide comment area
+- maskTitleSprite - mask motion (title)
+  - maskTitleSprite*N*
+
+## Setup screen
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id02_settings01.png" width="100%">  
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id02_settings02.png" width="100%">
+
+- divBack
+- lblTitle
+- optionsprite - Configuration drawing area
+  - difficultySprite
+    - lblDifficulty [[lbl.Difficulty](obj-v0015-g_lblNameObj)]
+    - lnkDifficulty
+    - lnkDifficultyR
+    - lnkDifficultyL
+    - scDifficulty
+  - speedSprite
+    - lblSpeed [[lbl.Speed](obj-v0015-g_lblNameObj)]
+    - lnkSpeed
+    - lnkSpeedR
+    - lnkSpeedL
+    - lnkSpeedRR
+    - lnkSpeedLL
+    - lnkSpeedHR - for shortcut keys only (hidden)
+    - lnkSpeedHL - for shortcut keys only (hidden)
+    - scSpeed
+    - btnGraph - Button to open/close the chart detail child screen
+      - scGraph
+    - scDifficulty
+  - motionSprite
+    - lblMotion [[lbl.Motion](obj-v0015-g_lblNameObj)]
+    - lnkMotion
+    - lnkMotionR
+    - lnkMotionL
+    - scMotion
+  - reverseSprite - Reverse setting area: used instead of scrollSprite when the extended scroll setting (Scroll) is disabled
+    - lblReverse [[lbl.Reverse](obj-v0015-g_lblNameObj)]
+    - lnkReverse
+    - lnkReverseR
+    - lnkReverseL
+    - scReverse
+  - scrollSprite - Scroll setting area
+    - lblScroll [[lbl.Scroll](obj-v0015-g_lblNameObj)]
+    - lnkScroll
+    - lnkScrollR
+    - lnkScrollL
+    - btnReverse
+    - scScroll
+  - shuffleSprite
+    - lblShuffle [[lbl.Shuffle](obj-v0015-g_lblNameObj)]
+    - lnkShuffle
+    - lnkShuffleR
+    - lnkShuffleL
+    - scShuffle
+  - autoPlaySprite
+    - lblAutoPlay [[lbl.AutoPlay](obj-v0015-g_lblNameObj)]
+    - lnkAutoPlay
+    - lnkAutoPlayR
+    - lnkAutoPlayL
+    - scAutoPlay
+  - gaugeSprite
+    - lblGauge [[lbl.Gauge](obj-v0015-g_lblNameObj)]
+    - lblGauge2
+       - gaugeDivCover
+         - lblGaugeDivTable - gauge detail screen header
+           - lblGaugeStart [[lbl.g_start](obj-v0015-g_lblNameObj)]
+           - lblGaugeBorder [[lbl.g_border](obj-v0015-g_lblNameObj)]
+           - lblGaugeRecovery [[lbl.g_recovery](obj-v0015-g_lblNameObj)]
+           - lblGaugeDamage [[lbl.g_damage](obj-v0015-g_lblNameObj)]
+         - dataGaugeDivTable - Gauge detail screen numeric portion
+           - dataGaugeStart
+           - dataGaugeBorder
+           - dataGaugeRecovery
+           - dataGaugeDamage
+    - lnkGauge
+    - lnkGaugeR
+    - lnkGaugeL
+    - scGauge
+  - adjustmentSprite
+    - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj)]
+    - lnkAdjustment
+    - lnkAdjustmentR
+    - lnkAdjustmentL
+    - lnkAdjustmentRR
+    - lnkAdjustmentLL
+    - lnkAdjustmentRRR
+    - lnkAdjustmentLLL
+    - lnkAdjustmentHR - for shortcut keys only (hidden)
+    - lnkAdjustmentHL - for shortcut keys only (hidden)
+    - scAdjustment
+  - fadeinSprite
+    - lblFadein [[lbl.Fadein](obj-v0015-g_lblNameObj)]
+    - lnkFadein
+    - lnkFadeinR
+    - lnkFadeinL
+    - lblFadeinBar
+    - fadeinSlider
+  - volumeSprite
+    - lblVolume [[lbl.Volume](obj-v0015-g_lblNameObj)]
+    - lnkVolume
+    - lnkVolumeR
+    - lnkVolumeL
+    - scVolume
+  - scoreDetail - chart detail area
+    - lnkSpeedG - Speed change graph switching button
+      - scSpeedG
+    - lnkDensityG - Button to toggle chart density graph
+      - scDensityG
+    - lnkToolDifG - Button to toggle chart level display
+      - scToolDifG
+    - detailSpeed - graph area for speed variation
+      - graphSpeed
+      - lblSpeedS [[lbl.s_speed](obj-v0015-g_lblNameObj)]
+      - dataSpeedS
+      - lblBoostS [[lbl.s_boost](obj-v0015-g_lblNameObj)]
+      - dataBoostS
+    - detailDensity - graph density graph drawing area
+      - graphDensity
+      - lblAPM [[lbl.s_apm](obj-v0015-g_lblNameObj)]
+      - dataAPM
+      - lblTime [[lbl.s_time](obj-v0015-g_lblNameObj)]
+      - dataTime
+      - lblArrow [[lbl.s_arrow](obj-v0015-g_lblNameObj)]
+      - dataArrow
+      - lblFrz [[lbl.s_frz](obj-v0015-g_lblNameObj)]
+      - dataFrz
+    - detailToolDif - level calculation tool value drawing area
+      - lblToolDif [[lbl.s_level](obj-v0015-g_lblNameObj)]
+      - dataToolDif
+      - lblDouji [[lbl.s_douji](obj-v0015-g_lblNameObj)]
+      - lblTate [[lbl.s_tate](obj-v0015-g_lblNameObj)]
+      - dataDouji
+      - dataTate
+      - lblArrowInfo [[lbl.s_cnts](obj-v0015-g_lblNameObj)]
+      - dataArrowInfo
+      - lblArrowInfo2 [[lbl.s_linecnts](obj-v0015-g_lblNameObj)]
+      - dataArrowInfo2
+      - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj)]
+        - scDifInfo
+  - difList - Selector for chart selection (right side)
+    - dif*N* 
+  - difCover - Selector for chart selection (left side)
+    - difRandom
+    - keyFilter
+    - keyFilter*N*
+  - btnDifU
+  - btnDifD
+- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+  - scBack
+- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
+  - scKeyConfig
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+  - scPlay
+- btnDisplay
+  - scDisplay
+- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
+  - scSave
+
+## Display screen
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id03_settings01.png" width="100%">  
+
+- divBack
+- lblTitle
+- optionsprite - Setting drawing area
+  - appearanceSprite
+    - lblAppearance [[lbl.Appearance](obj-v0015-g_lblNameObj)]
+    - lnkAppearance
+    - lnkAppearanceR
+    - lnkAppearanceL
+    - scAppearance
+    - lblAppearancePos
+    - lblAppearanceBar
+    - lnkLockBtn
+  - opacitySprite
+    - lblOpacity [[lbl.Opacity](obj-v0015-g_lblNameObj)]
+    - lnkOpacity
+    - lnkOpacityR
+    - lnkOpacityL
+    - scOpacity
+  - displaySprite
+    - lnkstepZone [[lbl.d_StepZone](obj-v0015-g_lblNameObj)]
+      - scstepZone
+    - lnkjudgment [[lbl.d_Judgment](obj-v0015-g_lblNameObj)]
+      - scjudgment
+    - lnkfastSlow [[lbl.d_FastSlow](obj-v0015-g_lblNameObj)]
+      - scfastSlow
+    - lnklifeGauge [[lbl.d_LifeGauge](obj-v0015-g_lblNameObj)]
+      - sclifeGauge
+    - lnkscore [[lbl.d_Score](obj-v0015-g_lblNameObj)]
+      - scscore
+    - lnkmusicInfo [[lbl.d_MusicInfo](obj-v0015-g_lblNameObj)]
+      - scmusicInfo
+    - lnkfilterLine [[lbl.d_FilterLine](obj-v0015-g_lblNameObj)]
+      - scfilterLine
+    - lnkspeed [[lbl.d_Speed](obj-v0015-g_lblNameObj)]
+      - scspeed
+    - lnkcolor [[lbl.d_Color](obj-v0015-g_lblNameObj)]
+      - sccolor
+    - lnklyrics [[lbl.d_Lyrics](obj-v0015-g_lblNameObj)]
+      - sclyrics
+    - lnkbackground [[lbl.d_Background](obj-v0015-g_lblNameObj)]
+      - scbackground
+    - lnkarrowEffect [[lbl.d_ArrowEffect](obj-v0015-g_lblNameObj)]
+      - scarrowEffect
+    - lnkspecial [[lbl.d_Special](obj-v0015-g_lblNameObj)]
+      - scspecial
+- sdDesc - Display screen description area
+- scMsg - Attention display area on Display screen
+- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+  - scBack
+- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
+  - scKeyConfig
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+  - scPlay
+- btnSettings
+  - scSettings
+- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
+  - scSave
+
+## キーコンフィグ画面
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id04_keyconfig.png" width="70%">  
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id04_keyconfig02.png" width="70%">  
+
+- divBack
+- lblTitle
+- kcDesc - Description area at the top of the key configuration screen
+- kcShuffleDesc - Description area in the lower left corner of the key configuration screen
+- keyconSprite
+  - color*N*
+  - arrowShadow*N*
+  - arrow*N*
+  - sArrow*N*
+  - keycon*N*_*P*
+  - cursor
+- scMsg - Shortcut key description area
+- kcMsg - Description area for Another key mode
+- lblKcType [[lbl.ConfigType](obj-v0015-g_lblNameObj)]
+- lnkKcType
+- lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj)]
+- lnkColorType
+- lnkColorTypeL
+- lnkColorTypeR
+- lblImgType [[lbl.ImgType](obj-v0015-g_lblNameObj)]
+- lnkImgType
+- lnkImgTypeL
+- lnkImgTypeR
+- lblcolorGroup [[lbl.ColorGroup](obj-v0015-g_lblNameObj)]
+- lnkColorGroup
+- lnkColorGroupL
+- lnkColorGroupR
+- lblshuffleGroup [[lbl.ShuffleGroup](obj-v0015-g_lblNameObj)]
+- lnkShuffleGroup
+- lnkShuffleGroupL
+- lnkShuffleGroupR
+- colorPickSprite
+  - lblPickArrow
+  - lblPickFrz
+  - lnkColorCopy
+  - pickarrow*N*
+  - pickarrowShadow*N*
+  - pickfrz*N*
+  - pickfrzBar*N*
+- btnBack
+  - scBack
+- lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj)]
+- btnPtnChangeR
+- btnPtnChangeL
+- btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj)]
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+
+## loading screen
+- divBack
+- lblLoading
+- lblWarning - Warning message area
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+
+## Play screen
+- divBack
+- backSprite - Background Motion (Main)
+  - backSprite*N*
+- mainSprite
+  - stepRoot*N* - Step zone
+    - stepShadow*N* - Shadow part of the main body
+    - step*N* - Main body
+    - stepDiv*N* - Objects when striking empty
+    - stepHit*N* - Objects on hit
+  - stepBar - Substitute for step zone at Flat option
+  - filterBar*N* - Boundary filter for Appearance
+  - borderBar*N* - Arrow drawing (max) Boundary filter
+  - filterView - Appearance (Hidden+/Sudden+) display rate
+  - arrowSprite*N*
+    - *arrowNameN*_*Cnt* - Arrow body
+      - *arrowName*Shadow*N*_*Cnt*
+      - *arrowName*Top*N*_*Cnt*
+    - *frzNameN*_*Cnt* - Freeze-arrow body
+      - *frzName*Bar*N*_*Cnt*
+      - *frzName*TopShadow*N*_*Cnt*
+      - *frzName*Top*N*_*Cnt*
+      - *frzName*BtmShadow*N*_*Cnt*
+      - *frzName*Btm*N*_*Cnt*
+  - frzHit*N* - Freeze Arrow hit part
+    - frzHitShadow*N*
+    - frzHitTop*N*
+- infoSprite
+  - lblLife - Numeric part of life gauge
+  - lifeBackObj - Life Gauge Background Objects
+  - lifeBar - Life Gauge Body
+  - lifeBorderObj - Life gauge quota display location
+- judgeSprite
+  - wordSprite - Lyrics display area
+    - lblword*N*
+  - lblCredit - Music Credits
+  - lblDifName - Name of chart (some music credits)
+  - lblTime1 - Current elapsed time
+  - lblTime2 - Total Time
+  - charaJ - Judgment character (arrow)
+  - comboJ - Number of combos (arrow)
+  - diffJ - Fast/Slow display area (arrow)
+  - charaFJ - Judgment character (Freeze-arrow)
+  - comboFJ - Number of combos (Freeze-arrow)
+  - diffFJ - Fast/Slow display area (freeze-arrow starting point)
+  - lbl*Judge* - Number by Judgment
+  - finishView - Direction at the end
+- maskSprite - Mask motion (main)
+  - maskSprite*N*
+- lblFrame - Current frame count
+- lblReady - Ready display
+
+## Result screen
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id07_result.png" width="100%">
+
+- divBack
+- backResultSprite - Background motion (result)
+  - backResultSprite*N*
+- lblTitle
+- playDataWindow
+  - lblMusic - Music title (Label)
+  - lblMusicData - Music title (Setting, Line 1)
+  - lblMusicData2 - Music title (Setting, Line 2)
+  - lblDifficulty - Difficulty name (Label)
+  - lblDifData - Number of keys, difficulty name（Shuffle setting）
+  - lblStyle - Playstyle（label）
+  - lblStyleData - Playstyle（Setting）
+  - lblDisplay - Display setting（label）
+  - lblDisplayData - Display settings (Setting, Line 1)
+  - lblDisplay2Data - Display settings (Setting, Line 2)
+- resultWindow
+  - lbl*Judge* [[lbl.j_ii, ...](obj-v0015-g_lblNameObj)] - Judgment character
+  - lbl*Judge*S - Number of judgments for judgment character
+  - lblFast [[lbl.j_fast](obj-v0015-g_lblNameObj)] - Fast (label)
+  - lblSlow [[lbl.j_slow](obj-v0015-g_lblNameObj)] - Slow (Label)
+  - lblFastS - Fast count
+  - lblSlowS - Slow count
+  - lblAdj [[lbl.j_adj](obj-v0015-g_lblNameObj)] - Estimated Adjustment value (Label)
+  - lblAdjS - Estimated Adjustment value
+  - lblRank - Rank
+  - lbl*Judge*L1 - High score difference (left bracket)
+  - lbl*Judge*LS - High score difference value
+  - lbl*Judge*L2 - High score difference (right brackets)
+  - lblAutoView - Display `(No Record)` when playing Auto
+- lblResultPre - Clear/Failed indication (with motion)
+- lblResultPre2 - Clear/Failed indication (fixed)
+- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+  - scBack
+- btnCopy [[lbl.b_copy](obj-v0015-g_lblNameObj)] - Button to copy result data to clipboard
+  - scCopy
+- btnTweet [[lbl.b_tweet](obj-v0015-g_lblNameObj)] - Button to transfer result data to Twitter
+  - scTweet
+- btnGitter [[lbl.b_gitter](obj-v0015-g_lblNameObj)] - Link button to Gitter (for score reporting) *From ver. 18.8.0
+  - scGitter
+- btnRetry [[lbl.b_retry](obj-v0015-g_lblNameObj)] - Retry button
+  - scRetry
+- maskResultSprite - Mask motion (main)
+  - maskResultSprite*N*
