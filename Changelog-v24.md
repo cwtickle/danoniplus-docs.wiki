@@ -70,7 +70,7 @@
 
 ## v24.6.4 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.4))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.4/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.4...support/v24#files_bucket) 
-- 🛠️ Review directory structure for npm environment. ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
+- 🛠️ Changed directory structure for npm environment. ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.3...v24.6.4#files_bucket)
@@ -115,7 +115,7 @@
 
 ## v24.5.1 ([2021-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.1...support/v24#files_bucket) 
-- 🛠️ Reviewed processing around shuffle groups and color groups. ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
+- 🛠️ Refactor the source code around shuffle groups and color groups. ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
 - 🐞**B)** Fixed an issue that the color scheme of 9Akey(Pattern: 1) becomes wrong when passing through 9Bkey while moving the key pattern with 9Akey. ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175) ), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
 - 🐞**C)** Fixed an issue that when data saving is enabled, changing the shuffle group will return to the title and then to the original. ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v24.3.0**](Changelog-v24#v2430-2021-11-24)
 - 🐞**C)** Fixed an issue where a temporary change of arrow color in the key configuration screen could be reflected in other key patterns. ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
@@ -176,7 +176,7 @@
 - 🛠️ Changed the play screen to indicate that it is silent when using the default sound source. ( PR [#1152](https://github.com/cwtickle/danoniplus/pull/1152) ) 
 - 🛠️ Changed to widen the space between the judgment character position (X coordinate) and the combo position. ( PR [#1153](https://github.com/cwtickle/danoniplus/pull/1153) ) 
 - 🛠️ Changed English judgment names from uppercase only to mixed case. ( PR [#1153](https://github.com/cwtickle/danoniplus/pull/1153) ) 
-- 🛠️ Code review of common system parts. ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151), [#1154](https://github.com/cwtickle/danoniplus/pull/1154), [#1155](https://github.com/cwtickle/danoniplus/pull/1155) ) 
+- 🛠️ Refactor the source code for common system parts. ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151), [#1154](https://github.com/cwtickle/danoniplus/pull/1154), [#1155](https://github.com/cwtickle/danoniplus/pull/1155) ) 
 - 🐞**C)** Fixed an issue where the game would stop at the title screen if the *musicUrl* was not specified. ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.1.0)
@@ -193,7 +193,7 @@
 
 ## v24.0.1 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.1...support/v24#files_bucket) 
-- 🛠️ Reviewed the code for the sorting part of the speed change, color change, and arrow motion data. ( PR [#1147](https://github.com/cwtickle/danoniplus/pull/1147) )
+- 🛠️ Refactor the source code for the sorting part of the speed change, color change, and arrow motion data. ( PR [#1147](https://github.com/cwtickle/danoniplus/pull/1147) )
 - 🐞**B)** Fixed an issue where *arrowMotionData* is not correctly reflected when reversing. ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v23.4.1**](Changelog-v23#v2341-2021-10-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.1)
@@ -207,7 +207,7 @@
 - ⭐ Changed so that settings will be inherited even when moving to other keys if the corresponding expansion scroll is present. ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
 - ⭐ Added the ability to change the name of the setting for assisted play. ( PR [#1143](https://github.com/cwtickle/danoniplus/pull/1143) )
 - 🛠️ Changed the vertical length of the warning message frame to be determined in conjunction with the message wrapping. ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
-- 🛠️ Reviewed some codes related to setting transfer. ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
+- 🛠️ Refactor some source codes related to setting transfer. ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
 - 🛠️ Changed to allow sorting of custom label text and on-mouse text by language. ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.0)
