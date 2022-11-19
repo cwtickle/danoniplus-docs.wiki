@@ -27,7 +27,7 @@ Set how this setting is controlled.
 g_presetObj.wordAutoReverse = `auto`;
 ```
 
-### unStockCategories - Set the type of data that is not retained before fade-in
+### g_presetObj.unStockCategories - Set the type of data that is not retained before fade-in
 -> Priority chart header if specified : [unStockCategory](dos-h0084-unStockCategory)
 - Starting from ver25.0.0, the data before the fade-in is retained during the fade-in, and the data is displayed at the same time when playback starts.
 - However, since it is expected to cause inconvenience in some works, you can use this setting to collectively make settings that do not retain the data as before.
@@ -37,7 +37,7 @@ g_presetObj.unStockCategories = [`back`, `mask`];
 ```
 - If specified at the same time as the chart header, both settings are reflected.
 
-### stockForceDelList - Set pattern to not retain data before fade-in
+### g_presetObj.stockForceDelList - Set pattern to not retain data before fade-in
 -> Priority chart header if specified : [word/back/maskStockForceDel](dos-h0085-stockForceDel)
 - Starting from ver25.0.0, the data before the fade-in is retained during the fade-in, and the data is displayed at the same time when playback starts.
 - Like g_presetObj.unStockCategories, this setting is intended to avoid inconvenience for some works. This setting allows you to specify which patterns to exclude for each type.
