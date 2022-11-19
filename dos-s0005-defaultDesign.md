@@ -3,7 +3,7 @@
 [ < Freeze arrow settings ](dos-s0004-frzArrow) | Default design and image settings | [Option Enable > ](dos-s0006-settingUse)
 
 ## Default design and image settings
-### customDesignUse - Default design usage settings
+### g_presetObj.customDesignUse - Default design usage settings
 -> Priority chart header if specified : [customTitleUse](dos-h0025-customTitleUse), [customTitleArrowUse](dos-h0026-customTitleArrowUse), [customTitleAnimationUse](dos-h0078-customTitleAnimationUse), [customBackUse](dos-h0027-customBackUse), [customBackMainUse](dos-h0028-customBackMainUse), [customReadyUse](dos-h0029-customReadyUse)
 - Specifies whether to use the song title, background arrows, background, etc. displayed in the title. 
 Set to `true` to not use them and use your own. The default is `false` for both.
