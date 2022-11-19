@@ -58,7 +58,7 @@
 - ⭐ Changed so that the orbit-adding portion of Motion is not affected by individual acceleration.  ( PR [#1337](https://github.com/cwtickle/danoniplus/pull/1337) )
 - ⭐ Added *Hi-Boost* to Motion options. ( PR [#1336](https://github.com/cwtickle/danoniplus/pull/1336) )
 - ⭐ Changed the number of frames displayed at local to the apparent number of frames. ( PR [#1338](https://github.com/cwtickle/danoniplus/pull/1338) )
-- 🛠️ Review of individual acceleration specifications during fade-in. ( PR [#1339](https://github.com/cwtickle/danoniplus/pull/1339) )
+- 🛠️ Refactor the source code of individual acceleration specifications during fade-in. ( PR [#1339](https://github.com/cwtickle/danoniplus/pull/1339) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.4.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.3.1...v28.4.0#files_bucket)
@@ -77,7 +77,7 @@
 
 ## v28.3.0 ([2022-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.0...support/v28#files_bucket)
-- ⭐ Review size of 17key(KeyPattern: 1). ( PR [#1326](https://github.com/cwtickle/danoniplus/pull/1326) )
+- ⭐ Revised size of 17key(KeyPattern: 1). ( PR [#1326](https://github.com/cwtickle/danoniplus/pull/1326) )
 - ⭐ Coloring for differences from default for shuffle groups. ( PR [#1328](https://github.com/cwtickle/danoniplus/pull/1328), [#1329](https://github.com/cwtickle/danoniplus/pull/1329), Issue [#1327](https://github.com/cwtickle/danoniplus/pull/1327) )
 - 🛠️ Added description related to color picker to change arrow color. ( PR [#1325](https://github.com/cwtickle/danoniplus/pull/1325) )
 
