@@ -11,8 +11,8 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## [Warning] 更新終了後の不具合情報
-- [更新を終了したバージョンの不具合情報#v22](DeprecatedVersionBugs#v22) を参照
+## [Warning] Defect information after the completion of the update
+- See [Defect information after the completion of the update#v22](DeprecatedVersionBugs#v22).
 
 ## v22.5.6 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.6/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.6...support/v22#files_bucket) 
