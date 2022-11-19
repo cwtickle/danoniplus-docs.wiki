@@ -139,7 +139,7 @@
 - 🐞 Fixed an issue where the end position was shifted when the freeze arrow was pressed again. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
 - 🐞 Fixed an issue with overall misalignment when freeze arrow is released. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
 - 🐞 Fixed an issue where the end position would shift if the freeze arrow was started early when Motion was set to Boost or Brake. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
-- 🐞 Fixed an issue where if you started pressing freeze-arrow late, it would be judged Icnai even if you pressed all the way to the end, only if the next freeze-arrow existed immediately after the end. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
+- 🐞 Fixed an issue where if you started pressing freeze-arrow late, it would be judged *N.G.* even if you pressed all the way to the end, only if the next freeze-arrow existed immediately after the end. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.1.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.1.0...v23.1.1#files_bucket)
