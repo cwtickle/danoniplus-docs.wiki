@@ -3,7 +3,7 @@
 [ < Custom file settings ](dos-s0002-customFile) | Gauge settings | [Freeze arrow settings > ](dos-s0004-frzArrow)
 
 ## Gauge settings
-### g_presetObj.gauge - Default Gauge Settings
+### g_presetObj.gauge - Default gauge settings
 -> Priority chart header if specified : [difData](dos-h0002-difData), [gaugeX](dos-h0022-gaugeX)
 - Specifies the default gauge setting when unspecified.  
 - Initially unspecified, in which case the default values of the source body are applied.
