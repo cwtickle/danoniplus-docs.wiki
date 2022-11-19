@@ -15,7 +15,7 @@ Set how this setting is controlled.
 - Possible values are as follows  
 (same as chart header: [wordAutoReverse](dos-h0069-wordAutoReverse))
 
-|値|既定|内容|
+|Value|Default|Description|
 |----|----|----|
 |auto|*|Conditional reversal of lyrics display on reverse|
 |OFF||Do not invert lyrics display when reverse|
