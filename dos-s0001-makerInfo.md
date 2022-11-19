@@ -54,4 +54,4 @@ g_presetObj.windowAlign = `left`;
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|- Variable name change<br>    - g_presetTuning -> g_presetObj.tuning<br>   - g_presetTuningUrl -> g_presetObj.tuningUrl|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|- Initial Implementation|
 
-[ < Custom key definition ](dos-s0010-customKeys) || Producer credits and basic settings | [Custom file settings > ](dos-s0002-customFile)
+[ < Custom key definition ](dos-s0010-customKeys) || Maker credits and basic settings | [Custom file settings > ](dos-s0002-customFile)
