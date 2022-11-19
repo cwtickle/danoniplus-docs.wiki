@@ -77,7 +77,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v21.5.0/support/v21?style=social)](https://github.com/cwtickle/danoniplus/compare/v21.5.0...support/v21#files_bucket) 
 - ⭐ Reversed display of chart details, right-click support for Save and Display switching buttons. ( PR [#1052](https://github.com/cwtickle/danoniplus/pull/1052), [#1056](https://github.com/cwtickle/danoniplus/pull/1056) )
 - 🛠️ "Ctrl+C" (copy) now works on the title and results screens. ( PR [#1053](https://github.com/cwtickle/danoniplus/pull/1053) )
-- 🛠️ Review of code for common system processing. ( PR [#1054](https://github.com/cwtickle/danoniplus/pull/1054), [#1055](https://github.com/cwtickle/danoniplus/pull/1055) )
+- 🛠️ Refactor the source code for common system processing. ( PR [#1054](https://github.com/cwtickle/danoniplus/pull/1054), [#1055](https://github.com/cwtickle/danoniplus/pull/1055) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v21.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v21.4.2...v21.5.0#files_bucket)
