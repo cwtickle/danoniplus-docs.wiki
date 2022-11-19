@@ -3,7 +3,7 @@
 [ < Play screen control ](dos-s0007-viewControl) | Results data | [Label text and message > ](dos-s0009-labelUpdate)
 
 ## Results data
-### lblName - Label text setting
+### g_presetObj.resultFormat - Result data format settings
 -> Priority chart header if specified : [resultFormat](dos-h0072-resultFormat)
 - This function changes the format of result data (data for pasting on Twitter). 
 See [resultFormat](dos-h0072-resultFormat) for usage. 
@@ -13,7 +13,7 @@ Custom variables can be defined in `g_presetObj.resultVals`.
 g_presetObj.resultFormat = `【#danoni[hashTag]】[musicTitle]([keyLabel]) /[maker] /Rank:[rank]/Score:[score]/Playstyle:[playStyle]/[arrowJdg]/[frzJdg]/[maxCombo] [url]`;
 ```
 
-### resultVals - Custom group of variables for results data
+### g_presetObj.resultVals - Custom group of variables for results data
 -> Priority chart header if specified : None
 - If you define a property name (left side), you can use the format `[property name]` on the result format.  
 The value defined on the right side must be defined using custom js under g_resultObj.
