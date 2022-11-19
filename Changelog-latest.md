@@ -35,7 +35,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.1.0...master#files_bucket)
 - ⭐ Changed to use clear judgment even at the end of the process. ( PR [#1357](https://github.com/cwtickle/danoniplus/pull/1357) )
 - ⭐ Multi-language support for music credit display. ( PR [#1358](https://github.com/cwtickle/danoniplus/pull/1358) )
-- 🛠️ Review function argument names. ( PR [#1359](https://github.com/cwtickle/danoniplus/pull/1359) )
+- 🛠️ Revised function argument names. ( PR [#1359](https://github.com/cwtickle/danoniplus/pull/1359) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.0.1...v29.1.0#files_bucket)
