@@ -24,7 +24,7 @@ g_presetObj.frzScopeFromAC = [`Normal`]; // Only Freeze Arrow in normal operatio
 - Sets whether normal arrows are judged at the start of the freeze arrow. 
 Specify `true` if you want to have it judged.
 ```javascript
-g_presetObj.frzStartjdgUse = `true`;
+g_presetObj.frzStartjdgUse = true;
 ```
 
 ## Changelog
