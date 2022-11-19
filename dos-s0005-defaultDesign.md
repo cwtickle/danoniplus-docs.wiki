@@ -12,7 +12,7 @@ g_presetObj.customDesignUse = {
 	title: false,           // Music title
 	titleArrow: false,      // Title background arrow
 	titleAnimation: false,  // Title animation
-	back: false,            // Background (except play screen)
+	back: false,            // Background (except for play screen)
 	backMain: false,        // Background (play screen)
 	ready: false,           // Play Direction at start
 }
