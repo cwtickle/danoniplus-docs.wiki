@@ -100,7 +100,7 @@ Items that are frequently used or may be used at key points are bolded.
 - [**customTitleUse**](dos-h0025-customTitleUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0025-customTitleUse/_edit) Title characters
 - [customTitleArrowUse](dos-h0026-customTitleArrowUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0026-customTitleArrowUse/_edit) Title background arrow
 - [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0078-customTitleAnimationUse/_edit) Title animation setting
-- [customBackUse](dos-h0027-customBackUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0027-customBackUse/_edit) Background (except play screen)
+- [customBackUse](dos-h0027-customBackUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0027-customBackUse/_edit) Background (except for play screen)
 - [customBackMainUse](dos-h0028-customBackMainUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0028-customBackMainUse/_edit) Background (play screen)
 - [customReadyUse](dos-h0029-customReadyUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0029-customReadyUse/_edit) Play Direction at start
 
