@@ -1,0 +1,148 @@
+[**<- v29**](Changelog-latest) | **v28** | [**v27 ->**](Changelog-v27)  
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## 🔃 Files changed (v28)
+
+|Directory|FileName||Last Updated|
+|----|----|----|----|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.6.2/danoni_main.js)|**v28.6.2**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.4.0/danoni_constants.js)|[v28.4.0](Changelog-v28#v2840-2022-10-20)|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.3.1/danoni_main.css)|[v28.3.1](Changelog-v28#v2831-2022-10-16)|
+
+
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
+( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v28.6.2 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.2/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.2...support/v28#files_bucket)
+- 🐞 **C)** Fixed an issue where, when using the Motion option and pressing the Freeze Arrow button with staggered timing, the process could stop if the displacement included a stop. ( PR [#1366](https://github.com/cwtickle/danoniplus/pull/1366) ) <- :boom: [**v23.1.1**](Changelog-v23#v2311-2021-09-17)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.1...v28.6.2#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.6.2/js/danoni_main.js)
+
+## v28.6.1 ([2022-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.1...support/v28#files_bucket)
+- 🐞 **C)** Fixed an issue with long credit links not wrapping. ( PR [#1350](https://github.com/cwtickle/danoniplus/pull/1350) ) <- :boom: [**v28.2.1**](Changelog-v28#v2821-2022-10-05)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.0...v28.6.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.6.1/js/danoni_main.js)
+
+---
+
+## v28.6.0 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.0...support/v28#files_bucket)
+- ⭐ Changed the number of frames in the upper left corner of the play screen and the elapsed time in the lower left corner to be based on the chart data (baseFrame). ( Issue [#1347](https://github.com/cwtickle/danoniplus/pull/1347), PR [#1345](https://github.com/cwtickle/danoniplus/pull/1345), [#1348](https://github.com/cwtickle/danoniplus/pull/1348) )
+- 🐞 **C)** Fixed an issue in which baseFrame values were out of alignment when score data values were extremely small. ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
+
+<img src="https://user-images.githubusercontent.com/44026291/199033833-6c079bfc-e320-4d27-8ddc-28143cce14a2.png" width="90%">
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.5.0...v28.6.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.6.0/js/danoni_main.js)
+
+## v28.5.0 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.5.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.5.0...support/v28#files_bucket)
+- ⭐ Added a process to force the judgment of the arrow to be shifted to the later arrow when the judgment of the previous arrow seems to take precedence, mainly in vertical strikes. ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
+- 🛠️ Reorganization of the code for the Motion addition section. ( PR [#1341](https://github.com/cwtickle/danoniplus/pull/1341) )
+- 🛠️ Changed the check target to be the immediate next arrow/freeze arrow when forcibly transferring judgment. ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
+- 🐞 **C)** Corrected an error in the judgment function argument when freeze-arrows are forcibly deleted. ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1343) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.5.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.4.0...v28.5.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.5.0/js/danoni_main.js)
+
+## v28.4.0 ([2022-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.4.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.4.0...support/v28#files_bucket)
+- ⭐ Changed so that the orbit-adding portion of Motion is not affected by individual acceleration.  ( PR [#1337](https://github.com/cwtickle/danoniplus/pull/1337) )
+- ⭐ Added *Hi-Boost* to Motion options. ( PR [#1336](https://github.com/cwtickle/danoniplus/pull/1336) )
+- ⭐ Changed the number of frames displayed at local to the apparent number of frames. ( PR [#1338](https://github.com/cwtickle/danoniplus/pull/1338) )
+- 🛠️ Review of individual acceleration specifications during fade-in. ( PR [#1339](https://github.com/cwtickle/danoniplus/pull/1339) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.4.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.3.1...v28.4.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.4.0/js/lib/danoni_constants.js)
+
+## v28.3.1 ([2022-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.1...support/v28#files_bucket)
+- 🛠️ Enable natural wrapping for comment area. ( PR [#1332](https://github.com/cwtickle/danoniplus/pull/1332) )
+- 🛠️ Added a setting to hide specific items on the Display screen when not in use. ( PR [#1333](https://github.com/cwtickle/danoniplus/pull/1333), [#1334](https://github.com/cwtickle/danoniplus/pull/1334) )
+- 🛠️ Removed some CSS vendor prefix specifications. ( PR [#1331](https://github.com/cwtickle/danoniplus/pull/1331) )
+- 🐞 **C)** Fixed an issue with the warning window that caused text to be cut off due to lack of natural wrapping. ( PR [#1332](https://github.com/cwtickle/danoniplus/pull/1332) ) <- :boom: [**v28.2.1**](Changelog-v28#v2821-2022-10-05)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.3.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.3.0...v28.3.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.3.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v28.3.1/css/danoni_main.css)
+
+## v28.3.0 ([2022-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.0...support/v28#files_bucket)
+- ⭐ Review size of 17key(KeyPattern: 1). ( PR [#1326](https://github.com/cwtickle/danoniplus/pull/1326) )
+- ⭐ Coloring for differences from default for shuffle groups. ( PR [#1328](https://github.com/cwtickle/danoniplus/pull/1328), [#1329](https://github.com/cwtickle/danoniplus/pull/1329), Issue [#1327](https://github.com/cwtickle/danoniplus/pull/1327) )
+- 🛠️ Added description related to color picker to change arrow color. ( PR [#1325](https://github.com/cwtickle/danoniplus/pull/1325) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.3.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.2.1...v28.3.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.3.0/js/lib/danoni_constants.js)
+
+## v28.2.1 ([2022-10-05](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.1...support/v28#files_bucket)
+- 🛠️ Disable setting of unintended text wrapping in the screen. ( PR [#1322](https://github.com/cwtickle/danoniplus/pull/1322) )
+- 🛠️ Changed local storage key for color and shuffle. ( PR [#1323](https://github.com/cwtickle/danoniplus/pull/1323) )
+- 🛠️ Display setting is changed from the storage target of local storage (by work) to not target. ( PR [#1323](https://github.com/cwtickle/danoniplus/pull/1323) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.2.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.2.0...v28.2.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v28.2.1/css/danoni_main.css)
+
+
+## v28.2.0 ([2022-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.0...support/v28#files_bucket)
+- ⭐ Implementation of color groups and shuffle groups for custom keys. ( PR [#1318](https://github.com/cwtickle/danoniplus/pull/1318) )
+- 🛠️ Improved source code for key pattern change button. ( PR [#1320](https://github.com/cwtickle/danoniplus/pull/1320) )
+- 🐞 **C)** Fixed an issue where only two color groups and shuffle groups were available when the key pattern was *self*. ( PR [#1317](https://github.com/cwtickle/danoniplus/pull/1317), [#1319](https://github.com/cwtickle/danoniplus/pull/1319) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+- 🐞 **C)** Fixed an issue in which color group and shuffle group settings were not taken over when data was not saved. ( PR [#1320](https://github.com/cwtickle/danoniplus/pull/1320) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.2...v28.2.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.2.0/js/danoni_main.js)
+
+## v28.1.2 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.2/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.2...support/v28#files_bucket)
+- 🛠️ Changed display of shuffle names to not distinguish between shuffle groups. ( PR [#1314](https://github.com/cwtickle/danoniplus/pull/1314) )
+- 🐞 **C)** Fixed an issue where individual arrow color groups were not reflected when color groups were changed. ( PR [#1313](https://github.com/cwtickle/danoniplus/pull/1313) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+- 🐞 **B)** Fixed an issue with color groups and shuffle groups dragging previous settings when changing key patterns. ( PR [#1315](https://github.com/cwtickle/danoniplus/pull/1315) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.1...v28.1.2#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.1.2/js/danoni_main.js)
+
+## v28.1.1 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.1...support/v28#files_bucket)
+- 🐞 **C)** Fixed an issue with Type0 of ColorType not defaulting to the default value. ( PR [#1311](https://github.com/cwtickle/danoniplus/pull/1311) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.0...v28.1.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.1.1/js/danoni_main.js)
+
+## v28.1.0 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.0...support/v28#files_bucket)
+- ⭐ Support for batch saving of color sets, color groups and shuffle groups by keys. ( PR [#1302](https://github.com/cwtickle/danoniplus/pull/1309) )
+
+<img src="https://user-images.githubusercontent.com/44026291/193415334-80a2e988-9576-4481-9eb0-4c3d2babdbca.png" width="50%">
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.0.1...v28.1.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.1.0/js/lib/danoni_constants.js) 
+
+
+## v28.0.1 ([2022-08-21](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.0.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.0.1...support/v28#files_bucket)
+- ⭐ Added a shortcut for moving the cursor on the chart details screen. ( PR [#1302](https://github.com/cwtickle/danoniplus/pull/1302) )
+- 🛠️ Changed some of the array copy functions to use structuredClone. ( PR [#1304](https://github.com/cwtickle/danoniplus/pull/1304) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.0.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.8.1...v28.0.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.0.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.0.1/js/lib/danoni_constants.js) 
+
+[**<- v29**](Changelog-latest) | **v28** | [**v27 ->**](Changelog-v27)  
