@@ -13,7 +13,7 @@ Custom variables can be defined in `g_presetObj.resultVals`.
 g_presetObj.resultFormat = `【#danoni[hashTag]】[musicTitle]([keyLabel]) /[maker] /Rank:[rank]/Score:[score]/Playstyle:[playStyle]/[arrowJdg]/[frzJdg]/[maxCombo] [url]`;
 ```
 
-### msg - On mouse text, confirmation message definition setting
+### resultVals - Custom group of variables for results data
 -> Priority chart header if specified : None
 - If you define a property name (left side), you can use the format `[property name]` on the result format.  
 The value defined on the right side must be defined using custom js under g_resultObj.
