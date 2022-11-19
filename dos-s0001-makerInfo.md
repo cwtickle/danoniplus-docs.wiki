@@ -1,8 +1,8 @@
 [^ Return to Common Setting File Specifications](dos_setting)
 
-[ < Custom key definition ](dos-s0010-customKeys) || Producer credits and basic settings | [Custom file settings > ](dos-s0002-customFile)
+[ < Custom key definition ](dos-s0010-customKeys) || Maker credits and basic settings | [Custom file settings > ](dos-s0002-customFile)
 
-## Producer credits and basic settings
+## Maker credits and basic settings
 ### Charts maker (g_presetObj.tuning)
 -> Priority chart header if specified : [tuning](dos-h0017-tuning)
 - Sets the value to be specified for the default creator name. 
