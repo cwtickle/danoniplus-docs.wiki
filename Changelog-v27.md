@@ -78,7 +78,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.6.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.6.0...support/v27#files_bucket) 
 - ⭐ Expanded method of adding custom key patterns. ( PR [#1293](https://github.com/cwtickle/danoniplus/pull/1293) )
 - 🛠️ Suppress default events other than title and settings screens. ( PR [#1292](https://github.com/cwtickle/danoniplus/pull/1292) )
-- 🛠️ Review process when currentScript cannot be obtained. ( PR [#1291](https://github.com/cwtickle/danoniplus/pull/1291) )
+- 🛠️ Revised the process when currentScript cannot be obtained. ( PR [#1291](https://github.com/cwtickle/danoniplus/pull/1291) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.6.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.5.1...v27.6.0#files_bucket)
