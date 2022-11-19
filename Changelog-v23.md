@@ -13,7 +13,7 @@
 
 
 ## [Warning] Defect information after the completion of the update
-- [Defect information after the completion of the update#v23](DeprecatedVersionBugs#v23) を参照
+- See [Defect information after the completion of the update#v23](DeprecatedVersionBugs#v23).
 
 ## v23.5.6 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.6/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.6...support/v23#files_bucket) 
