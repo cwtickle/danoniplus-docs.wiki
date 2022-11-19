@@ -34,7 +34,7 @@
 
 ## v23.5.4 ([2021-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.4))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.4/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.4...support/v23#files_bucket) 
-- 🛠️ Review processing around shuffle groups and color groups. ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
+- 🛠️ Refactor the source code around shuffle groups and color groups. ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
 - 🐞 Fixed a color scheme problem on 9Akey(Pattern: 1) when passing through 9Bkey while moving key pattern on 9Akey. ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175) ), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
 - 🐞 Fixed an issue in which color changes to other KeyPatterns could be reflected when temporarily changing the arrow color on the Key Configuration screen. ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
 - 🐞 Fixed an issue that could stop at the title screen when musicUrl is not specified. ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) 
@@ -179,7 +179,7 @@
 - ⭐ Changed to allow multiple default image sets (ImgType) to be specified. ( PR [#1097](https://github.com/cwtickle/danoniplus/pull/1097) )
 - 🛠️ Adjustment (screen) units changed to show. ( PR [#1099](https://github.com/cwtickle/danoniplus/pull/1099) )
 - 🛠️ Changed to display a warning message when a file is started directly and the sound source data is not encoded. ( PR [#1098](https://github.com/cwtickle/danoniplus/pull/1098) )
-- 🛠️ Reviewed on-mouse descriptions for Speed, Adjustment. ( PR [#1099](https://github.com/cwtickle/danoniplus/pull/1099) )
+- 🛠️ Refactor the source code in on-mouse descriptions for Speed, Adjustment. ( PR [#1099](https://github.com/cwtickle/danoniplus/pull/1099) )
 - 🛠️ Added buttons to turn right and left when changing default image set. ( PR [#1097](https://github.com/cwtickle/danoniplus/pull/1097) )
 - 🛠️ Unify default character encoding of sample HTML to UTF-8. ( PR [#1094](https://github.com/cwtickle/danoniplus/pull/1094) )
 - 🐞 Fixed an issue with arrow image in classic folder not being transparent png. ( PR [#1097](https://github.com/cwtickle/danoniplus/pull/1097) )
