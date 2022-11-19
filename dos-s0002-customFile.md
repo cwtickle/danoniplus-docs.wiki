@@ -1,6 +1,6 @@
 [^ Return to Common Setting File Specifications](dos_setting)
 
-[ < Maker credits and basic settings ](dos-s0001-makerInfo) || Custom file settings | [Gauge settings > ](dos-s0003-initialGauge)
+[ < Maker credits and basic settings ](dos-s0001-makerInfo) | Custom file settings | [Gauge settings > ](dos-s0003-initialGauge)
 
 ## Custom file settings
 ### g_presetObj.skinType - Default skin
@@ -45,4 +45,4 @@ g_presetObj.syncBackPath = true;
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|- Implement default custom Css files setting (g_presetCustomCss)|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|- Implement default skin/custom Js settings (g_presetSkinType, g_presetCustomJs)|
 
-[ < Maker credits and basic settings ](dos-s0001-makerInfo) || Custom file settings | [Gauge settings > ](dos-s0003-initialGauge)
+[ < Maker credits and basic settings ](dos-s0001-makerInfo) | Custom file settings | [Gauge settings > ](dos-s0003-initialGauge)
