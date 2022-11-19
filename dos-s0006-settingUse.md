@@ -1,0 +1,49 @@
+[^ Return to Common Setting File Specifications](dos_setting)
+
+[ < Default design and image settings ](dos-s0005-defaultDesign) | Option Enable | [Play screen control > ](dos-s0007-viewControl)
+
+## Option Enable
+### settingUse - Option Enable Setting
+-> Priority chart header if specified : [settingUse](dos-h0035-settingUse), [displayUse](dos-h0057-displayUse)
+- Set to disable the option by default. 
+Specify the option name and disable it with `false`. 
+For Display options, specify `(disable setting),(default)` in that order. 
+Please refer to the score header: [settingUse](dos-h0035-settingUse) and [displayUse](dos-h0057-displayUse) for usage.
+
+```javascript
+g_presetObj.settingUse = {
+	motion: `true`,
+	scroll: `true`,
+	shuffle: `true`,
+	autoPlay: `true`,
+	gauge: `true`,
+	appearance: `true`,
+
+	stepZone: `true`,
+	judgment: `true`,
+	fastSlow: `true`,
+	lifeGauge: `true,OFF`, // For multiple designations, join them with a comma like this
+	score: `true`,
+	musicInfo: `false,ON`, // For multiple designations, join them with a comma like this
+	filterLine: `true`,
+	speed: `true`,
+	color: `true`,
+	lyrics: `true`,
+	background: `true`,
+	arrowEffect: `true`,
+	special: `true`,
+};
+```
+
+## Changelog
+
+|Version|Change details|
+|----|----|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|<< Variable name change >><br>　- g_presetSettingUse -> g_presetObj.settingUse|
+|[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Default OFF and enable/disable settings are implemented for the Display option of the option enable setting (g_presetSettingUse).|
+|[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|- Changed option activation setting (g_presetSettingUse) so that the Display option can also be specified.|
+|[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|- Added Appearance setting for option activation settings (g_presetSettingUse).|
+|[v3.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.1)|- Added Gauge setting for option activation settings (g_presetSettingUse).|
+|[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|- Option enable setting (g_presetSettingUse) is implemented.|
+
+[ < Default design and image settings ](dos-s0005-defaultDesign) | Option Enable | [Play screen control > ](dos-s0007-viewControl)
