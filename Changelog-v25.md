@@ -2,9 +2,8 @@
 (**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av25)** )
 
 ## 🔃 Files changed (v25)
-- danoni_setting.js の変更は、追加した設定を使用しない限り、更新不要です。
 
-|フォルダ<br>Directory|ファイル名<br>FileName||最終更新<br>Last Updated|
+|Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v25.5.10/danoni_main.js)|**v25.5.10**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v25.5.8/danoni_constants.js)|[v25.5.8](Changelog-v25#v2558-2022-04-16)|
