@@ -1,0 +1,28 @@
+# Common setting file specifications
+- Common settings for works can be configured in `danoni_setting.js`.
+- It is possible to separate common settings for each group. For details, please refer to the chart Header: [settingType](dos-h0056-settingType).
+- If there is a corresponding score header, the value of the score header takes precedence.
+- Since ver26.3.1, all items set here are defined as properties of g_presetObj.
+
+## Configurable items
+
+|Category|Settings|
+|----|----|
+|[Producer credits and basic settings](dos-s0001-makerInfo) [:pencil:](dos-s0001-makerInfo/_edit)|**tuning** (Charts maker)<br>**tuningUrl** (Charts maker's uri)<br>**autoSpread** (Automatic width expansion setting)<br>**autoMinWidth** (Minimum width setting)<br>**windowAlign** (window position)|
+|[Custom file settings](dos-s0002-customFile) [:pencil:](dos-s0002-customFile/_edit)|**skinType** (Default skin)<br>**customJs** (Custom JS)<br>**customCss** (Custom CSS)<br>**syncBackPath** (Setting the base folder for image paths used in background and mask motion)|
+|[Gauge settings](dos-s0003-initialGauge) [:pencil:](dos-s0003-initialGauge/_edit)|**gauge** (Default Gauge Settings)<br>**gaugeCustom** (Default non-default gauge values)<br>**gaugeList** (Custom gauge list)|
+|[Freeze arrow setting](dos-s0004-frzArrow) [:pencil:](dos-s0004-frzArrow/_edit)|**frzColors** (Availability of freeze arrow default color set)<br>**frzScopeFromAC** (Setting the range of freeze-arrow colors to follow in response to arrow color change)<br>**frzStartjdgUse** (Freeze-arrow starting point determination setting)|
+|[Default design and image settings](dos-s0005-defaultDesign) [:pencil:](dos-s0005-defaultDesign/_edit)|**customDesignUse** (Default design usage settings)<br>**imageSets** (Setting the default image set)<br>**overrideExtension** (Default image extension setting)<br>**customImageList** (List of images to be additionally specified)|
+|[Option Enable](dos-s0006-settingUse) [:pencil:](dos-s0006-settingUse/_edit)|**settingUse** (Option Enable Setting)|
+|[Play screen control](dos-s0007-viewControl) [:pencil:](dos-s0007-viewControl/_edit)|**wordAutoReverse** (Automatic reversal control setting of lyrics during reverse)<br>**unStockCategories** (Set the type of data that is not retained before fade-in.)<br>**stockForceDelList** (Set pattern to not retain data before fade-in)|
+|[Results data](dos-s0008-resultVals) [:pencil:](dos-s0008-resultVals/_edit)|**resultFormat** (Result data format settings)<br>**resultVals** (Custom group of variables for results data)|
+|[Label text and message](dos-s0009-labelUpdate) [:pencil:](dos-s0009-labelUpdate/_edit)|**lblName** (Label text setting)<br>**msg** (On-mouth text, confirmation message definition setting)<br> **lblRenames** (Setting whether or not the setting name can be overwritten)|
+|[Custom key definition](dos-s0010-customKeys) [:pencil:](dos-s0010-customKeys/_edit)|**keysData** (Common custom key definition)|
+
+## Changelog
+
+|Version|Change details|
+|----|----|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|- Integrate variable names used in the common configuration file into g_presetObj.|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Change common configuration files, implement split settings.（-> [settingType](dos-h0056-settingType)）|
+|[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|- Initially implemented|
