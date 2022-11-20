@@ -14,7 +14,7 @@
 Use this if you want the user to select from a list of charts in the setup screen instead of only using the arrow cursor.  
 If not specified, `false` (do not generate score list).  
 
-- As of v14.5.0, it is `true` (generate score list) even if not specified and amounts of chart exceeds 5.
+As of v14.5.0, it is `true` (generate score list) even if not specified and amounts of chart exceeds 5.
 
 |Values|Default|Description|
 |----|----|----|
@@ -22,7 +22,7 @@ If not specified, `false` (do not generate score list).
 |true||Generate chart list (can be selected from chart list or randomly selected)<br>Defaults to `true` if amounts of chart exceeds 5|
 
 ### Example of score list
-- If you have set up the chart list to be generated, you will see the list as shown below when you click on the button with the chart name.  
+- If you have set up the chart list to be generated, you will see the list as shown below when you click on the button with the chart name. 
 The buttons on the left are a "RANDOM" button to select a chart at random, and a "Filter by key" button to narrow down the list from many charts to a specific key.
 
 ![dos-h0051-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0051-01.png)
