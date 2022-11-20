@@ -94,7 +94,7 @@ Items that are frequently used or may be used at key points are bolded.
 - [**settingType**](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) common setting name
 - [imgType](dos-h0082-imgType) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0082-imgType/_edit) Basic image set names and settings for arrows, freeze arrows, etc.
 - [baseBright](dos-h0081-baseBright) [:pencil:](dos-h0081-baseBright/_edit) Lightness/darkness status of background
-- [syncBackPath](dos-h0087-syncBackPath) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0087-syncBackPath/_edit) Set the reference folder for background and mask motion Setting the base folder for the image path to be used.
+- [syncBackPath](dos-h0087-syncBackPath) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0087-syncBackPath/_edit) Setting the reference basis folder for images used in background and mask motion.
 
 ## 🍂 Use of default design
 - [**customTitleUse**](dos-h0025-customTitleUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0025-customTitleUse/_edit) Title characters
