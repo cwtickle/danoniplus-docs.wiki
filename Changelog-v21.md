@@ -90,7 +90,7 @@
 - ⭐ Changed the corresponding key point in the key configuration to a button. ( PR [#1040](https://github.com/cwtickle/danoniplus/pull/1040), [#1048](https://github.com/cwtickle/danoniplus/pull/1048) )
 - 🛠️ Refactor the source codes for key number processing and common processing systems. ( PR [#1041](https://github.com/cwtickle/danoniplus/pull/1041), [#1042](https://github.com/cwtickle/danoniplus/pull/1042), [#1043](https://github.com/cwtickle/danoniplus/pull/1043), [#1045](https://github.com/cwtickle/danoniplus/pull/1045), [#1046](https://github.com/cwtickle/danoniplus/pull/1046), [#1050](https://github.com/cwtickle/danoniplus/pull/1050) )
 - 🛠️ Improved top and bottom layout collapse in warning windows. ( Issue [#823](https://github.com/cwtickle/danoniplus/pull/823), PR [#1046](https://github.com/cwtickle/danoniplus/pull/1046) )
-- 🐞 Fixed an issue where applying *S-Random* to a score containing empty arrow data would speed up the full-conclude performance.
+- 🐞 Fixed an issue where full combo performance was displayed earlier than expected when *S-Random* was applied to a chart containing empty arrow data.
  ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v21.4.2)
