@@ -171,7 +171,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.4.1...v19.5.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/lib/danoni_constants.js)
 
-<img src="./wiki/changelog/v19_0001.png" alt="v19_0001" width="90%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0001.png" alt="v19_0001" width="90%">
 
 ## v19.4.1 ([2021-02-06](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.4.1/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.4.1...support/v19#files_bucket) 
@@ -183,9 +183,9 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.3.0...v19.4.1#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/lib/danoni_constants.js)
 
-<img src="./wiki/changelog/v19_0002.png" alt="v19_0002" width="80%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0002.png" alt="v19_0002" width="80%">
 
-<img src="./wiki/changelog/v19_0003.png" alt="v19_0003" width="80%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0003.png" alt="v19_0003" width="80%">
 
 ## v19.3.0 ([2021-01-30](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.3.0/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.3.0...support/v19#files_bucket) 
@@ -200,7 +200,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.2.0...v19.3.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.3.0/js/lib/danoni_constants.js)
 
-<img src="./wiki/changelog/v19_0004.png" alt="v19_0004" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0004.png" alt="v19_0004" width="75%">
 
 ## v19.2.0 ([2021-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.2.0/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.2.0...support/v19#files_bucket) 
@@ -213,7 +213,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.1.0...v19.2.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.2.0/js/danoni_main.js)
 
-<img src="./wiki/changelog/v19_0005.png" alt="v19_0005" width="60%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0005.png" alt="v19_0005" width="60%">
 
 ## v19.1.0 ([2021-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.1.0/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.1.0...support/v19#files_bucket) 
