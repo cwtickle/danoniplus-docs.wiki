@@ -13,7 +13,7 @@
 Specifies the number of frames before the music starts. The default is "200"(frames).  
 If the time until the music starts is long, a small adjustment can be made by decreasing this value.  
 
-### Relationship between the music starting position, blankFrame, and adjustment
+### Relationship between the music starting position, "blankFrame", and "adjustment"
 ![dos-h0006-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0006-01.png)
 
 ### Related pages
