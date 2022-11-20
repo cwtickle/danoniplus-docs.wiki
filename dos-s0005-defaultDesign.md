@@ -63,10 +63,10 @@ g_presetObj.customImageList = [`ball`, `square`];
 |Version|Change details|
 |----|----|
 |[v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0)|- Rotation support for the list of images to be added (g_presetCustomImageList).|
-|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|<< Variable name change >><br>　- g_presetCustomDesignUse -> g_presetObj.customDesignUse<br>　- g_presetImageSets -> g_presetObj.imageSets<br>　- g_presetOverrideExtension -> g_presetObj.overrideExtension<br>　- g_presetCustomImageList -> g_presetObj.customImageList|
-|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|- Added third and fourth items to default image set settings (g_presetImageSets)|
-|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|- Change default image set setting name and definition method<br> (g_presetImageSet -> g_presetImageSets)|
-|[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|- Implement the setting of the default image set (g_presetImageSet) and the list of images to be additionally specified (g_presetCustomImageList).|
+|[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetCustomDesignUse -> g_presetObj.customDesignUse<br>　- g_presetImageSets -> g_presetObj.imageSets<br>　- g_presetOverrideExtension -> g_presetObj.overrideExtension<br>　- g_presetCustomImageList -> g_presetObj.customImageList|
+|[v23.1.0](Changelog-v23#v2310-2021-09-11)|- Added third and fourth items to default image set settings (g_presetImageSets)|
+|[v23.0.0](Changelog-v23#v2300-2021-09-04)|- Change default image set setting name and definition method<br> (g_presetImageSet -> g_presetImageSets)|
+|[v22.5.1](Changelog-v22#v2251-2021-06-13)|- Implement the setting of the default image set (g_presetImageSet) and the list of images to be additionally specified (g_presetCustomImageList).|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Title character animation setting (g_presetCustomDesignUse.titleAnimation) is implemented|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Implement default image extension setting (g_presetOverrideExtension)|
 |[v3.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0)|- Implemented default design use setting (g_presetCustomDesignUse)|
