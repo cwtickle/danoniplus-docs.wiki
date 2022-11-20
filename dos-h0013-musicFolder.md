@@ -21,7 +21,7 @@ Specify the name of the folder where the music files will be stored. The default
 
 |Version|Change details|
 |----|----|
-|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|- Support for specifying the current directory|
+|[v19.3.0](Changelog-v19#v1930-2021-01-30)|- Support for specifying the current directory|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
 | [<- musicNo](dos-h0012-musicNo) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
