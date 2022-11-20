@@ -1,0 +1,12 @@
+# Chart effect specification
+
+The chart data has the ability to give various effects in the screen, such as speed change, color change, etc.  
+Compatible with ParaFla version specifications.  
+
+Items shared with the ParaFla source are marked with (★). 
+
+- [Speed change (speed_data/change, boost_data)](dos-e0001-speedData)(★) [:pencil:](dos-e0001-speedData/_edit) 
+- [Color change (acolor_data, color_data)](dos-e0002-colorData)(★) [:pencil:](dos-e0002-colorData/_edit) 
+- [Lyrics display (word_data)](dos-e0003-wordData)(★) [:pencil:](dos-e0003-wordData/_edit) 
+- [Background and mask motion (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
+- [Arrow and freeze-arrow motion (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
