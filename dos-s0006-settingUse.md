@@ -39,7 +39,7 @@ g_presetObj.settingUse = {
 
 |Version|Change details|
 |----|----|
-|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|<< Variable name change >><br>　- g_presetSettingUse -> g_presetObj.settingUse|
+|[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetSettingUse -> g_presetObj.settingUse|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Default OFF and enable/disable settings are implemented for the Display option of the option enable setting (g_presetSettingUse).|
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|- Changed option activation setting (g_presetSettingUse) so that the Display option can also be specified.|
 |[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|- Added Appearance setting for option activation settings (g_presetSettingUse).|
