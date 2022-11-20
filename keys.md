@@ -205,13 +205,13 @@ In the following case, there are already 4 patterns from 12_0 to 12_3, so if you
 
 |Version|Change details|
 |----|----|
-|[v28.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0)|- Support for multiple custom key definitions (colorX,shuffleX) with the same key pattern.|
-|[v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0)|- Added key pattern append setting (appendX)|
-|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Some custom key definitions (colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX) support newline delimitation as an alternative to $ delimitation.|
-|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|- Added minimum width by key (minWidthX).|
-|[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|- Optional keyExtraList items only for custom key definitions by work.|
-|[v24.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0)|- Abolished scroll extension and key assist name settings (scrollNameX, assistNameX)<br>- Added another pattern abbreviation specification in custom key settings.|
-|[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|- Added key number name setting (keyNameX).|
+|[v28.2.0](Changelog-v28#v2820-2022-10-04)|- Support for multiple custom key definitions (colorX,shuffleX) with the same key pattern.|
+|[v27.6.0](Changelog-v27#v2760-2022-06-07)|- Added key pattern append setting (appendX)|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Some custom key definitions (colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX) support newline delimitation as an alternative to $ delimitation.|
+|[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Added minimum width by key (minWidthX).|
+|[v26.2.0](Changelog-v26#v2620-2022-02-20)|- Optional keyExtraList items only for custom key definitions by work.|
+|[v24.3.0](Changelog-v24#v2430-2021-11-24)|- Abolished scroll extension and key assist name settings (scrollNameX, assistNameX)<br>- Added another pattern abbreviation specification in custom key settings.|
+|[v23.4.0](Changelog-v23#v2340-2021-10-02)|- Added key number name setting (keyNameX).|
 |[v15.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|- Added key assist settings (assistNameX, assistPosX_Y).|
 |[v12.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.0)|- Added a setting (scaleX_Y) to reduce the size of the arrow drawing area.|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Added scroll extension settings (scrollNameX, scrollDirX_Y).|
