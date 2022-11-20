@@ -23,6 +23,6 @@
 
 |Version|Change details|
 |----|----|
-|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|- Integrate variable names used in the common configuration file into g_presetObj.|
+|[v26.3.1](Changelog-v26#v2631-2022-02-23)|- Integrate variable names used in the common configuration file into g_presetObj.|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Change common configuration files, implement split settings.（-> [settingType](dos-h0056-settingType)）|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|- Initially implemented|
