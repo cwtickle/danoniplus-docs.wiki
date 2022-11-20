@@ -40,9 +40,9 @@ g_presetObj.syncBackPath = true;
 
 |Version|Change details|
 |----|----|
-|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|<< Variable name change >><br>　- g_presetSkinType -> g_presetObj.skinType<br>　- g_presetCustomJs -> g_presetObj.customJs<br>　- g_presetCustomCss -> g_presetObj.customCss|
-|[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|- Added reference folder setting (g_presetSyncBackPath) for image paths used in background and mask motion|
-|[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|- Implement default custom Css files setting (g_presetCustomCss)|
-|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|- Implement default skin/custom Js settings (g_presetSkinType, g_presetCustomJs)|
+|[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetSkinType -> g_presetObj.skinType<br>　- g_presetCustomJs -> g_presetObj.customJs<br>　- g_presetCustomCss -> g_presetObj.customCss|
+|[v25.4.0](Changelog-v25#v2540-2022-01-22)|- Added reference folder setting (g_presetSyncBackPath) for image paths used in background and mask motion|
+|[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Implement default custom Css files setting (g_presetCustomCss)|
+|[v19.3.0](Changelog-v19#v1930-2021-01-30)|- Implement default skin/custom Js settings (g_presetSkinType, g_presetCustomJs)|
 
 [ < Maker credits and basic settings ](dos-s0001-makerInfo) | Custom file settings | [Gauge settings > ](dos-s0003-initialGauge)
