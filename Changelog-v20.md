@@ -23,7 +23,7 @@
 
 ## v20.5.3 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.5.3/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.5.3...support/v20#files_bucket) 
-- 🐞 Fixed an issue where applying *S-Random* to a score containing empty arrow data would speed up the full-conclude performance.
+- 🐞 Fixed an issue where full combo performance was displayed earlier than expected when *S-Random* was applied to a chart containing empty arrow data.
  ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v20.5.3)
