@@ -31,9 +31,9 @@ g_presetObj.frzStartjdgUse = true;
 
 |Version|Change details|
 |----|----|
-|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|<< Variable name change >><br>　- g_presetFrzColors -> g_presetObj.frzColors<br>　- g_presetFrzScopeFromAC -> g_presetObj.frzScopeFromAC<br>　- g_presetFrzStartjdgUse -> g_presetObj.frzStartjdgUse|
-|[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|- Added setting (g_presetFrzScopeFromAC) of range to follow freeze arrow color in response to arrow color change<br>- Remove color following setting when freeze-arrow default color set is used or not (g_presetFrzColors) is false.|
-|[v25.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0)|- Changed freeze arrow color to follow the arrow color change when the default freeze arrow color set is used (g_presetFrzColors) is false.|
+|[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetFrzColors -> g_presetObj.frzColors<br>　- g_presetFrzScopeFromAC -> g_presetObj.frzScopeFromAC<br>　- g_presetFrzStartjdgUse -> g_presetObj.frzStartjdgUse|
+|[v25.5.1](Changelog-v25#v2551-2022-01-26)|- Added setting (g_presetFrzScopeFromAC) of range to follow freeze arrow color in response to arrow color change<br>- Remove color following setting when freeze-arrow default color set is used or not (g_presetFrzColors) is false.|
+|[v25.1.0](Changelog-v25#v2510-2022-01-07)|- Changed freeze arrow color to follow the arrow color change when the default freeze arrow color set is used (g_presetFrzColors) is false.|
 |[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|- Implementation of whether or not the default color set for freeze-arrows is used (g_presetFrzColors)|
 |[v5.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.7.0)|- Implemented freeze-arrow starting point determination setting (g_presetFrzStartjdgUse)|
 
