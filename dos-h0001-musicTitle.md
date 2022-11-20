@@ -19,7 +19,7 @@ Specify "music title", "artist name", and "artist's website URL" separated by co
 You can also specify the second and subsequent music name by separating them with "$" since ver4.0.0 (new line separators are also available since ver27.5.0).
 
 
-#### Language-specific settings (ver29.1.0以降)
+#### Language-specific settings (Since ver29.1.0)
 
 |Common Setting|Language (En)|Language (Ja)|
 |----|----|----|
