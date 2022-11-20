@@ -17,6 +17,7 @@
 1. When specifying the main body of the music file (mp3/wav/ogg)
    - Enter the name of the music file (mp3/wav/ogg). The actual file should be placed in the "music" folder.  
    - If you are uploading mp3/wav/ogg files and your server supports ".htaccess", save the following as a ".htaccess" file and put it in the "music" folder. Specify the following.
+   - Bolded text should be read according to the server. "\." should be replaced by "\\\.".
 <pre>
 SetEnvIf Request_URI "\.(mp3|wav|ogg)$" deny_ref
 SetEnvIf Referer <b>"cw7\.sakura\.ne\.jp"</b> !deny_ref
@@ -24,7 +25,6 @@ Order Allow,Deny
 Allow from all
 Deny from env=deny_ref
 </pre>
-Bolded text should be read according to the server. "\." should be replaced by "\\\.".
 
 2. using base64-converted music data
    - First, prepare base64 encoded data of mp3 data.
