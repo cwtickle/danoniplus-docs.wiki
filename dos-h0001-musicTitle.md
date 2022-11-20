@@ -13,7 +13,7 @@
 |musicTitleEn=Cllema,Kinoshita Tamaki,https://...|
 |musicTitleJa=クレマ,木下たまき,https://...|
 ```
-### 説明
+### Overview
 Describes song information. 
 Specify "music title", "artist name", and "artist's website URL" separated by commas. 
 You can also specify the second and subsequent music name by separating them with "$" since ver4.0.0 (new line separators are also available since ver27.5.0).
