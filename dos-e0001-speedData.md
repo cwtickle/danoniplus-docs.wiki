@@ -1,0 +1,41 @@
+[^ Return to Chart effect specification](dos_effect)
+
+|[Arrow and freeze-arrow motion](dos-e0005-motionData)||**Speed change**|[Color change](dos-e0002-colorData)|
+
+## Speed change ( speed_data, boost_data )
+### Usage
+```
+|speed_data=5104,-0.50,5242,0.25,5408,0.50,5464,0.75,5491,1.00|
+```
+**Two pieces make one set**." speed_data" is the speed change for the entire screen (applied immediately to the entire screen) and "boost_data" is the speed change for the arrow after the specified frame. 
+Both have different names, but the usage is the same. 
+
+### Descriptive specification
+#### Speed change
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|1436|Specifies the number of frames at which to change the speed.|
+|2|Speed|1.5|Specify the speed change times speed; 0 for stop, minus for reverse. Keep in mind that in the case of reverse run, the arrow should return to its original position.|
+
+#### Comments
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specify the number of frames. Specification is optional.|
+|2|Position|-|Hyphen fixed.|
+|3|Comment|<Comment input>|Comment text can be freely entered.|
+
+### Related pages
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Use or not of Display item, initial value setting
+- [Speed change specification](SpeedChange) [:pencil:](SpeedChange/_edit)  
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Added a method for specifying mathematical expressions for frame count and speed change.|
+|[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Eliminate distinction between speed_data and speed_change by key type|
+|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implement comment line|
+|[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|- Supports line feed delimitation for each set, and arbitrarily changes commas at the end of lines when line feed is delimited.|
+|[v1.0.0<br>(v0.39.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
+
+|[Arrow and freeze-arrow motion](dos-e0005-motionData)||**Speed change**|[Color change](dos-e0002-colorData)|
