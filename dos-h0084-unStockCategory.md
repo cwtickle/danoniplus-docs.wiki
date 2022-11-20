@@ -4,6 +4,7 @@
 
 ## unStockCategory
 - List of types that do not retain data before fade-in
+- **Common settings -> [g_presetObj.unStockCategories](dos-s0007-viewControl)**
 
 ### Usage
 ```
