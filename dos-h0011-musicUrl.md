@@ -54,7 +54,7 @@ The "$" delimiter in musicTitle is linked to the musicNo number.
 
 |Version|Change details|
 |----|----|
-|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Supports newline delimitation as an alternative to $ delimitation|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to $ delimitation|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Changed to refer to the same folder as the work page by specifying `(..)` at the beginning.|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|- Changed so that multiple songs can be specified by separating them with "$".|
 |[v1.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.7.0)|- Changed so that base64-converted mp3 data (js files) can be specified|
