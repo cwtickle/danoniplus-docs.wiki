@@ -15,7 +15,7 @@
 The number of frames at the end of the music. 
 Normally, this setting is not necessary since it is obtained from the music data, but it is used when the length of the music is too short.  
 It can be set for each chart and is separated by "$". 
-If endFrame is used, the chart will continue to play after the end of the result screen if the chart is left over.  
+If *endFrame* is used, the chart will continue to play after the end of the result screen if the chart is left over.  
 
 Since ver13.6.0, the pseudo-timer notation (`min:sec.difference frames`) is supported. 
 
