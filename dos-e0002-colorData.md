@@ -37,14 +37,14 @@ The color change specifies an arrow number indicating the target. The specificat
 
 |Arrow Number|Logical name|Description|
 |----|----|----|
-|0～19 or<br>1000～|Arrows (individual)|Specifies how many arrows are in the step zone when arranged in left-to-right and top-to-bottom order. Starts at 0. Used to apply arrows individually. Pattern 0 for each key is the standard. Other patterns are automatically selected in the source.|
-|20～24|Arrow groups 1-5|Set the arrow group specified by "setColor" from 1 to 5.|
+|0-19 or<br>1000-|Arrows (individual)|Specifies how many arrows are in the step zone when arranged in left-to-right and top-to-bottom order. Starts at 0. Used to apply arrows individually. Pattern 0 for each key is the standard. Other patterns are automatically selected in the source.|
+|20-24|Arrow groups 1-5|Set the arrow group specified by "setColor" from 1 to 5.|
 |30,32,34,36,38|Freeze Arrow Group 1-5 (Normal/Arrow)|Set the arrow group specified by "setColor" from 1 to 5.|
 |31,33,35,37,39|Freeze Arrow Group 1-5 (Normal/Bar)|Set the arrow group specified by "setColor" from 1 to 5.|
 |40,42,44,46,48|Freeze Arrow Group 1-5 (Hit/Arrow)|Set the arrow group specified by "setColor" from 1 to 5.|
 |41,43,45,47,49|Freeze Arrow Group 1-5 (Hit/Bar)|Set the arrow group specified by "setColor" from 1 to 5.|
-|50～54|Freeze Arrow Group 1-5 (Normal/Arrow and Bar)|Set the arrow group specified by "setColor" from 1 to 5. It differs from 30-39 in that both arrows and bars can be specified.|
-|55～59|Freeze Arrow Group 1-5 (Hit/Arrow and Bar)|Set the arrow group specified by "setColor" from 1 to 5. It differs from 40-49 in that both arrows and bars can be specified.|
+|50-54|Freeze Arrow Group 1-5 (Normal/Arrow and Bar)|Set the arrow group specified by "setColor" from 1 to 5. It differs from 30-39 in that both arrows and bars can be specified.|
+|55-59|Freeze Arrow Group 1-5 (Hit/Arrow and Bar)|Set the arrow group specified by "setColor" from 1 to 5. It differs from 40-49 in that both arrows and bars can be specified.|
 |60|All Freeze Arrow (Normal/Arrow and Bar)|All freeze arrows are eligible.|
 |61|All Freeze Arrow (Hit/Arrow and Bar)|All freeze arrows are eligible.|
 
@@ -69,7 +69,7 @@ The color change specifies an arrow number indicating the target. The specificat
 
 |Version|Change details|
 |----|----|
-|[v26.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)|- Dummy arrows and freeze arrow color change (usage is the same as usual)|
+|[v26.0.0](Changelog-v26#v2600-2022-01-30)|- Dummy arrows and freeze arrow color change (usage is the same as usual)|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|- Define arrow numbers 1000 and above (support for key numbers greater than 20)|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and arrow numbers|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|- Gradient description supported|
