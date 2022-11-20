@@ -77,8 +77,8 @@ g_presetObj.gaugeList = {
 
 |Version|Change details|
 |----|----|
-|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|<< Variable name change >><br>　- g_presetGauge -> g_presetObj.gauge<br>　- g_presetGaugeCustom -> g_presetObj.gaugeCustom<br>　- g_presetGaugeList -> g_presetObj.gaugeList|
-|[v19.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0)|- Implement custom gauge list (g_presetGaugeList)|
+|[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetGauge -> g_presetObj.gauge<br>　- g_presetGaugeCustom -> g_presetObj.gaugeCustom<br>　- g_presetGaugeList -> g_presetObj.gaugeList|
+|[v19.1.0](Changelog-v19#v1910-2021-01-18)|- Implement custom gauge list (g_presetGaugeList)|
 |[v9.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.2)|- Update contents of default non-default gauge value (g_presetGaugeCustom) - with variable life limits due to the implementation of custom gauges|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|- Update contents of default non-default gauge value (g_presetGaugeCustom)<br>(Added NoRecovery, SuddenDeath and Practice)|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|- Default gauge settings (g_presetGauge) and default non-default gauge values (g_presetGaugeCustom) initially implemented|
