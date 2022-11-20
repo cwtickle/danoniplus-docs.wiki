@@ -1,0 +1,63 @@
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
+
+| [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
+
+## musicUrl
+- Music file name
+
+### Usage
+```
+|musicUrl=PetitMagie.mp3|
+|musicUrl=PetitMagie.js|
+|musicUrl=rainbow.mp3$rainbow2.js|
+|musicUrl=(..)PetitMagie.mp3|  // Browse to the same folder as the work page
+```
+
+### Overview
+1. When specifying the main body of the music file (mp3/wav/ogg)
+   - Enter the name of the music file (mp3/wav/ogg). The actual file should be placed in the "music" folder.  
+   - If you are uploading mp3/wav/ogg files and your server supports ".htaccess", save the following as a ".htaccess" file and put it in the "music" folder. Specify the following.
+<pre>
+SetEnvIf Request_URI "\.(mp3|wav|ogg)$" deny_ref
+SetEnvIf Referer <b>"cw7\.sakura\.ne\.jp"</b> !deny_ref
+Order Allow,Deny
+Allow from all
+Deny from env=deny_ref
+</pre>
+Bolded text should be read according to the server. "\." should be replaced by "\\\.".
+
+2. using base64-converted music data
+   - First, prepare base64 encoded data of mp3 data.
+Specify the value of musicUrl as a "js file" or "txt file". 
+In this case, the file should be saved in the following format and placed in the "music" folder.
+
+```javascript
+function musicInit(){
+  g_musicdata='base64-converted music data';
+}
+```
+- The name of the "music" folder can be changed using the "musicFolder" variable described below. 
+- It is convenient to convert the music files to text using [the Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64).
+
+### Supplementation
+Since ver4.0.0, multiple songs can be specified by "$" delimiter (new line delimiter is also available since ver27.5.0).  
+The "$" delimiter in musicTitle is linked to the musicNo number.
+
+### Related pages
+- [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
+- [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information
+- [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
+- [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) Music file directory location
+- [**playbackRate**](dos-h0010-playbackRate) [:pencil:](dos-h0010-playbackRate/_edit) Music playback speed (mainly for test play)
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Supports newline delimitation as an alternative to $ delimitation|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Changed to refer to the same folder as the work page by specifying `(..)` at the beginning.|
+|[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|- Changed so that multiple songs can be specified by separating them with "$".|
+|[v1.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.7.0)|- Changed so that base64-converted mp3 data (js files) can be specified|
+|[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
+
+| [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
