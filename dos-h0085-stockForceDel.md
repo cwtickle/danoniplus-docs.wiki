@@ -8,8 +8,8 @@
 
 ### Usage
 ```
-|wordStockForceDel=|         // 無指定のため、除外条件なし
-|backStockForceDel=fade|     // leftToRightFade、fadeoutなどのアニメーションが除外対象
+|wordStockForceDel=|         // Unspecified, no exclusion criteria
+|backStockForceDel=fade|     // Animations such as "leftToRightFade" and "fadeout" are excluded
 |maskStockForceDel=fade,disappear|
 ```
 - Alphabetic characters must be specified in lowercase.
