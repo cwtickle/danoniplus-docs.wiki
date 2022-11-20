@@ -37,6 +37,6 @@ It is possible to overlay with common setting files.
 
 |Version|Change details|
 |----|----|
-|[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|- Initial implementation|
+|[v25.0.0](Changelog-v25#v2500-2022-01-04)|- Initial implementation|
 
 | [<- unStockCategory](dos-h0084-unStockCategory) | **stockForceDel** || [minSpeed ->](dos-h0015-minSpeed) |
