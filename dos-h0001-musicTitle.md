@@ -71,11 +71,11 @@ For the line break tags for the song titles in items 1 and 4, the tags differ de
 
 |Version|変更内容|
 |----|----|
-|[v29.1.0](Changelog-latest#v2910-2022-11-05)|・言語別の設定に対応|
-|[v27.5.0](Changelog-v27#v2750-2022-05-21)|・$区切りの代替として改行区切りに対応|
-|[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・曲名（複数行）を1行で表示する場合に<br>　間を空白で埋めない（全角で埋める）設定を追加|
-|[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|・"$"区切りで2曲目以降を指定できるように変更<br>・4番目の項目を追加|
-|[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|・曲名指定部分に&lt;br&gt;を入れることで<br>　タイトル・結果画面の曲名表示を2行にできるように変更|
-|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
+|[v29.1.0](Changelog-latest#v2910-2022-11-05)|- Support for language-specific settings|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to $ delimitation|
+|[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|- Added a setting to display a music title (multiple lines) on a single line with no spaces between them or with full-width spaces between them.|
+|[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|- Changed so that the second and subsequent songs can be specified by separating them with "$".<br>- Add fourth item|
+|[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|- Changed so that the music name display on the title and result screens can be two lines by inserting &lt;br&gt; in the music name specification section.|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- initial implementation|
 
 | [<- releaseDate](dos-h0036-releaseDate) || **musicTitle** | [difData ->](dos-h0002-difData) |
