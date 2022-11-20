@@ -56,7 +56,7 @@ For the line break tags for the song titles in items 1 and 4, the tags differ de
 ```
 |musicTitle=Careless Prince Came Back<br>from the Adventure - Web Style -,ASK,https://cw7.sakura.ne.jp/rdart/?artistId=20|
 ```
-![dos-h0001-01.png](./wiki/dos-h0001-01.png)
+![dos-h0001-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0001-01.png)
 
 ### Related pages
 - [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information 
