@@ -52,7 +52,7 @@ For the line break tags for the song titles in items 1 and 4, the tags differ de
 ```
 - If it is one line, it is written as "Long music title__with a full-width space" ("__" is a full-width space).
 
-### Usage
+### Examples of Use
 ```
 |musicTitle=Careless Prince Came Back<br>from the Adventure - Web Style -,ASK,https://cw7.sakura.ne.jp/rdart/?artistId=20|
 ```
