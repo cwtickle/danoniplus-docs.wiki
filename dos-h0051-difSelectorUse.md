@@ -12,7 +12,7 @@
 
 ### Overview
 Use this if you want the user to select from a list of charts in the setup screen instead of only using the arrow cursor.  
-If not specified, `false` (do not generate score list).  
+If not specified, `false` (do not generate chart list).  
 
 As of v14.5.0, it is `true` (generate score list) even if not specified and amounts of chart exceeds 5.
 
