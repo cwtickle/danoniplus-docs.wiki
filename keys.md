@@ -109,7 +109,7 @@ Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y
 If there are multiple key patterns, separate them with "$". 
 In the case of keyCtrl, the alternate key designations are separated by a slash (/). 
 
-#### colorX, shuffleX の複数パターン指定
+#### Specify multiple patterns for colorX and shuffleX
 Since ver 28.2.0, multiple patterns can be created with the same key pattern separated by a slash (/).
 ```
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0|  <- Slash to pluralize
