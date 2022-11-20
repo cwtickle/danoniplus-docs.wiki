@@ -250,4 +250,4 @@ const g_presetGaugeList = {
 -> |gaugeEasy=70,2,5,40$80,2,7,40$70,2,5,40$...$70,2,5,40|
 ```
 
-[**<- v20**](Changelog-v20) | **v19** | [**v18** ->](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18)
+[**<- v20**](Changelog-v20) | **v19** | [**v18 (Ja)** ->](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18)
