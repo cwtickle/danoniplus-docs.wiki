@@ -1,0 +1,81 @@
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
+
+| [<- releaseDate](dos-h0036-releaseDate) || **musicTitle** | [difData ->](dos-h0002-difData) |
+
+## musicTitle
+- Music and artist information
+
+### Usage
+```
+|musicTitle=Petit Magie,Napi,https://github.com/|
+|musicTitle=Long music title<br>-more more long time remix-,Artist Name,https://...|
+
+|musicTitleEn=Cllema,Kinoshita Tamaki,https://...|
+|musicTitleJa=クレマ,木下たまき,https://...|
+```
+### 説明
+Describes song information. 
+Specify "music title", "artist name", and "artist's website URL" separated by commas. 
+You can also specify the second and subsequent music name by separating them with "$" since ver4.0.0 (new line separators are also available since ver27.5.0).
+
+
+#### Language-specific settings (ver29.1.0以降)
+
+|Common Setting|Language (En)|Language (Ja)|
+|----|----|----|
+|musicTitle|musicTitle**En**|musicTitle**Ja**|
+
+|Items|Example|Description|Default Setting|
+|----|----|----|----|
+|1|Cllema|Specify the music title. <br>*Since ver 3.5.0, it is possible to divide the text into two lines by adding &lt;br&gt; in the middle of the text.|MusicName|
+|2|Kinoshita Tamaki|Specify the artist name. |ArtistName|
+|3|https://github.com/|artist's website URL||
+|4||Specify the music title. <br>This item is available only when `0` (first track) is specified in [musicNo](dos-h0012-musicNo).<br>Specify if you want to separate the display of the first music title from the music title displayed in the title display.<br>The music title specified here has priority outside of the title screen display.||
+
+For the line break tags for the song titles in items 1 and 4, the tags differ depending on whether they are displayed on a single line.
+
+#### The case of replacing by single-byte spaces (conventional method. Wrap with &lt;br&gt;)
+```
+|musicTitle=Long music title<br>with a one-byte space,Artist Name,https://...|
+```
+- If it is one line, it is written as "Long music title_with a one-byte space" ("_" is a one-byte space).
+
+#### Cases not substituted with single-byte spaces (wrap with &lt;nbr&gt;)
+```
+|musicTitle=Long music title<nbr>without any one-byte space,Artist Name,https://|
+```
+- If it is one line, it is written as "Long music titlewithout any one-byte space".
+
+#### Case of full-width space substitution (wrap with &lt;dbr&gt;)
+```
+|musicTitle=Long music title<dbr>with a full-width space,Artist Name,https://|
+```
+- If it is one line, it is written as "Long music title__with a full-width space" ("__" is a full-width space).
+
+### Usage
+```
+|musicTitle=Careless Prince Came Back<br>from the Adventure - Web Style -,ASK,https://cw7.sakura.ne.jp/rdart/?artistId=20|
+```
+![dos-h0001-01.png](./wiki/dos-h0001-01.png)
+
+### Related pages
+- [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information 
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
+- [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
+- [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) Music file directory location
+- [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) Title characters
+- [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) Font size
+- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) Font name
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v29.1.0](Changelog-latest#v2910-2022-11-05)|・言語別の設定に対応|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|・$区切りの代替として改行区切りに対応|
+|[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・曲名（複数行）を1行で表示する場合に<br>　間を空白で埋めない（全角で埋める）設定を追加|
+|[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|・"$"区切りで2曲目以降を指定できるように変更<br>・4番目の項目を追加|
+|[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|・曲名指定部分に&lt;br&gt;を入れることで<br>　タイトル・結果画面の曲名表示を2行にできるように変更|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
+
+| [<- releaseDate](dos-h0036-releaseDate) || **musicTitle** | [difData ->](dos-h0002-difData) |
