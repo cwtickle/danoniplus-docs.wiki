@@ -76,7 +76,7 @@ Items that are frequently used or may be used at key points are bolded.
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) Key code for shortcut key to perform title back
 
 ## ⚓️ Initial settings for title and result screens
-- [**commentVal**](dos-h0066-commentVal) (🌎) [:pencil:](dos-h0066-commentVal/_edit) display comments
+- [**commentVal**](dos-h0066-commentVal) (🌎) [:pencil:](dos-h0066-commentVal/_edit) Display comments
 - [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) Setting to automatically insert line break tags when displaying comments
 - [commentExternal](dos-h0068-commentExternal) [:pencil:](dos-h0068-commentExternal/_edit) Setting to place comments outside of the body
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) Enable/disable a set of buttons on the title screen
@@ -86,15 +86,15 @@ Items that are frequently used or may be used at key points are bolded.
 - [**resultFormat**](dos-h0072-resultFormat) ([🔧](dos-s0008-resultVals)) [:pencil:](dos-h0072-resultFormat/_edit) Result data Format setting
 
 ## 🏙 Importing custom data
-- [**customjs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0019-customjs/_edit) specify custom js file
+- [**customjs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 - [customcss](dos-h0086-customcss) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0086-customcss/_edit) Specify custom css file
 - [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) Preload image file settings
 - [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) Auto loading settings for image files
 - [**skinType**](dos-h0054-skinType) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0054-skinType/_edit) Skin setting
-- [**settingType**](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) common setting name
+- [**settingType**](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) Common setting name
 - [imgType](dos-h0082-imgType) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0082-imgType/_edit) Basic image set names and settings for arrows, freeze arrows, etc.
 - [baseBright](dos-h0081-baseBright) [:pencil:](dos-h0081-baseBright/_edit) Lightness/darkness status of background
-- [syncBackPath](dos-h0087-syncBackPath) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0087-syncBackPath/_edit) Setting the reference basis folder for images used in background and mask motion.
+- [syncBackPath](dos-h0087-syncBackPath) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0087-syncBackPath/_edit) Setting the reference basis folder for images used in background and mask motion
 
 ## 🍂 Use of default design
 - [**customTitleUse**](dos-h0025-customTitleUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0025-customTitleUse/_edit) Title characters
@@ -117,8 +117,8 @@ Items that are frequently used or may be used at key points are bolded.
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
 - [**windowWidth**](dos-h0090-windowWidth) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0090-windowWidth/_edit) Screen window width
 - [**windowAlign**](dos-h0091-windowAlign) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0091-windowAlign/_edit) Screen window position
-- [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo)[🔧](dos-s0001-makerInfo), 🌎, ★) [:pencil:](dos-h0017-tuning/_edit) Producer Credits
-- [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) Display setting of producer's name by score 
+- [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo)[🔧](dos-s0001-makerInfo), 🌎, ★) [:pencil:](dos-h0017-tuning/_edit) Maker Credits
+- [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) Display setting of maker's name by chart 
 - [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) Hash Tag
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) Work release date
 
