@@ -1,0 +1,307 @@
+# Chart body specification
+- Chart data consists of three parts: chart header, chart body, and screen effect data (footer).
+
+## Data format
+- The numerical data is the number of frames in which the arrow or freeze-arrow reached the step zone in sequence.
+- In the case of freeze-arrows, one set consists of a start and an end. In the example below, two freeze-arrows are played.
+```
+|left_data=200,220,240,260|
+|frzLeft_data=300,320,360,380|
+```
+
+## Multiple charts format
+- In the case of multiple charts, from the second chart onward, they are distinguished by putting a number in front of `_data`.
+- If *left2_data*, *down2_data*, then it is the second chart, if *left3_data*, *down3_data*, then it is the third chart, and so on.
+
+## Data name by key (standard loaded key)
+- This section describes the specifications of the score itself. No. is assigned from top to bottom and left to right. Pattern 1 Standard.
+- The shuffle group numbers on the key configuration screen are assigned in the order *1, 2, 3, ...* for clarity, but in this table they are specified in the order *0, 1, 2, ...*.
+
+### 5key
+<img src="https://user-images.githubusercontent.com/44026291/199854103-75a15326-9c53-4d22-9b6f-f947f04f080e.png" width="70%">
+
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|left_data|frzLeft_data|←|0|0|
+|1|Top|down_data|frzDown_data|↓|0|0|
+|2|Top|up_data|frzUp_data|↑|0|0|
+|3|Top|right_data|frzRight_data|→|0|0|
+|4|Top|space_data|frzSpace_data|Space|2|1|
+
+### 7key
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|left_data|frzLeft_data|S|0|0|
+|1|Top|leftdia_data|frzLdia_data|D|1|0|
+|2|Top|down_data|frzDown_data|F|0|0|
+|3|Top|space_data|frzSpace_data|Space|2|1|
+|4|Top|up_data|frzUp_data|J|0|0|
+|5|Top|rightdia_data|frzRdia_data|K|1|0|
+|6|Top|right_data|frzRight_data|L|0|0|
+
+### 7ikey
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|left_data|frzLeft_data|Z|2|0|
+|1|Top|leftdia_data|frzLdia_data|X|2|0|
+|2|Top|down_data|frzDown_data|C|2|0|
+|3|Top|space_data|frzSpace_data|←|0|1|
+|4|Top|up_data|frzUp_data|↓|0|1|
+|5|Top|rightdia_data|frzRdia_data|↑|0|1|
+|6|Top|right_data|frzRight_data|→|0|1|
+
+### 8key
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|left_data|frzLeft_data|S|0|0|
+|1|Top|leftdia_data|frzLdia_data|D|1|0|
+|2|Top|down_data|frzDown_data|F|0|0|
+|3|Top|space_data|frzSpace_data|Space|2|1|
+|4|Top|up_data|frzUp_data|J|0|0|
+|5|Top|rightdia_data|frzRdia_data|K|1|0|
+|6|Top|right_data|frzRight_data|L|0|0|
+|7|Top|sleft_data|sfrzLeft_data|Enter|2|2|
+
+### 9Akey(DP)
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|left_data|frzLeft_data|S|0|0|
+|1|Top|down_data|frzDown_data|D|0|0|
+|2|Top|up_data|frzUp_data|E (R)|0|0|
+|3|Top|right_data|frzRight_data|F|0|0|
+|4|Top|space_data|frzSpace_data|Space|2|1|
+|5|Top|sleft_data|sfrzLeft_data|J|3|2 (0)|
+|6|Top|sdown_data|sfrzDown_data|K|3|2 (0)|
+|7|Top|sup_data|sfrzUp_data|I|3|2 (0)|
+|8|Top|sright_data|sfrzRight_data|L|3|2 (0)|
+
+### 9Bkey
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|left_data|frzLeft_data|A|1 (3)|0|
+|1|Top|down_data|frzDown_data|S|0 (2)|0|
+|2|Top|up_data|frzUp_data|D|1|0|
+|3|Top|right_data|frzRight_data|F|0|0|
+|4|Top|space_data|frzSpace_data|Space|2|1|
+|5|Top|sleft_data|sfrzLeft_data|J|0|0|
+|6|Top|sdown_data|sfrzDown_data|K|1|0|
+|7|Top|sup_data|sfrzUp_data|L|0 (2)|0|
+|8|Top|sright_data|sfrzRight_data|+|1 (3)|0|
+
+### 9ikey
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|sleft_data|sfrzLeft_data|←|0|0|
+|1|Top|sdown_data|sfrzDown_data|↓|0|0|
+|2|Top|sup_data|sfrzUp_data|↑|0|0|
+|3|Top|sright_data|sfrzRight_data|→|0|0|
+|4|Bottom|left_data|frzLeft_data|A|2|1|
+|5|Bottom|down_data|frzDown_data|S|2|1|
+|6|Bottom|up_data|frzUp_data|D|2|1|
+|7|Bottom|right_data|frzRight_data|F|2|1|
+|8|Bottom|space_data|frzSpace_data|Space|2|1|
+
+
+### 11key, 11Lkey
+<img src="https://user-images.githubusercontent.com/44026291/199854337-98af3915-698f-4561-80c0-b713f78953c8.png" width="80%">
+
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|sleft_data|sfrzLeft_data|← / W|3|0|
+|1|Top|sdown_data|sfrzDown_data|↓ / E|3|0|
+|2|Top|sup_data|sfrzUp_data|↑ / 3 (4)|3|0|
+|3|Top|sright_data|sfrzRight_data|→ / R|3|0|
+|4|Bottom|left_data|frzLeft_data|S|0|1|
+|5|Bottom|leftdia_data|frzLdia_data|D|1|1|
+|6|Bottom|down_data|frzDown_data|F|0|1|
+|7|Bottom|space_data|frzSpace_data|Space|2|2|
+|8|Bottom|up_data|frzUp_data|J|0|1 (3)|
+|9|Bottom|rightdia_data|frzRdia_data|K|1|1 (3)|
+|10|Bottom|right_data|frzRight_data|L|0|1 (3)|
+
+### 11Wkey
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|sleft_data|sfrzLeft_data|1 (2)|2|0|
+|1|Top|sdown_data|sfrzDown_data|T|3|0|
+|2|Top|sup_data|sfrzUp_data|Y|3|0|
+|3|Top|sright_data|sfrzRight_data|0 (-)|2|0|
+|4|Bottom|left_data|frzLeft_data|S|0|1|
+|5|Bottom|leftdia_data|frzLdia_data|D|1|1|
+|6|Bottom|down_data|frzDown_data|F|0|1|
+|7|Bottom|space_data|frzSpace_data|Space|2|2|
+|8|Bottom|up_data|frzUp_data|J|0|1|
+|9|Bottom|rightdia_data|frzRdia_data|K|1|1|
+|10|Bottom|right_data|frzRight_data|L|0|1|
+
+
+### 11ikey
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|left_data|frzLeft_data|S|0|0|
+|1|Top|down_data|frzDown_data|X (C)|0|0|
+|2|Top|gor_data|frzGor_data|D|2|1|
+|3|Top|up_data|frzUp_data|E (R)|0|0|
+|4|Top|right_data|frzRight_data|F|0|0|
+|5|Top|space_data|frzSpace_data|Space|2|2|
+|6|Top|sleft_data|sfrzLeft_data|J|3|3 (0)|
+|7|Top|sdown_data|sfrzDown_data|M (&lt;)|3|3 (0)|
+|8|Top|siyo_data|sfrzIyo_data|K|2|4 (1)|
+|9|Top|sup_data|sfrzUp_data|I (O)|3|3 (0)|
+|10|Top|sright_data|sfrzRight_data|L|3|3 (0)|
+
+### 12key
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|sleft_data|sfrzLeft_data|U|3|0|
+|1|Top|sdown_data|sfrzDown_data|I|3|0|
+|2|Top|sup_data|sfrzUp_data|8 (9)|3|0|
+|3|Top|sright_data|sfrzRight_data|O|3|0|
+|4|Bottom|oni_data|foni_data|Space|2|1|
+|5|Bottom|left_data|frzLeft_data|N|0|2|
+|6|Bottom|leftdia_data|frzLdia_data|J|1|2|
+|7|Bottom|down_data|frzDown_data|M|0|2|
+|8|Bottom|space_data|frzSpace_data|K|1|2|
+|9|Bottom|up_data|frzUp_data|&lt;|0|2|
+|10|Bottom|rightdia_data|frzRdia_data|L|1|2|
+|11|Bottom|right_data|frzRight_data|&gt;|0|2|
+
+### 13key(TP)
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|tleft_data|tfrzLeft_data|←|4|0|
+|1|Top|tdown_data|tfrzDown_data|↓|4|0|
+|2|Top|tup_data|tfrzUp_data|↑|4|0|
+|3|Top|tright_data|tfrzRight_data|→|4|0|
+|4|Bottom|left_data|frzLeft_data|S|0|1|
+|5|Bottom|down_data|frzDown_data|D|0|1|
+|6|Bottom|up_data|frzUp_data|E (R)|0|1|
+|7|Bottom|right_data|frzRight_data|F|0|1|
+|8|Bottom|space_data|frzSpace_data|Space|2|2|
+|9|Bottom|sleft_data|sfrzLeft_data|J|3|3|
+|10|Bottom|sdown_data|sfrzDown_data|K|3|3|
+|11|Bottom|sup_data|sfrzUp_data|I|3|3|
+|12|Bottom|sright_data|sfrzRight_data|L|3|3|
+
+### 14key
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|sleftdia_data|sfrzLdia_data|T (Y)|4|3|
+|1|Top|sleft_data|sfrzLeft_data|U|3|0|
+|2|Top|sdown_data|sfrzDown_data|I|3|0|
+|3|Top|sup_data|sfrzUp_data|8 (7, 9, 0)|3|0|
+|4|Top|sright_data|sfrzRight_data|O|3|0|
+|5|Top|srightdia_data|sfrzRdia_data|@ (P)|4|3|
+|6|Bottom|oni_data|foni_data|Space|2|1|
+|7|Bottom|left_data|frzLeft_data|N|0|2|
+|8|Bottom|leftdia_data|frzLdia_data|J|1|2|
+|9|Bottom|down_data|frzDown_data|M|0|2|
+|10|Bottom|space_data|frzSpace_data|K|1|2|
+|11|Bottom|up_data|frzUp_data|&lt;|0|2|
+|12|Bottom|rightdia_data|frzRdia_data|L|1|2|
+|13|Bottom|right_data|frzRight_data|&gt;|0|2|
+
+### 14ikey
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|gor_data|frzGor_data|Z (W)|2|0|
+|1|Top|space_data|frzSpace_data|X (E)|2|0|
+|2|Top|iyo_data|frzIyo_data|C (R)|2|0|
+|3|Top|left_data|frzLeft_data|←|3|1|
+|4|Top|down_data|frzDown_data|↓|3|1|
+|5|Top|up_data|frzUp_data|↑|3|1|
+|6|Top|right_data|frzRight_data|→|3|1|
+|7|Bottom|sleft_data|sfrzLeft_data|S|0|2|
+|8|Bottom|sleftdia_data|sfrzLdia_data|D|1|2|
+|9|Bottom|sdown_data|sfrzDown_data|F|0|2|
+|10|Bottom|sspace_data|sfrzSpace_data|Space|2|3|
+|11|Bottom|sup_data|sfrzUp_data|J|0|2|
+|12|Bottom|srightdia_data|sfrzRdia_data|K|1|2|
+|13|Bottom|sright_data|sfrzRight_data|L|0|2|
+
+### 15Akey, 15Bkey
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|sleft_data|sfrzLeft_data|W|3|0|
+|1|Top|sdown_data|sfrzDown_data|E|3|0|
+|2|Top|sup_data|sfrzUp_data|3 (4)|3|0|
+|3|Top|sright_data|sfrzRight_data|R|3|0|
+|4|Top|tleft_data|tfrzLeft_data|← / U|4|1 (2, 1)|
+|5|Top|tdown_data|tfrzDown_data|↓ / I|4|1 (2, 1)|
+|6|Top|tup_data|tfrzUp_data|↑ / 8 (9)|4|1 (2, 1)|
+|7|Top|tright_data|tfrzRight_data|→ / O|4|1 (2, 1)|
+|8|Bottom|left_data|frzLeft_data|S|0|2|
+|9|Bottom|leftdia_data|frzLdia_data|D|1|2|
+|10|Bottom|down_data|frzDown_data|F|0|2|
+|11|Bottom|space_data|frzSpace_data|Space|2|3|
+|12|Bottom|up_data|frzUp_data|J|0|2 (4, 2)|
+|13|Bottom|rightdia_data|frzRdia_data|K|1|2 (4, 2)|
+|14|Bottom|right_data|frzRight_data|L|0|2 (4, 2)|
+
+### 16ikey
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|gor_data|frzGor_data|Z (W)|2|0|
+|1|Top|space_data|frzSpace_data|X (E)|2|0|
+|2|Top|iyo_data|frzIyo_data|C (R)|2|0|
+|3|Top|left_data|frzLeft_data|←|3|1|
+|4|Top|down_data|frzDown_data|↓|3|1|
+|5|Top|up_data|frzUp_data|↑|3|1|
+|6|Top|right_data|frzRight_data|→|3|1|
+|7|Bottom|sleft_data|sfrzLeft_data|A|1|2|
+|8|Bottom|sdown_data|sfrzDown_data|S|0|2|
+|9|Bottom|sup_data|sfrzUp_data|D|1|2|
+|10|Bottom|sright_data|sfrzRight_data|F|0|2|
+|11|Bottom|aspace_data|afrzSpace_data|Space|2|3|
+|12|Bottom|aleft_data|afrzLeft_data|J|0|2|
+|13|Bottom|adown_data|afrzDown_data|K|1|2|
+|14|Bottom|aup_data|afrzUp_data|L|0|2|
+|15|Bottom|aright_data|afrzRight_data|+|1|2|
+
+### 17key
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|aleft_data|afrzLeft_data|A|0 (1)|0|
+|1|Top|bleft_data|bfrzLeft_data|Z|1 (0)|0|
+|2|Top|adown_data|afrzDown_data|S|0 (1)|0|
+|3|Top|bdown_data|bfrzDown_data|X|1 (0)|0|
+|4|Top|aup_data|afrzUp_data|D|0 (1)|0|
+|5|Top|bup_data|bfrzUp_data|C|1 (0)|0|
+|6|Top|aright_data|afrzRight_data|F|0 (1)|0|
+|7|Top|bright_data|bfrzRight_data|V|1 (0)|0|
+|8|Top|space_data|frzSpace_data|Space|2|1|
+|9|Top|cleft_data|cfrzLeft_data|N|3 (0)|2 (0)|
+|10|Top|dleft_data|dfrzLeft_data|J|4 (1)|2 (0)|
+|11|Top|cdown_data|cfrzDown_data|M|3 (0)|2 (0)|
+|12|Top|ddown_data|dfrzDown_data|K|4 (1)|2 (0)|
+|13|Top|cup_data|cfrzUp_data|&lt;|3 (0)|2 (0)|
+|14|Top|dup_data|dfrzUp_data|L|4 (1)|2 (0)|
+|15|Top|cright_data|cfrzRight_data|&gt;|3 (0)|2 (0)|
+|16|Top|dright_data|dfrzRight_data|+|4 (1)|2 (0)|
+
+### 23key
+|No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
+|----|----|----|----|----|----|----|
+|0|Top|aleft_data|afrzLeft_data|W|3|0|
+|1|Top|adown_data|afrzDown_data|E|3|0|
+|2|Top|aup_data|afrzUp_data|3 (4)|3|0|
+|3|Top|aright_data|afrzRight_data|R|3|0|
+|4|Top|bleft_data|bfrzLeft_data|U|4|1|
+|5|Top|bdown_data|bfrzDown_data|I|4|1|
+|6|Top|bup_data|bfrzUp_data|8 (9)|4|1|
+|7|Top|bright_data|bfrzRight_data|O|4|1|
+|8|Bottom|left_data|frzLeft_data|Z|0|2|
+|9|Bottom|leftdia_data|frzLdia_data|S|1|2|
+|10|Bottom|down_data|frzDown_data|X|0|2|
+|11|Bottom|space_data|frzSpace_data|D|1|2|
+|12|Bottom|up_data|frzUp_data|C|0|2|
+|13|Bottom|rightdia_data|frzRdia_data|F|1|2|
+|14|Bottom|right_data|frzRight_data|V|0|2|
+|15|Bottom|oni_data|foni_data|Space|2|3|
+|16|Bottom|sleft_data|sfrzLeft_data|N|0|4|
+|17|Bottom|sleftdia_data|sfrzLdia_data|J|1|4|
+|18|Bottom|sdown_data|sfrzDown_data|M|0|4|
+|19|Bottom|sspace_data|sfrzSpace_data|K|1|4|
+|20|Bottom|sup_data|sfrzUp_data|&lt;|0|4|
+|21|Bottom|srightdia_data|sfrzRdia_data|L|1|4|
+|22|Bottom|sright_data|sfrzRight_data|&gt;|0|4|
