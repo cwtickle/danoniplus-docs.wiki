@@ -11,11 +11,11 @@
 ```
 
 ### Overview
-Specifies the number of frames at the start. For normal release, specify "0".  
-This can be used when you want to start in the middle of a test play.  
+Specifies the number of frames at the start. For normal release, specify "0". 
+This can be used when you want to start in the middle of a test play. 
 The unit is the number of frames, so 60 seconds is 60 seconds x 60 fps = 3600 frames.  
 
-Since ver. 3.11.0, it is possible to set this value for each chart, in which case, use "$" as a separator.  
+Since ver. 3.11.0, it is possible to set this value for each chart, in which case, use "$" as a separator. 
 (See fadeFrame, endFrame for details.)
 
 Since ver13.6.0, pseudo-timer notation (`min:sec.difference frames`) is supported.
