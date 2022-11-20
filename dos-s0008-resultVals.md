@@ -33,7 +33,7 @@ g_resultObj.exScores = 300;  // [exScore] is replaced by `300
 
 |Version|Change details|
 |----|----|
-|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|<< Variable name change >><br>　- g_presetResultFormat -> g_presetObj.resultFormat<br>　- g_presetResultVals -> g_presetObj.resultVals|
+|[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetResultFormat -> g_presetObj.resultFormat<br>　- g_presetResultVals -> g_presetObj.resultVals|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|- Result data format settings (g_presetResultFormat, g_presetResultVals) are implemented.|
 
 [ < Play screen control ](dos-s0007-viewControl) | Results data | [Label text and message > ](dos-s0009-labelUpdate)
