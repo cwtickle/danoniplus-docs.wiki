@@ -143,8 +143,8 @@ g_presetObj.lblRenames = {
 
 |Version|Change details|
 |----|----|
-|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|<< Variable name change >><br>　- g_local_lblNameObj -> g_presetObj.lblName<br>　- g_local_msgObj -> g_presetObj.msg<br>　- g_lblRenames -> g_presetObj.lblRenames|
-|[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|- Implementation of setting whether or not setting names can be overwritten (g_lblRenames).|
-|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|- Label text, on-mouse text, and confirmation message definition settings (g_local_lblNameObj, g_local_msgObj) are implemented.|
+|[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_local_lblNameObj -> g_presetObj.lblName<br>　- g_local_msgObj -> g_presetObj.msg<br>　- g_lblRenames -> g_presetObj.lblRenames|
+|[v20.3.1](Changelog-v20#v2031-2021-02-24)|- Implementation of setting whether or not setting names can be overwritten (g_lblRenames).|
+|[v19.3.0](Changelog-v19#v1930-2021-01-30)|- Label text, on-mouse text, and confirmation message definition settings (g_local_lblNameObj, g_local_msgObj) are implemented.|
 
 [ < Results data ](dos-s0008-resultVals) | Label text and message | [Custom key definition > ](dos-s0010-customKeys)
