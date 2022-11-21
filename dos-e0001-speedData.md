@@ -38,4 +38,4 @@ Both have different names, but the usage is the same.
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|- Supports line feed delimitation for each set, and arbitrarily changes commas at the end of lines when line feed is delimited.|
 |[v1.0.0<br>(v0.39.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
-|[< Arrow and freeze-arrow motion](dos-e0005-motionData)||**Speed change**|[Color change >](dos-e0002-colorData)|
+| [< Arrow and freeze-arrow motion](dos-e0005-motionData) || **Speed change** | [Color change >](dos-e0002-colorData) |
