@@ -1,6 +1,6 @@
 [^ Return to Chart effect specification](dos_effect)
 
-| [Arrow and freeze-arrow motion](dos-e0005-motionData) || **Speed change** | [Color change](dos-e0002-colorData) |
+| [< Arrow and freeze-arrow motion](dos-e0005-motionData) || **Speed change** | [Color change >](dos-e0002-colorData) |
 
 ## Speed change ( speed_data, boost_data )
 ### Usage
