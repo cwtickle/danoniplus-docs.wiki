@@ -70,7 +70,7 @@ For instance, the following order is applied for the second chart and reverse.
 |2|Position|-|Hyphen fixed.|
 |3|Comment|<Comment input>|Comment text can be freely entered.|
 
-#### Supplementation
+### Supplementation
 - Starting from ver15.3.0, the lyrics display is reversed up and down only when all of the following conditions are met.  
 This control setting can be configured in [chart header or danoni_setting.js](dos-h0069-wordAutoReverse).
   - Limited to keys that do not interrupt up/down scrolling (5key, 7key, 7ikey, 9A/9Bkey, etc.)
