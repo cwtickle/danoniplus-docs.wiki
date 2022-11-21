@@ -146,7 +146,7 @@ For motions other than the title motion, if not specified, e.g., for the result 
 
 |Version|Change details|
 |----|----|
-|[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|- Multilingual support for backgrounds and mask motions|
+|[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multilingual support for backgrounds and mask motions|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|- Changed to allow HTML tags in the&lt;span&gt; tag version of Display.|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and depth|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Implementation of background and mask motions (backAlt_data, maskAlt_data) for scroll extension settings|
