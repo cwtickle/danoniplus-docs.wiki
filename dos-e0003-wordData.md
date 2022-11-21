@@ -36,14 +36,14 @@ For instance, the following order is applied for the second chart and reverse.
 
 |Priority|Applicable data|Meaning|
 |----|----|----|
-|1|wordRevEn2_data / wordRevJa2_data|Second chart of lyrics display (in reverse, Language specified)|
-|2|wordRevEn_data / wordRevJa_data|First chart of lyrics display (in reverse, Language specified)|
+|1|wordRevEn2_data / wordRevJa2_data|Second chart of lyrics display (in reverse, language specified)|
+|2|wordRevEn_data / wordRevJa_data|First chart of lyrics display (in reverse, language specified)|
 |3|wordRev2_data|Second chart of lyrics display (in reverse, language **not** specified)|
 |4|wordRev_data|First chart of lyrics display (in reverse, language **not** specified)|
-|5|wordEn2_data / wordJa2_data|Second chart of lyrics display (in normal, Language specified)|
-|6|wordEn_data / wordJa_data|First chart of lyrics display (in normal, Language specified)|
-|7|word2_data|Second chart of lyrics display (in normal, Language **not** specified)|
-|8|word_data|First chart of lyrics display (in normal, Language **not** specified)|
+|5|wordEn2_data / wordJa2_data|Second chart of lyrics display (in normal, language specified)|
+|6|wordEn_data / wordJa_data|First chart of lyrics display (in normal, language specified)|
+|7|word2_data|Second chart of lyrics display (in normal, language **not** specified)|
+|8|word_data|First chart of lyrics display (in normal, language **not** specified)|
 
 ### Usual notation
 
