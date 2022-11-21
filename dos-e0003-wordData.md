@@ -17,8 +17,7 @@
 9120,0,[fadeout],120
 |
 ```
-One set of three. Line breaks are allowed, but a comma is required at the end of each line. 
-Since ver 3.10.0, the comma at the end of a line is optional, subject to line break.
+One set of three. Line breaks are required at the end of each line. 
 
 If you use commas in your lyrics, please write `*comma*`.
 
