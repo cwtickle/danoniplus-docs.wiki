@@ -63,7 +63,7 @@ For instance, the following order is applied for the second chart and reverse.
 |3|Fadein/Out|[fadein]|Keyword Designation.<br>[fadein] Lyrics fade-in (gradual display)<br>[fadeout] Lyrics fade out (gradually hidden)<br>[left] Left-align lyrics display<br>[center] Center the lyrics display<br>[right] Right-align lyrics display<br>[fontSize=XX] Change font size to XXpx|
 |4|FadeFrame|60|Specifies the number of frames to fade in and out of lyrics. Effective only when "[fadein]" or "[fadeout]" is specified as a keyword. Default is 30 frames.|
 
-#### Comments
+### Comments
 |No|Logical name|Example|Description|
 |----|----|----|----|
 |1|Frame|200|Specify the number of frames. Specification is optional.|
