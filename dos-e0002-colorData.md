@@ -78,4 +78,4 @@ The color change specifies an arrow number indicating the target. The specificat
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|- Supports line break separations for each set, and arbitrarily changes the comma at the end of lines when line breaks are used.|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
-| [Speed change](dos-e0001-speedData) | **Color change** | [Lyrics display](dos-e0003-wordData) |
+| [< Speed change](dos-e0001-speedData) | **Color change** | [Lyrics display >](dos-e0003-wordData) |
