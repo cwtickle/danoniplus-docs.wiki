@@ -97,3 +97,5 @@ This control setting can be configured in [chart header or danoni_setting.js](do
 |[v5.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0)|- Changed so that the number of frames to fade in and out of lyrics can be specified only for each set of line breaks (added a fourth item for lyric changes).|
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|- Supports line break separations for each set, and arbitrarily changes the comma at the end of lines when line breaks are used.|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
+
+| [< Color change](dos-e0002-colorData) | **Lyrics display** | [Background and mask motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |
