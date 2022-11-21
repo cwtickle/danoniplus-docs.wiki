@@ -87,7 +87,7 @@ This control setting can be configured in [chart header or danoni_setting.js](do
 
 |Version|Change details|
 |----|----|
-|[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|- Multi-language support for lyrics display|
+|[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multi-language support for lyrics display|
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|- Support for changing the font size of lyrics display|
 |[v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0)|- Changed to conditionally display lyrics in upside-down position when reverse|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and depth|
