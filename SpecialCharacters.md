@@ -4,7 +4,7 @@
 
 ## Special character usage rules
 
-|Alternative character|onverted character|Reading and meaning|
+|Alternative character|Converted character|Reading and meaning|
 |----|----|----|
 |\*pipe\*|\||Pipe|
 |\*amp\*|&amp;|Ampersand|
