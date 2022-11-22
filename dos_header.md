@@ -1,6 +1,6 @@
 # Chart Header Specification (default setting)
-(🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by chart / (◆)Split format by chart
-Items that are frequently used or may be used at key points are bolded. 
+(🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by chart / (◆)Split format by chart  
+Settings that are frequently used or may be used at key points are bolded. 
 
 ## 🎶 Music &amp; chart information
 - [**musicTitle**](dos-h0001-musicTitle) (🌎) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
