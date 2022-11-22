@@ -27,7 +27,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [scoreDetailUse](dos-h0060-scoreDetailUse) [:pencil:](dos-h0060-scoreDetailUse/_edit) Enable/disable chart details display
 - [**settingUse**](dos-h0035-settingUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
    - motionUse, scrollUse, shuffleUse, ... etc
-- [displayUse](dos-h0057-displayUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0057-displayUse/_edit) Use or not of Display item, initial value setting
+- [displayUse](dos-h0057-displayUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0057-displayUse/_edit) Availability of Display item, initial value setting
    - stepZoneUse, judgmentUse, fastSlowUse, ... etc
 - [displayChainOFF](dos-h0064-displayChainOFF) [:pencil:](dos-h0064-displayChainOFF/_edit) Linkage OFF setting of Display item
    - backgroundChainOFF, arrowEffectChainOFF, specialChainOFF, ... etc
