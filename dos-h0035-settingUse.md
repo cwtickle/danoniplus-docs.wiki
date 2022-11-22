@@ -30,7 +30,7 @@ This setting is for score headers only and cannot be used in danoni_setting.js.
 ### Examples of Use
 - When all options listed in "Usage" above are applied
 
-![dos-h0035-01.png](./wiki/dos-h0035-01.png)
+![dos-h0035-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0035-01.png)
 
 ### Related pages
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Use or not of Display item, initial value setting
