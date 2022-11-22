@@ -25,7 +25,7 @@ Both have different names, but the usage is the same.
 |3|Comment|<Comment input>|Comment text can be freely entered.|
 
 ### Related pages
-- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Use or not of Display item, initial value setting
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
 - [Speed change specification](SpeedChange) [:pencil:](SpeedChange/_edit)  
 
 ### 更新履歴

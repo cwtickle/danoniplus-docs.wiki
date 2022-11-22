@@ -60,7 +60,7 @@ The color change specifies an arrow number indicating the target. The specificat
 ````
 
 ### Related pages
-- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Use or not of Display item, initial value setting
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
 - [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) Color change past compatibility setting
 - [defaultColorgrd](dos-h0061-defaultColorgrd) [:pencil:](dos-h0061-defaultColorgrd/_edit) Automatic gradient setting
 - [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)

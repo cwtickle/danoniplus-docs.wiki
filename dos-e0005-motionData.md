@@ -60,7 +60,7 @@ However, the `animation-duration` attribute is automatically set and does not ne
 ```
 
 ### Related pages
-- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Use or not of Display item, initial value setting
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
 
 ### Changelog
 

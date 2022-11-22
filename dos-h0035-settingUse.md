@@ -35,7 +35,7 @@ This setting is for score headers only and cannot be used in danoni_setting.js.
 ### Related pages
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
    - stepZoneUse, judgmentUse, fastSlowUse, ... etc
-- [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) Whether another key mode is used or not
+- [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) Availability of another key mode
 - [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) Custom Gauge Settings
 - [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) Gauge Setting Details
 - [Common settings](dos_setting) &gt; [Option Enable](dos-s0006-settingUse)
