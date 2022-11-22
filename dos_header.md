@@ -1,17 +1,17 @@
 # Chart Header Specification (default setting)
-(🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by chart / (◆)Split format by chart / (★)Items shared with ParaFla sources  
+(🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by chart / (◆)Split format by chart
 Items that are frequently used or may be used at key points are bolded. 
 
 ## 🎶 Music &amp; chart information
-- [**musicTitle**](dos-h0001-musicTitle) (🌎, ★) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
-- [**difData**](dos-h0002-difData) ([🔧](dos-s0003-initialGauge), ◇, ★) [:pencil:](dos-h0002-difData/_edit) Chart information 
+- [**musicTitle**](dos-h0001-musicTitle) (🌎) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
+- [**difData**](dos-h0002-difData) ([🔧](dos-s0003-initialGauge), ◇) [:pencil:](dos-h0002-difData/_edit) Chart information 
 - [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
 - [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) Music file directory location
 - [dummyId](dos-h0042-dummyId) (◇) [:pencil:](dos-h0042-dummyId/_edit) Specify chart number to assign to dummy chart
 
 ## ⏳ Play time control &amp; music position adjustment
-- [startFrame](dos-h0005-startFrame) (◇, ★) [:pencil:](dos-h0005-startFrame/_edit) Number of frames to start playing
+- [startFrame](dos-h0005-startFrame) (◇) [:pencil:](dos-h0005-startFrame/_edit) Number of frames to start playing
 - [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) Number of blank frames until the start of the music
 - [**endFrame**](dos-h0007-endFrame) (◇) [:pencil:](dos-h0007-endFrame/_edit) Number of frames out of play
 - [**fadeFrame**](dos-h0008-fadeFrame) (◇) [:pencil:](dos-h0008-fadeFrame/_edit) Number of fade-out start frames
@@ -41,8 +41,8 @@ Items that are frequently used or may be used at key points are bolded.
 
 ## ⏯ Initial settings during play
 ### Arrow and freeze arrow color settings
-- [**setColor**](dos-h0003-setColor) (◆, ★) [:pencil:](dos-h0003-setColor/_edit) Arrow color
-- [**frzColor**](dos-h0004-frzColor) (◆, ★) [:pencil:](dos-h0004-frzColor/_edit) Freeze-arrow color
+- [**setColor**](dos-h0003-setColor) (◆) [:pencil:](dos-h0003-setColor/_edit) Arrow color
+- [**frzColor**](dos-h0004-frzColor) (◆) [:pencil:](dos-h0004-frzColor/_edit) Freeze-arrow color
 - [setShadowColor](dos-h0041-setShadowColor) (◆) [:pencil:](dos-h0041-setShadowColor/_edit) Fill settings and color settings for the inside of the arrow
 - [frzShadowColor](dos-h0062-frzShadowColor) (◆) [:pencil:](dos-h0062-frzShadowColor/_edit) Fill and color settings for the inside of the freeze-arrow arrow
 - [**defaultColorgrd**](dos-h0061-defaultColorgrd) [:pencil:](dos-h0061-defaultColorgrd/_edit) Automatic gradient setting
@@ -117,7 +117,7 @@ Items that are frequently used or may be used at key points are bolded.
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
 - [**windowWidth**](dos-h0090-windowWidth) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0090-windowWidth/_edit) Screen window width
 - [**windowAlign**](dos-h0091-windowAlign) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0091-windowAlign/_edit) Screen window position
-- [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo)[🔧](dos-s0001-makerInfo), 🌎, ★) [:pencil:](dos-h0017-tuning/_edit) Maker Credits
+- [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo)[🔧](dos-s0001-makerInfo), 🌎) [:pencil:](dos-h0017-tuning/_edit) Maker Credits
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) Display setting of maker's name by chart 
 - [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) Hash Tag
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) Work release date
