@@ -3,7 +3,7 @@
 | [<- maxSpeed](dos-h0016-maxSpeed) | **difSelectorUse** | [scoreDetailUse ->](dos-h0060-scoreDetailUse) |
 
 ## difSelectorUse
-- Use of chart selection selector or not
+- Enable/disable chart selection selector
 
 ### Usage
 ```
