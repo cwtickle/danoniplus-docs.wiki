@@ -26,6 +26,6 @@ If not specified, `true` (chart details are displayed).
 
 |Version|Change details|
 |----|----|
-|[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|・初回実装|
+|[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|- Initial implementation|
 
 | [<- difSelectorUse](dos-h0051-difSelectorUse) | **scoreDetailUse** | [settingUse ->](dos-h0035-settingUse) |
