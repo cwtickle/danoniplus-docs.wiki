@@ -23,8 +23,8 @@ Items that are frequently used or may be used at key points are bolded.
 ## 🛠 Initial settings in settings screen
 - [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) Minimum speed that can be set
 - [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) Maximum speed that can be set
-- [difSelectorUse](dos-h0051-difSelectorUse) [:pencil:](dos-h0051-difSelectorUse/_edit) Use of chart selection selector or not
-- [scoreDetailUse](dos-h0060-scoreDetailUse) [:pencil:](dos-h0060-scoreDetailUse/_edit) Use or not use of chart details display
+- [difSelectorUse](dos-h0051-difSelectorUse) [:pencil:](dos-h0051-difSelectorUse/_edit) Enable/disable chart selection selector
+- [scoreDetailUse](dos-h0060-scoreDetailUse) [:pencil:](dos-h0060-scoreDetailUse/_edit) Enable/disable chart details display
 - [**settingUse**](dos-h0035-settingUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
    - motionUse, scrollUse, shuffleUse, ... etc
 - [displayUse](dos-h0057-displayUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0057-displayUse/_edit) Use or not of Display item, initial value setting
