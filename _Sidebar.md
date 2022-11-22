@@ -21,7 +21,7 @@
 * [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 -->
 * [Common setting file specifications](dos_setting) [:pencil:](dos_setting/_edit)
-* [SpecialCharacters specification](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
+* [Special characters specification](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
 * [Keys' specification](keys) [:pencil:](keys/_edit)  
 
 ## Specification (for developers)
