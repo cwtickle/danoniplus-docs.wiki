@@ -1,0 +1,35 @@
+## [Home](https://github.com/cwtickle/danoniplus/wiki/)
+
+* Access Map by Usage
+
+## How To Play
+* [About game system](AboutGameSystem) [:pencil:](AboutGameSystem/_edit)
+* [Shortcuts](Shortcut) [:pencil:](Shortcut/_edit)
+
+## How To Make
+* [How to make chart overview](HowtoMake) [:pencil:](HowtoMake/_edit)
+* [How to publish your work data on the Web](HowToFileUpload) [:pencil:](HowToFileUpload/_edit)
+
+## How To Upgrade? / What's New?
+* [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
+
+## Specification (for creators)
+* [Chart header specification](dos_header) [:pencil:](dos_header/_edit)
+* [Chart body specification](dos_score) [:pencil:](dos_score/_edit)
+* [Chart effect specification](dos_effect) [:pencil:](dos_effect/_edit)
+<!--
+* [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
+-->
+* [Common setting file specifications](dos_setting) [:pencil:](dos_setting/_edit)
+* [SpecialCharacters specification](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
+* [Keys' specification](keys) [:pencil:](keys/_edit)  
+
+## Specification (for developers)
+* [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
+* [Audio Specifications](Audio) [:pencil:](Audio/_edit)  
+
+## Tips
+
+## Repository Local Rules
+
+## Others
