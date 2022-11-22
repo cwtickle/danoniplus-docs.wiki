@@ -1,0 +1,52 @@
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
+
+| [<- scoreDetailUse](dos-h0060-scoreDetailUse) | **settingUse** | [displayUse ->](dos-h0057-displayUse) |
+
+## motionUse / scrollUse / shuffleUse / autoPlayUse / gaugeUse / appearanceUse
+- Availability of configuration items
+- **Common settings -> [g_presetObj.settingUse](dos-s0006-settingUse)**
+
+### Usage
+```
+|motionUse=false|
+|scrollUse=false|
+|shuffleUse=false|
+|autoPlayUse=false|
+|gaugeUse=false|
+|appearanceUse=false|
+```
+
+### Overview
+- This is used when the items "Motion", "Scroll", "Shuffle", "AutoPlay", "Gauge" and "Appearance" on the settings screen are not to be used for the convenience of the work. 
+For "scrollUse", Reverse can be set even if it is set to "false". 
+- For "shuffleUse" only, you can change the setting to exclude "Random+" and "S-Random+" by specifying `|shuffleUse=group|`. 
+This setting is for score headers only and cannot be used in danoni_setting.js.
+
+|Value|Default|Description|
+|----|----|----|
+|false||Setting cannot be changed|
+|true|*|Configuration changeable|
+
+### Examples of Use
+- When all options listed in "Usage" above are applied
+
+![dos-h0035-01.png](./wiki/dos-h0035-01.png)
+
+### Related pages
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Use or not of Display item, initial value setting
+   - stepZoneUse, judgmentUse, fastSlowUse, ... etc
+- [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) Whether another key mode is used or not
+- [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) Custom Gauge Settings
+- [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) Gauge Setting Details
+- [Common settings](dos_setting) &gt; [Option Enable](dos-s0006-settingUse)
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v22.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0)|- Added an option to partially apply shuffle settings.|
+|[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Added Scroll availability setting with the implementation of scroll extensions.|
+|[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|- Added Appearance availability setting with Appearance implementation.|
+|[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|- Initial implementation|
+
+| [<- scoreDetailUse](dos-h0060-scoreDetailUse) | **settingUse** | [displayUse ->](dos-h0057-displayUse) |
