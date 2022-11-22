@@ -1,4 +1,5 @@
 # Dancing☆Onigiri (CW Edition)  
+-> Japanese Version is [**HERE**](https://github.com/cwtickle/danoniplus/wiki).
 
 ## What is *Dancing Onigiri*?
 
