@@ -24,7 +24,7 @@
 ```
 
 ### Overview
-This is used when you do not want the Display option item on the Settings screen to be used for the convenience of the work.  
+This is used when you do not want the Display option item on the Settings screen to be used for the convenience of the work. 
 Setting `false` will not only turn it "OFF", but also disable the "ON/OFF" setting itself.
 
 Starting with v14, a comma-separated second element can be specified.  
