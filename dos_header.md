@@ -1,5 +1,5 @@
 # Chart Header Specification (default setting)
-(🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by score / (◆)Split format by score / (★)Items shared with ParaFla sources  
+(🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by chart / (◆)Split format by chart / (★)Items shared with ParaFla sources  
 Items that are frequently used or may be used at key points are bolded. 
 
 ## 🎶 Music &amp; chart information
