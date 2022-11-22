@@ -43,6 +43,6 @@ In addition, settings that cancel each other or specify identical ones as shown 
 
 |Version|Change details|
 |----|----|
-|[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・初回実装|
+|[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Initial implementation|
 
 | [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
