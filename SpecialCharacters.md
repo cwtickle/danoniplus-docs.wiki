@@ -31,7 +31,7 @@ Cannot be used where numbers, folder paths, etc. are specified.
 There is no need to replace `&`.
 
 ### Examples of available chart data
-- musicTitle song title/composer name, difData chart name, lyrics display body, background/mask motion text display area, etc.
+- music title, maker name, chart name, lyrics display body, background and mask motion text display area, etc.
 
 ### Example of unavailable chart data
 - Number of keys, main body of chart data (left_data, etc.), "setColor", "frzColor", "preloadImages", chart header assuming "true/false", etc.
