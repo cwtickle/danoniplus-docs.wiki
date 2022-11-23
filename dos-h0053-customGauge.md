@@ -4,7 +4,7 @@
 
 ## customGauge
 - Custom Gauge Settings
-- **Common settings -> [g_presetObj.gaugeList](dos-s0003-initialGauge)
+- **Common settings -> [g_presetObj.gaugeList](dos-s0003-initialGauge)**
 
 ### Usage
 ```
