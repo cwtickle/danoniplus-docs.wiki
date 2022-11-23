@@ -3,7 +3,7 @@ This is an overview of the files used in the "Dancing Onigiri (CW Edition)" sour
 Please see below for information on setting up a chart.
 - [Chart body](dos_score) / [Chart header](dos_header) / [Common setting file](dos_setting) / [Chart effect](dos_effect) / [Gradation](dos-c0001-gradation)
 
-|1st layer|2nd layer|required|Description|
+|1st layer|2nd layer|Required|Description|
 |----|----|----|----|
 |css|danoni_main.css|*|Used for arrow color change, Result motion, etc. It is recommended to separate this css from the page-specific css, as changes are sometimes made at the time of version upgrades.|
 |danoni|---||DanOni's operation sample page.|
