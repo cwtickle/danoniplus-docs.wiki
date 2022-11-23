@@ -1,0 +1,30 @@
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
+
+| [<- playingWidth](dos-h0071-playingWidth) | **customCreditWidth** | [stepY ->](dos-h0014-stepY) |
+
+## customCreditWidth
+- Width of custom credit area
+
+### Usage
+```
+|customCreditWidth=150|
+```
+
+### Overview
+Of the credit display on the play screen, you can specify the width in "px" that you do not want the credit display to **cover** for custom reasons, such as score or speed change display.
+
+The default is 0px.
+
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0083-01.png" width="80%">
+
+### Related pages
+- [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) X coordinate of game display area
+- [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of game display area
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v23.4.0](Changelog-v23#v2340-2021-10-02)|- Initial implementation|
+
+| [<- playingWidth](dos-h0071-playingWidth) | **customCreditWidth** | [stepY ->](dos-h0014-stepY) |
