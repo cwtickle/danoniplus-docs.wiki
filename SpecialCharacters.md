@@ -1,5 +1,5 @@
 # Special characters in chart data
-- Since chart data uses `|` and `&`,`,` as delimiters, they cannot be used as they are. They cannot be used as they are.
+- Since chart data uses `|` and `&`,`,` as delimiters, they cannot be used as they are.
 - In this case, special strings can be used instead.
 
 ## Special character usage rules
