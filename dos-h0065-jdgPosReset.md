@@ -23,7 +23,7 @@ Sets whether [arrowJdgY / frzJdgY](dos-h0058-jdgY) is initialized when the Backg
 
 ### Changelog
 
-|Version|変更内容|
+|Version|Change details|
 |----|----|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|- Initial implementation|
 
