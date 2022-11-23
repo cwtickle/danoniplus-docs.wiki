@@ -4,7 +4,7 @@
 ## GameTitle
 - Press Click Here !! to start the game.
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/01game-title-1_v28.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/203457315-b257cc81-4643-44d9-973e-bbdaa94bde94.png" width="70%">
 
 ## Settings
 - You can change the charts (Difficulty) and the speed of the sequences. In *Dan Oni*, we call the sequences "arrows".  
