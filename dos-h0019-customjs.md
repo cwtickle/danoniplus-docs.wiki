@@ -1,0 +1,54 @@
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
+
+| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
+
+## customjs
+- Specify custom js file
+- **Common settings -> **[g_presetObj.customJs](dos-s0002-customFile)**
+
+### Usage
+```
+|customjs=danoni_custom.js,danoni_custom-0190.js|
+|customjs=danoni_custom.js,(..)special.js|  // The second refers to the same directory as the works page
+|customjs=*,special.js|  // The first applies the file specified in "g_presetObj.customJs"
+```
+
+### Overview
+Specify a custom js file that can perform interrupt processing for each work.  
+By default, "danoni_custom.js" is loaded. 
+You can specify up to two files separated by commas. 
+The limit of two files has been removed in ver25.3.0 and later, and more than three files can be specified.
+
+Since ver 27.1.0, the contents specified in [g_presetObj.customJs](dos-s0002-customFile) can be applied by specifying "*".  
+When the following is specified,
+```javascript
+g_presetObj.customJs = `init.js,initX.js`;
+```
+and if you specify the following in the chart header,
+```
+|customjs=*,special.js|
+```
+it has the same meaning as the following definition.
+```
+|customjs=init.js,initX.js,special.js|
+```
+
+### Related pages
+- [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) Enable/disable a set of buttons on the title screen
+- [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) Enable/disable a group of buttons on result screen
+- [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) Skin setting
+- [**settingType**](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) Common setting name
+- [customcss](dos-h0086-customcss) [:pencil:](dos-h0086-customcss/_edit) Specify custom css file
+- [Common settings](dos_setting) &gt; [Custom file settings](dos-s0002-customFile)
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
+|[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|- Eliminate the maximum 2-file limit|
+|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|- Supports combination of current directory specification and subdirectories|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Change to refer to the same directory as the work page by specifying `(..)` at the beginning|
+|[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
+
+| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
