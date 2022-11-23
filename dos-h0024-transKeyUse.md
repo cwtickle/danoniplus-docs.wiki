@@ -16,8 +16,8 @@ If not specified, `true`.
 
 |Value|Default|Description|
 |----|----|----|
-|false|*|Do not allow another key mode|
-|true||Allow another key mode|
+|false||Do not allow another key mode|
+|true|*|Allow another key mode|
 
 ### Example of another key mode
 - The following is an example of 11Lkey chart, showing that 11key can be played as a different key.  
