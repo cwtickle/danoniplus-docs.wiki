@@ -10,7 +10,7 @@
 - You can change the charts (Difficulty) and the speed of the sequences. In *Dan Oni*, we call the sequences "arrows".  
 - Press the PLAY button to start the game. If the timing of the score shifts, try moving the Adjustment setting up or down.
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/11game-setting1-1_v28.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/203457619-8ebc7b0f-2f49-4780-bd98-bcd8dbb0360f.png" width="100%">
 
 ### Difficulty (Charts)
 - Set the charts if the works have multiple charts.
@@ -127,7 +127,7 @@
 - Set the in-game volume.
 
 ## Display Settings
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/12game-setting2-1_v28.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/203457776-bd00c6bf-ad83-4448-936b-9fdcec2f5267.png" width="70%">
 
 ### Display (Show and hide objects, etc.)
 - Switch between showing and hiding what exists on the play screen.
@@ -232,7 +232,7 @@
 ## Result
 - When the game is over, the screen shifts to the result screen. The final judgment, rank, high score diffs, fast and slow values are displayed on the screen. You can post to Twitter by pressing the "Tweet" button.
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/41game-resultView1_v24.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/203458139-72b652e4-bc2d-4e19-8e23-e8bc98f727d3.png" width="70%">
 
 ### Rank
 - Ranks will be determined based on the following criteria. Scores may contain unique specifications depending on the work.
