@@ -45,9 +45,9 @@ For details, please refer to the Related Items page.
 
 |Version|Change details|
 |----|----|
-|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Supports newline delimitation as an alternative to $ delimitation|
-|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|- Supports unspecified (default) designation<br>- Add third and fourth items|
-|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|- Supports multiple designations separated by $.|
-|[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|- Initial implementation|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to $ delimitation|
+|[v23.1.0](Changelog-v23#v2310-2021-09-11)|- Supports unspecified (default) designation<br>- Add third and fourth items|
+|[v23.0.0](Changelog-v23#v2300-2021-09-04)|- Supports multiple designations separated by $.|
+|[v22.5.1](Changelog-v22#v2251-2021-06-13)|- Initial implementation|
 
 | [<- settingType](dos-h0056-settingType) | **imgType** | [baseBright ->](dos-h0081-baseBright) |
