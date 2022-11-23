@@ -11,8 +11,8 @@
 ```
 
 ### Overview
-Specify the font for basic characters except for the title character.  
-Characters that cannot be displayed will be complemented with "Meiryo UI" or "Sans-Serif".    
+Specify the font for basic characters except for the title character. 
+Characters that cannot be displayed will be complemented with "Meiryo UI" or "Sans-Serif". 
 We recommend specifying web fonts such as [Google Fonts](https://fonts.google.com/).  
 
 ### Related pages
