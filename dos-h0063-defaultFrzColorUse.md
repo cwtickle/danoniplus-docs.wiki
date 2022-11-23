@@ -57,8 +57,8 @@ If `frzColor` is defined for at least one element, the value of that `frzColor` 
 
 |Version|Change details|
 |----|----|
-|[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|- When set to "false", the automatic application of freeze-arrow color change from arrow color change is disabled.|
-|[v25.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0)|- When set to "false", individual and overall color changes applied to arrows are now also applied to freeze arrows.|
+|[v25.5.1](Changelog-v25#v2551-2022-01-26)|- When set to "false", the automatic application of freeze-arrow color change from arrow color change is disabled.|
+|[v25.1.0](Changelog-v25#v2510-2022-01-07)|- When set to "false", individual and overall color changes applied to arrows are now also applied to freeze arrows.|
 |[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|- Partially changed completion rules for freeze-arrow color (frzColor)|
 |[v13.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1)|- Initial implementation|
 
