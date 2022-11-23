@@ -15,7 +15,7 @@ Compared to the previous version, we have made various enhancements.
 See also the sidebars for details.
 
 - [About game system](AboutGameSystem)
-- [Shortcut](Shortcut)
+- [Shortcuts](Shortcut)
 - [How to make chart overview](HowtoMake)
 - [How to publish your work data on the Web](HowToFileUpload)
 
