@@ -44,9 +44,9 @@ This setting is for score headers only and cannot be used in danoni_setting.js.
 
 |Version|Change details|
 |----|----|
-|[v22.1.0](Changelog-v22#v2210-2021-05-03)|- Added an option to partially apply shuffle settings.|
-|[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Added Scroll availability setting with the implementation of scroll extensions.|
-|[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|- Added Appearance availability setting with Appearance implementation.|
+|[v22.1.0](Changelog-v22#v2210-2021-05-03)|- Added an option to partially apply "Shuffle" settings.|
+|[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Added "Scroll" availability setting with the implementation of scroll extensions.|
+|[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|- Added "Appearance" availability setting with the implementation of "Appearance".|
 |[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|- Initial implementation|
 
 | [<- scoreDetailUse](dos-h0060-scoreDetailUse) | **settingUse** | [displayUse ->](dos-h0057-displayUse) |
