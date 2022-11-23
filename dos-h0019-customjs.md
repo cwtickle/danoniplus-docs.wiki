@@ -4,7 +4,7 @@
 
 ## customjs
 - Specify custom js file
-- **Common settings -> **[g_presetObj.customJs](dos-s0002-customFile)**
+- **Common settings -> [g_presetObj.customJs](dos-s0002-customFile)**
 
 ### Usage
 ```
