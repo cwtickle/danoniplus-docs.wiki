@@ -87,7 +87,7 @@ If it is not defined there either, the following values are applied.
 |[v19.0.0](Changelog-v19#v1900-2021-01-17)|- Added a setting that completes with the setting of the first chart when the second and later charts are not specified.|
 |[v18.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0)|- "gaugeHeavy" (life-based gauge settings) is implemented.|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|- Implement "gaugeXXX" (where XXX is an arbitrary custom gauge name)|
-|[v6.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0)|- Implemented "gaugeOriginal", "gaugeLight" / "gaugeNoRecovery" (life-based gauges). <br>- Default values can be set individually for each gauge setting.|
+|[v6.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0)|- Implemented "gaugeOriginal", "gaugeLight" and "gaugeNoRecovery" (life-based gauges). <br>- Default values can be set individually for each gauge setting.|
 |[v1.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.0)|- Initial implementation|
 
 | [<- customGauge](dos-h0053-customGauge) | **gaugeX** | [colorDataType ->](dos-h0046-colorDataType) |
