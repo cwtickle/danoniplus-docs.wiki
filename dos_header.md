@@ -62,7 +62,7 @@ Settings that are frequently used or may be used at key points are bolded.
 
 ### Life gauge and judgment related settings
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) Maximum life value
-- [frzStartjdgUse](dos-h0037-frzStartjdgUse) ([🔧](dos-s0004-frzArrow)) [:pencil:](dos-h0037-frzStartjdgUse/_edit) freezeArrow Whether or not to set the start judgment.
+- [frzStartjdgUse](dos-h0037-frzStartjdgUse) ([🔧](dos-s0004-frzArrow)) [:pencil:](dos-h0037-frzStartjdgUse/_edit) Freeze-arrow starting point judgment setting
 - [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) Number of frames allowed for freeze-arrow hit
 
 ### Screen Display/Key Controls
