@@ -17,7 +17,7 @@ See also the sidebars for details.
 - [About game system](AboutGameSystem)
 - [Shortcut](Shortcut)
 - [How to make chart overview](HowtoMake)
-- [How to upload files](HowToFileUpload)
+- [How to publish your work data on the Web](HowToFileUpload)
 
 ## Dancing Onigiri Works
 
