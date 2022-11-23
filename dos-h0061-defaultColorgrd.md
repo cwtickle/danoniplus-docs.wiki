@@ -14,7 +14,7 @@
 ### Overview
 For color codes specified in score header: setColor, frzColor, and color_data, acolor_data, set whether a linear gradation is automatically applied when a single color code is specified. 
 
-This setting does not apply to titlegrd and titlearrowgrd.
+This setting does not apply to "titlegrd" and "titlearrowgrd".
 
 Since ver18.2.0, the relay color of the automatic gradient can be set. 
 Since ver 21.2.0, the default value of the relay color of the automatic gradient is changed according to [backBright](dos-h0081-backBright) and background conditions. 
