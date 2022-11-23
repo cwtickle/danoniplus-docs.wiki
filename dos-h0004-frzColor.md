@@ -14,7 +14,7 @@
 
 ### Overview
 Specifies the freeze-arrow color. The specification is in the form of "#ffffffff" or "0xffffffff".
-One set of four (separated by commas) represents "arrow (normal)," "bar (normal)," "arrow (hit)," and "bar (hit)" of the freeze arrow. 
+One set of four (separated by commas) represents "arrow (normal)", "bar (normal)", "arrow (hit)", and "bar (hit)" of the freeze arrow. 
 In addition, you can change the freeze-arrow color for each arrow lane corresponding to "setColor" by listing four "$" followed by each "$".  
 (Since ver 27.5.0, a newline can be used as a delimiter instead of "$".)  
 
