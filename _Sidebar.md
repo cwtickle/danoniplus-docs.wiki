@@ -10,7 +10,7 @@
 * [How to make chart overview](HowtoMake) [:pencil:](HowtoMake/_edit)
 * [How to publish your work data on the Web](HowToFileUpload) [:pencil:](HowToFileUpload/_edit)
 
-## How To Upgrade? / What's New?
+## What's New?
 * [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
 
 ## Specification (for creators)
