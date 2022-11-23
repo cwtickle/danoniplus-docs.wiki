@@ -58,8 +58,8 @@ If both are specified, the chart header side (displayUse) takes precedence.
 
 |Version|Change details|
 |----|----|
-|[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Add second element of displayUse (initial value setting of button)|
-|[v13.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.5.0)|- Additional items added with the addition of "FilterLine"|
+|[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Added second element of displayUse (initial value setting of button)|
+|[v13.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.5.0)|- Added "filterLineUse"|
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|- Addition of items due to subdivision of "Judgment"|
 |[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|- Initial implementation|
 
