@@ -78,9 +78,9 @@ If it is not defined there either, the following values are applied.
 - [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) Freeze-arrow starting point judgment setting
 - [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) Number of frames allowed for freeze-arrow hit
 
-### 更新履歴
+### Changelog
 
-|Version|変更内容|
+|Version|Change details|
 |----|----|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to $ delimitation|
 |[v21.1.0](Changelog-v27#v2710-2022-03-25)|- Supports split formatting from the second chart onward|
