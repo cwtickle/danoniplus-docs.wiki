@@ -32,8 +32,8 @@ Also, since ver12, [gradation by colon (:) delimitation](dos-c0001-gradation) is
 ```
 
 ### Supplement 2: Individual settings for the second and later charts
-- From ver21, you can set individual settings for the second and later charts.  
-You can specify like "setColor2", "setColor3", ... . The usage is the same as "setColor". The usage is the same as "setColor".  
+- From ver21, you can set individual settings for the second and later charts. 
+You can specify like "setColor2", "setColor3", ... . The usage is the same as "setColor". The usage is the same as "setColor". 
 If not specified, the value of setColor is used as before.
 
 ### Reference: About colors assigned by "setColor"
