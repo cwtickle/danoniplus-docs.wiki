@@ -50,7 +50,7 @@ If it is not defined there either, the following values are applied.
 Describes the gauge parameter settings. 
 
 "gaugeOriginal", "gaugeLight", "gaugeHeavy", and "gaugeNoRecovery" are settings for "Original", "Light", "Heavy", and "NoRecovery" gauges, respectively. 
-The "$" delimiter (newline delimiter is also available after ver27.5.0) is used to specify the settings for each score, and the comma delimiter specifies the quota percentage, **life increase/decrease amount (fixed)**, and initial life percentage. 
+The "$" delimiter (newline delimiter is also available after ver27.5.0) is used to specify the settings for each chart, and the comma delimiter specifies the quota percentage, **life increase/decrease amount (fixed)**, and initial life gauge percentage. 
 The comma-separated contents are as follows.
 
 |No|Example|Description|
@@ -82,9 +82,9 @@ If it is not defined there either, the following values are applied.
 
 |Version|変更内容|
 |----|----|
-|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Supports newline delimitation as an alternative to $ delimitation|
-|[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|- Supports split formatting from the second chart onward|
-|[v19.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.0.0)|- Added a setting that completes with the setting of the first chart when the second and later charts are not specified.|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to $ delimitation|
+|[v21.1.0](Changelog-v27#v2710-2022-03-25)|- Supports split formatting from the second chart onward|
+|[v19.0.0](Changelog-v19#v1900-2021-01-17)|- Added a setting that completes with the setting of the first chart when the second and later charts are not specified.|
 |[v18.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0)|- gaugeHeavy (life-based gauge settings) is implemented.|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|- Implement gaugeXXX (where XXX is an arbitrary custom gauge name)|
 |[v6.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0)|- Implemented gaugeOriginal / gaugeLight / gaugeNoRecovery (life-based gauges). <br>- Default values can be set individually for each gauge setting.|
