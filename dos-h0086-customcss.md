@@ -38,7 +38,7 @@ it has the same meaning as the following definition.
 
 |Version|Change details|
 |----|----|
-|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
-|[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|- Initial implementation|
+|[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
+|[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Initial implementation|
 
 | [<- customjs](dos-h0019-customjs) | **customcss** | [preloadImages ->](dos-h0021-preloadImages) |
