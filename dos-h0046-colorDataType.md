@@ -1,0 +1,31 @@
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
+
+| [<- gaugeX](dos-h0022-gaugeX) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
+
+## colorDataType
+- Color change past compatibility setting
+
+### Usage
+```
+|colorDataType=v6|
+```
+
+### Overview
+Enable/disable compatibility setting for previous versions of color change. 
+Default is unspecified (empty). Enable past versions with `v6`.
+
+|Value|default|Description|
+|----|----|----|
+|(Unspecified)|*|Current configuration|
+|v6||Enable compatibility settings for previous versions|
+
+### Related pages
+- [Color change (acolor_data, color_data)](dos-e0002-colorData) [:pencil:](dos-e0002-colorData/_edit) 
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v7.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0)|- Initial implementation|
+
+| [<- gaugeX](dos-h0022-gaugeX) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
