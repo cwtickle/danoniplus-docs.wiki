@@ -16,8 +16,8 @@
 |\*dollar\*|$|Dollar|
 |\*lt\*|<|Tag brackets (left)|
 |\*gt\*|>|Tag brackets (right)|
-|\*lbrace\*|{|Braces (left)|
-|\*rbrace\*|}|Braces (right)|
+|\*lbrace\*|{|left brace|
+|\*rbrace\*|}|right brace|
 
 ## Examples of special character usage
 ```
