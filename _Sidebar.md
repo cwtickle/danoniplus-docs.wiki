@@ -9,6 +9,7 @@
 ## How To Make
 * [How to make chart overview](HowtoMake) [:pencil:](HowtoMake/_edit)
 * [How to publish your work data on the Web](HowToFileUpload) [:pencil:](HowToFileUpload/_edit)
+* [Source hierarchy](AboutSource) [:pencil:](AboutSource/_edit)
 
 ## What's New?
 * [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
