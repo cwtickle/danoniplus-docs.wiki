@@ -45,9 +45,9 @@ it has the same meaning as the following definition.
 
 |Version|Change details|
 |----|----|
-|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
-|[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|- Eliminate the maximum 2-file limit|
-|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|- Supports combination of current directory specification and subdirectories|
+|[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
+|[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Eliminate the maximum 2-file limit|
+|[v19.3.0](Changelog-v19#v1930-2021-01-30)|- Supports combination of current directory specification and subdirectories|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Change to refer to the same directory as the work page by specifying `(..)` at the beginning|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
