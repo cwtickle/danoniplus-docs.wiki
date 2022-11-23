@@ -23,7 +23,7 @@ Also, since ver12, [gradation by colon (:) delimitation](dos-c0001-gradation) is
 - Starting from ver13, color completion is performed as follows.
 
 ```
-|setColor=#ff9999|                   (1) only     ⇒ Fill all with (1)
+|setColor=#ff9999|                   (1) only    ⇒ Fill all with (1)
    -> #ffff99,#ffff99,#ffff99,#ffff99,#ffff99
 |setColor=#ff3333,#99ffff|           (1),(2)     ⇒ Repetition of (1) and (2)
    -> #ff3333,#99ffff,#ff3333,#99ffff,#ff3333
