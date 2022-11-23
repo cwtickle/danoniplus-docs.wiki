@@ -35,7 +35,7 @@ The buttons on the left are a "RANDOM" button to select a chart at random, and a
 
 |Version|Change details|
 |----|----|
-|[v14.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.0)|- Display setting of maker's name by chart|
+|[v14.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.0)|- Default value changed to `true` if not specified and amounts of chart exceeds 5|
 |[v8.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.3.0)|- Initial implementation|
 
 | [<- maxSpeed](dos-h0016-maxSpeed) | **difSelectorUse** | [scoreDetailUse ->](dos-h0060-scoreDetailUse) |
