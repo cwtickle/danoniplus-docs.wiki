@@ -24,9 +24,9 @@ Also, [gradation by colon (:) delimiter](dos-c0001-gradation) is supported since
 Starting from ver13, when [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) is set to `false`, color completion is performed as follows.  
 The default is as before, completion from the default freeze-arrow set.  
 
-- If not specified:.  
+- If not specified: 
 Assigns the color specified in `setColor` to "arrow (normal)", "bar (normal)", "arrow (hit)", and "bar (hit)".
-- If a portion is omitted:.  
+- If a portion is omitted: 
 If the first part is omitted, `setColor`, if the following (hit part) is omitted, the previous two are completed.
 ```
 |setColor=#9999ff|
