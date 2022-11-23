@@ -1,0 +1,39 @@
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Arrow and freeze arrow color settings](dos_header#arrow-and-freeze-arrow-color-settings)
+
+| [<- setShadowColor](dos-h0041-setShadowColor) | **frzShadowColor** | [defaultColorgrd ->](dos-h0061-defaultColorgrd) |
+
+## frzShadowColor
+- Fill and color settings for the inside of the freeze-arrow arrow
+
+### Usage
+```
+|frzShadowColor=Default$Default$Default$Default$Default|
+|frzShadowColor=#ffcccc:#ffffff@radial-gradient,#9999ff$...|
+|frzShadowColor2=#666666|
+```
+
+### Overview
+This setting is related to the fill color inside the freeze-arrow. 
+If not specified, it is forced to be "black". 
+A set of two (separated by commas) represents "normal" and "hit" freeze-arrows. 
+In addition, by specifying "$" followed by four "$" each, the freeze arrow fill color can be changed for each arrow lane corresponding to "setColor(setShadowColor)".
+
+## Supplement: Color completion when omitted
+Basically, it is the same as the color completion method of `frzColor`.
+- If unspecified: Assigns the color specified by `setShadowColor` to "normal" and "hit".
+
+### Related pages
+- [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Arrow colors
+- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Freeze-arrow colors
+- [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) Fill settings and color settings for the inside of the arrow
+- [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|- Supports individual settings for the second and subsequent charts (when splitting chart files and variable chart numbering)|
+|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|- Supports individual settings for the second and subsequent charts|
+|[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|- Initial implementation|
+
+| [<- setShadowColor](dos-h0041-setShadowColor) | **frzShadowColor** | [defaultColorgrd ->](dos-h0061-defaultColorgrd) |
