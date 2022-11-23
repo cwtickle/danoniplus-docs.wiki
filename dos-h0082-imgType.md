@@ -31,10 +31,10 @@ For details, please refer to the Related Items page.
 |4|10|Step interval for "Flat". When Scroll is set to "Flat", two bars are provided instead of a step zone, and the distance between the two bars can be set in "px" units.|
 
 #### Example of setting with/without image rotation (left: false, right: true)
-<img src="./wiki/dos-h0082-01.png" width="50%"><img src="./wiki/dos-h0082-02.png" width="50%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0082-01.png" width="50%"><img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0082-02.png" width="50%">
 
 #### Example of step interval setting at Flat (left: 10px, right: 50px)
-<img src="./wiki/dos-h0082-03.png" width="50%"><img src="./wiki/dos-h0082-04.png" width="50%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0082-03.png" width="50%"><img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0082-04.png" width="50%">
 
 ### Related pages
 - [Common file settings specification](dos_setting)
