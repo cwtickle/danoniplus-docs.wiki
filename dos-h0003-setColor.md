@@ -17,6 +17,7 @@
 Specifies the arrow color. The specification is in the form of "#ffffffff" or "0xffffffff". 
 If you specify 5 colors separated by commas, the colors will be automatically assigned according to the number of keys. 
 (It is not random, but determined by the number of keys.) 
+
 Also, since ver12, [gradation by colon (:) delimitation](dos-c0001-gradation) is supported.
 
 ### Supplement 1: Color completion when omitted
