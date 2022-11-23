@@ -40,7 +40,7 @@ There is no need to replace `&`.
 
 |Version|Change details|
 |----|----|
-|[v26.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0)|- Add brace characters to target|
+|[v26.1.0](Changelog-v26#v2610-2022-02-05)|- Add brace characters to target|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|- Add tag bracket characters to target|
 |[v14.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.1)|- Add back quotation (\`) and single quotation (') characters to the target|
 |[v14.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.4.0)|- Add comma (\,), dollar ($) characters to target|
