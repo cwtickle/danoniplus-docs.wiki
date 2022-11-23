@@ -27,6 +27,7 @@ Since the step zone drawing position may change when the key is changed, the cha
 ![dos-h0024-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0024-01.png)
 
 ### Related pages
+- [Another Key Mode](AnotherKeysMode)
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
    - motionUse, scrollUse, shuffleUse, ... etc
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0057-displayUse/_edit) Availability of Display item, initial value setting
