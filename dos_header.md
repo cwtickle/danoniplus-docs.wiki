@@ -110,8 +110,8 @@ Settings that are frequently used or may be used at key points are bolded.
 - [titlegrd / titlearrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) Text gradation
 - [titlepos](dos-h0033-titlepos) (🌎) [:pencil:](dos-h0033-titlepos/_edit) X, Y coordinate position
 - [**titlelineheight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) Line spacing for multiple lines
-- [**titleanimation**](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) Animation setting
-- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) Animation class setting
+- [**titleanimation**](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) Title animation setting
+- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) Title animation class setting
 
 ## 📋 Credit related, common settings
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
