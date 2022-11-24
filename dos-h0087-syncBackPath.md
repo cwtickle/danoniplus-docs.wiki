@@ -35,9 +35,9 @@ If you want to specify the path to your own work, you can use the current design
 - [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) Skin setting
 
-### 更新履歴
+### Changelog
 
-|Version|変更内容|
+|Version|Change details|
 |----|----|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|- Initial implementation|
 
