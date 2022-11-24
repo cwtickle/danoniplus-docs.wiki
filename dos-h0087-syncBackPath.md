@@ -31,7 +31,7 @@ If you want to specify the path to your own work, you can use the current design
 |(..)image003.png|/danoniplus/works/sub/(..)image003.png|/danoniplus/works/sub/image003.png|
 
 ### Related pages
-- [Common file settings specification](dos_setting)
+- [Common setting file specification](dos_setting)
 - [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) Skin setting
 
