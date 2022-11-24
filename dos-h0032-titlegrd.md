@@ -50,7 +50,7 @@ When "customTitleUse" is set to `false`, this value is ignored.
 
 |Version|Change details|
 |----|----|
-|[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|- Supported RGBA color code for "titlelearrowgrd"|
+|[v19.2.0](Changelog-v19#v1920-2021-01-20)|- Supported RGBA color code for "titlelearrowgrd"|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|- Supports gradient description|
 |[v5.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.0)|- Implemented two-line support for music title display. Changed so that each gradient can be specified with a "$" separator|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|- Initial implementation|
