@@ -1,4 +1,4 @@
-[^ Return to Common Setting File Specifications](dos_setting)
+[^ Return to Common setting file specification](dos_setting)
 
 [ < Default design and image settings ](dos-s0005-defaultDesign) | Option Enable | [Play screen control > ](dos-s0007-viewControl)
 

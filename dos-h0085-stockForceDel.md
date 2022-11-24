@@ -31,7 +31,7 @@ It is possible to overlay with common setting files.
 
 ### Related pages
 - [unStockCategory](dos-h0084-unStockCategory) [:pencil:](dos-h0084-unStockCategory/_edit) List of types that do not retain data before fade-in
-- [Common setting file specifications](dos_setting) > [Play screen control](dos-s0007-viewControl)
+- [Common setting file specification](dos_setting) > [Play screen control](dos-s0007-viewControl)
 
 ### Changelog
 

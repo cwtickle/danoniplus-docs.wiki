@@ -1,4 +1,4 @@
-[^ Return to Common Setting File Specifications](dos_setting)
+[^ Return to Common setting file specification](dos_setting)
 
 [ < Option Enable ](dos-s0006-settingUse) | Play screen control | [Results data > ](dos-s0008-resultVals)
 

@@ -1,4 +1,4 @@
-[^ Return to Common Setting File Specifications](dos_setting)
+[^ Return to Common setting file specification](dos_setting)
 
 [ < Gauge settings ](dos-s0003-initialGauge) | Freeze arrow settings | [Default design and image settings > ](dos-s0005-defaultDesign)
 

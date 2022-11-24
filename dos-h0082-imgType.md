@@ -37,7 +37,7 @@ For details, please refer to the Related Items page.
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0082-03.png" width="50%"><img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0082-04.png" width="50%">
 
 ### Related pages
-- [Common file settings specification](dos_setting)
+- [Common setting file specification](dos_setting)
 - [Colored object specifications](AboutColorObject)
 - [How to play locally (How to set up a local server using Xampp)](HowToLocalPlay)
 

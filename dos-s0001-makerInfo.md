@@ -1,4 +1,4 @@
-[^ Return to Common Setting File Specifications](dos_setting)
+[^ Return to Common setting file specification](dos_setting)
 
 [ < Custom key definition ](dos-s0010-customKeys) || Maker credits and basic settings | [Custom file settings > ](dos-s0002-customFile)
 

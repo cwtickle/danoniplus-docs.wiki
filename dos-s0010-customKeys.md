@@ -1,4 +1,4 @@
-[^ Return to Common Setting File Specifications](dos_setting)
+[^ Return to Common setting file specification](dos_setting)
 
 [ < Label text and message ](dos-s0009-labelUpdate) | Custom key definition || [Maker credits and basic settings > ](dos-s0001-makerInfo)
 

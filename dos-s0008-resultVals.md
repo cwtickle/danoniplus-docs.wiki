@@ -1,4 +1,4 @@
-[^ Return to Common Setting File Specifications](dos_setting)
+[^ Return to Common setting file specification](dos_setting)
 
 [ < Play screen control ](dos-s0007-viewControl) | Results data | [Label text and message > ](dos-s0009-labelUpdate)
 

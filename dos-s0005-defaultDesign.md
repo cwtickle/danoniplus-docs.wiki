@@ -1,4 +1,4 @@
-[^ Return to Common Setting File Specifications](dos_setting)
+[^ Return to Common setting file specification](dos_setting)
 
 [ < Freeze arrow settings ](dos-s0004-frzArrow) | Default design and image settings | [Option Enable > ](dos-s0006-settingUse)
 

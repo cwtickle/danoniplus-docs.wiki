@@ -1,4 +1,4 @@
-[^ Return to Common Setting File Specifications](dos_setting)
+[^ Return to Common setting file specification](dos_setting)
 
 [ < Results data ](dos-s0008-resultVals) | Label text and message | [Custom key definition > ](dos-s0010-customKeys)
 

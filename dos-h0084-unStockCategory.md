@@ -22,7 +22,7 @@ Overlapping with the common setting file is possible.
 
 ### Related pages
 - [word/back/maskStockForceDel](dos-h0085-stockForceDel) [:pencil:](dos-h0085-stockForceDel/_edit) Set pattern to not retain data before fade-in
-- [Common setting file specifications](dos_setting) &gt; [Play screen control](dos-s0007-viewControl)
+- [Common setting file specification](dos_setting) &gt; [Play screen control](dos-s0007-viewControl)
 
 ### Changelog
 
