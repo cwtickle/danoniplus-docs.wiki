@@ -1,0 +1,45 @@
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
+
+| [<- customReadyUse](dos-h0030-titlesize) | **titlefont** | [titlegrd ->](dos-h0032-titlegrd) |
+
+## titlefont
+- Font setting for title character
+
+### Usage
+```
+|titlefont=Century,Meiryo UI|
+|titlefont=Century,Meiryo UI$Century Gothic,Meiryo UI|
+```
+
+### Overview
+Specifies the font for song titles when the default music title display is used.
+Multiple fonts can be specified, separated by commas. The one set previously has priority.
+If not specified, "Meiryo", sans-serif is automatically specified.  
+
+Starting from ver17.3.0, it is possible to specify a font limited to the second line with a $ separator.
+
+#### Language-specific settings (Since ver29.3.0)
+
+|Common Setting|Language (En)|Language (Ja)|
+|----|----|----|
+|titlefont|titlefont**En**|titlefont**Ja**|
+
+### About music title text (default design)
+![dos-h0030-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0030-01.png)
+
+### Related pages
+- [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) General screen fonts
+- [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) Font size
+- [titlegrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) Text gradation
+- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y coordinate position
+- [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) Line spacing for multiple lines
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|- Support for language-specific settings|
+|[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|- Add second line font setting|
+|[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|- Initial implementation|
+
+| [<- customReadyUse](dos-h0030-titlesize) | **titlefont** | [titlegrd ->](dos-h0032-titlegrd) |
