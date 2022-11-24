@@ -3,7 +3,7 @@
 | [<- customTitleAnimationUse](dos-h0078-customTitleAnimationUse) | **customBackUse** | [customBackMainUse ->](dos-h0028-customBackMainUse) |
 
 ## customBackUse
-- Use of default backgrounds (other than play screen)
+- Use of default backgrounds (except for play screen)
 - **Common settings -> [g_presetObj.customDesignUse](dos-s0005-defaultDesign)**
 
 ### Usage
