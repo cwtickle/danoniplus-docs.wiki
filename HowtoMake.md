@@ -18,7 +18,7 @@
   - [Sakura Editor](https://sakura-editor.github.io/) : for HTML, CSS  
   - [Visual Studio Code](https://code.visualstudio.com/) : from HTML, CSS, JavaScript  
 - Music files (mp3, ogg files, etc.)
-  - You can use it as it is, but if you are concerned about latency, it is convenient to convert the song files to text using [the Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64). See [Audio Specifications](Audio) for details on how this works.
+  - You can use it as it is, but if you are concerned about latency, it is convenient to convert the song files to text using [the Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64). See [Audio Specification](Audio) for details on how this works.
 
 ## Overview of creating charts
 

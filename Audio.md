@@ -1,4 +1,4 @@
-# Audio Specifications
+# Audio Specification
 - Sound playback in *Dancing Onigiri* "CW Edition" uses Web Audio API as much as possible to minimize sound playback delay. 
 However, there are cases where the Web Audio API specification does not allow for this. HTML Audio elements are used in some cases.
 

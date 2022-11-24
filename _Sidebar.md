@@ -25,7 +25,7 @@
 
 ## Specification (for developers)
 * [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
-* [Audio Specifications](Audio) [:pencil:](Audio/_edit)  
+* [Audio Specification](Audio) [:pencil:](Audio/_edit)  
 
 ## Tips
 
