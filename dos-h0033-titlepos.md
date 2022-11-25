@@ -15,8 +15,8 @@
 When using the default music title display, the position of the title text can be adjusted in the order of X coordinate, Y coordinate. 
 The unit is px. This value is ignored when "customTitleUse" is set to "false".  
 
-Starting from ver17.3.0, the position of the second line can be adjusted by separating by "$".  
-The x and y coordinates are specified in order of the center position of the first line.  
+Starting from ver17.3.0, the position of the second line can be adjusted by separating by "$". 
+The x and y coordinates are specified in order of the center position of the first line. 
 The y-coordinate can be applied simultaneously with the titlelineheight.
 
 #### Language-specific settings (Since ver29.3.0)
