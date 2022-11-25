@@ -50,7 +50,7 @@ npm update danoniplus@26.1.2
 
 |-|Name|Description|
 |----|----|---|
-|:arrows_clockwise:|**Files changed**|Describe the list of files that have been changed most recently and the download links. **This is an important item for version upgrades. **|
+|:arrows_clockwise:|**Files changed**|Describe the list of files that have been changed most recently and the download links. **This is an important item for version upgrades**. |
 |:star:|**New Features**|Describes new features.|
 |:hammer_and_wrench:|**Improvements**|This is described when the code is not a new feature, but the structure of the code has been revised.|
 |:lady_beetle:|**Bug Fixes**|Describes when a bug in the previous version has been corrected.|
