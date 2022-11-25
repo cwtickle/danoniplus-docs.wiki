@@ -3,10 +3,20 @@
 
 ## 🔃 Files changed (v20)
 
-|フォルダ<br>Directory|ファイル名<br>FileName||最終更新<br>Last Updated|
+|Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v20.5.4/danoni_main.js)|**v20.5.4**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v20.5.4/danoni_constants.js)|**v20.5.4**|
+
+<details>
+<summary>Changed file list before v19</summary>
+
+|Directory|FileName||Last Updated|
+|----|----|----|----|
+|/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|
+|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|
+
+</details>
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
