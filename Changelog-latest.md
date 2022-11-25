@@ -14,8 +14,6 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|
-|/js/lib|danoni_legacy_function.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v27.0.0/danoni_legacy_function.js)|[v27.0.0](Changelog-v27#v2700-2022-03-18)|
-|/js/template|[danoni_setting(-template).js](https://github.com/cwtickle/danoniplus/compare/v26.3.1...v27.1.0#files_bucket)|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v27.1.0/danoni_setting-template.js)|[v27.1.0](Changelog-v27#v2710-2022-03-25)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.3.1/danoni_main.css)|[v28.3.1](Changelog-v28#v2831-2022-10-16)|
 |/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_default.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_light.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_skyblue.css)|[v21.4.2](Changelog-v21#v2142-2021-04-07)|
