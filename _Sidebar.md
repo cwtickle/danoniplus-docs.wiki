@@ -11,7 +11,8 @@
 * [How to publish your work data on the Web](HowToFileUpload) [:pencil:](HowToFileUpload/_edit)
 * [Source hierarchy](AboutSource) [:pencil:](AboutSource/_edit)
 
-## What's New?
+## How to upgrade? / What's New?
+* [How to upgrade](HowToUpdate) [:pencil:](HowToUpdate/_edit)
 * [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
 
 ## Specification (for creators)
