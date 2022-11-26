@@ -37,15 +37,18 @@ https://www.apachefriends.org/
 If you have already installed Xampp and do not want to change the Directory, see [here](HowToLocalPlay-Appendix).
 
 - Example) C:/danoniplus
-![81-12xampp](./wiki/81-12xampp.png)  
+
+![81-12xampp](https://github.com/cwtickle/danoniplus/wiki/wiki/81-12xampp.png)  
 
 ### 4. Start Apache
 - Press the "Start" button to start Apache.
-![81-13xampp](./wiki/81-13xampp.png)
+
+![81-13xampp](https://github.com/cwtickle/danoniplus/wiki/wiki/81-13xampp.png)
 
 ### 5. Start your browser and make sure that danoni starts up
 For example, if you want to check the file located at `C:\danoniplus\danoni\danoni1.html`, just access `http://localhost/danoni/danoni1.html`.
-![81-14xampp](./wiki/81-14xampp.png)
+
+![81-14xampp](https://github.com/cwtickle/danoniplus/wiki/wiki/81-14xampp.png)
 
 - When replacing "danoni_main.js", the cache may still be present.
 Please do a super reload (Ctrl + F5) or place the .htaccess file in the folder specified in the DocumentRoot.
@@ -57,6 +60,6 @@ Header set Cache-Control no-store
 ```
 
 - To exit, press the "Stop" button on Apache.
-![81-13xampp](./wiki/81-13xampp.png)
+![81-13xampp](https://github.com/cwtickle/danoniplus/wiki/wiki/81-13xampp.png)
 
 
