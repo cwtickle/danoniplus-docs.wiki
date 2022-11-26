@@ -32,6 +32,8 @@
 * [Judgment specification](AboutJudgment) [:pencil:](AboutJudgment/_edit) 
 
 ## Tips
+* [Custom key template](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit) 
+* [Overwrite key pattern of existing key](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit) 
 
 ## Repository Local Rules
 
