@@ -24,7 +24,7 @@ The order in which the arrays are listed must always be listed **left to right, 
 |scaleX_Y|Expansion and reduction of arrow drawing area|Specifies the magnification factor of the arrow drawing area. If not specified, it is 1x.|
 |keyCtrlX_Y|Key configuration|Specify the key code corresponding to each step. It is represented as a multidimensional array. Multiple keys can be assigned to the same step.|
 |shuffleX_Y|Shuffle group|When Mirror, Random, or S-Random is used, the same groups are swapped with each other. The same number will be in the same group.|
-|transKeyX_Y|Set another key mode|If the specified key pattern is for a different key, specify the name of that key. If it is the same key, it is not specified. If specified, the key specified here will be displayed as supplementary information on the results screen. Also, high scores and key configurations are not saved while playing in alternate key mode.|
+|transKeyX_Y|Set another key mode|If the specified key pattern is for a different key, specify the name of that key. If it is the same key, it is not specified. If specified, the key specified here will be displayed as additional information on the results screen. Also, high scores and key configurations are not saved while playing in alternate key mode.|
 |keyRetryX_Y|Retry key|Specify the key code of the key on which retries can be performed in the playing shortcut. Default is 8 (BackSpace).|
 |keyTitleBackX_Y|Title-back key|Specify the key code of the key on which the title back can be performed in the playing shortcut. Default is 46 (Delete).|
 |scrollDirX_Y|Scroll Extension Direction Setting|Direction setting for each arrow. 1" flows from bottom to top, "-1" flows from top to bottom.|
