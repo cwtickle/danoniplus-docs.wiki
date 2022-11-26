@@ -38,7 +38,7 @@ A([start])-->judgeArrow-->Z([end])
 
 subgraph judgeArrow
     B1["Get the arrow name of the next judged target"]-->B2["Obtains the name of the next judged Freeze Arrow"];
-    B2-->B3{"Comparing the remaining time of the next arrow with the remaining time of the next freeze arrow"};
+    B2-->B3{"Comparing the remaining time of the next arrow <br>with the remaining time of the next freeze arrow"};
     B3-->|"Arrow residual time is less"| B4["judgeTargetArrow<br>Judging arrow"];
     B3-->|"Freeze-arrow residual time is less"| B5["judgeTargetFrzArrow<br>Judging freeze arrow starting point"];
 end;
