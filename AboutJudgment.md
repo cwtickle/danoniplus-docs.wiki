@@ -50,7 +50,7 @@ end;
 ### In case of flow out of the screen frame without pressing a key
 - If an arrow or freeze arrow goes outside the frame without being pressed, a decision is made for outside the frame.
 - When the previous arrow or the starting point of freeze arrow enters the judgment area (within the recovery judgment), the previous arrow or freeze arrow is forcibly deleted.
-This is to solve the problem that the judgment of the next arrow or freeze arrow cannot be made because the judgment of the previous arrow or freeze arrow has not been completed.  
+This is to solve the problem that the judgment of the next arrow or freeze arrow cannot be made because the judgment of the previous arrow or freeze arrow has not been completed. 
 However, if the timing of the press is within ±2 frames of the previous arrow or the starting point of freeze arrow, priority is given to the previous arrow or the starting point of freeze arrow.
 
 <img src="https://user-images.githubusercontent.com/44026291/198320878-116119e4-d78a-4848-86a2-c0456f51820f.png" width="70%">
@@ -64,8 +64,8 @@ However, if the timing of the press is within ±2 frames of the previous arrow o
 
 |Version|Change details|
 |----|----|
-|[v29.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)|- Changed to count Fast and Slow for the starting point of Freeze Arrow, regardless of the starting point determination.<br>- Extended the judgment range of the starting point of the freeze arrow to the front of the frame.|
-|[v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0)|- Added an exceptional process to transfer judgment from the previous arrow if the later arrow reaches the step zone before the judgment of the previous arrow is completed.|
+|[v29.0.1](Changelog-latest#v2901-2022-11-05)|- Changed to count Fast and Slow for the starting point of Freeze Arrow, regardless of the starting point determination.<br>- Extended the judgment range of the starting point of the freeze arrow to the front of the frame.|
+|[v28.5.0](Changelog-v28#v2850-2022-10-29)|- Added an exceptional process to transfer judgment from the previous arrow if the later arrow reaches the step zone before the judgment of the previous arrow is completed.|
 |[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|- Fixed an issue in which the judgment of the normal arrow took precedence over the freeze arrow when a normal arrow and a freeze arrow existed in the same lane with a short interval between them.|
 |[v5.12.1](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.1)|- Added exceptionally transferring judgment from the previous freeze arrow if the later freeze arrow reaches the step zone before the judgment of the previous Freeze Arrow is completed.|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implemantaion|
