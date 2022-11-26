@@ -26,6 +26,7 @@
 
 ## Specification (for developers)
 * [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
+* [Pseudo-frame processing specification](AboutFrameProcessing) [:pencil:](AboutFrameProcessing/_edit)  
 * [Audio Specification](Audio) [:pencil:](Audio/_edit)  
 
 ## Tips
