@@ -38,7 +38,7 @@ Starting from ver17.3.0, it is possible to specify a font limited to the second 
 
 |Version|Change details|
 |----|----|
-|[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|- Support for language-specific settings|
+|[v29.3.0](Changelog-latest#v2930-2022-11-15)|- Support for language-specific settings|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|- Add second line font setting|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|- Initial implementation|
 
