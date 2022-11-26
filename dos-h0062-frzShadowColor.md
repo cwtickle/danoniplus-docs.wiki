@@ -18,7 +18,7 @@ If not specified, it is forced to be "black".
 A set of two (separated by commas) represents "normal" and "hit" freeze-arrows. 
 In addition, by specifying "$" followed by four "$" each, the freeze arrow fill color can be changed for each arrow lane corresponding to "setColor(setShadowColor)".
 
-## Supplement: Color completion when omitted
+## Additional information: Color completion when omitted
 Basically, it is the same as the color completion method of `frzColor`.
 - If unspecified: Assigns the color specified by `setShadowColor` to "normal" and "hit".
 

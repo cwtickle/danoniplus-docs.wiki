@@ -21,7 +21,7 @@ You can use the first one as a common skin and the second one as an individual s
 
 Since ver25.3.0, the limit of 2 skins has been removed, and more than 3 skins can be specified.
 
-### Supplementation
+### Additional information
 If the same style is specified for both, it is applied with the following priority. 
 This does not apply if `!important` is specified.
 

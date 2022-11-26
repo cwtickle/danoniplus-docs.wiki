@@ -20,7 +20,7 @@ For that completion method, you can choose whether to get it from the default fr
 |false||Get from arrow color setting (setColor)|
 |true|*|Get from default freeze-arrow color set|
 
-### Supplementation
+### Additional information
 This setting can also be set from `danoni_setting.js` as an overall setting.  
 If both settings are present, the chart header value (defaultFrzColorUse) takes precedence.
 ```javascript

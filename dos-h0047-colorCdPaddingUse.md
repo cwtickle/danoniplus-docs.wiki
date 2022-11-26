@@ -21,7 +21,7 @@ Default is `false` (no zero padding).
 |false|*|No zero padding (JavaScript standard)|
 |true||Zero padding (Flash standard)|
 
-### Supplementation
+### Additional information
 This setting is left in place because the old Flash and JavaScript use different color code completion methods.
 
 This setting is applicable only to chart header: "setColor" and "frzColor". 

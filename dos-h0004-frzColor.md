@@ -20,7 +20,7 @@ In addition, you can change the freeze-arrow color for each arrow lane correspon
 
 Also, [gradation by colon (:) delimiter](dos-c0001-gradation) is supported since ver12.
 
-### Supplement 1: Color completion when omitted
+### Additional information 1: Color completion when omitted
 Starting from ver13, when [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) is set to `false`, color completion is performed as follows.  
 The default is as before, completion from the default freeze-arrow set.  
 
@@ -33,7 +33,7 @@ If the first part is omitted, `setColor`, if the following (hit part) is omitted
 |frzColor=,,#ffff33,#ffff99| -> #9999ff,#9999ff,#ffff33,#ffff99
 |frzColor=#66ffff,#8888ff|   -> #66ffff,#8888ff,#66ffff,#8888ff
 ```
-### Supplement 2: Individual settings for the second and later charts
+### Additional information 2: Individual settings for the second and later charts
 - From ver21, you can set individual settings for the second and later charts.  
 Specify as follows: "frzColor2", "frzColor3", ... The usage is like "frzColor2", "frzColor3", .... The usage is the same as "frzColor". 
 If not specified, the value of "frzColor" is used as before.

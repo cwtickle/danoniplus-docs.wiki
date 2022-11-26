@@ -16,7 +16,7 @@ Specify the name of the common setting to be applied.
 If not specified, `danoni_setting.js` in the "js" directory will be applied. 
 In the first case above, it will be `danoni_setting_original.js`, and in the second case, `danoni_setting_special.js` in the same location as the works page will be loaded.
 
-### Supplementation
+### Additional information
 - Detailed configuration is possible by specifying the current and subdirectories.
 
 ```

@@ -36,7 +36,7 @@ This makes it possible to set a fixed amount of recovery/damage while using a qu
 |border|Quota-based gauge settings<br>[`Normal`, `Hard`, `SuddenDeath`, `Easy`]|
 |customDefault|List defined in "g_presetObj.gaugeList" in the common configuration file|
 
-### Supplementation
+### Additional information
 - If you specify a custom gauge, you must specify [gaugeX](dos-h0022-gaugeX) or set `g_presetObj.gaugeCustom` in `danoni_setting.js`. 
 Also, if "Original" and "Normal" are not the default gauges, they must also be set. Please note that the life setting is required for all gauges. 
 - As a rule, use [gaugeX](dos-h0022-gaugeX) instead of [difData](dos-h0002-difData) for life settings, and set the automatic gauge settings individually.

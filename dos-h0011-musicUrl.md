@@ -39,7 +39,7 @@ function musicInit(){
 - The name of the "music" folder can be changed using the "musicFolder" variable described below. 
 - It is convenient to convert the music files to text using [the Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64).
 
-### Supplementation
+### Additional information
 Since ver4.0.0, multiple songs can be specified by "$" delimiter (new line delimiter is also available since ver27.5.0).  
 The "$" delimiter in musicTitle is linked to the musicNo number.
 

@@ -20,7 +20,7 @@ Specifies the name of the maker and the maker's home page.
 |----|----|----|
 |tuning|tuning**En**|tuning**Ja**|
 
-### Supplementation
+### Additional information
 Default values can be specified by making the following entry in "danoni_setting.js".
 
 ### Related pages

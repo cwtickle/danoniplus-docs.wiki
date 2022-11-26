@@ -31,7 +31,7 @@ Please be careful not to remove data such as music titles, chart names, and numb
 |[maxCombo]|Maximum combo and freeze combo|
 |[url]|URL with "scoreId" parameter|
 
-### Supplementation
+### Additional information
 - Variables for result data other than the above can be defined in the common settings file (g_presetResultVals).
 - When using special characters in the format, follow the rules for special characters.
 
