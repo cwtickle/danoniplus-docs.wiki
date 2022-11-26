@@ -78,7 +78,7 @@ mklink /D C:\danoniplus C:\xampp\apache\htdocs\danoniplus
 
 ### 2. What to do if Xampp (Apache) fails to start
 - Apache uses port 80, but other applications (such as Skype) Other applications (such as Skype) may already be using port 80.
-- This can be resolved by changing the port on the Skype side, as shown in the link below. 
+- This can be resolved by changing the port on the Skype side, as shown in the link below.  
 https://web-generalist.com/skype-port-off/
 
 - If for some reason you cannot change the port for another application, change the port on the Xampp (Apache) side.
