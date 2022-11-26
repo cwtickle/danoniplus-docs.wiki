@@ -1,4 +1,4 @@
-[^ Return to Chart effect specification](dos_effect)
+[^ Return to Screen effects specification](dos_effect)
 
 | [< Speed change](dos-e0001-speedData) | **Color change** | [Lyrics display >](dos-e0003-wordData) |
 

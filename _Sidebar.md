@@ -18,7 +18,7 @@
 ## Specification (for creators)
 * [Chart header specification](dos_header) [:pencil:](dos_header/_edit)
 * [Chart body specification](dos_score) [:pencil:](dos_score/_edit)
-* [Chart effect specification](dos_effect) [:pencil:](dos_effect/_edit)
+* [Screen effects specification](dos_effect) [:pencil:](dos_effect/_edit)
 * [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 * [Common setting file specification](dos_setting) [:pencil:](dos_setting/_edit)
 * [Special characters specification](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)

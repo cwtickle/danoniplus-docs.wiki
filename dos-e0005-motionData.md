@@ -1,4 +1,4 @@
-[^ Return to Chart effect specification](dos_effect)
+[^ Return to Screen effects specification](dos_effect)
 
 | [< Background and mask motion](dos-e0004-animationData) | **Arrow and freeze-arrow motion** || [Speed change >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0001-speedData) |
 

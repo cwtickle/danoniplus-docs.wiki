@@ -1,4 +1,4 @@
-# Chart effect specification
+# Screen effects specification
 
 The chart data has the ability to give various effects in the screen, such as speed change, color change, etc.  
 Compatible with ParaFla version specifications.  

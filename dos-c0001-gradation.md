@@ -1,5 +1,5 @@
 [^ Return to Chart header specification](dos_header)  
-[^ Return to Chart effect specification](dos_effect)  
+[^ Return to Screen effects specification](dos_effect)  
 
 ## Gradation specification
 

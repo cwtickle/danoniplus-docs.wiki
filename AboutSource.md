@@ -1,7 +1,7 @@
 # Source hierarchy
 This is an overview of the files used in the "Dancing Onigiri (CW Edition)" source.
 Please see below for information on setting up a chart.
-- [Chart body](dos_score) / [Chart header](dos_header) / [Common setting file](dos_setting) / [Chart effect](dos_effect) / [Gradation](dos-c0001-gradation)
+- [Chart body](dos_score) / [Chart header](dos_header) / [Common setting file](dos_setting) / [Screen effects](dos_effect) / [Gradation](dos-c0001-gradation)
 
 |1st layer|2nd layer|Required|Description|
 |----|----|----|----|
