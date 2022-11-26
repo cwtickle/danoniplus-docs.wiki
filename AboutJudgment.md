@@ -1,4 +1,4 @@
-# About Judgment
+# Judgment specification
 - Judgment in Dancing Onigiri "CW Edition" is made in units of pseudo-frames.
 - For more information on pseudo-frames, please refer to [Pseudo-frame processing specification](AboutFrameProcessing).
 
