@@ -49,6 +49,6 @@ The amount of movement is counted backward until it exceeds the drawing area, an
 
 |Version|Change details|
 |----|----|
-|[v23.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.1)|- Fixed an issue in which "Adjustment" did not work in some cases when the number of frames of chart data was extremely small (modified the calculation formula).|
-|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|- Extended to use pseudo 0.1 frame unit "Adjustment" by adjusting the music playback position.|
+|[v23.0.1](Changelog-v23#v2301-2021-09-06)|- Fixed an issue in which "Adjustment" did not work in some cases when the number of frames of chart data was extremely small (modified the calculation formula).|
+|[v23.0.0](Changelog-v23#v2300-2021-09-04)|- Extended to use pseudo 0.1 frame unit "Adjustment" by adjusting the music playback position.|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementaion|
