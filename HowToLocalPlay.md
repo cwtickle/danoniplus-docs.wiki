@@ -1,7 +1,7 @@
 # How to set up and play on a local server
 - Dancing Onigiri "CW Edition" can be played by opening files directly.
 However, we recommend that you set up a local server if possible, because of the advantage that can use the Web Audio API with low latency.
-- See [Audio Specifications](Audio) for the differences in the way audio is played in different environments.
+- See [Audio Specification](Audio) for the differences in the way audio is played in different environments.
 - Also, to enable [imgType](dos-h0082-imgType), which changes the arrow image locally, you need to set up a local server as described here.
 
 ## How to setup
