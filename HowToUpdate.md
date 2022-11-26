@@ -1,6 +1,6 @@
 # How to upgrade
 - Dancing Onigiri "CW Edition" can basically be upgraded by replacing updated files.
-- However, if you have added or modified scripts using [custom.js](AboutCustomJs) (!= chart data), simply replacing them may not work. 
+- However, if you have added or modified scripts using [custom.js](AboutCustomJs) (not chart data), simply replacing them may not work. 
 Please also check [Update Info](UpdateInfo) and [Migration Guide](MigrationGuide) if necessary.
 - If you want to publish your work on the Web, please also see [How to publish your work data on the Web](HowToFileUpload).
 
