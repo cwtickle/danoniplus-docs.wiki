@@ -8,7 +8,7 @@ Due to the setTimeout specification, a wait of 4 ms will be added even if proces
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/frameprocess1.png" width="90%">
 
-- When playbackRate is other than 1 (e.g., low speed), recalculation of the number of frames can easily result in information errors. To prevent this, the information error is minimized by allowing a fraction of the original number of frames to be calculated only when playbackRate=1. (The calculated number of frames is rounded to the integer part.)
+- When "playbackRate" is other than 1 (e.g., low speed), recalculation of the number of frames can easily result in information errors. To prevent this, the information error is minimized by allowing a fraction of the original number of frames to be calculated only when "playbackRate=1". (The calculated number of frames is rounded to the integer part.)
 
 ## Relationship between arrow travel distance and number of frames processed
 - The load process determines the distance each arrow moves. 
