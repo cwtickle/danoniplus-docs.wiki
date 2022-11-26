@@ -32,7 +32,7 @@ This value is ignored when "customTitleUse" is set to "false".
 
 |Version|Change details|
 |----|----|
-|[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|- Support for language-specific settings|
+|[v29.3.0](Changelog-latest#v2930-2022-11-15)|- Support for language-specific settings|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|- Initial implementation|
 
 | [<- titlepos](dos-h0033-titlepos) | **titlelineheight** | [titleanimation ->](dos-h0077-titleanimation) |
