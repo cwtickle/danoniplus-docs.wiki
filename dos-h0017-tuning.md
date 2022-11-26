@@ -32,7 +32,7 @@ Default values can be specified by making the following entry in "danoni_setting
 
 |Version|Change details|
 |----|----|
-|[v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0)|- Support for language-specific settings|
+|[v29.2.0](Changelog-latest#v2920-2022-11-09)|- Support for language-specific settings|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
 | [<- windowAlign](dos-h0091-windowAlign) | **tuning** | [makerView ->](dos-h0050-makerView) |
