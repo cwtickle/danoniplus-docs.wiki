@@ -28,6 +28,7 @@
 * [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
 * [Pseudo-frame processing specification](AboutFrameProcessing) [:pencil:](AboutFrameProcessing/_edit)  
 * [Audio Specification](Audio) [:pencil:](Audio/_edit)  
+* [Judgment specification](AboutJudgment) [:pencil:](AboutJudgment/_edit) 
 
 ## Tips
 
