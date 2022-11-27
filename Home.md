@@ -21,7 +21,7 @@ See also the sidebars for details.
 
 ## Dancing Onigiri Works
 
-There are various styles of key types (multi-key) centering on 5key and 7key in *Dancing Onigiri*.  
+There are various key types (*Taken*) centering on 5key and 7key in *Dancing Onigiri*.  
 The key corresponding to the step zone differs depending on the key type, you can play in various ways.
 
 
@@ -46,4 +46,4 @@ In previous years, events featuring the works have been held. For details, pleas
 - [Dancing☆Onigiri Site List](https://cw7.sakura.ne.jp/danonidb/)  
 - [Dancing☆Onigiri Works List](https://cw7.sakura.ne.jp/lst/)  
 - [Dancing☆Onigiri difficulty level chart for.js](http://dodl4.g3.xrea.com/) 
-- [Key types database](https://apoi108.sakura.ne.jp/danoni/ta/)
+- [Key types database for *Taken*](https://apoi108.sakura.ne.jp/danoni/ta/)

@@ -50,7 +50,7 @@ The use of the space key allows for a light arrangement, and the width of the ke
 The strength of this key type is that it can be used as 5key or 7key depending on the place. 
 
 ## 9ikey
-[ Key types database : [9ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=9i) ]
+[ Key types database for *Taken* : [9ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=9i) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key9i_01.png" width="50%">
 

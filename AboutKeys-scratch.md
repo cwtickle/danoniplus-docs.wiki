@@ -5,7 +5,7 @@
 In *Dancing Onigiri*, there are already onigiri, so the addition of a +α key allows for a different expression.
 
 ## 8key
-[ Key types database : [8key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=8) ]
+[ Key types database for *Taken* : [8key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=8) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key8_01.png" width="40%">
 
@@ -15,7 +15,7 @@ In *Dancing Onigiri*, there are already onigiri, so the addition of a +α key al
 Enter is in a position that can be taken with the pinky, and a pattern like simultaneous pressing with the right side of 7key (J K L) can also be seen.
 
 ## 11Wkey
-[ Key types database : [11Wkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=11W) ]
+[ Key types database for *Taken* : [11Wkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=11W) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key11W_01.png" width="40%">
 
