@@ -74,7 +74,7 @@
 
 ## v20.3.1 ([2021-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.3.1/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.3.1...support/v20#files_bucket) 
-- ⭐ Implemented the ability to replace abbreviated names for setting names and result screens. ( PR [#995](https://github.com/cwtickle/danoniplus/pull/995) )
+- ⭐ Implemented the ability to replace simplified names for setting names and result screens. ( PR [#995](https://github.com/cwtickle/danoniplus/pull/995) )
 - 🛠️ Resolved duplicate IDs for filter buttons by key in the chart selection list. ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994) )
 - 🛠️ Refactor the source code for MacOS key display relationship, rank display area, and other code duplication areas. ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994), [#996](https://github.com/cwtickle/danoniplus/pull/996), [#998](https://github.com/cwtickle/danoniplus/pull/998), [#1000](https://github.com/cwtickle/danoniplus/pull/1000) )
 - 🛠️ Changed the font list acquisition function so that preferred fonts can be specified. ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994) )

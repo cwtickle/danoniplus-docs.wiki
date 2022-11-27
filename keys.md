@@ -114,7 +114,7 @@ Since ver 28.2.0, multiple patterns can be created with the same key pattern sep
 ```
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0|  <- Slash to pluralize
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0| <- Pluralization & specify for each key pattern ("$" delimited)
-|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$8i_0| <- Multiple & specify for each key pattern ("$" delimited, abbreviated specification)
+|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$8i_0| <- Multiple & specify for each key pattern ("$" delimited, abbreviation spec)
 ```
 
 ### divX
@@ -153,10 +153,10 @@ If there are multiple key patterns, separate them with "$".
 |scrollX|scroll6=Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1$Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1|
 |assistX|assist6=Onigiri::0,0,0,0,0,1/AA::0,0,0,1,1,1$...|
 
-### Abbreviations in Custom Keys
+### Abbreviation spec in Custom Keys
 Since ver24.3.0 or later, we have added a setting that allows you to bring in the entire specification of another pattern, provided that the settings are exactly the same. 
 Specify in the format `(number of target keys)_(pattern number - 1)`. 
-However, **blank** and **transKey** are not supported for abbreviation. They must be specified as before.
+However, **blank** and **transKey** are not supported for abbreviation spec. They must be specified as before.
 
 In the example below, `6_0` represents bringing the same settings as pattern 1 of 6key.
 ```
@@ -179,7 +179,7 @@ If written without abbreviation, it is equivalent to the following.
 Since ver. 27.6.0, it is possible to add a key pattern to an existing key while maintaining its settings. 
 The key pattern description for existing keys can be omitted by specifying |appendX=true| (where X is an existing key).
 
-For abbreviated designations, the numbering of existing patterns must be considered. 
+When using the abbreviation spec, the numbering of existing patterns must be considered. 
 In the following case, there are already 4 patterns from 12_0 to 12_3, so if you want to copy the first original designation, you need to specify `12_4`.
 ```
 |keyExtraList=12|
@@ -210,7 +210,7 @@ In the following case, there are already 4 patterns from 12_0 to 12_3, so if you
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Some custom key definitions (colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX) support newline delimitation as an alternative to "$" delimitation.|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Added minimum width by key (minWidthX).|
 |[v26.2.0](Changelog-v26#v2620-2022-02-20)|- Optional keyExtraList items only for custom key definitions by work.|
-|[v24.3.0](Changelog-v24#v2430-2021-11-24)|- Abolished scroll extension and key assist name settings (scrollNameX, assistNameX)<br>- Added another pattern abbreviation specification in custom key settings.|
+|[v24.3.0](Changelog-v24#v2430-2021-11-24)|- Abolished scroll extension and key assist name settings (scrollNameX, assistNameX)<br>- Added another pattern abbreviation spec in custom key settings.|
 |[v23.4.0](Changelog-v23#v2340-2021-10-02)|- Added key number name setting (keyNameX).|
 |[v15.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.0.0)|- Added key assist settings (assistNameX, assistPosX_Y).|
 |[v12.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.0)|- Added a setting (scaleX_Y) to reduce the size of the arrow drawing area.|
