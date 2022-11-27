@@ -72,7 +72,7 @@ For instance, the following order is applied for the second chart and reverse.
 ### Additional information
 - Starting from ver15.3.0, the lyrics display is reversed up and down only when all of the following conditions are met.  
 This control setting can be configured in [chart header or danoni_setting.js](dos-h0069-wordAutoReverse).
-  - Limited to keys that do not interrupt up/down scrolling (5key, 7key, 7ikey, 9A/9Bkey, etc.)
+  - Limited to key types that do not interrupt up/down scrolling (5key, 7key, 7ikey, 9A/9Bkey, etc.)
   - Works for which the lyric display (wordRev_data / wordAlt_data) for reverse scroll extension is not set
   - When playback is started with Reverse: ON and Scroll: --- (not specified) on the SETTINGS screen
   - When all lyrics are displayed in a single-level display (because the letters may overlap when reversed in a two-level display)

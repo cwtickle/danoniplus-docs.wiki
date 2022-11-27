@@ -1,11 +1,11 @@
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Label text and message ](dos-s0009-labelUpdate) | Custom key definition || [Maker credits and basic settings > ](dos-s0001-makerInfo)
+[ < Label text and message ](dos-s0009-labelUpdate) | Custom key types definition || [Maker credits and basic settings > ](dos-s0001-makerInfo)
 
-## Custom key definition
-### g_presetObj.keysData - Common custom key definition
--> Priority chart header if specified : [Custom Key Definitions by Work](keys)
-- Sets a custom key definition to be set in common.
+## Custom key types definition
+### g_presetObj.keysData - Common custom key types definition
+-> Priority chart header if specified : [Custom key types definitions by Work](keys)
+- Sets a custom key types definition to be set in common.
 
 ```javascript
 g_presetObj.keysData = `
@@ -36,6 +36,6 @@ g_presetObj.keysData = `
 |Version|Change details|
 |----|----|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetKeysData -> g_presetObj.keysData|
-|[v26.2.0](Changelog-v26#v2620-2022-02-20)|- Add common custom key definition (g_presetKeysData).|
+|[v26.2.0](Changelog-v26#v2620-2022-02-20)|- Add common custom key types definition (g_presetKeysData).|
 
-[ < Label text and message ](dos-s0009-labelUpdate) | Custom key definition || [Maker credits and basic settings > ](dos-s0001-makerInfo)
+[ < Label text and message ](dos-s0009-labelUpdate) | Custom key types definition || [Maker credits and basic settings > ](dos-s0001-makerInfo)

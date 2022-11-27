@@ -2,8 +2,8 @@
 
 # Key Types (Fingering)
 - This pattern changes the way the corresponding key is struck depending on the situation. 
-The keys have a high degree of freedom and can be used in a variety of ways. 
-Perhaps because of this characteristic, many of the keys have their own peculiarities. 
+These key types have a high degree of freedom and can be used in a variety of ways. 
+Perhaps because of this characteristic, many key types have their own peculiarities. 
 
 ## 5key
 [ Difficulty level chart : [One hand-Normal](http://dodl4.g3.xrea.com/normal5s/) / [Both hands-Normal](http://dodl4.g3.xrea.com/normal5d/) / [One hand-Insane](http://dodl4.g3.xrea.com/insane5s/) / [Both hands-Insane](http://dodl4.g3.xrea.com/insane5d/) ]
@@ -13,18 +13,18 @@ Perhaps because of this characteristic, many of the keys have their own peculiar
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key5_01.jpg" width="40%">
 
-### Keyboard layout with arrow keys
+### Keyboard layout with arrow key types
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key5_1.png" width="80%">
 
 ### Keyboard layout for two-handed play
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key5_2.png" width="80%">
 
-- The onigiri, which is synonymous with *Dancing Onigiri*, is the 5key with the arrow keys next to it.
+- The Onigiri, which is synonymous with *Dancing Onigiri*, is the 5key with the arrow keys next to it.
 It is common to play with the arrow keys and space, a one-handed 5key typing style.
 
 - There are two distinct two-handed 5key styles, such as "D F J K Space" and "D F J K L," which are similar to 7key. There is also a two-handed style, in which the same arrow keys and space are played with both hands, depending on the situation.
 
-- The advantage of using two-handed 5key typing is that it reduces the load on the player when there are multiple simultaneous presses in a row. On the other hand, it is said to be unsuitable for scores with many rice balls because it concentrates on the arrow keys.
+- The advantage of using two-handed 5key typing is that it reduces the load on the player when there are multiple simultaneous presses in a row. On the other hand, it is said to be unsuitable for charts with many Onigiris because it concentrates on the arrow keys.
 
 - Despite its simplicity, 5key has a variety of ways to play and a wide range of chart styles.  
 In a sense, it can be said to be versatile.
@@ -37,11 +37,11 @@ In a sense, it can be said to be versatile.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key12.png" width="80%">
 
-- Among the keys present in *Dancing Onigiri*, the 12key is the most habit-forming key. Use the keyboard vertically, sharing the arrows between the left and right fingers as you process.
+- Among the key types in *Dancing Onigiri*, the 12key is the most habit-forming key type. Use the keyboard vertically, sharing the arrows between the left and right fingers as you process.
 
 - You need to handle the arrows in the upper row (U I 8 O), middle row (J K L), and lower row (N M < >), while holding down where they come. How to push the arrows depends on the situation.
 
-- The feature of this key is to have a certain basic pattern in your mind and break it down as needed. Because of the complexity of the key types, there are also some charts that focus only on the lower row or only on some of the keys.
+- The feature of this key type is to have a certain basic pattern in your mind and break it down as needed. Because of the complexity of the key type, there are also some charts that focus only on the lower row or only on some of the keys.
 
 ## 14key
 [ Multikeys' database : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=14) ]
@@ -58,7 +58,7 @@ In a sense, it can be said to be versatile.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key11i.png" width="80%">
 
-- It is an irregular 11key keyboard with 4 keys lined up around D (Giko) and K (Iyo) and a rice ball in the middle. This classification was made because of its unique key arrangement, which requires the player to tilt his or her hands as necessary.
+- It is an irregular 11key keyboard with 4 keys lined up around D (Giko) and K (Iyo) and a Onigiri in the middle. This classification was made because of its unique key arrangement, which requires the player to tilt his or her hands as necessary.
 
 ## 17key
 [ Multikeys' database : [17key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=17) ]
@@ -67,8 +67,8 @@ In a sense, it can be said to be versatile.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key17.png" width="80%">
 
-- The 17key is lined with many arrows on the left and right and a rice ball in the middle.  
-- By setting the scroll to Alternate, the keys can be separated into 9key+9key, which, combined with the visibility of the keys, makes it one of the keys that has attracted much attention.
+- The 17key is lined with many arrows on the left and right and a Onigiri in the middle.  
+- By setting the scroll to Alternate, the key type can be separated into 9key+9key. Combined with the visibility of the key type, makes it one of the key types that has attracted much attention.
 
 ## 23key
 [ Multikeys' database : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key(lower column))](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29) ]

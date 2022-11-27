@@ -145,7 +145,7 @@
 
 ## v27.1.0 ([2022-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.1.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.1.0...support/v27#files_bucket) 
-- ⭐ Automatic control of window width and placement by keys is implemented. ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
+- ⭐ Automatic control of window width and placement by key types is implemented. ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
 - ⭐ Added ability to reference common settings for work-specific custom file designations. ( PR [#1268](https://github.com/cwtickle/danoniplus/pull/1268) )
 - 🛠️ Changed the specification of window size to be variable and re-set later. ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
 - 🛠️ Optional description of loading "danoni_main.css" on HTML file. ( PR [#1265](https://github.com/cwtickle/danoniplus/pull/1265) )

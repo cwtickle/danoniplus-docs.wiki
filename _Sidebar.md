@@ -23,7 +23,7 @@
 * [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 * [Common setting file specification](dos_setting) [:pencil:](dos_setting/_edit)
 * [Special characters specification](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
-* [Keys' specification](keys) [:pencil:](keys/_edit)  
+* [Key type's specification](keys) [:pencil:](keys/_edit)  
 
 ## Specification (for developers)
 * [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
@@ -32,8 +32,8 @@
 * [Judgment specification](AboutJudgment) [:pencil:](AboutJudgment/_edit) 
 
 ## Tips
-* [Custom key template](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit) 
-* [Overwrite key pattern of existing key](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit) 
+* [Custom key types template](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit) 
+* [Overwrite key pattern of existing key types](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit) 
 
 ## Repository Local Rules
 

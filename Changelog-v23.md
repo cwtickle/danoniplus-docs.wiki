@@ -97,7 +97,7 @@
 - ⭐ Implementation of Rank AP. ( PR [#1123](https://github.com/cwtickle/danoniplus/pull/1123) )
 - ⭐ Displayed the name of the score on the play screen and revised the layout accordingly. ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124), [#1126](https://github.com/cwtickle/danoniplus/pull/1126), Gitter [2021-09-24](https://gitter.im/danonicw/community?at=614d9e3363dca81891792046) )
 - ⭐ Added play button on key config screen, modified layout. ( PR [#1125](https://github.com/cwtickle/danoniplus/pull/1125), Gitter [2021-09-26](https://gitter.im/danonicw/community?at=614fe93163dca818917dfe46) )
-- ⭐ Added ability to rename custom keys. ( PR [#1128](https://github.com/cwtickle/danoniplus/pull/1128) )
+- ⭐ Added ability to rename custom key types. ( PR [#1128](https://github.com/cwtickle/danoniplus/pull/1128) )
 - 🛠️ Changed to automatically adjust the credit font size on the play screen when the music title is long. ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124) )
 - 🛠️ Changed to automatically adjust credit font size on title screen. ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124) )
 - 🛠️ Fixed wrong image links in sample html. ( PR [#1129](https://github.com/cwtickle/danoniplus/pull/1129) )

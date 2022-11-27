@@ -1,9 +1,9 @@
 # Another Key Mode
-- *Dancing Onigiri "CW Edition"* has a function that you can play by converting to a different keys' style from the target keys' style.
+- *Dancing Onigiri "CW Edition"* has a function that you can play by converting to a different key type's style from the target one.
 - High scores etc. cannot be saved during another key mode.
 
-## Another Keys Mode List
-|Keys|Another Keys|
+## Another Key Mode List
+|Key type|Another Key type|
 |----|----|
 |7key|7ikey, 12key(lower column)|
 |8key|12key(lower column)|
@@ -19,7 +19,7 @@
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
 
 ### Related Pages
-- [Keys' Specification](keys)
+- [Key type's Specification](keys)
 - [About Game System](AboutGameSystem)
 
 ### Changelog
@@ -27,7 +27,7 @@
 |Version|Change details|
 |----|----|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|- Changed so that 7ikey can be played as a separate key in 7key.|
-|[v19.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1)|- Changed so that 12 keys can be played as a separate key on 8 keys.|
-|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Changed some color schemes for 9A/9Bkeys in alternate key mode.|
+|[v19.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1)|- Changed so that 12key can be played as a separate key on 8key.|
+|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Changed some color schemes for 9A/9Bkey in alternate key mode.|
 |[v15.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.6.0)|- Changed so that 12key can be played as a separate key in 7, 11, 11L, and 11Wkey.|
 |[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|- Initial implementation (9A, 9B, 11, 11Lkey)|

@@ -363,7 +363,7 @@
   - lblMusicData - Music title (Setting, Line 1)
   - lblMusicData2 - Music title (Setting, Line 2)
   - lblDifficulty - Difficulty name (Label)
-  - lblDifData - Number of keys, difficulty name（Shuffle setting）
+  - lblDifData - Key type, difficulty name（Shuffle setting）
   - lblStyle - Playstyle（label）
   - lblStyleData - Playstyle（Setting）
   - lblDisplay - Display setting（label）

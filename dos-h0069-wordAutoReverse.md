@@ -20,7 +20,7 @@ Since ver 15.3.0, the function to conditionally reverse the lyrics display when 
 |OFF||Do not invert lyrics display when reverse|
 |ON||Reverse the lyrics even if the condition is not met during Reverse.*|
 
-* If scroll extensions (Cross, Split, etc.) are set, or if "wordRev_data" is included, it will not be invertible. keys that are not originally applied, such as 11key, or cases where lyrics are in two rows can be invertible.
+\* If scroll extensions (Cross, Split, etc.) are set, or if "wordRev_data" is included, it will not be invertible.
 
 ### Additional information
 - If you want to apply it to the whole work, you can also set it in `danoni_setting.js`.  

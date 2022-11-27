@@ -44,7 +44,7 @@ See [Charts Header Specification](dos_header) for details.
       The chart data itself. At a minimum, the following description is required.  
       The bracketed part and http://~ must be changed to the actual address.  
         musicTitle: Music information
-        difData: Chart information (Specify in order of number of keys, chart name, initial speed.
+        difData: Chart information (Specify in order of key type, chart name, initial speed.
                  You can specify multiple charts with $ separator.)
         musicUrl: Specify the music file name to be stored in the [music] directory.
         tuning: Maker information

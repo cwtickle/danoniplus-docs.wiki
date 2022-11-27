@@ -21,7 +21,7 @@ See also the sidebars for details.
 
 ## Dancing Onigiri Works
 
-There are various styles of key types (multi-key) centering on 5keys and 7keys in *Dancing Onigiri*.  
+There are various styles of key types (multi-key) centering on 5key and 7key in *Dancing Onigiri*.  
 The key corresponding to the step zone differs depending on the key type, you can play in various ways.
 
 

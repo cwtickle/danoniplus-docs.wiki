@@ -15,7 +15,7 @@ It takes precedence over [keyRetryX_Y](keys), which is a per-key setting.
 
 ### Related pages
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) Key code for shortcut key to perform title back
-- [Keys' specification](keys) [:pencil:](keys/_edit)
+- [Key type's specification](keys) [:pencil:](keys/_edit)
 
 ### Changelog
 

@@ -41,7 +41,7 @@ g_presetObj.imageSets = [`classic,png`, `classic-thin,png`, `note,svg,true,10`];
 
 ### g_presetObj.overrideExtension - Default image extension setting
 -> Priority chart header if specified : None
-- Use `svg` images or other extensions (e.g. png images) for default images such as arrows, rice balls, etc. (except for images added by the user).  
+- Use `svg` images or other extensions (e.g. png images) for default images such as arrows, Onigiris, etc. (except for images added by the user).  
 - If unspecified, the default is `svg` images. If you are using your own default image and it is not in `svg` format, set the extension in the setting below.
 ```javascript
 g_presetObj.overrideExtension = `svg`;

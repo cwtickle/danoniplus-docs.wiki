@@ -50,9 +50,9 @@
 |Alternate|Set the scroll direction to be reversed alternately.|
 |Twist|A variant of "Cross" that sets the scroll direction to be slightly more reversed.|
 |Asymmetry|A variant of "Alternate" that basically sets the scroll direction to be alternately reversed, but sets it to be asymmetrical.|
-|Flat|All lanes flow in the same direction regardless of arrow overlap. <br>Only some keys can be used.|
+|Flat|All lanes flow in the same direction regardless of arrow overlap. <br>Only some key types can be used.|
 
-#### Availability of scroll function by keys
+#### Availability of scroll function by key types
 
 |Parameter|5, 17*key|7, 7i, 8, 9A, 9B, 9i*, 11ikey|13key|11, 11L, 11W, 12, 14, 14i, 15A, 15B, 16i, 23key|
 |----|----|----|----|----|
@@ -81,9 +81,9 @@
 |S-Random+|Arrange the sequences randomly regardless of the groups and arrows individually.|
 
 ### AutoPlay
-- Set whether some or all keys are assisted or not. High score is not saved during full auto play.
+- Set whether some or all key types are assisted or not. High score is not saved during full auto play.
 
-#### Availability of key assist function by keys
+#### Availability of key assist function by key types
 
 |Parameter|5key|9A, 11i, 17, 23key|Others|
 |----|----|----|----|
@@ -166,7 +166,7 @@
 - Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".
 
 ## KeyConfig（Key assignments corresponding to arrows）
-- By pressing the corresponding key while the screen is displayed, you can change the key assigned. The changed key is displayed in "yellow". Also, if "Data Save" is set to "ON" on the setting screen, From the next time, the set key configuration will be saved as a whole pattern. Saved keys are displayed in "blue".
+- While the screen is displayed, you can change the key assigned by pressing the corresponding key. The changed key is displayed in "yellow". Also, if "Data Save" is set to "ON" on the setting screen, From the next time, the set key configuration will be saved as a whole pattern. Saved keys are displayed in "blue".
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
 
@@ -174,7 +174,7 @@
 - Switches sequences for key configuration. *Dan Oni* may be able to assign more than one key per sequence, in this case, you can change it by setting "ConfigType" on the top left to "Replaced" or "ALL".
 
 ### ImgType
-- You can change the skin of arrows, rice balls, and other notes. Depending on the site, you may not be able to set them.
+- You can change the skin of arrows, Onigiris, and other notes. Depending on the site, you may not be able to set them.
 
 <img src="https://user-images.githubusercontent.com/44026291/193057740-8968cf40-bf88-4e01-8e93-f7e0de61f86d.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193057878-0f4a2c42-5c60-4733-8c74-b11f5e3bddb6.png" width="45%">
 
@@ -184,11 +184,11 @@
 <img src="https://user-images.githubusercontent.com/44026291/193058182-9c650be9-66b5-4d3c-8f9c-01c846f7ec08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193058317-e9be7c26-5713-448f-88eb-8f453c7807e1.png" width="45%">
 
 ### ShuffleGr. / ColorGr.
-- Some keys can be used to change the shuffle and color group patterns. These changes affect the Shuffle setting and color change, respectively.
+- Some key types can be used to change the shuffle and color group patterns. These changes affect the Shuffle setting and color change, respectively.
 
 <img src="https://user-images.githubusercontent.com/44026291/193059585-cef784d4-ebbf-4a04-8e96-b258844ef392.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193059780-8aed2aa3-11df-4e6c-b50f-795bccaa0dcf.png" width="45%">
 
-#### Availability of shuffle group and color group change functions by keys
+#### Availability of shuffle group and color group change functions by key types
 
 |Parameter|9A, 11, 11L, 11i, 15A, 15Bkey|9Bkey|17key|Others|
 |----|----|----|----|----|
@@ -201,11 +201,11 @@
 <img src="https://user-images.githubusercontent.com/44026291/193061429-c5bea01c-99d3-4e56-a5eb-fce55bf69681.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193061590-4b48f9b9-8799-4b3d-bd19-741de598031a.png" width="45%">
 
 #### Another Key Mode
-- Depending on the key, you can play with another key that has a similar shape. However, the key config and high score will not be saved because it is not a regular music. See [this page](AnotherKeysMode) for details.
+- Depending on the key type, you can play with another key type that has a similar shape. However, the key config and high score will not be saved because it is not a regular chart. See [this page](AnotherKeysMode) for details.
 
 <img src="https://user-images.githubusercontent.com/44026291/193061901-cbc42b0c-8b96-4c19-a35b-584d203c84d8.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193062032-6f472daa-c266-44b8-a10d-19adf4ea7b71.png" width="45%">
 
-|Keys|Another Keys|
+|Key type|Another key type|
 |----|----|
 |7key|7ikey, 12key(lower column)|
 |8key|12key(lower column)|

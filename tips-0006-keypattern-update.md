@@ -1,4 +1,4 @@
-# Overwrite key pattern of existing key
+# Overwrite key pattern of existing key types
 ## Caution
 - Overwriting existing key settings may cause unexpected problems depending on the setting method.
 - Please confirm the operation in your own work before implementing it.
@@ -8,7 +8,7 @@
 - If you want to apply it only to a specific piece, describe it in the score file, and if it cannot be set in that file, describe it in your own custom Js.
 
 ### Method 1: Add a key pattern
-- Add to an existing key pattern using `|appendX=true|` (where X is the number of keys), which has been used since v27.6.0.
+- Add to an existing key pattern using `|appendX=true|` (where X is the key type), which has been used since v27.6.0.
 ```
 |keyExtraList=12|
 |minWidth12=675|
@@ -33,7 +33,7 @@ In the example, you can use |keyName12A=12| to set this up.
 #### Definition in danoni_setting.js
 - Using `g_keyObj.keyTransPattern`, set the alternative key.
 ```javascript
-g_keyObj.keyTransPattern['12'] = `12A`; // If the keys in difData is 12key, read as "12Akey"
+g_keyObj.keyTransPattern['12'] = `12A`; // If the key type in difData is 12key, read as "12Akey"
 ```
 - Redefine 12key as 12Akey by means of a custom key definition.  
 The 12key work will read the key settings as a 12Akey work, but will remain 12key on the display because of the |keyName12A=12|.
@@ -58,5 +58,5 @@ g_presetObj.keysData = `
 `;
 ```
 ## Related pages
-- [Keys' Specification](keys)
-- [Custom key template](tips-0004-extrakeys)
+- [Key type's Specification](keys)
+- [Custom key types template](tips-0004-extrakeys)

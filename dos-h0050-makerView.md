@@ -18,8 +18,8 @@ Default is `false` (do not display).
 
 |Value|Default|Description|
 |----|----|----|
-|false|*|Maker display by chart only for result copy<br>High score key entry in LocalStorage: number of keys + chart name|
-|true||Expand the display of creators by chart to the settings and results screen<br>High score key items in LocalStorage: number of keys + chart name + creator name|
+|false|*|Maker display by chart only for result copy<br>High score key entry in LocalStorage: key type + chart name|
+|true||Expand the display of creators by chart to the settings and results screen<br>High score key items in LocalStorage: key type + chart name + creator name|
 
 ### Related pages
 - [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information 

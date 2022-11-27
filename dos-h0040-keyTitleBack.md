@@ -15,7 +15,7 @@ It takes precedence over [keyRetryX_Y](keys), which is a per-key setting.
 
 ### 関連項目
 - [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) Key code for shortcut key to perform retry
-- [Keys' specification](keys) [:pencil:](keys/_edit)
+- [Key type's specification](keys) [:pencil:](keys/_edit)
 
 ### Related pages
 

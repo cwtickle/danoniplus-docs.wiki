@@ -18,13 +18,13 @@
 
 ### Overview
 Describe chart information. First, specify each chart with "$" delimiters (newline delimiters are also available after ver27.5.0). 
-Then, specify the number of keys, chart name, etc., separated by commas. 
+Then, specify the key type, chart name, etc., separated by commas. 
 The comma delimiters are as follows. 
-(You can also specify the number of keys, but it is better to specify at least the number of keys.) 
+(You can also specify the key type, but it is better to specify at least the key type.) 
 
 |Items|Example|Description|Default Setting|
 |----|----|----|----|
-|1|11W|Specifies the number of keys in the target chart.|7|
+|1|11W|Specifies the key type in the target chart.|7|
 |2|Normal|Specify the name of the target chart. If you put the creator's name after two colons, the creator's name will be displayed in the result copy and other pages (the creator's name is optional).|Normal|
 |3|3.5|Specifies the initial speed of the target chart.|3.5|
 |4|70|Specify the quota rate from 0 to 100 for the target chart. 0 means that the game is over when the number of lives reaches 0. If "x" is specified, the game is life-based and the amount of life increase/decrease is the same regardless of the number of arrows.|x|

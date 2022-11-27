@@ -165,7 +165,7 @@
 - ⭐ Implemented a function that allows scroll expansion and assist settings for individual key configuration patterns. ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
 - ⭐ Added partial scroll extension for 9ikey, 17key. ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
 - ⭐ Support abbreviation specification for custom key pattern settings. ( PR [#1164](https://github.com/cwtickle/danoniplus/pull/1164) )
-- 🛠️ Changed so that when the same setting is specified twice when using custom keys for scroll expansion and assist settings, it will not be registered in the list twice. ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
+- 🛠️ Changed so that when the same setting is specified twice when using custom key types for scroll expansion and assist settings, it will not be registered in the list twice. ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.2.1...v24.3.0#files_bucket)
@@ -216,7 +216,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.0/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.0...support/v24#files_bucket) 
 - ⭐ Added the ability to switch between English and Japanese for various messages. ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
 - ⭐ Added shuffle name to the name of the chart on the play screen. ( PR [#1141](https://github.com/cwtickle/danoniplus/pull/1141) )
-- ⭐ Changed so that settings will be inherited even when moving to other keys if the corresponding expansion scroll is present. ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
+- ⭐ Changed so that settings will be inherited even when moving to other key types if the corresponding expansion scroll is present. ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
 - ⭐ Added the ability to change the name of the setting for assisted play. ( PR [#1143](https://github.com/cwtickle/danoniplus/pull/1143) )
 - 🛠️ Changed the vertical length of the warning message frame to be determined in conjunction with the message wrapping. ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
 - 🛠️ Refactor some source codes related to setting transfer. ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )

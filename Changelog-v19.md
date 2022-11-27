@@ -185,7 +185,7 @@
 ## v19.4.1 ([2021-02-06](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.4.1/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.4.1...support/v19#files_bucket) 
 - ⭐ Support for changing the placement location of work html. ( PR [#955](https://github.com/cwtickle/danoniplus/pull/955), [#959](https://github.com/cwtickle/danoniplus/pull/959) )
-- ⭐ Implemented Enter rice ball as left side in 8key and 12key mode. ( PR [#957](https://github.com/cwtickle/danoniplus/pull/957) )
+- ⭐ Implemented Enter Onigiri as left side in 8key and 12key mode. ( PR [#957](https://github.com/cwtickle/danoniplus/pull/957) )
 - 🐞 Fixed a code error in the *changeStyle* function. ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) ) <- :boom: [**v17.1.0**](Changelog-v17#v1710-2020-09-28)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.4.1)

@@ -2,14 +2,14 @@
 
 # Key Types (Finger-moving)
 - A pattern in which the hand is moved dynamically and finger movement is present. 
-It is in the form of a composite of multiple keys, and using this finger movement in the flow of the music or at points in the music can create a strong impression. 
+It is in the form of a composite of multiple key types, and using this finger movement in the flow of the music or at points in the music can create a strong impression. 
 Arrows falling from above and below are also a feature of this pattern. 
-There are many derived keys, including 11key. 
+There are many derived key types, including 11key. 
 
 ## About Mov Levels
 - On some websites, such as the Difficulty Chart, there are symbols from A to G, separately from the difficulty level.  
 These are called "Mov Levels," and are the hand movement/Alt component of finger-movement keys (including 17-key keys), separately from the difficulty. 
-It does not depend on the difficulty of the chart, but rather on the technique required for the finger-movement type keys.
+It does not depend on the difficulty of the chart, but rather on the technique required for the finger-movement key types.
 
 - For more information, please also see the following page (Japanese). ⇒ [About Mov Level Criteria](https://cw7.sakura.ne.jp/howto/11key_mov.html)
 
@@ -32,10 +32,10 @@ Right-hand movement," in which the 5key section (arrow keys) and the right side 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key11L.png" width="80%">
 
 - 11Lkey, the left-hand version of 11key, has a habitual key configuration with seven or eight keys handled by the left hand. 
-The keys on the left hand side are all adjacent to each other and within easy reach if you need to move around a bit. 
+The key types on the left hand side are all adjacent to each other and within easy reach if you need to move around a bit. 
 Taking advantage of this, simultaneous pressing across the top and bottom (two-dimensional placement) is effective in creating a strong impression, which is a characteristic of this key.  
 
-- Compared to the 11key, it is easier to move the fingers, so there are many charts that make full use of the entire 11 keys, rather than changing according to the situation.
+- Compared to the 11key, it is easier to move the fingers, so there are many charts that make full use of the entire 11key, rather than changing according to the situation.
 
 ## 13key [TriplePlay]
 [ Multikeys' database : [13key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=13) ]
@@ -44,7 +44,7 @@ Taking advantage of this, simultaneous pressing across the top and bottom (two-d
 
 - The 13key has a form that looks like a combination of the 5key and 9Akey. 
 It is also called triple play because it has three pairs of arrow keys. 
-This key can be expressed differently from 11key by using both up-arrow keys that the lower 9Akey has.
+This key type can be expressed differently from 11key by using both up-arrow keys that the lower 9Akey has.
 
 ## 15Akey
 [ Multikeys' database : [15Akey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15A) ]
@@ -61,7 +61,7 @@ It has the features of both, and is a greedy key configuration that allows the d
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key15B.png" width="80%">
 
 - The 15Bkey is configured like a 9Akey on top of a 7key. 
-The characteristics of the 11Lkey, which is easy to move, allow this key to move running up and down.
+The characteristics of the 11Lkey, which is easy to move, allow this key type to move running up and down.
 
 ## 14ikey
 [ Multikeys' database : [14ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=14i) ]
@@ -69,7 +69,7 @@ The characteristics of the 11Lkey, which is easy to move, allow this key to move
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key14i.png" width="80%">
 
 - 14ikey in the form of a combination of 7ikey and 7key.  
-Originally part of a key change work, it is now an independent key.  
+Originally part of a key type change work, it is now an independent key.  
 
 - In addition to the 11key move, this key allows 11L-like moves between SDF/ZXC.  
 Due to the key placement and 11L, some plays can be seen to reverse or key-convert "ZXC" to "WER".
@@ -80,9 +80,9 @@ Due to the key placement and 11L, some plays can be seen to reverse or key-conve
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key16i.png" width="80%">
 
 - 16ikey in the form of a combination of 7ikey and 9Bkey. 
-Originally part of a key change work, it is now an independent key. 
+Originally part of a key type change work, it is now an independent key. 
 
-- In addition to the movement of 11key and the two-dimensional placement of 14ikey, this key has the luxury of the dynamic placement of 9Bkey. It has a variety of expressive possibilities.
+- In addition to the movement of 11key and the two-dimensional placement of 14ikey, this key type has the luxury of the dynamic placement of 9Bkey. It has a variety of expressive possibilities.
 
 ----
 

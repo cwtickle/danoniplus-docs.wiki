@@ -1,7 +1,7 @@
 [<- Home](./) || [Fingering](AboutKeys-fingering) | [Balance](AboutKeys-balance) | [Finger-moving](AboutKeys-finger-movement) | [Scratch](AboutKeys-scratch) | [Original](AboutKeys-customKeys)
 
 # Key Types (Scratch)
-- This pattern has scratch-like keys such as Enter. 
+- This pattern has scratch-like key types such as Enter. 
 In *Dancing Onigiri*, there are already onigiri, so the addition of a +α key allows for a different expression.
 
 ## 8key

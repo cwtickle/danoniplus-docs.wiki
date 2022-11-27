@@ -1,4 +1,4 @@
-# Keys' Specification
+# Key type's Specification
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys1.png" width="400">
 
 Each key in *Dancing Onigiri* "CW Edition" consists of a combination of a key and a pattern.  
@@ -7,12 +7,12 @@ The following indicates that the pattern is the 1st (0th) of 11 keys.
 pos<b>11</b>_<b>0</b>
 </pre>
 
-The pattern setups belonging to the same key are similar, but they are They are treated as completely different keys. Settings can also be changed individually. 
+The pattern setups belonging to the same key type are similar, but they are treated as completely different key types. Settings can also be changed individually. 
 The order in which the arrays are listed must always be listed **left to right, top to bottom**.  
 
 |Settings|Meaning|Details|
 |----|----|----|
-|keyNameX|Key Number Name|Name of the number of keys. If unspecified, it will be X.|
+|keyNameX|Key type's Name|Name of the key type. If unspecified, it will be X.|
 |minWidthX|Minimum width|The minimum width in pixels that the corresponding key will reserve. Default is 600px.|
 |charaX_Y|Read variable prefix|Represents a string that precedes _data, such as left_data, down_data, etc.|
 |colorX_Y|Arrow color assignment|Assign the color code described in "setColor" in the score data. Normally, 0 to 4 are available, and the color corresponding to the number in the "setColor" array is assigned as the initial color.|
@@ -32,7 +32,7 @@ The order in which the arrays are listed must always be listed **left to right, 
 
 ## Example (11key case)
 
-Let's look specifically at an example of pattern 0 (first) of 11 keys. 
+Let's look specifically at an example of pattern 0 (first) of 11key. 
 The set values look like this. The order is left to right, top to bottom.  
   
 |Settings|Value|
@@ -49,7 +49,7 @@ In this case, you can load the following chart format. (numbers are omitted)
 |color11_0|[3, 3, 3, 3, 0, 1, 0, 2, 0, 1, 0]|
 |setColor|#cc99ff, #ffccff, #ffffff, #ffff99, #ff9966|
 
-In the top image, the upper row is 3 (=#ffff99, yellow), the The odd-numbered ones in the bottom row are 0 (=#cc99ff, purple), the even-numbered ones are 1 (=#ffccff, pink), and the rice balls are 2 (=#ffffff, white).  
+In the top image, the upper row is 3 (=#ffff99, yellow), the The odd-numbered ones in the bottom row are 0 (=#cc99ff, purple), the even-numbered ones are 1 (=#ffccff, pink), and the Onigiris are 2 (=#ffffff, white).  
 
 
 |Settings|Value|
@@ -83,14 +83,14 @@ Note that KeyCode is deprecated and internally converted to [KeyboardEvent.code]
 keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32, 0], [74, 0], [75, 0], [76, 0]],
 ```
 
-## Custom Keys
+## Custom key types
 
-If you want to publish your own key, you need to describe it in the score data. 
+If you want to publish your own key type, you need to describe it in the chart data. 
 The basic idea is exactly the same as above, but the description method is slightly different. 
-If necessary, please also refer to [custom key templates](tips-0004-extrakeys).
+If necessary, please also refer to [custom key types template](tips-0004-extrakeys).
 
 ### keyExtraList
-List of keys to add. You can add as many keys as you like, separated by commas. 
+List of key types to add. You can add as many key types as you like, separated by commas. 
 Since ver 26.2.0, only the settings for each work are optional.
 <pre>
 |keyExtraList=6|
@@ -101,8 +101,8 @@ No delimiter. Specify concrete values as they are.
 
 ### appendX
 Specify `true` to use the notation to append the key pattern to an existing key.  
-This is not normally used for custom keys.  
-See also "About setting pattern appending for existing keys" below.
+This is not normally used for custom key types.  
+See also "About setting pattern appending for existing key types" below.
 
 ### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX
 Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, and shuffleX_Y.
@@ -153,9 +153,9 @@ If there are multiple key patterns, separate them with "$".
 |scrollX|scroll6=Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1$Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1|
 |assistX|assist6=Onigiri::0,0,0,0,0,1/AA::0,0,0,1,1,1$...|
 
-### Abbreviation spec in Custom Keys
+### Abbreviation spec in Custom key types
 Since ver24.3.0 or later, we have added a setting that allows you to bring in the entire specification of another pattern, provided that the settings are exactly the same. 
-Specify in the format `(number of target keys)_(pattern number - 1)`. 
+Specify in the format `(target key types)_(pattern number - 1)`. 
 However, **blank** and **transKey** are not supported for abbreviation spec. They must be specified as before.
 
 In the example below, `6_0` represents bringing the same settings as pattern 1 of 6key.
@@ -175,12 +175,12 @@ If written without abbreviation, it is equivalent to the following.
 |keyCtrl6=75,79,76,80,187,32/0$75,79,76,80,187,32/0|
 ```
 
-### About setting up additional patterns for existing keys
-Since ver. 27.6.0, it is possible to add a key pattern to an existing key while maintaining its settings. 
-The key pattern description for existing keys can be omitted by specifying |appendX=true| (where X is an existing key).
+### About setting up additional patterns for existing key types
+Since ver27.6.0, it is possible to add a key pattern to existing key types while maintaining its settings. 
+The key pattern description for existing key types can be omitted by specifying |appendX=true| (where X is an existing key).
 
 When using the abbreviation spec, the numbering of existing patterns must be considered. 
-In the following case, there are already 4 patterns from 12_0 to 12_3, so if you want to copy the first original designation, you need to specify `12_4`.
+In the following case, there are already 4 patterns from `12_0` to `12_3`, so if you want to copy the first original designation, you need to specify `12_4`.
 ```
 |keyExtraList=12|
 |minWidth12=675|
@@ -198,8 +198,8 @@ In the following case, there are already 4 patterns from 12_0 to 12_3, so if you
 ```
 
 ## Related Pages
-- [Custom key template](tips-0004-extrakeys)
-- [Overwrite key pattern of existing key](tips-0006-keypattern-update)
+- [Custom key types template](tips-0004-extrakeys)
+- [Overwrite key pattern of existing key types](tips-0006-keypattern-update)
 
 ## Changelog
 

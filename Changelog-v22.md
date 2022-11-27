@@ -90,7 +90,7 @@
 
 ## v22.4.1 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.4.1/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.4.1...support/v22#files_bucket) 
-- ⭐ Only for normal keys, the ability to change the summary of color groups is implemented. ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
+- ⭐ Only for normal key types, the ability to change the summary of color groups is implemented. ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
 - ⭐ Added 17key shuffle group. ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
 - 🛠️ Added message description for temporary change of shuffle group number and initial color to the lower left corner of the screen ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084), [#1086](https://github.com/cwtickle/danoniplus/pull/1086) )
 - 🐞 Corrected shuffle group error in 17key (pattern 2) ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)

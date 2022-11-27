@@ -7,7 +7,7 @@
 -> Priority chart header if specified : [wordAutoReverse](dos-h0069-wordAutoReverse)
 - Normally, the lyrics display is reversed when Reverse is specified under the following conditions. 
 Set how this setting is controlled.
-  - Limit to keys that do not interrupt up/down scrolling (5key, 7key, 7ikey, 9A/9Bkey, etc.)
+  - Limit to key types that do not interrupt up/down scrolling (5key, 7key, 7ikey, 9A/9Bkey, etc.)
   - Works for which the lyric display (wordRev_data / wordAlt_data) for reverse scroll extension is not set
   - When playback is started with Reverse: ON and Scroll: --- (not specified) on the SETTINGS screen
   - When all lyrics are displayed in single-level display
@@ -21,7 +21,7 @@ Set how this setting is controlled.
 |OFF||Do not invert lyrics display when reverse|
 |ON||Reverse the lyrics even if the condition is not met during Reverse [^1]|
 
-[^1]: If scroll extensions (Cross, Split, etc.) are set, or if wordRev_data is included, it will not be invertible. Keys that are not originally applied, such as 11key, and cases where lyrics are in two rows can be inverted.
+[^1]: If scroll extensions (Cross, Split, etc.) are set, or if wordRev_data is included, it will not be invertible. 
 
 ```javascript
 g_presetObj.wordAutoReverse = `auto`;

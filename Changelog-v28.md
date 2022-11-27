@@ -108,7 +108,7 @@
 
 ## v28.2.0 ([2022-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.0...support/v28#files_bucket)
-- ⭐ Implementation of color groups and shuffle groups for custom keys. ( PR [#1318](https://github.com/cwtickle/danoniplus/pull/1318) )
+- ⭐ Implementation of color groups and shuffle groups for custom key types. ( PR [#1318](https://github.com/cwtickle/danoniplus/pull/1318) )
 - 🛠️ Improved source code for key pattern change button. ( PR [#1320](https://github.com/cwtickle/danoniplus/pull/1320) )
 - 🐞 **C)** Fixed an issue where only two color groups and shuffle groups were available when the key pattern was *self*. ( PR [#1317](https://github.com/cwtickle/danoniplus/pull/1317), [#1319](https://github.com/cwtickle/danoniplus/pull/1319) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
 - 🐞 **C)** Fixed an issue in which color group and shuffle group settings were not taken over when data was not saved. ( PR [#1320](https://github.com/cwtickle/danoniplus/pull/1320) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
@@ -137,7 +137,7 @@
 
 ## v28.1.0 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.0...support/v28#files_bucket)
-- ⭐ Support for batch saving of color sets, color groups and shuffle groups by keys. ( PR [#1302](https://github.com/cwtickle/danoniplus/pull/1309) )
+- ⭐ Support for batch saving of color sets, color groups and shuffle groups by key types. ( PR [#1302](https://github.com/cwtickle/danoniplus/pull/1309) )
 
 <img src="https://user-images.githubusercontent.com/44026291/193415334-80a2e988-9576-4481-9eb0-4c3d2babdbca.png" width="50%">
 
