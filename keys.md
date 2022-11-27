@@ -1,4 +1,4 @@
-# Key type's Specification
+# Key type's specification
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys1.png" width="400">
 
 Each key type in *Dancing Onigiri* "CW Edition" consists of a combination of a key type and a key pattern.  

@@ -267,5 +267,5 @@ map=11110121212133331111
 </details>
 
 ## Related pages
-- [Key type's Specification](keys)
+- [Key type's specification](keys)
 - [Overwrite key pattern of existing key](tips-0006-keypattern-update)

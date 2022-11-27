@@ -58,5 +58,5 @@ g_presetObj.keysData = `
 `;
 ```
 ## Related pages
-- [Key type's Specification](keys)
+- [Key type's specification](keys)
 - [Custom key types template](tips-0004-extrakeys)
