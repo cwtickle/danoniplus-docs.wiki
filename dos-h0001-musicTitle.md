@@ -14,7 +14,7 @@
 |musicTitleJa=クレマ,木下たまき,https://...|
 ```
 ### Overview
-Describes song information. 
+Describes music and artist information. 
 Specify "music title", "artist name", and "artist's website URL" separated by commas. 
 You can also specify the second and subsequent music name by separating them with "$" since ver4.0.0 (new line separators are also available since ver27.5.0).
 
@@ -32,7 +32,7 @@ You can also specify the second and subsequent music name by separating them wit
 |3|https://github.com/|artist's website URL||
 |4||Specify the music title. <br>This item is available only when `0` (first track) is specified in [musicNo](dos-h0012-musicNo).<br>Specify if you want to separate the display of the first music title from the music title displayed in the title display.<br>The music title specified here has priority outside of the title screen display.||
 
-For the line break tags for the song titles in items 1 and 4, the tags differ depending on whether they are displayed on a single line.
+For the line break tags for the music titles in items 1 and 4, the tags differ depending on whether they are displayed on a single line.
 
 #### The case of replacing by single-byte spaces (conventional method. Wrap with &lt;br&gt;)
 ```
