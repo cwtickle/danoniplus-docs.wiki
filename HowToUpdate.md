@@ -12,7 +12,7 @@ You can check the version on the title screen when you start Dancing Onigiri. (I
 ## How to upgrade (when downloading from Changelog)
 2. go to [Changelog](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest). 
 In the "**Files changed**" section, you will find a list of files that should be updated this time.
-Check the "destination directory", "name of the file", and "last modified version of the file".
+Check the "destination directory", "file name", and "last modified version of the file".
 All files **whose "last modified" version is greater than the current version** are to be updated.
 
 <img src="https://user-images.githubusercontent.com/44026291/204007342-0ec1f7fc-9ff2-4bf8-94e6-924601254fe5.png" width="50%">
@@ -20,10 +20,10 @@ All files **whose "last modified" version is greater than the current version** 
 Normally, you only need to download "danoni_main.js".
 If other files are also covered by the above, download them together. 
 
-3. Save (copy) the contents of the [css][js] folder located directly under the [danoniplus] directory (the directory directly under the download) to the desktop, etc. 
+3. Save (copy) the contents of the [css][js] directory located directly under the [danoniplus] directory (the directory directly under the download) to the desktop, etc. 
 
-4. overwrite the files downloaded in step 2 into the [css][js] directory.
-The destination directory is listed in the "Files changed" folder field.
+4. Overwrite the files downloaded in step 2 into the [css][js] directory.
+The destination directory is listed in the "Files changed" directory.
 
 5. Start Dancing Onigiri and if the version number is newer, the upgrade is complete.  
 Play through the game and if there are no problems, use the game as is. 
@@ -46,11 +46,11 @@ npm update danoniplus@26.1.2
 
 ## Symbols used on the Changelog
 - Dancing Onigiri "CW Edition" is divided into the following categories so that changes can be clearly identified.  
-- The changes are linked to the relevant Pull Request/Issue number.
+- The changes are linked to the relevant Pull Request or Issue number.
 
 |-|Name|Description|
 |----|----|---|
 |:arrows_clockwise:|**Files changed**|Describe the list of files that have been changed most recently and the download links. **This is an important item for version upgrades**. |
 |:star:|**New Features**|Describes new features.|
-|:hammer_and_wrench:|**Improvements**|This is described when the code is not a new feature, but the structure of the code has been revised.|
-|:lady_beetle:|**Bug Fixes**|Describes when a bug in the previous version has been corrected.|
+|:hammer_and_wrench:|**Improvements**|Described when the code is not a new feature, but the structure of the code has been revised.|
+|:lady_beetle:|**Bug Fixes**|Described when a bug in the previous version has been corrected.|
