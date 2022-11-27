@@ -34,7 +34,7 @@ Both have different names, but the usage is the same.
 |----|----|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Added a method for specifying mathematical expressions for frame count and speed change.|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Eliminate distinction between speed_data and speed_change by key type|
-|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implement comment line|
+|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implemented comment line|
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|- Supports line feed delimitation for each set, and arbitrarily changes commas at the end of lines when line feed is delimited.|
 |[v1.0.0<br>(v0.39.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 

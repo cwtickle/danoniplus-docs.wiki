@@ -152,13 +152,13 @@ For motions other than the title motion, if not specified, e.g., for the result 
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Implementation of background and mask motions (backAlt_data, maskAlt_data) for scroll extension settings|
 |[v9.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.1.0)|- Added background and mask motion application order settings (similar to result motion)|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Result motion settings by chart are implemented.|
-|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Result motion for failed attempts implemented.<br>- Implement comment line|
+|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Result motion for failed attempts implemented.<br>- Implemented comment line|
 |[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|- Depth "ALL" (clear all) was implemented for display erasure.|
 |[v7.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.6.0)|- Extended loop and frame jumps for title and result motions|
-|[v6.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.3.0)|- Implement title motion (masktitle_data), result motion (backresult_data, maskresult_data)<br>- Implementation of background and mask motion for reverse (backRev_data, maskRev_data)|
-|[v4.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.7.0)|- Implement loop and frame jump for title motion (backtitle_data)|
-|[v4.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.0)|- Implement title motion (backtitle_data)|
-|[v4.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.0)|- Implement mask display (mask_data)|
+|[v6.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.3.0)|- Implemented title motion (masktitle_data), result motion (backresult_data, maskresult_data)<br>- Implementation of background and mask motion for reverse (backRev_data, maskRev_data)|
+|[v4.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.7.0)|- Implemented loop and frame jump for title motion (backtitle_data)|
+|[v4.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.0)|- Implemented title motion (backtitle_data)|
+|[v4.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.0)|- Implemented mask display (mask_data)|
 |[v1.0.0<br>(v0.67.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|Background display (back_data) Initial implementation|
 
 | [< Lyrics display](dos-e0003-wordData) | **Background and mask motion** | [Arrow and freeze-arrow motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0005-motionData) |

@@ -92,7 +92,7 @@ This control setting can be configured in [chart header or danoni_setting.js](do
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and depth|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Implementation of lyrics display for scroll extension setting (wordAlt_data)|
 |[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|- Implementation of lyrics display for reverse (wordRev_data)|
-|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implement comment line|
+|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implemented comment line|
 |[v5.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0)|- Changed so that the number of frames to fade in and out of lyrics can be specified only for each set of line breaks (added a fourth item for lyric changes).|
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|- Supports line break separations for each set, and arbitrarily changes the comma at the end of lines when line breaks are used.|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|

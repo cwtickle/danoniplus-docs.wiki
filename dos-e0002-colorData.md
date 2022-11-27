@@ -73,7 +73,7 @@ The color change specifies an arrow number indicating the target. The specificat
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|- Define arrow numbers 1000 and above (support for key numbers greater than 20)|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and arrow numbers|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|- Gradient description supported|
-|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implement comment line|
+|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implemented comment line|
 |[v7.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.1.0)|- Changed timing of individual color changes when freeze arrow hits|
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|- Supports line break separations for each set, and arbitrarily changes the comma at the end of lines when line breaks are used.|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|

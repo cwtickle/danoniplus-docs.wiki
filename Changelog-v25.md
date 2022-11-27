@@ -153,7 +153,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.0/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.0...support/v25#files_bucket) 
 - ⭐ Removed the two-file limit for *customjs* and *skinType*. ( PR [#1191](https://github.com/cwtickle/danoniplus/pull/1191) )
 - ⭐ Changed custom functions, *XXXInit*, *XXXInit2*, etc., so that *XXXInit2* can be called directly without *XXXInit*. ( PR [#1191](https://github.com/cwtickle/danoniplus/pull/1191) )
-- ⭐ Implement settings to load your own css files. ( PR [#1193](https://github.com/cwtickle/danoniplus/pull/1193) )
+- ⭐ Implemented settings to load your own css files. ( PR [#1193](https://github.com/cwtickle/danoniplus/pull/1193) )
 - 🛠️ Set alternate key for Ascii Art part of 14i, 16ikey. ( PR [#1192](https://github.com/cwtickle/danoniplus/pull/1192) )
 
 <img src="https://user-images.githubusercontent.com/44026291/149642999-a7ff5c38-ad49-4faa-89b6-f19809701885.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/149643087-4d7f6966-2166-4eb0-9eff-97de9f615ec5.png" width="45%">
