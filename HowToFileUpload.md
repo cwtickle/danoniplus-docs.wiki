@@ -15,7 +15,7 @@
 2. [FFFTP](https://github.com/ffftp/ffftp)
 
 ### Complete Directory of Works
-- The files under the [danoniplus] folder are the target files. The first time, all files under the folder must be uploaded to the server. After the second time, "page files (html)" and "music files (mp3, wav, ogg)" (or score files (txt) if the files are separated) will be fine. (or score files (txt) if the files are separated).
+- The files under the [danoniplus] directory are the target files. The first time, all files under the directory must be uploaded to the server. After the second time, "page files (html)" and "music files (mp3, wav, ogg)" (or score files (txt) if the files are separated) will be fine. (or score files (txt) if the files are separated).
 
 ## Publication Procedure
 - This section shows the procedure when "WinSCP" is used as the file transfer software.
@@ -34,12 +34,12 @@ No special settings are required.
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload3.png" width="70%">
 
 ### 3. File upload
-- The left side represents the computer and the right side represents the server side. Basically, files and folders on the left side can be dragged and dropped to the right side. Drag and drop (select a file or folder with the mouse, move it to the right, and release it at the destination), and it will be reflected on the Web.
-- Moving folders is almost the same as using Explorer.
+- The left side represents the computer and the right side represents the server side. Basically, files and directories on the left side can be dragged and dropped to the right side. Drag and drop (select a file or directory with the mouse, move it to the right, and release it at the destination), and it will be reflected on the Web.
+- Moving directories is almost the same as using Explorer.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload4.png" width="90%">
 
-- For *Dancing Onigiri* "CW Edition" The folder hierarchy must be the same as on the computer as shown below.
+- For *Dancing Onigiri* "CW Edition" The directory hierarchy must be the same as on the computer as shown below.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload5.png" width="80%">
 

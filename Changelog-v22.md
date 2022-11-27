@@ -82,7 +82,7 @@
 - ⭐ Partial support for adding character images. ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090) )
 - 🛠️ Relaxed key repeat prohibition outside of main screen. ( PR [#1088](https://github.com/cwtickle/danoniplus/pull/1088) )
 - 🛠️ The button to open/close the chart details was changed so that it also works by right-clicking. ( PR [#1089](https://github.com/cwtickle/danoniplus/pull/1089) )
-- 🛠️ Image folder organization, svg file output source file included ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090) )
+- 🛠️ Image directory organization, svg file output source file included ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.4.1...v22.5.1#files_bucket)

@@ -50,7 +50,7 @@
 
 ## v24.6.8 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.8))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.8/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.8...support/v24#files_bucket) 
-- 🐞 **B)** Fixed an issue that may not be able to start when a folder name contains single-byte spaces or double-byte characters. ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v24.6.6**](Changelog-v24#v2466-2022-04-10)
+- 🐞 **B)** Fixed an issue that may not be able to start when a directory name contains single-byte spaces or double-byte characters. ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v24.6.6**](Changelog-v24#v2466-2022-04-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.8)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.7...v24.6.8#files_bucket)

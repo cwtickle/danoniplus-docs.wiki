@@ -26,7 +26,7 @@
 
 ## Notes
 - Not all chart data can be used. 
-Cannot be used where numbers, folder paths, etc. are specified.  
+Cannot be used where numbers, directory paths, etc. are specified.  
 - Designations such as pictograms (&#x1f603;`&#x1f603;`) should be used as they are. 
 There is no need to replace `&`.
 

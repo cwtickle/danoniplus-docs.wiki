@@ -12,7 +12,7 @@
 ```
 
 ### Overview
-Specify the name of the folder where the music files will be stored. The default is the "music" folder. 
+Specify the name of the directory where the music files will be stored. The default is the "music" directory. 
 
 ### Related pages
 - [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name

@@ -22,10 +22,10 @@
 
 ## Overview of creating charts
 
-1. Save the source set to any folder.  
+1. Save the source set to any directory.  
 2. Use [danoni/danoni0.html] as a reference to create an HTML base.  
 At a minimum, the following description is required. (Copy and paste available)    
-Place the save destination in the [danoni] folder or any folder in the same hierarchy.  
+Place the save destination in the [danoni] directory or any directory in the same hierarchy.  
 Detailed settings are possible in the charts header.  
 See [Charts Header Specification](dos_header) for details.  
 ```html
@@ -46,7 +46,7 @@ See [Charts Header Specification](dos_header) for details.
         musicTitle: Music information
         difData: Chart information (Specify in order of number of keys, chart name, initial speed.
                  You can specify multiple charts with $ separator.)
-        musicUrl: Specify the music file name to be stored in the [music] folder.
+        musicUrl: Specify the music file name to be stored in the [music] directory.
         tuning: Maker information
     //-->
     <input type="hidden" name="dos" id="dos" value='
@@ -73,7 +73,7 @@ See [Charts Header Specification](dos_header) for details.
 </html>
 ```
 
-3. Place the music file in the [music] folder.  
+3. Place the music file in the [music] directory.  
 Replace the description of |musicUrl=nosound.mp3| in the HTML file described in 2.   
 with the name of the saved music file.  
 

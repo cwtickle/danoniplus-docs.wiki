@@ -194,7 +194,7 @@
 - 🛠️ Refactor the source code in on-mouse descriptions for Speed, Adjustment. ( PR [#1099](https://github.com/cwtickle/danoniplus/pull/1099) )
 - 🛠️ Added buttons to turn right and left when changing default image set. ( PR [#1097](https://github.com/cwtickle/danoniplus/pull/1097) )
 - 🛠️ Unify default character encoding of sample HTML to UTF-8. ( PR [#1094](https://github.com/cwtickle/danoniplus/pull/1094) )
-- 🐞 Fixed an issue with arrow image in classic folder not being transparent png. ( PR [#1097](https://github.com/cwtickle/danoniplus/pull/1097) )
+- 🐞 Fixed an issue with arrow image in classic directory not being transparent png. ( PR [#1097](https://github.com/cwtickle/danoniplus/pull/1097) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.1...v23.0.0#files_bucket)

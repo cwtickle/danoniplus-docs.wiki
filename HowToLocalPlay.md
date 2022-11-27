@@ -53,7 +53,7 @@ For example, if you want to check the file located at `C:\danoniplus\danoni\dano
 ![81-14xampp](https://github.com/cwtickle/danoniplus/wiki/wiki/81-14xampp.png)
 
 - When replacing "danoni_main.js", the cache may still be present.
-Please do a super reload (Ctrl + F5) or place the .htaccess file in the folder specified in the DocumentRoot.
+Please do a super reload (Ctrl + F5) or place the .htaccess file in the directory specified in the DocumentRoot.
 The contents of the file should be described as follows.
 ```
 FileEtag None

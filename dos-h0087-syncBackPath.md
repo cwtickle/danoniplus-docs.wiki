@@ -3,7 +3,7 @@
 | [<- baseBright](dos-h0081-baseBright) | **syncBackPath** || [customTitleUse ->](dos-h0025-customTitleUse) |
 
 ## syncBackPath
-- Setting the reference basis folder for images used in background and mask motion
+- Setting the reference basis directory for images used in background and mask motion
 - **Common setting -> **[g_presetObj.syncBackPath](dos-s0002-customFile)**
 
 ### Usage

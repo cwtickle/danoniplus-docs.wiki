@@ -29,7 +29,7 @@ The method of specifying the current directory, etc. is the same as that of the 
 g_presetObj.customCss = `danoni_custom.css`;
 ```
 
-### g_presetObj.syncBackPath - Setting the base folder for image paths used in background and mask motion
+### g_presetObj.syncBackPath - Setting the base directory for image paths used in background and mask motion
 -> Priority chart header if specified : [syncBackPath](dos-h0087-syncBackPath)
 - The method of specifying the image path to be used for background/mask motion. This is a setting to match the current directory specification, such as *customjs* or *skinType*. Enable with `true`.
 ```javascript
@@ -41,7 +41,7 @@ g_presetObj.syncBackPath = true;
 |Version|Change details|
 |----|----|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetSkinType -> g_presetObj.skinType<br>　- g_presetCustomJs -> g_presetObj.customJs<br>　- g_presetCustomCss -> g_presetObj.customCss|
-|[v25.4.0](Changelog-v25#v2540-2022-01-22)|- Added reference folder setting (g_presetSyncBackPath) for image paths used in background and mask motion|
+|[v25.4.0](Changelog-v25#v2540-2022-01-22)|- Added reference directory setting (g_presetSyncBackPath) for image paths used in background and mask motion|
 |[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Implement default custom Css files setting (g_presetCustomCss)|
 |[v19.3.0](Changelog-v19#v1930-2021-01-30)|- Implement default skin/custom Js settings (g_presetSkinType, g_presetCustomJs)|
 

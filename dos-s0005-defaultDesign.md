@@ -21,20 +21,20 @@ g_presetObj.customDesignUse = {
 ### g_presetObj.imageSets - Setting the default image set
 -> Priority chart header if specified : [imgType](dos-h0082-imgType)
 - Use this function if you want to change the basic images such as arrows, freeze arrows, etc. specified by default. 
-Create a subfolder in the [img] folder and store a set of images there before use. 
-Specify `subfolder name, extension, image rotation (true or false), and step interval at Flat` in this order. 
+Create a subdirectory in the [img] directory and store a set of images there before use. 
+Specify `subdirectory name, extension, image rotation (true or false), and step interval at Flat` in this order. 
 *Please also see [imgType](dos-h0082-imgType) for details.
 
 ```javascript
 g_presetObj.imageSets = [`classic,png`, `classic-thin,png`, `note,svg,true,10`];
-// First: A set of basic images in the "classic" folder with the "png" extension.
-// Second: A set of basic images in the "classic-thin" folder, with the "png" extension
-// Third: A set of basic images in the "notes" folder, with the "svg" extension.
+// First: A set of basic images in the "classic" directory with the "png" extension.
+// Second: A set of basic images in the "classic-thin" directory, with the "png" extension
+// Third: A set of basic images in the "notes" directory, with the "svg" extension.
 ```
 
 |No|Example|Description|
 |----|----|----|
-|1|classic|The subfolder name of the image set to use. Default is `blank` (use images directly under img folder).|
+|1|classic|The subdirectory name of the image set to use. Default is `blank` (use images directly under img directory).|
 |2|png|Extension of the image set to be used. Default is svg format.|
 |3|true|Rotate image or not. Default is true (rotate). This option is present because rotation is not necessary for objects that have no orientation relationship, such as arrows.|
 |4|10|Step spacing when Flat. Default is 50 (arrow size). When Scroll is Flat, two bars are provided instead of a step zone, and the spacing between the two bars can be set in px.|
@@ -49,7 +49,7 @@ g_presetObj.overrideExtension = `svg`;
 
 ### g_presetObj.customImageList - List of images to be additionally specified
 -> Priority chart header if specified : None
-- The image set here can be used for the name set in stepRtnX_Y by storing it in the img folder with the specified name (i.e., available as a character).
+- The image set here can be used for the name set in stepRtnX_Y by storing it in the img directory with the specified name (i.e., available as a character).
 
 For instance, if you specify `ball`, you need to prepare the following images.  
 - ball.svg, ballShadow.svg, ballStepHit.svg (can be changed to png by setting g_presetOverrideExtension to png)
