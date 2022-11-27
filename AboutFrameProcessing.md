@@ -18,7 +18,7 @@ The amount of movement is counted backward until it exceeds the drawing area, an
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/frameprocess2.png" width="90%">
 
 ## Pseudo fractional frames for "Adjustment" by adjusting music playback position
-- The Adjustment width is pseudo-fractional frames in units of 0.1 frame by adjusting the music playback position. This is because the music playback position can be expressed in milliseconds, not frames.
+- The "Adjustment" width is pseudo-fractional frames in units of 0.1 frame by adjusting the music playback position. This is because the music playback position can be expressed in milliseconds, not frames.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0008-02.png" width="90%">
 

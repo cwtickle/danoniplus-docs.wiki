@@ -376,8 +376,8 @@
   - lblSlow [[lbl.j_slow](obj-v0015-g_lblNameObj)] - Slow (Label)
   - lblFastS - Fast count
   - lblSlowS - Slow count
-  - lblAdj [[lbl.j_adj](obj-v0015-g_lblNameObj)] - Estimated Adjustment value (Label)
-  - lblAdjS - Estimated Adjustment value
+  - lblAdj [[lbl.j_adj](obj-v0015-g_lblNameObj)] - Estimated "Adjustment" value (Label)
+  - lblAdjS - Estimated "Adjustment" value
   - lblRank - Rank
   - lbl*Judge*L1 - High score difference (left bracket)
   - lbl*Judge*LS - High score difference value
