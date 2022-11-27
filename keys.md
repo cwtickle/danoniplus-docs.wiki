@@ -113,8 +113,8 @@ In the case of keyCtrl, the alternate key designations are separated by a slash 
 Since ver 28.2.0, multiple patterns can be created with the same key pattern separated by a slash (/).
 ```
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0|  <- Slash to pluralize
-|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0| <- Pluralization & specify for each key pattern ($ delimited)
-|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$8i_0| <- Multiple & specify for each key pattern ($ delimited, abbreviated specification)
+|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0| <- Pluralization & specify for each key pattern ("$" delimited)
+|shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$8i_0| <- Multiple & specify for each key pattern ("$" delimited, abbreviated specification)
 ```
 
 ### divX
@@ -207,7 +207,7 @@ In the following case, there are already 4 patterns from 12_0 to 12_3, so if you
 |----|----|
 |[v28.2.0](Changelog-v28#v2820-2022-10-04)|- Support for multiple custom key definitions (colorX,shuffleX) with the same key pattern.|
 |[v27.6.0](Changelog-v27#v2760-2022-06-07)|- Added key pattern append setting (appendX)|
-|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Some custom key definitions (colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX) support newline delimitation as an alternative to $ delimitation.|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Some custom key definitions (colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX) support newline delimitation as an alternative to "$" delimitation.|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Added minimum width by key (minWidthX).|
 |[v26.2.0](Changelog-v26#v2620-2022-02-20)|- Optional keyExtraList items only for custom key definitions by work.|
 |[v24.3.0](Changelog-v24#v2430-2021-11-24)|- Abolished scroll extension and key assist name settings (scrollNameX, assistNameX)<br>- Added another pattern abbreviation specification in custom key settings.|

@@ -72,7 +72,7 @@ For the line break tags for the music titles in items 1 and 4, the tags differ d
 |Version|Change details|
 |----|----|
 |[v29.1.0](Changelog-latest#v2910-2022-11-05)|- Support for language-specific settings|
-|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to $ delimitation|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|- Added a setting to display a music title (multiple lines) on a single line with no spaces between them or with full-width spaces between them.|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|- Changed so that the second and subsequent songs can be specified by separating them with "$".<br>- Add fourth item|
 |[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|- Changed so that the music name display on the title and result screens can be two lines by inserting *&lt;br&gt;* in the music name specification section.|

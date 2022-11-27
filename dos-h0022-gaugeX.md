@@ -82,7 +82,7 @@ If it is not defined there either, the following values are applied.
 
 |Version|Change details|
 |----|----|
-|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to $ delimitation|
+|[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v21.1.0](Changelog-v27#v2710-2022-03-25)|- Supports split formatting from the second chart onward|
 |[v19.0.0](Changelog-v19#v1900-2021-01-17)|- Added a setting that completes with the setting of the first chart when the second and later charts are not specified.|
 |[v18.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0)|- Implemented "gaugeHeavy" (life-based gauge settings)|
