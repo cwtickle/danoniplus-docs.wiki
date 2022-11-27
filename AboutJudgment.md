@@ -22,7 +22,7 @@
 |Judgment character(Ja)|Judgment character(En)|Judgment conditions (allowable discrepancies)|Fast, Slow count conditions|
 |----|----|----|----|
 |(ﾟ∀ﾟ)ｷﾀ-!!|:) O.K.|- 0 to ±4 Frames (starting point) and press Freeze Arrow to the end|±2 to ±4 Frames (starting point)|
-|(・A・)ｲｸﾅｲ|:( N.G.|Match any of the following<br>- ±5～±8 Frames (starting point)<br>- +9 Frames or higher (out of frame)<br>- Release the freeze arrow midway<br>The next freeze arrow (starting point) arrives before the decision is made|±5～±8 Frames (starting point)|
+|(・A・)ｲｸﾅｲ|:( N.G.|Match any of the following<br>- ±5～±8 Frames (starting point)<br>- +9 Frames or higher (out of frame)<br>- Release the freeze arrow midway<br>- The next freeze arrow (starting point) arrives before the decision is made|±5～±8 Frames (starting point)|
 
 ## Judgment flow
 - The arrow and freeze arrow names to be judged are defined for each lane to prevent duplicate judgments.
