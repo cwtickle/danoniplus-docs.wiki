@@ -38,7 +38,7 @@ Taking advantage of this, simultaneous pressing across the top and bottom (two-d
 - Compared to the 11key, it is easier to move the fingers, so there are many charts that make full use of the entire 11key, rather than changing according to the situation.
 
 ## 13key [TriplePlay]
-[ Multikeys' database : [13key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=13) ]
+[ Key types database : [13key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=13) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key13.png" width="80%">
 
@@ -47,7 +47,7 @@ It is also called triple play because it has three pairs of arrow keys.
 This key type can be expressed differently from 11key by using both up-arrow keys that the lower 9Akey has.
 
 ## 15Akey
-[ Multikeys' database : [15Akey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15A) ]
+[ Key types database : [15Akey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15A) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key15A_01.png" width="40%">
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key15A.png" width="80%">
@@ -56,7 +56,7 @@ This key type can be expressed differently from 11key by using both up-arrow key
 It has the features of both, and is a greedy key configuration that allows the dynamic movement of the 11key as well as the two-dimensional placement of the 11Lkey. 
 
 ## 15Bkey
-[ Multikeys' database : [15Bkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15B) ]
+[ Key types database : [15Bkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15B) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key15B.png" width="80%">
 
@@ -64,7 +64,7 @@ It has the features of both, and is a greedy key configuration that allows the d
 The characteristics of the 11Lkey, which is easy to move, allow this key type to move running up and down.
 
 ## 14ikey
-[ Multikeys' database : [14ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=14i) ]
+[ Key types database : [14ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=14i) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key14i.png" width="80%">
 
@@ -75,7 +75,7 @@ Originally part of a key type change work, it is now an independent key.
 Due to the key placement and 11L, some plays can be seen to reverse or key-convert "ZXC" to "WER".
 
 ## 16ikey
-[ Multikeys' database : [16ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=16i) ]
+[ Key types database : [16ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=16i) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key16i.png" width="80%">
 

@@ -46,4 +46,4 @@ In previous years, events featuring the works have been held. For details, pleas
 - [Dancing☆Onigiri Site List](https://cw7.sakura.ne.jp/danonidb/)  
 - [Dancing☆Onigiri Works List](https://cw7.sakura.ne.jp/lst/)  
 - [Dancing☆Onigiri difficulty level chart for.js](http://dodl4.g3.xrea.com/) 
-- [Multikeys' database](https://apoi108.sakura.ne.jp/danoni/ta/)
+- [Key types database](https://apoi108.sakura.ne.jp/danoni/ta/)

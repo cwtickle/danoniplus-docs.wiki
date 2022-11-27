@@ -30,7 +30,7 @@ It is common to play with the arrow keys and space, a one-handed 5key typing sty
 In a sense, it can be said to be versatile.
 
 ## 12key 
-[ Multikeys' database : [12key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12) / [8key(12key(lower column))](http://apoi108.sakura.ne.jp/danoni/ta/?keys=8%2812%29) ]
+[ Key types database : [12key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12) / [8key(12key(lower column))](http://apoi108.sakura.ne.jp/danoni/ta/?keys=8%2812%29) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key12_01.png" width="40%">
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key12_02.png" width="40%">
@@ -44,7 +44,7 @@ In a sense, it can be said to be versatile.
 - The feature of this key type is to have a certain basic pattern in your mind and break it down as needed. Because of the complexity of the key type, there are also some charts that focus only on the lower row or only on some of the keys.
 
 ## 14key
-[ Multikeys' database : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=14) ]
+[ Key types database : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=14) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key14_01.png" width="60%">  
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys/key14.png" width="80%">
@@ -52,7 +52,7 @@ In a sense, it can be said to be versatile.
 - In contrast to the 12key, which has a strong habit, the 14key has additional left and right diagonal arrows. The additional upper row gives a wider range, and more flexible handling is required. Although it gives the impression of being an enhanced version of the 12key, it also has many alternative keys, so it can be said to have different characteristics.
 
 ## 11ikey
-[ Multikeys' database : [11ikey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=11i) ]
+[ Key types database : [11ikey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=11i) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key11i_01.png" width="50%">
 
@@ -61,7 +61,7 @@ In a sense, it can be said to be versatile.
 - It is an irregular 11key keyboard with 4 keys lined up around D (Giko) and K (Iyo) and a Onigiri in the middle. This classification was made because of its unique key arrangement, which requires the player to tilt his or her hands as necessary.
 
 ## 17key
-[ Multikeys' database : [17key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=17) ]
+[ Key types database : [17key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=17) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key17_01.png" width="60%">
 
@@ -71,7 +71,7 @@ In a sense, it can be said to be versatile.
 - By setting the scroll to Alternate, the key type can be separated into 9key+9key. Combined with the visibility of the key type, makes it one of the key types that has attracted much attention.
 
 ## 23key
-[ Multikeys' database : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key(lower column))](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29) ]
+[ Key types database : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key(lower column))](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29) ]
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key23_01.png" width="40%">
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key23_02.png" width="40%">
