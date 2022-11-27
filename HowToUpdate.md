@@ -23,7 +23,7 @@ If other files are also covered by the above, download them together.
 3. Save (copy) the contents of the [css][js] directory located directly under the [danoniplus] directory (the directory directly under the download) to the desktop, etc. 
 
 4. Overwrite the files downloaded in step 2 into the [css][js] directory.
-The destination directory is listed in the "Files changed" directory.
+The destination directory is listed in the "Files changed" directory field.
 
 5. Start Dancing Onigiri and if the version number is newer, the upgrade is complete.  
 Play through the game and if there are no problems, use the game as is. 
