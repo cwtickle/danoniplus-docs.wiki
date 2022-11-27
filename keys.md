@@ -1,8 +1,8 @@
 # Key type's Specification
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys1.png" width="400">
 
-Each key in *Dancing Onigiri* "CW Edition" consists of a combination of a key and a pattern.  
-The following indicates that the pattern is the 1st (0th) of 11 keys.
+Each key type in *Dancing Onigiri* "CW Edition" consists of a combination of a key type and a key pattern.  
+The following indicates that the pattern is the 1st (0th) of 11key.
 <pre>
 pos<b>11</b>_<b>0</b>
 </pre>
@@ -84,7 +84,6 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 ```
 
 ## Custom key types
-
 If you want to publish your own key type, you need to describe it in the chart data. 
 The basic idea is exactly the same as above, but the description method is slightly different. 
 If necessary, please also refer to [custom key types template](tips-0004-extrakeys).
