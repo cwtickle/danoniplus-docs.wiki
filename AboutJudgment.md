@@ -15,7 +15,7 @@
 |(`・ω・)ｼｬｷﾝ|:) Great!|±3～±4 Frames|±3～±4 Frames|
 |( ´∀`)ﾏﾀｰﾘ|:\| Good|±5～±6 Frames|±5～±6 Frames|
 |(´・ω・`)ｼｮﾎﾞｰﾝ|:( Bad|±7～±8 Frames|±7～±8 Frames|
-|( `Д´)ｳﾜｧﾝ!!|:_( Miss...|枠外<br>(+9 Frames or higher)|(Nothing)|
+|( `Д´)ｳﾜｧﾝ!!|:_( Miss...|Out of frame<br>(+9 Frames or higher)|(Nothing)|
 
 ### Freeze arrow
 
