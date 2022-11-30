@@ -11,7 +11,7 @@ Support for v27 is scheduled to end at the start of v30 release.
 
 :heavy_check_mark: currently supported / 
 :warning: End of support in the near future / :x: End of support / 
-:x: no longer updated / :anchor: no longer updated but stable   
+:anchor: no longer updated but stable   
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
