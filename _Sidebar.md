@@ -36,5 +36,6 @@
 * [Overwrite key pattern of existing key types](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit) 
 
 ## Repository Local Rules
+* [Security Policy](SecurityPolicy) [:pencil:](SecurityPolicy/_edit) 
 
 ## Others
