@@ -1,0 +1,58 @@
+# Security Policy
+
+## Supported Versions
+
+- The modified versions are below.
+- Basically, the latest versions of the same major version are supported.
+- from v1 to v23, and from v25 to v26 are ** no longer updated. **  
+Support for v27 is scheduled to end at the start of v30 release. 
+- The current status of updatability by version follows the [LifecyclePolicy](LifecyclePolicy).
+- An overview of each version is available at [Changelog](Changelog-latest).
+
+:heavy_check_mark: currently supported / 
+:warning: End of support in the near future / :x: End of support / 
+:x: no longer updated / :anchor: no longer updated but stable   
+
+| Version | Supported          | Latest Version | Logs | First Release | End of Support |
+| ------- | ------------------ |----------------|------|---------------|----------------|
+| v29     | :heavy_check_mark: |[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)          |[:memo:](Changelog-latest)|2022-11-05|-|
+| v28     | :heavy_check_mark: |[v28.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.2)          |[:memo:](Changelog-v28)|2022-08-21|(At Release v31)|
+| v27     | :warning:          |[v27.8.4](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.4)          |[:memo:](Changelog-v27)|2022-03-18|(At Release v30)|
+| v26     | :x:                |[v26.7.6 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.6)          |[:memo:](Changelog-v26)|2022-01-30|2022-11-05|
+| v25     | :x:                |[v25.5.10 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.10)          |[:memo:](Changelog-v25)|2022-01-04|2022-08-21|
+| v24     | :heavy_check_mark: |[v24.6.11](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.11)          |[:memo:](Changelog-v24)|2021-10-24|(At Release v33)|
+
+<details>
+<summary>End of support version</summary>
+
+| Version | Supported          | Latest Version | Logs | First Release | End of Support |
+| ------- | ------------------ |----------------|------|---------------|----------------|
+| v23     | :x:                |[v23.5.6 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.6)          |[:memo:](Changelog-v23)|2021-09-04|2022-01-30|
+| v22     | :x:                |[v22.5.6 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.6)          |[:memo:](Changelog-v22)|2021-04-28|2022-01-04|
+| v21     | :x:                |[v21.5.6 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.6)          |[:memo:](Changelog-v21)|2021-03-12|2021-10-24|
+| v20     | :x:                |[v20.5.4 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.4)          |[:memo:](Changelog-v20)|2021-02-12|2021-09-04|
+| v19     | :x: :anchor:       |[v19.5.17 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.17)          |[:memo:](Changelog-v19)|2021-01-17|2022-08-21|
+| v18     | :x:                |[v18.9.6 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.6)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18)|2020-10-25|2021-03-12|
+| v17     | :x:                |[v17.5.9 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.9)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17)|2020-09-27|2021-02-12|
+| v16     | :x:                |[v16.4.10 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.10)|[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16)|2020-08-06|2021-01-17|
+| v15     | :x:                |[v15.7.5 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.5)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15)|2020-05-13|2020-10-25|
+| v14     | :x: :anchor:       |[v14.5.21 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.21)|[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14)|2020-04-29|2021-09-04|
+| v13     | :x:                |[v13.6.8 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.8)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v13)|2020-03-29|2020-08-06|
+| v12     | :x:                |[v12.3.6 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v12.3.6)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12)|2020-02-09|2020-05-13|
+| v11     | :x:                |[v11.4.5 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v11.4.5)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v11)|2019-12-14|2020-04-18|
+| v10     | :x:                |[v10.5.5 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.5)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10)|2019-11-04|2020-02-10|
+| v9      | :x: :anchor:       |[v9.4.27 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.27)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9)|2019-10-08|2021-01-17|
+| v8      | :x:                |[v8.7.10 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.10)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8)|2019-09-08|2019-12-14|
+| v7      | :x:                |[v7.9.13 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.13)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7)|2019-07-08|2019-11-04|
+| v6      | :x:                |[v6.6.13 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.13)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6)|2019-06-22|2019-11-04|
+| v5      | :x:                |[v5.12.17 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.17)|[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5)|2019-05-16|2019-12-14|
+| v4      | :x:                |[v4.10.22 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.22)|[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4)|2019-04-25|2019-10-08|
+| v3      | :x:                |[v3.13.9 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.9)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3)|2019-02-25|2019-06-18|
+| v2      | :x:                |[v2.9.11 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.11)  |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2)|2019-01-18|2019-06-18|
+| v1      | :x:                |[v1.15.17 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.17)|[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v1)|2018-11-25|2019-10-08|
+
+</details>
+
+## Reporting a Vulnerability
+- See [Changelog](Changelog-latest) for details of the fixes.
+- Please note that there may be remaining bugs in the version that has been finished updating.  
