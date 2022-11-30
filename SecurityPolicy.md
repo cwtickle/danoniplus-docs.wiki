@@ -4,7 +4,7 @@
 
 - The modified versions are below.
 - Basically, the latest versions of the same major version are supported.
-- from v1 to v23, and from v25 to v26 are ** no longer updated. **  
+- from v1 to v23, and from v25 to v26 are **no longer updated**.  
 Support for v27 is scheduled to end at the start of v30 release. 
 - The current status of updatability by version follows the [LifecyclePolicy](LifecyclePolicy).
 - An overview of each version is available at [Changelog](Changelog-latest).
