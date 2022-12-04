@@ -41,7 +41,7 @@ function musicInit(){
 
 ### Additional information
 Multiple musics can be specified by "$" or newline delimiter.  
-The "$" or newline delimiter in musicTitle is linked to the musicNo number.
+The "$" or newline delimiter in "musicTitle" is linked to the "musicNo" number.
 
 ### Related pages
 - [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
