@@ -29,7 +29,7 @@ It does not apply to individual color changes (color_data) or overall color chan
 
 ### Related pages
 - [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Arrow color
-- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Freeze-arrow color
+- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Initial color settings for freeze-arrows for each color group
 
 ### Changelog
 

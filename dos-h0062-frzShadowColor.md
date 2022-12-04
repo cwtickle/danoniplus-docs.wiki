@@ -23,8 +23,8 @@ Basically, it is the same as the color completion method of `frzColor`.
 - If unspecified: Assigns the color specified by `setShadowColor` to "normal" and "hit".
 
 ### Related pages
-- [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Arrow colors
-- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Freeze-arrow colors
+- [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Initial color setting of arrows (frames) for each color group
+- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Initial color settings for freeze-arrows for each color group
 - [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) Fill settings and color settings for the inside of the arrow
 - [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 

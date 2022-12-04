@@ -28,7 +28,7 @@ This does not apply if `!important` is specified.
 Second skin > First skin > Page direct specification > danoni_main.css
 
 ### 関連項目
-- [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Arrow colors
+- [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Initial color setting of arrows (frames) for each color group
 - [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Freeze arrow colors
 - [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) Fill settings and color settings for the inside of the arrow
 - [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file

@@ -26,7 +26,7 @@ If not specified, it will not follow either.
 |None|Do nothing. Normally you don't need to specify this, but if you don't want to apply it to this work with `g_presetObj.frzScopeFromAC` set, you can disable it by including it.|
 
 ### Related pages
-- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Freeze-arrow colors
+- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Initial color settings for freeze-arrows for each color group
 - [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) [:pencil:](dos-h0063-defaultFrzColorUse/_edit) Whether to use the default set when the initial color of the freeze arrow is unspecified
 - [Common settings](dos_setting) &gt; [Freeze arrow settings](dos-s0004-frzArrow)
 

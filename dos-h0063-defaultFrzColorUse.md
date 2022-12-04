@@ -49,7 +49,7 @@ If `frzColor` is defined for at least one element, the value of that `frzColor` 
 ```
 
 ### Related pages
-- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Freeze-arrow colors
+- [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Initial color settings for freeze-arrows for each color group
 - [frzScopeFromAC](dos-h0088-frzScopeFromAC) [:pencil:](dos-h0088-frzScopeFromAC/_edit) Setting the range within which the arrow color change is automatically applied to the freeze-arrow color change
 - [Common settings](dos_setting) &gt; [Freeze arrow settings](dos-s0004-frzArrow)
 
