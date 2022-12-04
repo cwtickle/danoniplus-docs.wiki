@@ -12,7 +12,7 @@
 
 ### Overview
 This value allows you to change the playback speed of the music.  
-Default is 1 (1x). The score will be automatically adjusted to match the playback speed of the music.    
+Default is 1 (1x). The chart will be automatically adjusted to match the playback speed of the music.    
 *If the timing is adjusted separately by "danoni_custom.js" or other means, it may be shifted. 
 
 ### Related pages
