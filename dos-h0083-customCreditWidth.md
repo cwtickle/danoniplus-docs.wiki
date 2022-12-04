@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
 | [<- playingWidth](dos-h0071-playingWidth) | **customCreditWidth** | [stepY ->](dos-h0014-stepY) |
 

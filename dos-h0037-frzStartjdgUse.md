@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Life gauge and judgment related settings](dos_header#life-gauge-and-judgment-related-settings)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Life gauge and judgment related settings](dos_header#life-gauge-and-judgment-related-settings)
 
 | [<- maxLifeVal](dos-h0045-maxLifeVal) | **frzStartjdgUse** | [frzAttempt ->](dos-h0038-frzAttempt) |
 

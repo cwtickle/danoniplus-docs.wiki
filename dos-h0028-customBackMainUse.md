@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
 
 | [<- customBackUse](dos-h0027-customBackUse) | **customBackMainUse** | [customReadyUse ->](dos-h0029-customReadyUse) |
 

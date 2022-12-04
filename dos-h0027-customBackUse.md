@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
 
 | [<- customTitleAnimationUse](dos-h0078-customTitleAnimationUse) | **customBackUse** | [customBackMainUse ->](dos-h0028-customBackMainUse) |
 

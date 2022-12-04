@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 
 | [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
 

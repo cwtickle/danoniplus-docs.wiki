@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
 
 | [<- syncBackPath](dos-h0087-syncBackPath) || **customTitleUse** | [customTitleArrowUse ->](dos-h0026-customTitleArrowUse) |
 

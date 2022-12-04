@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 
 | [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [settingType ->](dos-h0056-settingType) |
 

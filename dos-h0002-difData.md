@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
 | [<- musicTitle](dos-h0001-musicTitle) | **difData** | [musicUrl ->](dos-h0011-musicUrl) |
 

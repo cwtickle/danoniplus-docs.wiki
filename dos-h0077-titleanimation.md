@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
 
 | [<- titlelineheight](dos-h0034-titlelineheight) | **titleanimation** | [titleanimationclass ->](dos-h0079-titleanimationclass) |
 

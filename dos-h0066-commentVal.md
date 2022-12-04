@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Initial settings for title and result screens](dos_header#%EF%B8%8F-initial-settings-for-title-and-result-screens)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings for title and result screens](dos_header#%EF%B8%8F-initial-settings-for-title-and-result-screens)
 
 | [<- keyTitleBack](dos-h0040-keyTitleBack) || **commentVal** | [commentAutoBr ->](dos-h0067-commentAutoBr) |
 

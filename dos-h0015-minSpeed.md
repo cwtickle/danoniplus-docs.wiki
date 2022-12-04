@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 
 | [<- stockForceDel](dos-h0085-stockForceDel) || **minSpeed** | [maxSpeed ->](dos-h0016-maxSpeed) |
 

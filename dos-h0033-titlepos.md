@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
 
 | [<- titlefont](dos-h0032-titlegrd) | **titlepos** | [titlelineheight ->](dos-h0034-titlelineheight) |
 

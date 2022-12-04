@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
+[Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
 | [<- makerView](dos-h0050-makerView) | **hashTag** | [releaseDate ->](dos-h0036-releaseDate) |
 
