@@ -12,7 +12,7 @@
 ### Overview
 Specifies whether or not a full combo is displayed.
 If "none" is specified, the full combo will not be displayed, and the normal combo will be displayed. 
-If you want to turn off the combo display as well, use danoni_custom.js or other settings.
+If you want to turn off the combo display as well, use "danoni_custom.js" or other settings.
 
 |Value|Default|Description|
 |----|----|----|
