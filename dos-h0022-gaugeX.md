@@ -18,7 +18,7 @@
 Describes the gauge parameter settings. 
  
 "gaugeNormal", "gaugeEasy", and "gaugeHard" are settings for "Normal", "Easy", and "Hard" gauges, respectively. 
-The settings are separated by "$" (new line separators are also available after ver27.5.0) for each chart, and comma-separated by the percentage of quota, percentage of life increase/decrease, and percentage of initial life. 
+The settings are separated by "$" or newline for each chart, and comma-separated by the percentage of quota, percentage of life increase/decrease, and percentage of initial life. 
 The contents of the comma delimiters are as follows.
 
 |No|Example|Description|
