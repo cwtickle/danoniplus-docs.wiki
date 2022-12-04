@@ -50,7 +50,7 @@ If it is not defined there either, the following values are applied.
 Describes the gauge parameter settings. 
 
 "gaugeOriginal", "gaugeLight", "gaugeHeavy", and "gaugeNoRecovery" are settings for "Original", "Light", "Heavy", and "NoRecovery" gauges, respectively. 
-The "$" delimiter (newline delimiter is also available after ver27.5.0) is used to specify the settings for each chart, and the comma delimiter specifies the quota percentage, **life increase/decrease amount (fixed)**, and initial life gauge percentage. 
+The "$" or newline delimiter is used to specify the settings for each chart, and the comma delimiter specifies the quota percentage, **life increase/decrease amount (fixed)**, and initial life gauge percentage. 
 The comma-separated contents are as follows.
 
 |No|Example|Description|
