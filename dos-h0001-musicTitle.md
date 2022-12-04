@@ -16,8 +16,7 @@
 ### Overview
 Describes music and artist information. 
 Specify "music title", "artist name", and "artist's website URL" separated by commas. 
-You can also specify the second and subsequent music name by separating them with "$" since ver4.0.0 (new line separators are also available since ver27.5.0).
-
+You can also specify the second and subsequent music names by separating them with "$" or newline delimiter.
 
 #### Language-specific settings (Since ver29.1.0)
 
@@ -27,7 +26,7 @@ You can also specify the second and subsequent music name by separating them wit
 
 |Items|Example|Description|Default Setting|
 |----|----|----|----|
-|1|Cllema|Specify the music title. <br>*Since ver 3.5.0, it is possible to divide the text into two lines by adding &lt;br&gt; in the middle of the text.|MusicName|
+|1|Cllema|Specify the music title. <br>It is possible to divide the text into two lines by adding &lt;br&gt; in the middle of the text.|MusicName|
 |2|Kinoshita Tamaki|Specify the artist name. |ArtistName|
 |3|https://github.com/|artist's website URL||
 |4||Specify the music title. <br>This item is available only when `0` (first track) is specified in [musicNo](dos-h0012-musicNo).<br>Specify if you want to separate the display of the first music title from the music title displayed in the title display.<br>The music title specified here has priority outside of the title screen display.||
