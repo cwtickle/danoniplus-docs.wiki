@@ -14,10 +14,10 @@
 ### Overview
 The number of frames at the end of the music. 
 Normally, this setting is not necessary since it is obtained from the music data, but it is used when the length of the music is too short.  
-It can be set for each chart and is separated by "$". 
+It can be set for each chart with "$" delimiter. 
 If "endFrame" is used, the chart will continue to play after the end of the result screen if the chart is left over.  
 
-Since ver13.6.0, the pseudo-timer notation (`min:sec.difference frames`) is supported. 
+The pseudo-timer notation (`min:sec.difference frames`) is supported. 
 
 ### Relationship between "fadeFrame", "endFrame", and result screen entry time
 ![dos-h0008-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0008-01.png)
