@@ -21,7 +21,7 @@ If `Default` is specified, it can be the same color as the base arrow color.
 (Transparency is automatically adjusted at 0.5)
 
 The gradient description method is supported as well as "setColor". 
-It supports individual setting for the second and later levels, as well as setColor.
+It supports individual setting for the second and later levels, as well as "setColor".
 
 ### Related pages
 - [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Arrow Colors
