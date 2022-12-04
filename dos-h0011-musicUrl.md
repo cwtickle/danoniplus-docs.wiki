@@ -40,7 +40,7 @@ function musicInit(){
 - It is convenient to convert the music files to text using [the Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64).
 
 ### Additional information
-Since ver4.0.0, multiple songs can be specified by "$" or newline delimiter.  
+Multiple musics can be specified by "$" or newline delimiter.  
 The "$" or newline delimiter in musicTitle is linked to the musicNo number.
 
 ### Related pages
