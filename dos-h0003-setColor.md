@@ -21,7 +21,7 @@ If you specify 5 colors separated by commas, the colors will be automatically as
 Also, since ver12, [gradation by colon (:) delimitation](dos-c0001-gradation) is supported.
 
 ### Additional information 1: Color completion when omitted
-- Starting from ver13, color completion is performed as follows.
+- Color completion is performed as follows.
 
 ```
 |setColor=#ff9999|                   (1) only    ⇒ Fill all with (1)
@@ -33,9 +33,9 @@ Also, since ver12, [gradation by colon (:) delimitation](dos-c0001-gradation) is
 ```
 
 ### Additional information 2: Individual settings for the second and later charts
-- From ver21, you can set individual settings for the second and later charts. 
+- You can set individual settings for the second and later charts. 
 You can specify like "setColor2", "setColor3", ... . The usage is the same as "setColor". The usage is the same as "setColor". 
-If not specified, the value of setColor is used as before.
+If not specified, the value of "setColor" is used as before.
 
 ### Reference: About colors assigned by "setColor"
 - Assigned colors can be checked on the key configuration screen.
