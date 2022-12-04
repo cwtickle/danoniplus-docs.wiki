@@ -15,10 +15,10 @@ Specifies the number of frames at the start. For normal release, specify "0".
 This can be used when you want to start in the middle of a test play. 
 The unit is the number of frames, so 60 seconds is 60 seconds x 60 fps = 3600 frames.  
 
-Since ver. 3.11.0, it is possible to set this value for each chart, in which case, use "$" as a separator. 
-(See fadeFrame, endFrame for details.)
+It is possible to set this value for each chart with "$" delimiter. 
+(See "fadeFrame", "endFrame" for details.)
 
-Since ver13.6.0, pseudo-timer notation (`min:sec.difference frames`) is supported.
+Pseudo-timer notation (`min:sec.difference frames`) is supported.
 ```
 |startFrame=0:15.20| <- Starts at 15 seconds + 20 frame timing
 ```
@@ -28,9 +28,9 @@ Since ver13.6.0, pseudo-timer notation (`min:sec.difference frames`) is supporte
 - [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) Number of frames out of play
 - [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) Number of fade-out start frames
 
-### 更新履歴
+### Changelog
 
-|Version|変更内容|
+|Version|Change details|
 |----|----|
 |[v13.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0)|- Supports pseudo timer notation|
 |[v3.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.0)|- Changed so that startFrame can be set for each chart separated by "$".|
