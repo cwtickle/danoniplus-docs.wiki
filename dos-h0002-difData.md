@@ -17,7 +17,7 @@
 ```
 
 ### Overview
-Describe chart information. First, specify each chart with "$" delimiters (newline delimiters are also available after ver27.5.0). 
+Describe chart information. First, specify each chart with "$" or newline delimiter. 
 Then, specify the key type, chart name, etc., separated by commas. 
 The comma delimiters are as follows. 
 (You can also specify the key type, but it is better to specify at least the key type.) 
