@@ -3,7 +3,7 @@
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload1.png" width="25%">
 
-- Before using a song in a game, make sure that you follow the guidelines of the music's publisher. If there are no guidelines, we will send an individual request for permission to confirm that there are no problems in releasing the music. (This is usually the case for non-commercial use as background music for a game.)
+- Before using a music in a game, make sure that you follow the guidelines of the music's publisher. If there are no guidelines, we will send an individual request for permission to confirm that there are no problems in releasing the music. (This is usually the case for non-commercial use as background music for a game.)
 
 ## Preparation
 ### Public server (Rental server)

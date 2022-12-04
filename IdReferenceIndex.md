@@ -9,8 +9,8 @@
   - backTitleSprite*N*
 - lblTitle
 - lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - music title
-  - lblmusicTitle1 - song title (first line)
-  - lblmusicTitle2 - song title (second line)
+  - lblmusicTitle1 - music title (first line)
+  - lblmusicTitle2 - music title (second line)
 - lblWarning - Warning message area
 - btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - start button
   - scStart

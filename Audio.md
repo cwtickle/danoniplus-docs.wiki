@@ -29,4 +29,4 @@ However, there are cases where the Web Audio API specification does not allow fo
 |Decimal Adjustment|:heavy_check_mark:<br>valid|:x:<br>invalid|
 
 ## Differences in how to start playing on iOS
-- In the case of iOS, it is not possible to automatically play a song without user operation. For this reason, a start confirmation button is added just before the start only for iOS.
+- In the case of iOS, it is not possible to automatically play a music without user operation. For this reason, a start confirmation button is added just before the start only for iOS.

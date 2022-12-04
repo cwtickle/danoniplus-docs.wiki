@@ -5,7 +5,7 @@
 ## Default design and image settings
 ### g_presetObj.customDesignUse - Default design usage settings
 -> Priority chart settings if specified : [customTitleUse](dos-h0025-customTitleUse), [customTitleArrowUse](dos-h0026-customTitleArrowUse), [customTitleAnimationUse](dos-h0078-customTitleAnimationUse), [customBackUse](dos-h0027-customBackUse), [customBackMainUse](dos-h0028-customBackMainUse), [customReadyUse](dos-h0029-customReadyUse)
-- Specifies whether to use the song title, background arrows, background, etc. displayed in the title. 
+- Specifies whether to use the music title, background arrows, background, etc. displayed in the title. 
 Set to `true` to not use them and use your own. The default is `false` for both.
 ```javascript
 g_presetObj.customDesignUse = {

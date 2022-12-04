@@ -15,7 +15,7 @@
 ### Overview
 Specifies the font size of the music title when the default music title display is used. 
 If not specified, the size is automatically determined according to the number of characters in the music title. 
-Starting from ver 3.5.0, the song title display has a maximum of two lines, and the second line can be specified by separating it with a comma (or $).
+Starting from ver 3.5.0, the music title display has a maximum of two lines, and the second line can be specified by separating it with a comma (or $).
 
 #### Language-specific settings (Since ver29.3.0)
 

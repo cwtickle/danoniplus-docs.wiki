@@ -12,7 +12,7 @@
 ```
 
 ### Overview
-Specifies the font for song titles when the default music title display is used.
+Specifies the font for music titles when the default music title display is used.
 Multiple fonts can be specified, separated by commas. The one set previously has priority.
 If not specified, "Meiryo", sans-serif is automatically specified.  
 
