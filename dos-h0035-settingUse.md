@@ -20,7 +20,7 @@
 - This is used when the items "Motion", "Scroll", "Shuffle", "AutoPlay", "Gauge" and "Appearance" on the settings screen are not to be used for the convenience of the work. 
 For "scrollUse", Reverse can be set even if it is set to "false". 
 - For "shuffleUse" only, you can change the setting to exclude "Random+" and "S-Random+" by specifying `|shuffleUse=group|`. 
-This setting is for score headers only and cannot be used in danoni_setting.js.
+This setting is for chart settings only and cannot be used in danoni_setting.js.
 
 |Value|Default|Description|
 |----|----|----|
