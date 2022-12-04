@@ -42,7 +42,7 @@ If not specified, the value of "frzColor" is used as before.
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) Zero padding for initial arrow color and freeze-arrow color
 - [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Initial color setting of arrows (frames) for each color group
 - [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) Fill settings and color settings for the inside of the arrow
-- [frzShadowColor](dos-h0062-frzShadowColor) [:pencil:](dos-h0062-frzShadowColor/_edit) Fill and color settings for the inside of the freeze-arrow arrow
+- [frzShadowColor](dos-h0062-frzShadowColor) [:pencil:](dos-h0062-frzShadowColor/_edit) Fill and color settings for the inside of the freeze-arrow
 - [defaultColorgrd](dos-h0061-defaultColorgrd) [:pencil:](dos-h0061-defaultColorgrd/_edit) Automatic gradient setting
 - [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) [:pencil:](dos-h0063-defaultFrzColorUse/_edit) Whether to use the default set when the initial color of the freeze arrow is unspecified
 - [titlegrd / titlearrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) Text gradation

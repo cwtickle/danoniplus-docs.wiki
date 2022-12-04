@@ -3,7 +3,7 @@
 | [<- setShadowColor](dos-h0041-setShadowColor) | **frzShadowColor** | [defaultColorgrd ->](dos-h0061-defaultColorgrd) |
 
 ## frzShadowColor
-- Fill and color settings for the inside of the freeze-arrow arrow
+- Fill and color settings for the inside of the freeze-arrow
 
 ### Usage
 ```
