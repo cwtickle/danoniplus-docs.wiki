@@ -11,7 +11,7 @@
 ```
 ### Overview
 Sets whether to disable (mask) the buttons on the result screen. 
-Default is false (do not mask/enable buttons). true disables the buttons.
+Default is `false` (do not mask/enable buttons). `true` disables the buttons.
 
 |Value|Default|Description|
 |----|----|----|
