@@ -1,6 +1,6 @@
-# Overwrite key pattern of existing key types
+# Overwrite key pattern of regular key types
 ## Caution
-- Overwriting existing key settings may cause unexpected problems depending on the setting method.
+- Overwriting regular key types settings may cause unexpected problems depending on the setting method.
 - Please confirm the operation in your own work before implementing it.
 
 ## Usage
@@ -8,7 +8,7 @@
 - If you want to apply it only to a specific piece, describe it in the chart file, and if it cannot be set in that file, describe it in your own custom Js.
 
 ### Method 1: Add a key pattern
-- Add to an existing key pattern using `|appendX=true|` (where X is the key type), which has been used since v27.6.0.
+- Add to an regular key pattern using `|appendX=true|` (where X is the key type), which has been used since v27.6.0.
 ```
 |keyExtraList=12|
 |minWidth12=675|
@@ -25,7 +25,7 @@
 |transKey12=12i$12i|
 ```
 
-### Method 2: Change some of the existing key patterns
+### Method 2: Change some of the regular key patterns
 - The basic method is to define a key number with a different name (e.g., 12A) and change the name of that key number to the original key number (e.g., 12).  
 In the example, you can use |keyName12A=12| to set this up.
 - However, if there are many existing works, it is troublesome to change all the key numbers. For this reason, the following solution is used.

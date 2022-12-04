@@ -144,7 +144,7 @@
 ```
 
 ### Chart data (defined as another key mode)
-- The following method is to append to the existing key settings. 
+- The following method is to append to the regular key types settings. 
 Please note that if the number of key patterns increases when the unit is updated in the future, it may be necessary to revise them.
 ```
 |keyExtraList=12|
@@ -268,4 +268,4 @@ map=11110121212133331111
 
 ## Related pages
 - [Key type's specification](keys)
-- [Overwrite key pattern of existing key](tips-0006-keypattern-update)
+- [Overwrite key pattern of regular key types](tips-0006-keypattern-update)

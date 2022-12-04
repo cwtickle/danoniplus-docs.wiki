@@ -99,9 +99,9 @@ Since ver 26.2.0, only the settings for each work are optional.
 No delimiter. Specify concrete values as they are.
 
 ### appendX
-Specify `true` to use the notation to append the key pattern to an existing key.  
+Specify `true` to use the notation to append the key pattern to an regular key types.  
 This is not normally used for custom key types.  
-See also "About setting pattern appending for existing key types" below.
+See also "About setting pattern appending for regular key types" below.
 
 ### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX
 Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, and shuffleX_Y.
@@ -174,9 +174,9 @@ If written without abbreviation, it is equivalent to the following.
 |keyCtrl6=75,79,76,80,187,32/0$75,79,76,80,187,32/0|
 ```
 
-### About setting up additional patterns for existing key types
-Since ver27.6.0, it is possible to add a key pattern to existing key types while maintaining its settings. 
-The key pattern description for existing key types can be omitted by specifying |appendX=true| (where X is an existing key).
+### About setting up additional patterns for regular key types
+Since ver27.6.0, it is possible to add a key pattern to regular key types while maintaining its settings. 
+The key pattern description for regular key types can be omitted by specifying |appendX=true| (where X is an regular key types).
 
 When using the abbreviation spec, the numbering of existing patterns must be considered. 
 In the following case, there are already 4 patterns from `12_0` to `12_3`, so if you want to copy the first original designation, you need to specify `12_4`.
@@ -198,7 +198,7 @@ In the following case, there are already 4 patterns from `12_0` to `12_3`, so if
 
 ## Related Pages
 - [Custom key types template](tips-0004-extrakeys)
-- [Overwrite key pattern of existing key types](tips-0006-keypattern-update)
+- [Overwrite key pattern of regular key types](tips-0006-keypattern-update)
 
 ## Changelog
 
