@@ -18,7 +18,7 @@ The unit is the number of frames, so 60 seconds is 60 seconds x 60 fps = 3600 fr
 It is possible to set this value for each chart with "$" delimiter. 
 (See "fadeFrame", "endFrame" for details.)
 
-Pseudo-timer notation (`min:sec.difference frames`) is supported.
+The pseudo-timer notation (`min:sec.difference frames`) is supported.
 ```
 |startFrame=0:15.20| <- Starts at 15 seconds + 20 frame timing
 ```
