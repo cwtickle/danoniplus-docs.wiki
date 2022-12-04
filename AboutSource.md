@@ -32,7 +32,7 @@ Please see below for information on setting up a chart.
 |music|nosound.mp3|*|A silent file that is included from the beginning.|
 |skin|---|*|Location of the css/js files for the skin. The file is in the form of "danoni_skin_XXX.css".|
 |skin|danoni_skin_default.css|*|Default skin|
-|skin|danoni_skin_default.js||Default Skin extension|
+|skin|danoni_skin_default.js||Default skin extension|
 |skin|danoni_skin_light.css||White background skin|
 |skin|danoni_skin_light.js||White background skin extension|
 |skin|danoni_skin_skyblue.css||Sky blue skin|
