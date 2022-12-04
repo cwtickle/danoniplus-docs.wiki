@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Credit related, common settings](dos_header#-credit-related-common-settings)
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
 | [<- hashTag](dos-h0018-hashTag) | **releaseDate** || [musicTitle ->](dos-h0001-musicTitle) |
 

@@ -113,7 +113,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [**titleanimation**](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) Title animation setting
 - [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) Title animation class setting
 
-## 📋 Credit related, common settings
+## 📋 Game window and credits
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
 - [**windowWidth**](dos-h0090-windowWidth) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0090-windowWidth/_edit) Screen window width
 - [**windowAlign**](dos-h0091-windowAlign) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0091-windowAlign/_edit) Screen window position

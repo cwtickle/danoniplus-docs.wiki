@@ -1,4 +1,4 @@
-[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Credit related, common settings](dos_header#-credit-related-common-settings)
+[Home](./) &gt; [Chart Header Specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
 | [<- windowAlign](dos-h0091-windowAlign) | **tuning** | [makerView ->](dos-h0050-makerView) |
 
