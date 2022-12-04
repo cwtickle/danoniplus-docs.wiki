@@ -28,7 +28,7 @@ Deny from env=deny_ref
 
 2. using base64-converted music data
    - First, prepare base64 encoded data of mp3 data.
-Specify the value of musicUrl as a "js file" or "txt file". 
+Specify the value of "musicUrl" as a "js file" or "txt file". 
 In this case, the file should be saved in the following format and placed in the "music" directory.
 
 ```javascript
@@ -40,8 +40,8 @@ function musicInit(){
 - It is convenient to convert the music files to text using [the Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64).
 
 ### Additional information
-Since ver4.0.0, multiple songs can be specified by "$" delimiter (new line delimiter is also available since ver27.5.0).  
-The "$" delimiter in musicTitle is linked to the musicNo number.
+Since ver4.0.0, multiple songs can be specified by "$" or newline delimiter.  
+The "$" or newline delimiter in musicTitle is linked to the musicNo number.
 
 ### Related pages
 - [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
