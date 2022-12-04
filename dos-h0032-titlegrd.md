@@ -25,7 +25,7 @@
 
 You can set the gradation of the title text (background arrow) when the default music title display is used. 
 You can specify any number of them separated by commas. 
-You can specify the gradation of the second line by separating by $. 
+You can specify the gradation of the second line with "$" delimiter. 
 [Gradation separated by a colon (:)](dos-c0001-gradation) is supported.
 
 If no color is specified, the first and third values of "setColor" are applied as before. 
