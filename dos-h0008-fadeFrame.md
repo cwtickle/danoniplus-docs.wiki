@@ -13,10 +13,10 @@
 
 ### Overview
 The number of frames at which to start fade-out. 
-It can be set for each score and is separated by "$". 
+It can be set for each chart with "$" delimiter. 
 It can be used in combination with "endFrame" to shift to the result screen in time with the fade-out.  
 
-Since ver13.6.0, the pseudo-timer notation (`min:sec.difference frames`) is supported.
+The pseudo-timer notation (`min:sec.difference frames`) is supported.
 
 |Items|Example|Description|
 |----|----|----|
