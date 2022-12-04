@@ -24,7 +24,7 @@ To display it off-screen, one of the following must be described in the html.
 |true||Display work comments (commentVal) off-screen|
 
 ### Related pages
-- [commentVal](dos-h0066-commentVal) [:pencil:](dos-h0066-commentVal/_edit) Display comments
+- [commentVal](dos-h0066-commentVal) [:pencil:](dos-h0066-commentVal/_edit) Setting comments to be displayed on the title screen
 - [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) Setting to automatically insert line break tags when displaying comments
 
 ### Changelog

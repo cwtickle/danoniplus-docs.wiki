@@ -23,7 +23,7 @@ The [commentVal](dos-h0066-commentVal) automatically inserts a line break tag by
 |true|*|Automatic insertion of a line break tag when a line break is made with "commentVal".|
 
 ### Related pages
-- [commentVal](dos-h0066-commentVal) [:pencil:](dos-h0066-commentVal/_edit) Display comments
+- [commentVal](dos-h0066-commentVal) [:pencil:](dos-h0066-commentVal/_edit) Setting comments to be displayed on the title screen
 - [commentExternal](dos-h0068-commentExternal) [:pencil:](dos-h0068-commentExternal/_edit) Setting to place comments outside of the body
 
 ### Changelog
