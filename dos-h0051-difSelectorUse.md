@@ -21,7 +21,7 @@ As of v14.5.0, it is `true` (generate chart list) even if not specified and amou
 |false|*|No chart list is generated (chart selection is only by cursor movement)|
 |true||Generate chart list (can be selected from chart list or randomly selected)<br>Defaults to `true` if amounts of chart exceeds 5|
 
-### Example of score list
+### Example of chart list
 - If you have set up the chart list to be generated, you will see the list as shown below when you click on the button with the chart name. 
 The buttons on the left are a "RANDOM" button to select a chart at random, and a "Filter by key" button to narrow down the list from many charts to a specific key.
 
