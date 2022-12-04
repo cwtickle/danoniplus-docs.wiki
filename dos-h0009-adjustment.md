@@ -12,13 +12,13 @@
 
 ### Overview
 This value sets the timing of the music by a specified number of frames slower (faster). 
-It can be set for each chart by separating by $, and can be applied to all charts by specifying a single value. 
+It can be set for each chart with "$" delimiter, and can be applied to all charts by specifying a single value. 
 Default is 0 (no timing adjustment).  
 
 ### Relationship between the music starting position, "blankFrame", and "adjustment"
 ![dos-h0006-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0006-01.png)
 
-- After v23, it is possible to handle pseudo fractional frames by adjusting the sound playback position.
+- It is possible to handle pseudo fractional frames by adjusting the sound playback position.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0008-02.png" width="90%"> 
 
