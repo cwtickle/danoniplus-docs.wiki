@@ -12,20 +12,20 @@
 ```
 
 ### Overview
-For color codes specified in chart settings: setColor, frzColor, and color_data, acolor_data, set whether a linear gradation is automatically applied when a single color code is specified. 
+For color codes specified in chart settings: "setColor", "frzColor", and "color_data", "acolor_data", set whether a linear gradation is automatically applied when a single color code is specified. 
 
 This setting does not apply to "titlegrd" and "titlearrowgrd".
 
-Since ver18.2.0, the relay color of the automatic gradient can be set. 
-Since ver 21.2.0, the default value of the relay color of the automatic gradient is changed according to [backBright](dos-h0081-backBright) and background conditions. 
-If it is determined to be for light colors, the default value changes to #111111.
+The relay color of the automatic gradient can be set. 
+The default value of the relay color of the automatic gradient is changed according to [backBright](dos-h0081-backBright) and background conditions. 
+If it is determined to be for light colors, the default value changes to `#111111`.
 
 |No|Example|Description|
 |----|----|----|
 |1|true|Enable/disable automatic linear gradient (default: false)|
 |2|#000066|Set relay color for automatic gradient (default: #eeeeee [dark], #111111 [light])|
 
-#### Example
+#### Example of Use
 ```
 |setColor=#ffff99| // stand alone color code
 |setColor=to right:#ffff99:#eeeeee:#ffff99@linear-gradient| // set to true to equal this effect
