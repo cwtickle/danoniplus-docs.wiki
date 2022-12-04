@@ -40,7 +40,7 @@ The comma delimiters are as follows.
 
 ### Related pages
 - [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
-- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 - [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
 - [dummyId](dos-h0042-dummyId) [:pencil:](dos-h0042-dummyId/_edit) Specify chart number to assign to dummy chart
 - [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) Number of frames to start playing

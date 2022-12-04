@@ -16,7 +16,7 @@ Default is 1 (1x). The chart will be automatically adjusted to match the playbac
 *If the timing is adjusted separately by "danoni_custom.js" or other means, it may be shifted. 
 
 ### Related pages
-- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 - [**adjustment**](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) Initial adjustment of chart position
 
 ### Changelog

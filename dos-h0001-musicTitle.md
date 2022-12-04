@@ -59,7 +59,7 @@ For the line break tags for the music titles in items 1 and 4, the tags differ d
 
 ### Related pages
 - [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information 
-- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 - [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) Music file directory location
 - [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) Title characters

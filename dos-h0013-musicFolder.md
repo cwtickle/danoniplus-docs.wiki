@@ -15,7 +15,7 @@
 Specify the name of the directory where the music files will be stored. The default is the "music" directory. 
 
 ### Related pages
-- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 
 ### Changelog
 

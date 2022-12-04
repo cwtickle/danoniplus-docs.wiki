@@ -5,7 +5,7 @@ Settings that are frequently used or may be used at key points are bolded.
 ## 🎶 Music &amp; chart information
 - [**musicTitle**](dos-h0001-musicTitle) (🌎) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
 - [**difData**](dos-h0002-difData) ([🔧](dos-s0003-initialGauge), ◇) [:pencil:](dos-h0002-difData/_edit) Chart information 
-- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 - [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) Music file directory location
 - [dummyId](dos-h0042-dummyId) (◇) [:pencil:](dos-h0042-dummyId/_edit) Specify chart number to assign to dummy chart

@@ -18,7 +18,7 @@ This is linked to "musicTitle" and "musicUrl". 1st track = 0, 2nd track = 1, 3rd
 ### Related pages
 - [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
 - [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information
-- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file name
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 
 ### Changelog
 

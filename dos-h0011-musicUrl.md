@@ -3,7 +3,7 @@
 | [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
 
 ## musicUrl
-- Music file name
+- Music file locations setting
 
 ### Usage
 ```
