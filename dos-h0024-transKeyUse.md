@@ -11,7 +11,7 @@
 ```
 
 ### Overview
-Specifies whether to allow alternate key modes, such as playing an 11-key chart as 11Lkey. 
+Specifies whether to allow another key mode, such as playing an 11-key chart as 11Lkey. 
 If not specified, `true`.
 
 |Value|Default|Description|
