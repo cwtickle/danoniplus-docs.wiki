@@ -44,7 +44,7 @@
 ## v28.6.0 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.0...support/v28#files_bucket)
 - ⭐ Changed the number of frames in the upper left corner of the play screen and the elapsed time in the lower left corner to be based on the chart data (baseFrame). ( Issue [#1347](https://github.com/cwtickle/danoniplus/pull/1347), PR [#1345](https://github.com/cwtickle/danoniplus/pull/1345), [#1348](https://github.com/cwtickle/danoniplus/pull/1348) )
-- 🐞 **C)** Fixed an issue in which baseFrame values were out of alignment when score data values were extremely small. ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
+- 🐞 **C)** Fixed an issue in which baseFrame values were out of alignment when chart data values were extremely small. ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
 
 <img src="https://user-images.githubusercontent.com/44026291/199033833-6c079bfc-e320-4d27-8ddc-28143cce14a2.png" width="90%">
 

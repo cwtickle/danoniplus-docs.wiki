@@ -2,7 +2,7 @@
 
 # Key Types (Balance)
 - In this pattern, the finger positions are almost fixed in relation to the corresponding key. 
-Since there is no so-called "collapse", it tends to be easier to create a musical score with a sense of performance. 
+Since there is no so-called "collapse", it tends to be easier to create a chart with a sense of performance. 
 Another feature of these key types is that the grand staircase looks good. 
 
 ## 7key

@@ -16,8 +16,8 @@ Since ver 26.1.0, predefined variables can also be handled, such as {g_detailObj
 ```
 ### Overview
 Display comments on the title screen or outside the main unit. 
-Detailed settings are specified in the related score header. 
-You can use html tags, but please replace single quotes and other special characters according to [Handling of special characters in score data](SpecialCharacters). 
+Detailed settings are specified in the related chart settings. 
+You can use html tags, but please replace single quotes and other special characters according to [Handling of special characters in chart data](SpecialCharacters). 
 Note that double quotes are not required due to delimiters.
 
 Predefined variables can be used since ver 26.1.0. Strings in braces are replaced with predefined variables.

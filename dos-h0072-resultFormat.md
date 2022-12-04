@@ -21,7 +21,7 @@ Please be careful not to remove data such as music titles, chart names, and numb
 |----|----|
 |[hashTag]|Hash tag|
 |[musicTitle]|Music title|
-|[keyLabel]|Key type, score name, and shuffle name labels (key number, chart name, and shuffle name)|
+|[keyLabel]|Key type, chart name, and shuffle name labels (key number, chart name, and shuffle name)|
 |[maker]|Chart maker|
 |[rank]|Rank|
 |[score]|Score|

@@ -12,7 +12,7 @@
 ```
 
 ### Overview
-For color codes specified in score header: setColor, frzColor, and color_data, acolor_data, set whether a linear gradation is automatically applied when a single color code is specified. 
+For color codes specified in chart settings: setColor, frzColor, and color_data, acolor_data, set whether a linear gradation is automatically applied when a single color code is specified. 
 
 This setting does not apply to "titlegrd" and "titlearrowgrd".
 

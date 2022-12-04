@@ -34,7 +34,7 @@
 
 ## v27.8.3 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.3/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.3...support/v27#files_bucket) 
-- 🐞 **C)** Fixed an issue in which baseFrame values were out of alignment when score data values were extremely small. ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
+- 🐞 **C)** Fixed an issue in which baseFrame values were out of alignment when chart data values were extremely small. ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.8.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.8.2...v27.8.3#files_bucket)

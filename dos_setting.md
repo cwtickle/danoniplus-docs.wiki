@@ -1,7 +1,7 @@
 # Common setting file specification
 - Common settings for works can be configured in `danoni_setting.js`.
 - It is possible to separate common settings for each group. For details, please refer to the chart Header: [settingType](dos-h0056-settingType).
-- If there is a corresponding score header, the value of the score header takes precedence.
+- If there is a corresponding chart settings, the value of the chart settings takes precedence.
 - Since ver26.3.1, all items set here are defined as properties of g_presetObj.
 
 ## Configurable items

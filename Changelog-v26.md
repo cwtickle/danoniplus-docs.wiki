@@ -28,7 +28,7 @@
 
 ## v26.7.6 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.6/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.6...support/v26#files_bucket) 
-- 🐞 **C)** Fixed an issue in which baseFrame values were out of alignment when score data values were extremely small. ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
+- 🐞 **C)** Fixed an issue in which baseFrame values were out of alignment when chart data values were extremely small. ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.7.6)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.7.5...v26.7.6#files_bucket)
@@ -107,7 +107,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.5.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.5.0...support/v26#files_bucket) 
 - ⭐ Support decimal point for *pos* item in custom key definition. ( PR [#1244](https://github.com/cwtickle/danoniplus/pull/1244) )
 - 🛠️ Revise the display order of functions. ( PR [#1246](https://github.com/cwtickle/danoniplus/pull/1246), [#1247](https://github.com/cwtickle/danoniplus/pull/1247) )
-- 🐞**C)** Fixed an error in counting simultaneous presses in the score density graph. ( PR [#1245](https://github.com/cwtickle/danoniplus/pull/1245) ) <- :boom: [**v26.1.0**](Changelog-v26#v2610-2022-02-05)
+- 🐞**C)** Fixed an error in counting simultaneous presses in the chart density graph. ( PR [#1245](https://github.com/cwtickle/danoniplus/pull/1245) ) <- :boom: [**v26.1.0**](Changelog-v26#v2610-2022-02-05)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.4.0...v26.5.0#files_bucket)

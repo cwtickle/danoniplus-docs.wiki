@@ -8,7 +8,7 @@
 - Set to disable the option by default. 
 Specify the option name and disable it with `false`. 
 For Display options, specify `(disable setting),(default)` in that order. 
-Please refer to the score header: [settingUse](dos-h0035-settingUse) and [displayUse](dos-h0057-displayUse) for usage.
+Please refer to the chart settings: [settingUse](dos-h0035-settingUse) and [displayUse](dos-h0057-displayUse) for usage.
 
 ```javascript
 g_presetObj.settingUse = {

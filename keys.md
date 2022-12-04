@@ -15,7 +15,7 @@ The order in which the arrays are listed must always be listed **left to right, 
 |keyNameX|Key type's Name|Name of the key type. If unspecified, it will be X.|
 |minWidthX|Minimum width|The minimum width in pixels that the corresponding key will reserve. Default is 600px.|
 |charaX_Y|Read variable prefix|Represents a string that precedes _data, such as left_data, down_data, etc.|
-|colorX_Y|Arrow color assignment|Assign the color code described in "setColor" in the score data. Normally, 0 to 4 are available, and the color corresponding to the number in the "setColor" array is assigned as the initial color.|
+|colorX_Y|Arrow color assignment|Assign the color code described in "setColor" in the chart data. Normally, 0 to 4 are available, and the color corresponding to the number in the "setColor" array is assigned as the initial color.|
 |stepRtnX_Y|Angle/AA Type|Indicates how many degrees the rotated arrow should be placed with respect to the left-facing arrow. Or, specify the target ASCII art (AA). There are six types of AA that can be specified: "onigiri", "giko", "iyo", "c", "morara", and "monar".|
 |posX_Y|Step zone position|A number indicating where the step zones would be placed if they were equally spaced. See image above. If you do not want to place them equally spaced, you can skip the number as in the example above to avoid placing step zones.|
 |divX_Y|Upper fold position|Specifies the position to wrap the top of the step zone. Use the value of posX_Y to specify the target. Specify the number that will be the first lower step. If there is no upper/lower bracketing, specify the last number +1.|

@@ -76,7 +76,7 @@
 
 ## v23.5.0 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.0/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.0...support/v23#files_bucket) 
-- ⭐ Changed so that Reverse/Scroll/AutoPlay/Key Patterns are inherited if the key is the same when the score is changed. ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) )
+- ⭐ Changed so that Reverse/Scroll/AutoPlay/Key Patterns are inherited if the key is the same when the chart is changed. ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) )
 - 🛠️ Eliminated grace frames for retry keys during play. ( PR [#1137](https://github.com/cwtickle/danoniplus/pull/1137), Gitter [2021-10-14](https://gitter.im/danonicw/community?at=6167f968fb8ca0572bbf48d6) )
 - 🐞 Fixed an issue that the key pattern does not change to "Self" when the data save is enabled and when returning to the key configuration screen after playing when starting directly from the Display screen or key configuration screen. ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
@@ -95,7 +95,7 @@
 ## v23.4.0 ([2021-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.4.0/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.4.0...support/v23#files_bucket) 
 - ⭐ Implementation of Rank AP. ( PR [#1123](https://github.com/cwtickle/danoniplus/pull/1123) )
-- ⭐ Displayed the name of the score on the play screen and revised the layout accordingly. ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124), [#1126](https://github.com/cwtickle/danoniplus/pull/1126), Gitter [2021-09-24](https://gitter.im/danonicw/community?at=614d9e3363dca81891792046) )
+- ⭐ Displayed the name of the chart on the play screen and revised the layout accordingly. ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124), [#1126](https://github.com/cwtickle/danoniplus/pull/1126), Gitter [2021-09-24](https://gitter.im/danonicw/community?at=614d9e3363dca81891792046) )
 - ⭐ Added play button on key config screen, modified layout. ( PR [#1125](https://github.com/cwtickle/danoniplus/pull/1125), Gitter [2021-09-26](https://gitter.im/danonicw/community?at=614fe93163dca818917dfe46) )
 - ⭐ Added ability to rename custom key types. ( PR [#1128](https://github.com/cwtickle/danoniplus/pull/1128) )
 - 🛠️ Changed to automatically adjust the credit font size on the play screen when the music title is long. ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124) )

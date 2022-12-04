@@ -15,7 +15,7 @@
 Specify a css file to be loaded separately from the existing css file. 
 The way to specify is the same as "customjs". 
 The default is to refer to the css file in the "css" directory. 
-As with other score headers, relative paths and same-path specifications `(..)` is supported.
+As with other chart settingss, relative paths and same-path specifications `(..)` is supported.
 
 Since ver 27.1.0, the contents specified in [g_presetObj.customCss](dos-s0002-customFile) can be applied by specifying "*".  
 When the following is specified,

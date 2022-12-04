@@ -5,7 +5,7 @@
 
 ## Usage
 - In either method, it is recommended to describe the settings in a common settings file such as "danoni_setting.js".
-- If you want to apply it only to a specific piece, describe it in the score file, and if it cannot be set in that file, describe it in your own custom Js.
+- If you want to apply it only to a specific piece, describe it in the chart file, and if it cannot be set in that file, describe it in your own custom Js.
 
 ### Method 1: Add a key pattern
 - Add to an existing key pattern using `|appendX=true|` (where X is the key type), which has been used since v27.6.0.

@@ -6,7 +6,7 @@
 ### g_presetObj.tuning - Charts maker
 -> Priority chart settings if specified : [tuning](dos-h0017-tuning)
 - Sets the value to be specified for the default creator name. 
-If set together with the chart creator URI below, you can omit the score header: [tuning](dos-h0017-tuning).
+If set together with the chart creator URI below, you can omit the chart settings: [tuning](dos-h0017-tuning).
 ```javascript
 g_presetObj.tuning = `name`;
 

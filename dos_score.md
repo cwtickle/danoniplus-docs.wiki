@@ -14,7 +14,7 @@
 - If *left2_data*, *down2_data*, then it is the second chart, if *left3_data*, *down3_data*, then it is the third chart, and so on.
 
 ## Data name by key types (standard loaded key types)
-- This section describes the specifications of the score itself. No. is assigned from top to bottom and left to right. Pattern 1 Standard.
+- This section describes the specifications of the chart itself. No. is assigned from top to bottom and left to right. Pattern 1 Standard.
 - The shuffle group numbers on the key configuration screen are assigned in the order *1, 2, 3, ...* for clarity, but in this table they are specified in the order *0, 1, 2, ...*.
 
 ### 5key

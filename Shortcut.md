@@ -153,8 +153,8 @@
 
 |Version|Change details|
 |----|----|
-|[v28.0.1](Changelog-v28#v2801-2022-08-21)|- Restore shortcut keys to toggle speed change, score density graph, and score level display on the score details screen (also hides the screen).|
-|[v27.8.0](Changelog-v27#v2780-2022-07-31)|- Assigned shortcut keys to move to velocity change graph, density graph, and music level display on the score details screen.<br>- Eliminated shortcut keys for switching pages on the score details screen.|
+|[v28.0.1](Changelog-v28#v2801-2022-08-21)|- Restore shortcut keys to toggle speed change, chart density graph, and chart level display on the chart details screen (also hides the screen).|
+|[v27.8.0](Changelog-v27#v2780-2022-07-31)|- Assigned shortcut keys to move to velocity change graph, density graph, and music level display on the chart details screen.<br>- Eliminated shortcut keys for switching pages on the chart details screen.|
 |[v24.4.0](Changelog-v24#v2440-2021-12-03)|- Assign shortcut keys to the Play button on the Key Configuration screen.|
 |[v23.3.1](Changelog-v23#v2331-2021-09-24)|- Change Reverse to R key and Scroll to Up/Down key.|
 |[v23.2.0](Changelog-v23#v2320-2021-09-20)|- Changed "Adjustment" shortcut assignment specifications<br>( <kbd>Shift</kbd>+<kbd>+ / -</kbd> ±5frame / <kbd>+ / -</kbd> ±1frame / <kbd>Alt</kbd>+<kbd>+ / -</kbd> ±0.5frame / <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>+ / -</kbd> ±0.1frame)|
