@@ -28,7 +28,7 @@ This setting is applicable only to chart settings: "setColor" and "frzColor".
 It does not apply to individual color changes (color_data) or overall color changes (acolor_data).
 
 ### Related pages
-- [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Arrow color
+- [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Initial color setting of arrows (frames) for each color group
 - [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Initial color settings for freeze-arrows for each color group
 
 ### Changelog
