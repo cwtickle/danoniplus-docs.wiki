@@ -1,4 +1,4 @@
-# Chart settings specification (default setting)
+# Chart settings specification
 (🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by chart / (◆)Split format by chart  
 Settings that are frequently used or may be used at key points are bolded. 
 
