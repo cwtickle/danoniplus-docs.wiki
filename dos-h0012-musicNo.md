@@ -12,8 +12,8 @@
 |musicUrl=a.mp3$b.mp3| // 1st track: a.mp3, 2nd track: b.mp3
 ```
 ### Overview
-- Specifies which songs are targeted for each chart." $" delimiter. 
-This is linked to musicTitle and musicUrl. 1st track = 0, 2nd track = 1, 3rd track = 2, and so on.
+- Specifies which musics are targeted for each chart with "$" delimiter. 
+This is linked to "musicTitle" and "musicUrl". 1st track = 0, 2nd track = 1, 3rd track = 2, and so on.
 
 ### Related pages
 - [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
