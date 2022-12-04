@@ -11,7 +11,7 @@
 ```
 ### Overview
 Sets whether to disable (mask) the buttons on the title screen. 
-Default is false (do not mask/enable buttons); true disables buttons. 
+Default is `false` (do not mask/enable buttons); `true` disables buttons. 
 
 |値|既定|内容|
 |----|----|----|
