@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danonipluss/wiki/AboutGameSystem)** 
+
 # About Game System
 - See also [the shortcuts page](Shortcut).
 
