@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0004-extrakeys)** 
+
 # Custom key types template
 - See also [key type's specifications](keys) for custom key definitions.
 - When multiple custom keys are used, only "keyExtraList" needs to be summarized like `|keyExtraList=6,11j|` when written in the [common settings file](dos-s0010-customKeys). If you want to use the defined custom keys for other pieces, it is convenient to write them in the common settings file, not in the chart settings.

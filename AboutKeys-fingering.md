@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutKeys-fingering)** 
+
 [<- Home](./) || [Fingering](AboutKeys-fingering) | [Balance](AboutKeys-balance) | [Finger-moving](AboutKeys-finger-movement) | [Scratch](AboutKeys-scratch) | [Original](AboutKeys-customKeys)
 
 # Key Types (Fingering)

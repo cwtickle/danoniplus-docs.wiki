@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v24)** 
+
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
 (**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
 

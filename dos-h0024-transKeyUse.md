@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0024-transKeyUse)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 
 | [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [customFont ->](dos-h0020-customFont) |

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-c0001-gradation)** 
+
 [^ Return to Chart settings specification](dos_header)  
 [^ Return to Screen effects specification](dos_effect)  
 

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0087-syncBackPath)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 
 | [<- baseBright](dos-h0081-baseBright) | **syncBackPath** || [customTitleUse ->](dos-h0025-customTitleUse) |

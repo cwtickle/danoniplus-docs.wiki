@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0006-keypattern-update)** 
+
 # Overwrite key pattern of regular key types
 ## Caution
 - Overwriting regular key types settings may cause unexpected problems depending on the setting method.

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0042-dummyId)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
 | [<- musicFolder](dos-h0013-musicFolder) | **dummyId** || [startFrame ->](dos-h0005-startFrame) |

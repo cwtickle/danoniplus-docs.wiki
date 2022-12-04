@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0002-customFile)** 
+
 [^ Return to Common setting file specification](dos_setting)
 
 [ < Maker credits and basic settings ](dos-s0001-makerInfo) | Custom file settings | [Gauge settings > ](dos-s0003-initialGauge)

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0006-settingUse)** 
+
 [^ Return to Common setting file specification](dos_setting)
 
 [ < Default design and image settings ](dos-s0005-defaultDesign) | Option Enable | [Play screen control > ](dos-s0007-viewControl)

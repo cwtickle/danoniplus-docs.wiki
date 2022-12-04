@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0036-releaseDate)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
 | [<- hashTag](dos-h0018-hashTag) | **releaseDate** || [musicTitle ->](dos-h0001-musicTitle) |

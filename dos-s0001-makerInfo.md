@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0001-makerInfo)** 
+
 [^ Return to Common setting file specification](dos_setting)
 
 [ < Custom key types definition ](dos-s0010-customKeys) || Maker credits and basic settings | [Custom file settings > ](dos-s0002-customFile)

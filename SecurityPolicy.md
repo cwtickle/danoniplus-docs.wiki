@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/security/policy)** 
+
 # Security Policy
 
 ## Supported Versions

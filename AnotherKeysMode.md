@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AnotherKeysMode)** 
+
 # Another Key Mode
 - *Dancing Onigiri "CW Edition"* has a function that you can play by converting to a different key type's style from the target one.
 - High scores etc. cannot be saved during another key mode.

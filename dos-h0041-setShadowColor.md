@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0041-setShadowColor)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Arrow and freeze arrow color settings](dos_header#arrow-and-freeze-arrow-color-settings)
 
 | [<- frzColor](dos-h0004-frzColor) | **setShadowColor** | [frzShadowColor ->](dos-h0062-frzShadowColor) |

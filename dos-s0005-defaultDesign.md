@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0005-defaultDesign)** 
+
 [^ Return to Common setting file specification](dos_setting)
 
 [ < Freeze arrow settings ](dos-s0004-frzArrow) | Default design and image settings | [Option Enable > ](dos-s0006-settingUse)

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0070-playingX)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
 | [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX** | [playingWidth ->](dos-h0071-playingWidth) |

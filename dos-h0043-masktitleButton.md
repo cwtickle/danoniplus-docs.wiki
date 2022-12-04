@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0043-masktitleButton)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings for title and result screens](dos_header#%EF%B8%8F-initial-settings-for-title-and-result-screens)
 
 | [<- commentExternal](dos-h0068-commentExternal) | **masktitleButton** | [resultDelayFrame ->](dos-h0076-resultDelayFrame) |

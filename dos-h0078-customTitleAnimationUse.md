@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0078-customTitleAnimationUse)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
 
 | [<- customTitleArrowUse](dos-h0026-customTitleArrowUse) | **customTitleAnimationUse** | [customBackUse ->](dos-h0027-customBackUse) |

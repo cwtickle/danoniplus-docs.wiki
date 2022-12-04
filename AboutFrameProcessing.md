@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutFrameProcessing)** 
+
 # Pseudo-frame processing specification
 - Dancing Onigiri "CW Edition" uses [setTimeout](https://developer.mozilla.org/ja/docs/Web/API/setTimeout) to reproduce the frame processing in Flash. An image of this is shown below.  
 

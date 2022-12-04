@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowToUpdate)** 
+
 # How to upgrade
 - Dancing Onigiri "CW Edition" can basically be upgraded by replacing updated files.
 - However, if you have added or modified scripts using [custom.js](AboutCustomJs) (not chart data), simply replacing them may not work. 

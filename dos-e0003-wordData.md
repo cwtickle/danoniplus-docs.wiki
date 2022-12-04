@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-e0003-wordData)** 
+
 [^ Return to Screen effects specification](dos_effect)
 
 | [< Color change](dos-e0002-colorData) | **Lyrics display** | [Background and mask motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowToLocalPlay)** 
+
 # How to set up and play on a local server
 - Dancing Onigiri "CW Edition" can be played by opening files directly.
 However, we recommend that you set up a local server if possible, because of the advantage that can use the Web Audio API with low latency.

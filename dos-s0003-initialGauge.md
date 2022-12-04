@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0003-initialGauge)** 
+
 [^ Return to Common setting file specification](dos_setting)
 
 [ < Custom file settings ](dos-s0002-customFile) | Gauge settings | [Freeze arrow settings > ](dos-s0004-frzArrow)

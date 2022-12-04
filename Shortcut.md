@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Shortcut)** 
+
 # Shortcuts
 
 ## GameTitle

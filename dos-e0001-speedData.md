@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-e0001-speedData)** 
+
 [^ Return to Screen effects specification](dos_effect)
 
 | [< Arrow and freeze-arrow motion](dos-e0005-motionData) || **Speed change** | [Color change >](dos-e0002-colorData) |

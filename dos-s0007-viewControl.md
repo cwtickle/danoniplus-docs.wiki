@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0007-viewControl)** 
+
 [^ Return to Common setting file specification](dos_setting)
 
 [ < Option Enable ](dos-s0006-settingUse) | Play screen control | [Results data > ](dos-s0008-resultVals)

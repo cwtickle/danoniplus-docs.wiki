@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0004-frzArrow)** 
+
 [^ Return to Common setting file specification](dos_setting)
 
 [ < Gauge settings ](dos-s0003-initialGauge) | Freeze arrow settings | [Default design and image settings > ](dos-s0005-defaultDesign)

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0005-startFrame)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Play time control & music position adjustment](dos_header#-play-time-control--music-position-adjustment)
 
 | [<- dummyId](dos-h0042-dummyId) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |

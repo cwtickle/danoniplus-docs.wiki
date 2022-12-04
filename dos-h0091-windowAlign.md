@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0091-windowAlign)** 
+
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
 | [<- windowWidth](dos-h0090-windowWidth) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-e0002-colorData)** 
+
 [^ Return to Screen effects specification](dos_effect)
 
 | [< Speed change](dos-e0001-speedData) | **Color change** | [Lyrics display >](dos-e0003-wordData) |

@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos_effect)** 
+
 # Screen effects specification
 
 The chart data has the ability to give various effects in the screen, such as speed change, color change, etc.  

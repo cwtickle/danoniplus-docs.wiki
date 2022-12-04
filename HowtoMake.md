@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)** 
+
 # How to make chart overview
 
 ## Preparation

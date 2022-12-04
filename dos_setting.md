@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos_setting)** 
+
 # Common setting file specification
 - Common settings for works can be configured in `danoni_setting.js`.
 - It is possible to separate common settings for each group. For details, please refer to the chart Header: [settingType](dos-h0056-settingType).

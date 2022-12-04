@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutSource)** 
+
 # Source hierarchy
 This is an overview of the files used in the "Dancing Onigiri (CW Edition)" source.
 Please see below for information on setting up a chart.

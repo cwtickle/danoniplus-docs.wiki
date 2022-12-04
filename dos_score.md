@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos_score)** 
+
 # Chart body specification
 - Chart data consists of three parts: chart settings, chart body, and screen effect data (footer).
 

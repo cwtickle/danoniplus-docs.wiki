@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/keys)** 
+
 # Key type's specification
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys1.png" width="400">
 

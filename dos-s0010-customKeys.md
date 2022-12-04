@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0010-customKeys)** 
+
 [^ Return to Common setting file specification](dos_setting)
 
 [ < Label text and message ](dos-s0009-labelUpdate) | Custom key types definition || [Maker credits and basic settings > ](dos-s0001-makerInfo)
