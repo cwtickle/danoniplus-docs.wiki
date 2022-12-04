@@ -16,7 +16,7 @@ Characters that cannot be displayed will be complemented with "Meiryo UI" or "Sa
 We recommend specifying web fonts such as [Google Fonts](https://fonts.google.com/).  
 
 ### Related pages
-- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) Font name
+- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) Font setting for title character
 
 ### Changelog
 
