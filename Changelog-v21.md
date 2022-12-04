@@ -148,7 +148,7 @@
 ## v21.0.0 ([2021-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v21.0.0/support/v21?style=social)](https://github.com/cwtickle/danoniplus/compare/v21.0.0...support/v21#files_bucket) 
 - ⭐ Initial arrow and freeze arrow color (setColor/frzColor) settings for each chart. ( Issue [#390](https://github.com/cwtickle/danoniplus/pull/390), PR [#1019](https://github.com/cwtickle/danoniplus/pull/1019) )
-- ⭐ When chart file is split and chart number is fixed, if there is a description of setColor/frzColor/setShadowColor/frzShadowColor in each score file, the value is used. ( PR [#1019](https://github.com/cwtickle/danoniplus/pull/1019) )
+- ⭐ When chart file is split and chart number is fixed, if there is a description of setColor/frzColor/setShadowColor/frzShadowColor in each chart file, the value is used. ( PR [#1019](https://github.com/cwtickle/danoniplus/pull/1019) )
 - ⭐ Implemented shortcut keys when displaying the chart selector. ( PR [#1013](https://github.com/cwtickle/danoniplus/pull/1013) )
 - ⭐ Support for more than 20 keys for arrow and freeze-arrow motion. ( PR [#1020](https://github.com/cwtickle/danoniplus/pull/1020) )
 - 🛠️ Move deprecated functions to danoni_legacy_function.js. ( PR [#1017](https://github.com/cwtickle/danoniplus/pull/1017) )
