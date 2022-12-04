@@ -4,7 +4,7 @@
 
 ## Maker credits and basic settings
 ### g_presetObj.tuning - Charts maker
--> Priority chart header if specified : [tuning](dos-h0017-tuning)
+-> Priority chart settings if specified : [tuning](dos-h0017-tuning)
 - Sets the value to be specified for the default creator name. 
 If set together with the chart creator URI below, you can omit the score header: [tuning](dos-h0017-tuning).
 ```javascript
@@ -15,14 +15,14 @@ g_presetObj.tuningJa = `名前`; // 言語が日本語のときに表示
 ```
 
 ### g_presetObj.tuningUrl - Charts maker's URI
--> Priority chart header if specified : [tuning](dos-h0017-tuning)
+-> Priority chart settings if specified : [tuning](dos-h0017-tuning)
 - Set the default creator name URI. 
 ```javascript
 g_presetObj.tuningUrl = `https://www.google.co.jp/`;
 ```
 
 ### g_presetObj.autoSpread - Automatic width expansion setting
--> Priority chart header if specified : [autoSpread](dos-h0089-autoSpread)
+-> Priority chart settings if specified : [autoSpread](dos-h0089-autoSpread)
 - Sets whether or not the width is adjusted to take into account the minimum width by key.  
 Default is `true` (enabled). 
 ```javascript
@@ -30,7 +30,7 @@ g_presetObj.autoSpread = false;
 ```
 
 ### g_presetObj.autoMinWidth - Minimum width setting
--> Priority chart header if specified : [windowWidth](dos-h0090-windowWidth)
+-> Priority chart settings if specified : [windowWidth](dos-h0090-windowWidth)
 - Sets the minimum width common to all works. The default value is `500px`. 
 This setting does not work when the automatic width extension setting is disabled.
 ```javascript
@@ -38,7 +38,7 @@ g_presetObj.autoMinWidth = 600;
 ```
 
 ### g_presetObj.windowAlign - Window position
--> Priority chart header if specified : [windowAlign](dos-h0091-windowAlign)
+-> Priority chart settings if specified : [windowAlign](dos-h0091-windowAlign)
 - Select the window position of the work section from `left`, `center`, or `right`. 
 The default is `center`.
 ```javascript

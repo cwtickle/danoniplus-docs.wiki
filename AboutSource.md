@@ -1,7 +1,7 @@
 # Source hierarchy
 This is an overview of the files used in the "Dancing Onigiri (CW Edition)" source.
 Please see below for information on setting up a chart.
-- [Chart body](dos_score) / [Chart header](dos_header) / [Common setting file](dos_setting) / [Screen effects](dos_effect) / [Gradation](dos-c0001-gradation)
+- [Chart body](dos_score) / [Chart settings](dos_header) / [Common setting file](dos_setting) / [Screen effects](dos_effect) / [Gradation](dos-c0001-gradation)
 
 |1st layer|2nd layer|Required|Description|
 |----|----|----|----|
@@ -20,15 +20,15 @@ Please see below for information on setting up a chart.
 |img|morara.svg(png)|*|AA(morara)|
 |img|onigiri.svg(png)|*|AA(onigiri)|
 |img|aaShadow.svg(png)|*|For drawing the back side of AA characters. Used with Freeze Arrow.|
-|js|---|*|Many of the sources for *Dancing Onigiri* "CW Edition" are listed here. "danoni_main.js" is required. Other custom files can be renamed or configured for each work. You can configure them in [chart header#customjs](dos-h0019-customjs).|
+|js|---|*|Many of the sources for *Dancing Onigiri* "CW Edition" are listed here. "danoni_main.js" is required. Other custom files can be renamed or configured for each work. You can configure them in [chart settings#customjs](dos-h0019-customjs).|
 |js|lib/danoni_constants.js|*|Constant management file, which may be updated as a set with "danoni_main.js".|
 |js|lib/danoni_legacy_function.js||Past compatibility function, not needed unless used in custom.|
 |js|lib/danoni_localbinary.js||Default image set for local startup. This file does not need to be uploaded to the server.|
 |js|danoni_main.js|*|Main source, used in combination with "danoni_main.css". This file is usually replaced with the new version every time the version is upgraded. If you want to modify it, we recommend you to use the following custom file.|
 |js|template/danoni_setting.js||User common settings, added from ver 3.0.0. Used for items that are common to all works. When you use it, place it directly under "js/".|
-|js|template/danoni_custom.js||User customization source 1 (common customization), called from danoni_main.js. When you use it, place it directly under js/. It is possible to change the name and location, but in that case, you must set them in [chart header#customjs](dos-h0019-customjs).|
-|js|template/danoni_custom2.js||Source for user customization, part 2 (customization by work). Called from "danoni_main.js". Use is optional. When using it, it must be set in [chart header#customjs](dos-h0019-customjs) before it can be used.|
-|music|---|*|Storage location for music files. It can be changed by work at [chart header#musicFolder](dos-h0013-musicFolder), and from v10, you can specify the current directory by specifying `(...) ` in front of the file name to specify the current directory.|
+|js|template/danoni_custom.js||User customization source 1 (common customization), called from danoni_main.js. When you use it, place it directly under js/. It is possible to change the name and location, but in that case, you must set them in [chart settings#customjs](dos-h0019-customjs).|
+|js|template/danoni_custom2.js||Source for user customization, part 2 (customization by work). Called from "danoni_main.js". Use is optional. When using it, it must be set in [chart settings#customjs](dos-h0019-customjs) before it can be used.|
+|music|---|*|Storage location for music files. It can be changed by work at [chart settings#musicFolder](dos-h0013-musicFolder), and from v10, you can specify the current directory by specifying `(...) ` in front of the file name to specify the current directory.|
 |music|nosound.mp3|*|A silent file that is included from the beginning.|
 |skin|---|*|Location of the css/js files for the skin. The file is in the form of "danoni_skin_XXX.css".|
 |skin|danoni_skin_default.css|*|Default skin|

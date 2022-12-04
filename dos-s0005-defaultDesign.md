@@ -4,7 +4,7 @@
 
 ## Default design and image settings
 ### g_presetObj.customDesignUse - Default design usage settings
--> Priority chart header if specified : [customTitleUse](dos-h0025-customTitleUse), [customTitleArrowUse](dos-h0026-customTitleArrowUse), [customTitleAnimationUse](dos-h0078-customTitleAnimationUse), [customBackUse](dos-h0027-customBackUse), [customBackMainUse](dos-h0028-customBackMainUse), [customReadyUse](dos-h0029-customReadyUse)
+-> Priority chart settings if specified : [customTitleUse](dos-h0025-customTitleUse), [customTitleArrowUse](dos-h0026-customTitleArrowUse), [customTitleAnimationUse](dos-h0078-customTitleAnimationUse), [customBackUse](dos-h0027-customBackUse), [customBackMainUse](dos-h0028-customBackMainUse), [customReadyUse](dos-h0029-customReadyUse)
 - Specifies whether to use the song title, background arrows, background, etc. displayed in the title. 
 Set to `true` to not use them and use your own. The default is `false` for both.
 ```javascript
@@ -19,7 +19,7 @@ g_presetObj.customDesignUse = {
 ```
 
 ### g_presetObj.imageSets - Setting the default image set
--> Priority chart header if specified : [imgType](dos-h0082-imgType)
+-> Priority chart settings if specified : [imgType](dos-h0082-imgType)
 - Use this function if you want to change the basic images such as arrows, freeze arrows, etc. specified by default. 
 Create a subdirectory in the [img] directory and store a set of images there before use. 
 Specify `subdirectory name, extension, image rotation (true or false), and step interval at Flat` in this order. 
@@ -40,7 +40,7 @@ g_presetObj.imageSets = [`classic,png`, `classic-thin,png`, `note,svg,true,10`];
 |4|10|Step spacing when Flat. Default is 50 (arrow size). When Scroll is Flat, two bars are provided instead of a step zone, and the spacing between the two bars can be set in px.|
 
 ### g_presetObj.overrideExtension - Default image extension setting
--> Priority chart header if specified : None
+-> Priority chart settings if specified : None
 - Use `svg` images or other extensions (e.g. png images) for default images such as arrows, Onigiris, etc. (except for images added by the user).  
 - If unspecified, the default is `svg` images. If you are using your own default image and it is not in `svg` format, set the extension in the setting below.
 ```javascript
@@ -48,7 +48,7 @@ g_presetObj.overrideExtension = `svg`;
 ```
 
 ### g_presetObj.customImageList - List of images to be additionally specified
--> Priority chart header if specified : None
+-> Priority chart settings if specified : None
 - The image set here can be used for the name set in stepRtnX_Y by storing it in the img directory with the specified name (i.e., available as a character).
 
 For instance, if you specify `ball`, you need to prepare the following images.  

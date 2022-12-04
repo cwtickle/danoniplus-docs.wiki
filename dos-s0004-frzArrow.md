@@ -4,7 +4,7 @@
 
 ## Freeze arrow settings
 ### g_presetObj.frzColors - Availability of freeze arrow default color set
--> Priority chart header if specified : [defaultFrzColorUse](dos-h0063-defaultFrzColorUse)
+-> Priority chart settings if specified : [defaultFrzColorUse](dos-h0063-defaultFrzColorUse)
 - If the arrow color of the freeze arrow is not specified, this sets where the color set is specified from.
 - `true`: use the default color set / `false`: change to match the arrow color (setColor). If not specified, `true` is used.
 ```javascript
@@ -12,7 +12,7 @@ g_presetObj.frzColors = true;
 ```
 
 ### g_presetObj.frzScopeFromAC - Setting the range of freeze-arrow colors to follow in response to arrow color change
--> Priority chart header if specified : [frzScopeFromAC](dos-h0088-frzScopeFromAC)
+-> Priority chart settings if specified : [frzScopeFromAC](dos-h0088-frzScopeFromAC)
 - The range of freeze arrow colors that follow the arrow color change can be specified as "Normal" or "Hit". 
 If not specified, it will not follow either.
 ```javascript
@@ -20,7 +20,7 @@ g_presetObj.frzScopeFromAC = [`Normal`]; // Only Freeze Arrow in normal operatio
 ```
 
 ### g_presetObj.frzStartjdgUse - Freeze-arrow starting point determination setting
--> Priority chart header if specified : [frzStartjdgUse](dos-h0037-frzStartjdgUse)
+-> Priority chart settings if specified : [frzStartjdgUse](dos-h0037-frzStartjdgUse)
 - Sets whether normal arrows are judged at the start of the freeze arrow. 
 Specify `true` if you want to have it judged.
 ```javascript

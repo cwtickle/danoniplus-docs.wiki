@@ -4,7 +4,7 @@
 
 ## Custom key types definition
 ### g_presetObj.keysData - Common custom key types definition
--> Priority chart header if specified : [Custom key types definitions by Work](keys)
+-> Priority chart settings if specified : [Custom key types definitions by Work](keys)
 - Sets a custom key types definition to be set in common.
 
 ```javascript

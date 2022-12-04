@@ -4,7 +4,7 @@
 
 ## Gauge settings
 ### g_presetObj.gauge - Default gauge settings
--> Priority chart header if specified : [difData](dos-h0002-difData), [gaugeX](dos-h0022-gaugeX)
+-> Priority chart settings if specified : [difData](dos-h0002-difData), [gaugeX](dos-h0022-gaugeX)
 - Specifies the default gauge setting when unspecified.  
 - Initially unspecified, in which case the default values of the source body are applied.
 
@@ -18,7 +18,7 @@ g_presetObj.gauge = {
 ```
 
 ### g_presetObj.gaugeCustom - Default non-default gauge values
--> Priority chart header if specified : [gaugeX](dos-h0022-gaugeX)
+-> Priority chart settings if specified : [gaugeX](dos-h0022-gaugeX)
 - You can set the initial value of each gauge value for each gauge setting by setting.  
 Changing `SuddenDeath` is deprecated as it will not result in 1 Miss Failed.
 
@@ -58,7 +58,7 @@ g_presetObj.gaugeCustom = {
 ```
 
 ### g_presetObj.gaugeList - Custom gauge list
--> Priority chart header if specified : [customGauge](dos-h0053-customGauge)
+-> Priority chart settings if specified : [customGauge](dos-h0053-customGauge)
 - Specifies the list to be used by default for custom gauges.
 If specified, the list of gauge settings provided by default is ignored.
 

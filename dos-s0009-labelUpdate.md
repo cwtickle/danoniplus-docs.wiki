@@ -4,7 +4,7 @@
 
 ## Label text and message
 ### g_presetObj.lblName - Label text setting
--> Priority chart header if specified : None
+-> Priority chart settings if specified : None
 - You can define settings to override [g_lblNameObj](obj-v0015-g_lblNameObj) in danoni_constants.js. 
 For the property you want to override, specify the value you want to apply. You can add as many as you wish to change. 
 This setting is also available for custom js and skin js. 
@@ -107,7 +107,7 @@ g_lang_lblNameObj.En = {
 </details>
 
 ### g_presetObj.msg - On mouse text, confirmation message definition setting
--> Priority chart header if specified : None
+-> Priority chart settings if specified : None
 - [g_lblNameObj / g_lang_lblNameObj](obj-v0015-g_lblNameObj), set by screen whether properties whose property name begins with `u_` are to be replaced by the set value. 
 - The default is `true` for all of them to be rewritten with the set value. If set to `false`, they will not be rewritten.
 - Properties that do not start with `u_` are replaced unconditionally. 

@@ -34,7 +34,7 @@ There is no need to replace `&`.
 - Music title, maker name, chart name, lyrics display body, background and mask motion text display area, etc.
 
 ### Example of unavailable chart data
-- Key type, main body of chart data (left_data, etc.), "setColor", "frzColor", "preloadImages", chart header assuming "true/false", etc.
+- Key type, main body of chart data (left_data, etc.), "setColor", "frzColor", "preloadImages", chart settings assuming "true/false", etc.
 
 ### Changelog
 

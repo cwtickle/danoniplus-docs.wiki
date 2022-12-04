@@ -105,7 +105,7 @@
 
 ## v27.5.0 ([2022-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.0...support/v27#files_bucket) 
-- ⭐ Supported line feed delimitation for some $-delimited chart headers. ( PR [#1287](https://github.com/cwtickle/danoniplus/pull/1287) )
+- ⭐ Supported line feed delimitation for some $-delimited chart settings. ( PR [#1287](https://github.com/cwtickle/danoniplus/pull/1287) )
 - 🛠️ Revised function name error and refactor partial source code. ( PR [#1285](https://github.com/cwtickle/danoniplus/pull/1285), [#1286](https://github.com/cwtickle/danoniplus/pull/1286) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.5.0)

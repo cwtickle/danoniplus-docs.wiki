@@ -22,7 +22,7 @@ When the following is specified,
 ```javascript
 g_presetObj.customCss = `init.css`;
 ```
-and if you specify the following in the chart header,
+and if you specify the following in the chart settings,
 ```
 |customcss=*,special.css|
 ```

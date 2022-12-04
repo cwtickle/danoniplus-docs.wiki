@@ -27,7 +27,7 @@ The amount of movement is counted backward until it exceeds the drawing area, an
 
 |Variable Name|Description|
 |----|----|
-|g_scoreObj.frameNum|Actual number of frames added to "Adjustment", correction frames in the chart header and settings screen|
+|g_scoreObj.frameNum|Actual number of frames added to "Adjustment", correction frames in the chart settings and settings screen|
 |g_scoreObj.baseFrame|Number of frames from the chart creator's point of view, excluding all correction frames.|
 
 <img src="https://user-images.githubusercontent.com/44026291/199033833-6c079bfc-e320-4d27-8ddc-28143cce14a2.png" width="90%">

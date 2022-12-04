@@ -24,7 +24,7 @@ When the following is specified,
 ```javascript
 g_presetObj.customJs = `init.js,initX.js`;
 ```
-and if you specify the following in the chart header,
+and if you specify the following in the chart settings,
 ```
 |customjs=*,special.js|
 ```

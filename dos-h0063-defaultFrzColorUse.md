@@ -22,14 +22,14 @@ For that completion method, you can choose whether to get it from the default fr
 
 ### Additional information
 This setting can also be set from `danoni_setting.js` as an overall setting.  
-If both settings are present, the chart header value (defaultFrzColorUse) takes precedence.
+If both settings are present, the chart settings value (defaultFrzColorUse) takes precedence.
 ```javascript
 // use default freeze arrow color set or not (true: use, false: set arrow color first)
 g_presetObj.frzColors = true;
 ```
 
 Also, since v13.3.1, `g_presetObj.frzColors` defined in `danoni_setting.js` is `false`, or  
-or chart header `|defaultFrzColorUse=false|`. 
+or chart settings `|defaultFrzColorUse=false|`. 
 If `frzColor` is defined for at least one element, the value of that `frzColor` is used.
 ```
 |setColor=a,b,c,d,e|

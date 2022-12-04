@@ -1,5 +1,5 @@
 # Chart body specification
-- Chart data consists of three parts: chart header, chart body, and screen effect data (footer).
+- Chart data consists of three parts: chart settings, chart body, and screen effect data (footer).
 
 ## Data format
 - The numerical data is the number of frames in which the arrow or freeze-arrow reached the step zone in sequence.

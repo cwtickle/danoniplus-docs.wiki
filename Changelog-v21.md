@@ -136,7 +136,7 @@
 ## v21.1.0 ([2021-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v21.1.0/support/v21?style=social)](https://github.com/cwtickle/danoniplus/compare/v21.1.0...support/v21#files_bucket) 
 - ⭐ Changed so that a custom gauge list can be created for each chart. ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
-- ⭐ Support for separate notation for each chart for individual gauge settings in chart headers. ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
+- ⭐ Support for separate notation for each chart for individual gauge settings in chart settings. ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
 - ⭐ When chart file is split and chart number is variable, initial arrow and freeze arrow color (setColor2, frzColor2, ...) to individual chart files as in the case of fixed chart numbering. ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
 - ⭐ Custom gauge lists can now be set for life-based gauges, quota-based gauges, and specified lists in the common settings file. ( Issue [#1026](https://github.com/cwtickle/danoniplus/pull/1026), PR [#1027](https://github.com/cwtickle/danoniplus/pull/1027) )
 - 🛠️ Refactor the source code for string-related. ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024), [#1025](https://github.com/cwtickle/danoniplus/pull/1025) )

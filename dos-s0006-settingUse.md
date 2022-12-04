@@ -4,7 +4,7 @@
 
 ## Option Enable
 ### g_presetObj.settingUse - Option Enable Setting
--> Priority chart header if specified : [settingUse](dos-h0035-settingUse), [displayUse](dos-h0057-displayUse)
+-> Priority chart settings if specified : [settingUse](dos-h0035-settingUse), [displayUse](dos-h0057-displayUse)
 - Set to disable the option by default. 
 Specify the option name and disable it with `false`. 
 For Display options, specify `(disable setting),(default)` in that order. 

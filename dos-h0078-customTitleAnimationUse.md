@@ -12,7 +12,7 @@
 ```
 
 ### Overview
-Enable/disable the use of the `titleanimation` and `titleanimationclass` chart headers for animating the title character.
+Enable/disable the use of the `titleanimation` and `titleanimationclass` chart settingss for animating the title character.
 
 |Value|Default|Description|
 |----|----|----|

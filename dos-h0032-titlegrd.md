@@ -18,7 +18,7 @@
 
 ### Overview
 
-|Chart header|Description|
+|Chart settings|Description|
 |----|----|
 |titlegrd|Gradation of music title letters|
 |titlearrowgrd|Gradation of background arrows|

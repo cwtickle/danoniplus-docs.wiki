@@ -17,7 +17,7 @@
 * [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
 
 ## Specification (for creators)
-* [Chart header specification](dos_header) [:pencil:](dos_header/_edit)
+* [Chart settings specification](dos_header) [:pencil:](dos_header/_edit)
 * [Chart body specification](dos_score) [:pencil:](dos_score/_edit)
 * [Screen effects specification](dos_effect) [:pencil:](dos_effect/_edit)
 * [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)

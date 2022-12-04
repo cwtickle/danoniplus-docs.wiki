@@ -4,7 +4,7 @@
 
 ## Play screen control
 ### g_presetObj.wordAutoReverse - Automatic reversal control setting of lyrics during reverse
--> Priority chart header if specified : [wordAutoReverse](dos-h0069-wordAutoReverse)
+-> Priority chart settings if specified : [wordAutoReverse](dos-h0069-wordAutoReverse)
 - Normally, the lyrics display is reversed when Reverse is specified under the following conditions. 
 Set how this setting is controlled.
   - Limit to key types that do not interrupt up/down scrolling (5key, 7key, 7ikey, 9A/9Bkey, etc.)
@@ -13,7 +13,7 @@ Set how this setting is controlled.
   - When all lyrics are displayed in single-level display
 
 - Possible values are as follows  
-(same as chart header: [wordAutoReverse](dos-h0069-wordAutoReverse))
+(same as chart settings: [wordAutoReverse](dos-h0069-wordAutoReverse))
 
 |Value|Default|Description|
 |----|----|----|
@@ -28,17 +28,17 @@ g_presetObj.wordAutoReverse = `auto`;
 ```
 
 ### g_presetObj.unStockCategories - Set the type of data that is not retained before fade-in
--> Priority chart header if specified : [unStockCategory](dos-h0084-unStockCategory)
+-> Priority chart settings if specified : [unStockCategory](dos-h0084-unStockCategory)
 - Starting from ver25.0.0, the data before the fade-in is retained during the fade-in, and the data is displayed at the same time when playback starts.
 - However, since it is expected to cause inconvenience in some works, you can use this setting to collectively make settings that do not retain the data as before.
 
 ```javascript
 g_presetObj.unStockCategories = [`back`, `mask`];
 ```
-- If specified at the same time as the chart header, both settings are reflected.
+- If specified at the same time as the chart settings, both settings are reflected.
 
 ### g_presetObj.stockForceDelList - Set pattern to not retain data before fade-in
--> Priority chart header if specified : [word/back/maskStockForceDel](dos-h0085-stockForceDel)
+-> Priority chart settings if specified : [word/back/maskStockForceDel](dos-h0085-stockForceDel)
 - Starting from ver25.0.0, the data before the fade-in is retained during the fade-in, and the data is displayed at the same time when playback starts.
 - Like g_presetObj.unStockCategories, this setting is intended to avoid inconvenience for some works. This setting allows you to specify which patterns to exclude for each type.
 
@@ -55,7 +55,7 @@ g_presetObj.stockForceDelList = {
 };
 ```
 - Alphabetic characters must be specified in lowercase.
-- If specified at the same time as the chart header, both settings are reflected.
+- If specified at the same time as the chart settings, both settings are reflected.
 
 ## Changelog
 

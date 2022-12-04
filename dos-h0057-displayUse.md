@@ -41,7 +41,7 @@ This allows for settings such as enabling the "ON/OFF" setting but turning the d
 
 ### Additional information
 - You can specify the same setting for all works in `g_presetObj.settingUse` in "danoni_setting.js". 
-If both are specified, the chart header side (displayUse) takes precedence.  
+If both are specified, the chart settings side (displayUse) takes precedence.  
 
 ### Related pages
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
