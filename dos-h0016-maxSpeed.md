@@ -1,4 +1,5 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0016-maxSpeed)** 
+---
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 

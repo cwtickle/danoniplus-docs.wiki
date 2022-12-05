@@ -1,4 +1,5 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0025-customTitleUse)** 
+---
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
 

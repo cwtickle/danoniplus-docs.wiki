@@ -1,4 +1,5 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0074-readyAnimationName)** 
+---
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Screen display and key Controls](dos_header#screen-display-and-key-controls)
 

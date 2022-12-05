@@ -1,4 +1,5 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0001-musicTitle)** 
+---
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
