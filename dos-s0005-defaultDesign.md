@@ -1,4 +1,5 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0005-defaultDesign)** 
+---
 
 [^ Return to Common setting file specification](dos_setting)
 

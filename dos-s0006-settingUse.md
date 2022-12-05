@@ -1,4 +1,5 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0006-settingUse)** 
+---
 
 [^ Return to Common setting file specification](dos_setting)
 
