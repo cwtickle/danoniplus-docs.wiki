@@ -92,7 +92,7 @@ It is characterized by its ability to be played widely vertically and horizontal
 
 [<- Home](./) || [Fingering](AboutKeys-fingering) | [Balance](AboutKeys-balance) | [Finger-moving](AboutKeys-finger-movement) | [Scratch](AboutKeys-scratch) | [Original](AboutKeys-customKeys)
 
-|Type|Corresponding key|
+|Type|Corresponding key types|
 |----|----|
 |[Fingering](AboutKeys-fingering)|[5key](AboutKeys-fingering#5key) / [12key](AboutKeys-fingering#12key) / [14key](AboutKeys-fingering#14key) / [11ikey](AboutKeys-fingering#11ikey) / [17key](AboutKeys-fingering#17key) / [23key](AboutKeys-fingering#23key)|
 |[Balance](AboutKeys-balance)|[7key](AboutKeys-balance#7key) / [9Akey[DoublePlay]](AboutKeys-balance#9akey-DoublePlay) / [9Bkey](AboutKeys-balance#9bkey) / [7ikey](AboutKeys-balance#7ikey) / [9ikey](AboutKeys-balance#9ikey)|
