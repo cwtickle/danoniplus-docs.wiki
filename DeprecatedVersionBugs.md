@@ -1,3 +1,5 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/DeprecatedVersionBugs)** 
+
 # Defect information for unsupported versions
 - If possible, we recommend updating to the supported version with the help of [the upgrade guide](MigrationGuide), but this may not be possible depending on the status of changes in the work.
 We will include the information so that you can deal with the situation even in that case.
