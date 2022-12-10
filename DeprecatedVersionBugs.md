@@ -1,4 +1,4 @@
-# Defect information for versions that have been no longer updated
+# Defect information for unsupported versions
 - If possible, we recommend updating to the supported version with the help of [the upgrade guide](MigrationGuide), but this may not be possible depending on the status of changes in the work.
 We will include the information so that you can deal with the situation even in that case.
 - This is information about defects in the last version at the end of the update.  
