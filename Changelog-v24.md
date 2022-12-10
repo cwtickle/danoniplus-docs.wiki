@@ -1,13 +1,13 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v24)** 
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+(**🔖 [22 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
 
 ## 🔃 Files changed (v24)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.11/danoni_main.js)|**v24.6.11**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.12/danoni_main.js)|**v24.6.12**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.7/danoni_constants.js)|[v24.6.7](Changelog-v24#v2467-2022-04-16)|
 
 <details>
@@ -24,6 +24,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v24.6.12 ([2022-12-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.12))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.12/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.12...support/v24#files_bucket) 
+- 🐞 **C)** Fixed an issue where timing could deviate from the step zone position when the speed changes drastically. ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.12)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.11...v24.6.12#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.12.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.12.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.12/js/danoni_main.js)
 
 ## v24.6.11 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.11))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.11/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.11...support/v24#files_bucket) 
