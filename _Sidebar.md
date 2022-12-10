@@ -16,6 +16,7 @@
 
 ## How to upgrade? / What's New?
 * [How to upgrade](HowToUpdate) [:pencil:](HowToUpdate/_edit)
+* [Defect information for unsupported versions](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
 * [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
 
 ## Specification (for creators)
