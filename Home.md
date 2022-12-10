@@ -8,8 +8,7 @@
 *Dancing Onigiri*, commonly called *Dan Oni*, is **a rhythm game** using a keyboard with working a browser.  
 Many works have been published since O-Toro published as Flash source in 2003.  
 
-The source published here is its **HTML5 (HTML Living Standard)** version.  
-Compared to the previous version, we have made various enhancements. 
+The source published here is its **HTML5 (HTML Living Standard)** version. 
 
 ## How to Play, How to Make 
 See also the sidebars for details.
