@@ -23,8 +23,8 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## [Warning] Defect information after the completion of the update
-- See [Defect information after the completion of the update#v19](DeprecatedVersionBugs#v19).
+## [Warning] Defect information for unsupported versions
+- See [Defect information for unsupported versions#v19](DeprecatedVersionBugs#v19).
 
 ## v19.5.17 ([2022-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.17))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.17/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.17...support/v19#files_bucket) 

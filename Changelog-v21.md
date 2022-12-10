@@ -25,8 +25,8 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## [Warning] Defect information after the completion of the update
-- See [Defect information after the completion of the update#v21](DeprecatedVersionBugs#v21).
+## [Warning] Defect information for unsupported versions
+- See [Defect information for unsupported versions#v21](DeprecatedVersionBugs#v21).
 
 ## v21.5.6 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.6))
 - 🐞 Fixed an issue in which *arrowMotionData* was not reflected correctly when reversed. ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v21.5.4**](Changelog-v21#v2154-2021-10-04)

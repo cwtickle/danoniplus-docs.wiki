@@ -26,8 +26,8 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 
-## [Warning] Defect information after the completion of the update
-- See [Defect information after the completion of the update#v23](DeprecatedVersionBugs#v23).
+## [Warning] Defect information for unsupported versions
+- See [Defect information for unsupported versions#v23](DeprecatedVersionBugs#v23).
 
 ## v23.5.6 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.6/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.6...support/v23#files_bucket) 

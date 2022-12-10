@@ -23,8 +23,8 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## [Warning] Defect information after the completion of the update
-- See [Defect information after the completion of the update#v20](DeprecatedVersionBugs#v20).
+## [Warning] Defect information for unsupported versions
+- See [Defect information for unsupported versions#v20](DeprecatedVersionBugs#v20).
 
 ## v20.5.4 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.4))
 - 🐞 Corrected shuffle group error in 17key (pattern 2) ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
