@@ -1,13 +1,13 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v28)** 
 
 [**<- v29**](Changelog-latest) | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
 
 ## 🔃 Files changed (v28)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.6.2/danoni_main.js)|**v28.6.2**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.6.3/danoni_main.js)|**v28.6.3**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.4.0/danoni_constants.js)|[v28.4.0](Changelog-v28#v2840-2022-10-20)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.3.1/danoni_main.css)|[v28.3.1](Changelog-v28#v2831-2022-10-16)|
 
@@ -24,6 +24,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v28.6.3 ([2022-12-10](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.3))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.3/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.3...support/v28#files_bucket)
+- 🐞 **C)** Fixed an issue where timing could deviate from the step zone position when the speed changes drastically. ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.2...v28.6.3#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.6.3/js/danoni_main.js)
 
 ## v28.6.2 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.2/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.2...support/v28#files_bucket)
