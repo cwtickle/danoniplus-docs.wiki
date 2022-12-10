@@ -30,7 +30,7 @@
 - 🐞 **C)** Fixed an issue where timing could deviate from the step zone position when the speed changes drastically. ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.8.5)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.8.3...v27.8.5#files_bucket)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.8.4...v27.8.5#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.8.5/js/danoni_main.js)
 
 ## v27.8.4 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.4))
