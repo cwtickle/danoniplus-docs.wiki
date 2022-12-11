@@ -244,7 +244,7 @@
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
 
-## キーコンフィグ画面
+## Key configuration screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id04_keyconfig.png" width="70%">  
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id04_keyconfig02.png" width="70%">  
 
