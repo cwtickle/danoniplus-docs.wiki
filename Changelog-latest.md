@@ -26,7 +26,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## v29.3.1 ([2022-12-10](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v29.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.1...master#files_bucket)
 - 🛠️ Changed help links on the title screen to be switchable by language. ( PR [#1368](https://github.com/cwtickle/danoniplus/pull/1368) )
 - 🛠️ Removed unnecessary arguments, fixed missing semicolons. ( PR [#1371](https://github.com/cwtickle/danoniplus/pull/1371) )
 - 🐞 **C)** Fixed an issue where timing could deviate from the step zone position when the speed changes drastically. ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
@@ -36,7 +36,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v29.3.1/js/lib/danoni_constants.js)
 
 ## v29.3.0 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v29.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.0...master#files_bucket)
 - ⭐ Support for multilingual display of title text-related. ( PR [#1365](https://github.com/cwtickle/danoniplus/pull/1365) )
 - 🛠️ Display message changed when shuffle setting is disabled or partially disabled. ( PR [#1364](https://github.com/cwtickle/danoniplus/pull/1364) )
 - 🛠️ Refactoring of code for arrow and freeze arrow processing sections. ( PR [#1366](https://github.com/cwtickle/danoniplus/pull/1366) )
@@ -47,7 +47,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v29.3.0/js/lib/danoni_constants.js)
 
 ## v29.2.0 ([2022-11-09](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.2.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v29.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.2.0...master#files_bucket)
 - ⭐ Changed to display Fast and Slow for *Bad*. ( PR [#1361](https://github.com/cwtickle/danoniplus/pull/1361) )
 - ⭐ Multi-language support for creators' credits. ( PR [#1362](https://github.com/cwtickle/danoniplus/pull/1362) )
 
@@ -56,7 +56,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.2.0/js/danoni_main.js)
 
 ## v29.1.0 ([2022-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.1.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v29.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.1.0...master#files_bucket)
 - ⭐ Changed to use clear judgment even at the end of the process. ( PR [#1357](https://github.com/cwtickle/danoniplus/pull/1357) )
 - ⭐ Multi-language support for music credit display. ( PR [#1358](https://github.com/cwtickle/danoniplus/pull/1358) )
 - 🛠️ Revised function argument names. ( PR [#1359](https://github.com/cwtickle/danoniplus/pull/1359) )
@@ -66,7 +66,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.1.0/js/danoni_main.js)
 
 ## v29.0.1 ([2022-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.0.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v29.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.0.1...master#files_bucket)
 - ⭐ Changed to always count Fast and Slow against the starting point of Freeze Arrow. ( PR [#1352](https://github.com/cwtickle/danoniplus/pull/1352) )
 - ⭐ Expanded the starting point of Freeze Arrow to *Good* and *Bad*. ( PR [#1355](https://github.com/cwtickle/danoniplus/pull/1355) )
 - 🛠️ Refactoring source code for common parts. ( PR [#1353](https://github.com/cwtickle/danoniplus/pull/1353) )
