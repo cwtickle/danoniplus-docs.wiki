@@ -56,3 +56,7 @@ npm update danoniplus@26.1.2
 |:star:|**New Features**|Describes new features.|
 |:hammer_and_wrench:|**Improvements**|Described when the code is not a new feature, but the structure of the code has been revised.|
 |:lady_beetle:|**Bug Fixes**|Described when a bug in the previous version has been corrected.|
+|📁|**Tree**|Displays the list of files and directories for the target version.|
+|:arrow_up_down:|**Diff**|Displays source code comparison results between the target version and the previous version.|
+|:inbox_tray:|**Download**|Download the full package of the target version.|
+|🎣|**Related Releases**|Describe related versions with similar changes.|
