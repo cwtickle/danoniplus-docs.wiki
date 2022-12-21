@@ -37,7 +37,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v29.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.1...master#files_bucket)
 - 🛠️ Changed help links on the title screen to be switchable by language. ( PR [#1368](https://github.com/cwtickle/danoniplus/pull/1368) )
 - 🛠️ Removed unnecessary arguments, fixed missing semicolons. ( PR [#1371](https://github.com/cwtickle/danoniplus/pull/1371) )
-- 🐞 **C)** Fixed an issue where timing could deviate from the step zone position when the speed changes drastically. ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
+- 🐞 **B)** Fixed an issue where timing could deviate from the step zone position when the speed changes drastically. ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.3.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.3.0...v29.3.1#files_bucket)
