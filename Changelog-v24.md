@@ -27,7 +27,7 @@
 
 ## v24.6.12 ([2022-12-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.12))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.12/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.12.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.12/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.12...support/v24#files_bucket) 
-- 🐞 **C)** Fixed an issue where timing could deviate from the step zone position when the speed changes drastically. ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
+- 🐞 **B)** Fixed an issue where timing could deviate from the step zone position when the speed changes drastically. ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.12)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.11...v24.6.12#files_bucket)
