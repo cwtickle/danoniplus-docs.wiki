@@ -26,7 +26,7 @@ As of v14.5.0, it is `true` (generate chart list) even if not specified and amou
 
 ### Example of chart list
 - If you have set up the chart list to be generated, you will see the list as shown below when you click on the button with the chart name. 
-The buttons on the left are a "RANDOM" button to select a chart at random, and a "Filter by key" button to narrow down the list from many charts to a specific key.
+The buttons on the left are a "RANDOM" button to select a chart at random, and a "Filter by key types" button to narrow down the list from many charts to a specific key type.
 
 ![dos-h0051-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0051-01.png)
 
