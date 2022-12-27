@@ -2,7 +2,7 @@
 
 ## [Home](https://github.com/cwtickle/danoniplus-docs/wiki/)
 
-* Access Map by Usage
+* [Access Map by Usage](AccessMap)
 
 ## How To Play
 * [About game system](AboutGameSystem) [:pencil:](AboutGameSystem/_edit)
