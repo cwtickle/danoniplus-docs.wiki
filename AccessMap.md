@@ -30,24 +30,24 @@
 - [How to upgrade](./HowToUpdate) / Migration Guide
 
 ### Learn about defects in past versions
-- [Defect information for unsupported versions](DeprecatedVersionBugs)
+- [Defect information for unsupported versions](./DeprecatedVersionBugs)
 
 ## Making Dancing☆Onigiri
 ### Learn how to make and publish
-- [How to make chart overview](HowtoMake) / [Source hierarchy](AboutSource)
+- [How to make chart overview](./HowtoMake) / [Source hierarchy](./AboutSource)
 - [Flow of creating a chart using the editor (Japanese)](https://github.com/superkuppabros/danoni-editor/wiki/%E8%AD%9C%E9%9D%A2%E4%BD%9C%E6%88%90%E3%81%AE%E6%B5%81%E3%82%8C) / [Quick Guide to Editor Operations (Japanese)](https://github.com/superkuppabros/danoni-editor/wiki/%E6%93%8D%E4%BD%9C%E6%97%A9%E8%A6%8B%E8%A1%A8)
 - [How to publish your work data on the Web](./HowToFileUpload)
 
 ### Learn about the playback delay of sound sources
-- [Audio Specification](./Audio) ／ [The Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64)
+- [Audio Specification](./Audio) / [The Dan-Oni-Js music data conversion tool](https://github.com/suzme/danoni-base64)
 
-### Learn how to add effects, lyrics, and backgrounds to your workたい
+### Learn how to add effects, lyrics, and backgrounds to your work
 - [Screen effects specification](dos_effect)
-    - [Speed change](dos-e0001-speedData) / [Color change](dos-e0002-colorData) / [Lyrics display](dos-e0003-wordData)
-    - [Background and mask motion](dos-e0004-animationData) / [Arrow and freeze-arrow motion](dos-e0005-motionData)
+    - [Speed change](./dos-e0001-speedData) / [Color change](./dos-e0002-colorData) / [Lyrics display](./dos-e0003-wordData)
+    - [Background and mask motion](./dos-e0004-animationData) / [Arrow and freeze-arrow motion](./dos-e0005-motionData)
 
 ### Learn about prohibited characters
-- [Special characters specification](SpecialCharacters)
+- [Special characters specification](./SpecialCharacters)
 
 ### Learn about customizing various settings in the work
 - [Chart settings specification](dos_header) / [Common setting file specification](dos_setting)
