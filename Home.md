@@ -5,8 +5,8 @@
 
 ![howtoplay2](https://github.com/cwtickle/danoniplus/wiki/wiki/howtoplay2.png)
 
-*Dancing Onigiri*, commonly called *Dan Oni*, is **a rhythm game** using a keyboard with working a browser.  
-Many works have been published since O-Toro published as Flash source in 2003.  
+*Dancing Onigiri*, also known as *Dan Oni* is a keyboard-based rhythm game that runs in your browser.  
+Many works have been published since O-Toro released it as a Flash source in 2003.  
 
 The source published here is its **HTML5 (HTML Living Standard)** version. 
 
@@ -21,7 +21,7 @@ See also the sidebars for details.
 ## Dancing Onigiri Works
 
 There are various key types (*Taken*) centering on 5key and 7key in *Dancing Onigiri*.  
-The key corresponding to the step zone differs depending on the key type, you can play in various ways.
+Corresponding keys vary by key types, allowing for different playing styles.
 
 
 |Type|Corresponding key types|
@@ -35,7 +35,7 @@ The key corresponding to the step zone differs depending on the key type, you ca
 
 
 ## Dancing☆Onigiri History
-In previous years, events featuring the works have been held. For details, please see the following [*Dancing-onigiri-sites-list*](https://cw7.sakura.ne.jp/danonidb/).
+In previous years, there have been events featuring the works. For details, please see the following [*Dancing-onigiri-sites-list*](https://cw7.sakura.ne.jp/danonidb/).
 
 <img src="https://user-images.githubusercontent.com/44026291/190275608-d9e32a3d-baa2-40d6-a5f2-1f9c03193bad.png" width="100%">
 
