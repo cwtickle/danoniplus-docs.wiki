@@ -168,7 +168,7 @@
 - Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".
 
 ## KeyConfig（Key assignments corresponding to arrows）
-- While the screen is displayed, you can change the key assigned by pressing the corresponding key. The changed key is displayed in "yellow". Also, if "Data Save" is set to "ON" on the setting screen, From the next time, the set key configuration will be saved as a whole pattern. Saved keys are displayed in "blue".
+- While the screen is displayed, you can change the assigned key by pressing the corresponding key. The changed key is displayed in "yellow". If "Data Save" is set to "ON" in the setting screen, the set key configuration will be saved as an entire pattern from the next time. Saved keys will be displayed in "blue".
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
 
