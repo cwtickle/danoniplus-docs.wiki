@@ -27,7 +27,7 @@
 
 ## v29.4.1 ([2023-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.1...master#files_bucket)
-- ⭐ Changed to disable the "Reverse" setting when "Reverse" is added to the "Extended Scroll" setting. ( PR [#1388](https://github.com/cwtickle/danoniplus/pull/1388) )
+- ⭐ Changed to disable the "Reverse" setting when "Reverse" is added to the "Scroll" setting. ( PR [#1388](https://github.com/cwtickle/danoniplus/pull/1388) )
 - 🛠️ Changed to display the actual absolute path in case of 404 error on file loading. ( PR [#1387](https://github.com/cwtickle/danoniplus/pull/1387) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.1)
