@@ -1,14 +1,14 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)** 
 
 | **v29** | [**v28 ->**](Changelog-v28)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
 
 ## 🔃 Files changed (v29)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.3.5/danoni_main.js)|**v29.3.5**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.3.5/danoni_constants.js)|**v29.3.5**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.4.1/danoni_main.js)|**v29.4.1**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.4.1/danoni_constants.js)|**v29.4.1**|
 
 <details>
 <summary>Changed file list before v28</summary>
@@ -24,6 +24,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v29.4.1 ([2023-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.1...master#files_bucket)
+- ⭐ Changed to disable the "Reverse" setting when "Reverse" is added to the "Extended Scroll" setting. ( PR [#1388](https://github.com/cwtickle/danoniplus/pull/1388) )
+- 🛠️ Changed to display the actual absolute path in case of 404 error on file loading. ( PR [#1387](https://github.com/cwtickle/danoniplus/pull/1387) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.3.5...v29.4.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v29.4.1/js/lib/danoni_constants.js)
 
 ## v29.3.5 ([2023-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.3.5/total)](https://github.com/cwtickle/danoniplus/archive/v29.3.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.5/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.5...master#files_bucket)
