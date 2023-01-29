@@ -27,7 +27,7 @@
 
 ## v24.6.14 ([2023-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.14))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.14/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.14.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.14/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.14...support/v24#files_bucket) 
-- 🐞 **C)** Fixed an issue where the step zone (bottom row) was moved after saving key configurations if the second element of "divX" in a custom key definition was not the maximum value of the following "posX" element. ( PR [#1385](https://github.com/cwtickle/danoniplus/pull/1385) ) <- :boom: **initial**
+- 🐞 **C)** Fixed an issue where the step zone (bottom row) was moved after saving key configurations if the second element of "divX" in a definition of custom key types was not the maximum value of the following "posX" element. ( PR [#1385](https://github.com/cwtickle/danoniplus/pull/1385) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.14)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.13...v24.6.14#files_bucket)

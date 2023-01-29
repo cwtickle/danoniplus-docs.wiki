@@ -37,7 +37,7 @@ In the example, you can use |keyName12A=12| to set this up.
 ```javascript
 g_keyObj.keyTransPattern['12'] = `12A`; // If the key type in difData is 12key, read as "12Akey"
 ```
-- Redefine 12key as 12Akey by means of a custom key definition.  
+- Redefine 12key as 12Akey by means of a definition of custom key types.  
 The 12key work will read the key settings as a 12Akey work, but will remain 12key on the display because of the |keyName12A=12|.
 ```javascript
 g_presetObj.keysData = `

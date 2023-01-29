@@ -1,7 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0004-extrakeys)** 
 
 # Custom key types template
-- See also [key type's specifications](keys) for custom key definitions.
+- See also [key type's specifications](keys) for definition of custom key typess.
 - When multiple custom keys are used, only "keyExtraList" needs to be summarized like `|keyExtraList=6,11j|` when written in the [common settings file](dos-s0010-customKeys). If you want to use the defined custom keys for other pieces, it is convenient to write them in the common settings file, not in the chart settings.
 - For more information on how to define the Dancing Onigiri Editor (CW Edition compatible), please see [this page](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81).
 

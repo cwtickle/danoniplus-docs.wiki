@@ -113,7 +113,7 @@
 
 ## v26.5.0 ([2022-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v26.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v26.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v26.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.5.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.5.0...support/v26#files_bucket) 
-- ⭐ Support decimal point for *pos* item in custom key definition. ( PR [#1244](https://github.com/cwtickle/danoniplus/pull/1244) )
+- ⭐ Support decimal point for *pos* item in definition of custom key types. ( PR [#1244](https://github.com/cwtickle/danoniplus/pull/1244) )
 - 🛠️ Revise the display order of functions. ( PR [#1246](https://github.com/cwtickle/danoniplus/pull/1246), [#1247](https://github.com/cwtickle/danoniplus/pull/1247) )
 - 🐞**C)** Fixed an error in counting simultaneous presses in the chart density graph. ( PR [#1245](https://github.com/cwtickle/danoniplus/pull/1245) ) <- :boom: [**v26.1.0**](Changelog-v26#v2610-2022-02-05)
 
@@ -145,8 +145,8 @@
 
 ## v26.2.0 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v26.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v26.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.2.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.2.0...support/v26#files_bucket) 
-- ⭐ Added support for common custom key definitions in *danoni_setting.js*. ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231) )
-- ⭐ Make the *keyExtraList* specification optional for custom key definitions by work. ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231), [#1232](https://github.com/cwtickle/danoniplus/pull/1232) )
+- ⭐ Added support for common definition of custom key typess in *danoni_setting.js*. ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231) )
+- ⭐ Make the *keyExtraList* specification optional for definition of custom key typess by work. ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231), [#1232](https://github.com/cwtickle/danoniplus/pull/1232) )
 - 🐞**C)** Fixed an issue that various names cannot be overwritten when *g_lblRenames* is not defined. ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.2.0)
