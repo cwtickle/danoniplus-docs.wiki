@@ -2,7 +2,7 @@
 
 [^ Return to Screen effects specification](dos_effect)
 
-| [< Color change](dos-e0002-colorData) | **Lyrics display** | [Background and mask motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |
+| [< Color change](dos-e0002-colorData) | **Lyrics display** | [Background and mask motion >](dos-e0004-animationData) |
 
 ## Lyrics display (word_data)
 ### Overview
