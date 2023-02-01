@@ -5,6 +5,11 @@
 | [< Background and mask motion](dos-e0004-animationData) | **Arrow and freeze-arrow motion** || [Speed change >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0001-speedData) |
 
 ## Arrow and freeze-arrow motion ( arrowMotion_data, frzMotion_data )
+### Overview
+- Sets the animation to be added to the arrow and freeze arrow.
+
+<img src="https://user-images.githubusercontent.com/44026291/216049362-1b3c5004-c803-477f-bc03-44f75d78c096.png" width="25%">
+
 ### Usage
 ```
 |arrowMotion_data=
