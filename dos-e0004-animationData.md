@@ -44,6 +44,8 @@
 |
 ```
 
+<img src="https://user-images.githubusercontent.com/44026291/216014204-881497ec-49f0-4eff-ad45-9158c7b3a99f.png" width="70%">
+
 ### Data Name Type
 The data name differs depending on the screen where the settings are made.  
 back_data and mask_data are for the main screen and can have data for each chart.  
