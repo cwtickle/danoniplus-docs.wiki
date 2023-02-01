@@ -5,6 +5,11 @@
 | [< Speed change](dos-e0001-speedData) | **Color change** | [Lyrics display >](dos-e0003-wordData) |
 
 ## Color change ( acolor_data, color_data )
+### Overview
+- Sets the timing of the color change of arrows and freeze arrows displayed on the screen and the color of the destination of the change.
+
+<img src="https://user-images.githubusercontent.com/44026291/216042700-40f2361d-615f-4e10-8585-66396267d384.png" width="40%">
+
 ### Usage
 ```
 |color_data=202,20,0xffffff,204,21,0xcccccc,206,23,0xccccff,1283,23,0xaa99ff|
