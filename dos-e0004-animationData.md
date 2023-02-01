@@ -2,7 +2,7 @@
 
 [^ Return to Screen effects specification](dos_effect)
 
-| [< Lyrics display](dos-e0003-wordData) | **Background and mask motion** | [Arrow and freeze-arrow motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0005-motionData) |
+| [< Lyrics display](dos-e0003-wordData) | **Background and mask motion** | [Arrow and freeze-arrow motion >](dos-e0005-motionData) |
 
 ## Background and mask motion (back_data, mask_data)
 ### Overview
