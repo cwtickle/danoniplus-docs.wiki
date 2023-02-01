@@ -5,6 +5,11 @@
 | [< Lyrics display](dos-e0003-wordData) | **Background and mask motion** | [Arrow and freeze-arrow motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0005-motionData) |
 
 ## Background and mask motion (back_data, mask_data)
+### Overview
+- Define images, text, and animations to be displayed in the background and masked areas of the screen.
+
+<img src="https://user-images.githubusercontent.com/44026291/216014204-881497ec-49f0-4eff-ad45-9158c7b3a99f.png" width="70%">
+
 ### Usage
 ```
 |mask_data=
@@ -43,8 +48,6 @@
 1300,0
 |
 ```
-
-<img src="https://user-images.githubusercontent.com/44026291/216014204-881497ec-49f0-4eff-ad45-9158c7b3a99f.png" width="70%">
 
 ### Data Name Type
 The data name differs depending on the screen where the settings are made.  
