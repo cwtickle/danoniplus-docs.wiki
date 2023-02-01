@@ -5,6 +5,11 @@
 | [< Color change](dos-e0002-colorData) | **Lyrics display** | [Background and mask motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |
 
 ## Lyrics display (word_data)
+### Overview
+- Set the text (lyrics, etc.) to be displayed above and below the step zone.
+
+<img src="https://user-images.githubusercontent.com/44026291/216037271-3668db67-3f62-4bd7-b297-a78bd39c5797.png" width="70%">
+
 ### Usage
 ```
 |word_data=
