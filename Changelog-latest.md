@@ -27,7 +27,7 @@
 
 ## v30.0.0 ([2023-02-10](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v30.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.0.0...master#files_bucket)
-- ⭐ Added ability to define partial key types within custom keys. ( PR [#1390](https://github.com/cwtickle/danoniplus/pull/1390), [#1391](https://github.com/cwtickle/danoniplus/pull/1391), [#1392](https://github.com/cwtickle/danoniplus/pull/1394) )
+- ⭐ Added ability to define partial key types within custom keys. ( PR [#1390](https://github.com/cwtickle/danoniplus/pull/1390), [#1391](https://github.com/cwtickle/danoniplus/pull/1391), [#1394](https://github.com/cwtickle/danoniplus/pull/1394) )
 - ⭐ Added setting to consider "R-Flat" as "Flat" when "Reverse" setting is disabled. ( PR [#1392](https://github.com/cwtickle/danoniplus/pull/1392) )
 - ⭐ Lyrics display and background/mask motion for another key mode implemented. ( PR [#1393](https://github.com/cwtickle/danoniplus/pull/1393) )
 
