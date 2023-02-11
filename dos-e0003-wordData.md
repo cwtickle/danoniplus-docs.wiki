@@ -32,10 +32,11 @@ If you use commas in your lyrics, please write `*comma*`.
 - The usage is the same, just in different situations. 
 Reverse is for Reverse only. If not specified, the normal one is used. 
 Cross, Split, etc. are for when Scroll is specified other than `---` (usually when the step zone is both up and down).
+- Those with `A` like "wordA_data", "wordRevA_data" are for [Another Keys Mode](./AnotherKeysMode).
 
 |Type|Lyrics display<br>(language not specified)|Lyrics display<br>(En)|Lyrics display<br>(Ja)|
 |----|----|----|----|
-|Normal|word_data, <br>word2_data, <br>...|word**En**_data, <br>word**En**2_data, <br>...|word**Ja**_data, <br>word**Ja**2_data, <br>...|
+|Normal|word_data, <br>word2_data, <br>word**A**_data,<br>word**A**2_data, <br>...|word**En**_data, <br>word**En**2_data, <br>word**A**En_data,<br>word**A**En2_data, <br>...|word**Ja**_data, <br>word**Ja**2_data, <br>word**A**Ja_data,<br>word**A**Ja2_data, <br>...|
 |Reverse|wordRev_data, <br>wordRev2_data, <br>...|wordRev**En**_data, <br>wordRev**En**2_data, <br>...|wordRev**Ja**_data, <br>wordRev**Ja**2_data, <br>...|
 |Cross, Split etc.|wordAlt_data, <br>wordAlt2_data, <br>...|wordAlt**En**_data, <br>wordAlt**En**2_data, <br>...|wordAlt**Ja**_data, <br>wordAlt**Ja**2_data, <br>...|
 
