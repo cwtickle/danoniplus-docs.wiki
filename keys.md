@@ -163,7 +163,7 @@ If there are multiple key patterns, separate them with "$".
 
 ### Examples of Use (key change types)
 - Here we use a newline delimiter to make it easier to read. The newline delimiter can be used instead of the "$" delimiter.
-- When crossing over to the lower row, the description must be in the order of the upper and lower rows.
+- Within the same key type group, the description must be from **left to right and from top to bottom**.
 - The description of posX (here posTr) can contain the same number, because several partial key types are superimposed.
 Comparing charaX, posX and keyGroupX as a set shows which key label corresponds to which position.
 ```
