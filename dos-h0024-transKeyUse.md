@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 
-| [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [customFont ->](dos-h0020-customFont) |
+| [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [keyGroupOrder ->](dos-h0092-keyGroupOrder) |
 
 ## transKeyUse
 - Availability of another key mode
@@ -42,4 +42,4 @@ Since the step zone drawing position may change when the key is changed, the cha
 |----|----|
 |[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|- Initial implementation|
 
-| [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [customFont ->](dos-h0020-customFont) |
+| [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [keyGroupOrder ->](dos-h0092-keyGroupOrder) |
