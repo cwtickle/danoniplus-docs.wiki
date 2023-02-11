@@ -20,7 +20,6 @@
 - Key configurations can be set in the order specified.
 - The key type group name is selected from the names specified in keyGroupX of the custom key definition.
 If the key group name spans multiple charts, use a $ delimiter.
-
 - This setting allows the key configuration function to be displayed only to the extent intended by the creator.
 It is intended for use in charts with key changes.
 
