@@ -1,0 +1,38 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-e0006-keychData)** 
+
+[^ Return to Screen effects specification](dos_effect)
+
+| [< Arrow and freeze-arrow motion](dos-e0005-motionData) | **Key types change** || [Speed change >](dos-e0001-speedData) |
+
+## Key types change (keych_data)
+### Overview
+- It is dedicated to custom key types and instantly toggles the displayed partial key types by specifying the frame.
+
+### Usage
+```
+|keych_data=0,11L,1951,5,1955,11L,2810,5,2814,11L,3264,5,3275,11L|
+
+|keyExtraList=Tr|
+|keyGroupTr=5,5,5,5,5,11L,11L,11L,11L,11L,11L,11L,11L,11L,11L,11L|
+ ^ The custom key types "keyGroupX" must be specified in advance. "5" and "11L" defined here can be used as the key group for "keych_data".
+```
+- First, create a [custom key type](. /keys) that covers the entire key for which you want to display a partial key type, and that you have already assigned **keyGroupX** (partial key type assignment).
+- Specify the change time in the odd number and the key type group specified by **keyGroupX** in the even number to switch the partial key type.
+
+### Descriptive specification
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|1436|Specifies the number of time frames to change.|
+|2|keyGroup|11L|Specify the key type group specified in **keyGroupX** (partial key assignment) in the [custom key type](. /keys) definition. It is also possible to specify a setting other than key type group (such as `X`) to display nothing.|
+
+### Related pages
+- [Key type's specification](./keys)
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v30.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0)|- Initial implementation|
+
+| [< Arrow and freeze-arrow motion](dos-e0005-motionData) | **Key types change** || [Speed change >](dos-e0001-speedData) |
