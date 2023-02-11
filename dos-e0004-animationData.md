@@ -55,6 +55,8 @@ back_data and mask_data are for the main screen and can have data for each chart
 If main(reverse) is not specified, main(normal) data will be used.  
 The same applies to main (Cross, Split, etc.).  
 
+#### For normal usage
+
 |Display/Type|Background<br>(language not specified)|Mask<br>(language not specified)|Mask<br>(En)|
 |----|----|----|----|
 |Title|backtitle_data|masktitle_data|masktitle**En**_data|
@@ -64,6 +66,14 @@ The same applies to main (Cross, Split, etc.).
 |Result(Cleared)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|maskresult**En**_data<br>maskresult**En**2_data<br>...|
 |Result(Terminate midway)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|maskfailedS**En**_data<br>maskfailedS**En**2_data<br>...|
 |Result(Quota failure)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|maskfailedB**En**_data<br>maskfailedB**En**2_data<br>...|
+
+#### For another key mode usage
+
+|Display/Type|Background<br>(language not specified)|Mask<br>(language not specified)|Mask<br>(En)|
+|----|----|----|----|
+|Main(Normal)|back**A**_data, <br>back**A**2_data, <br>...|mask**A**_data, <br>mask**A**2_data, <br>...|mask**A**En_data, <br>mask**A**En2_data, <br>...|
+|Main(Reverse)|backRev**A**_data, <br>backRev**A**2_data, <br>...|maskRev**A**_data, <br>maskRev**A**2_data, <br>...|maskRev**A**En_data, <br>maskRev**A**En2_data, <br>...|
+|Main(Cross, Split etc.)|backAlt**A**_data, <br>backAlt**A**2_data, <br>...|maskAlt**A**_data, <br>maskAlt**A**2_data, <br>...|maskAlt**A**En_data, <br>maskAlt**A**En2_data, <br>...|
 
 One set per line. Unlike the others, it is line break delimited.  
 Each is comma-separated and can be omitted except for the first two.  
@@ -153,6 +163,7 @@ For motions other than the title motion, if not specified, e.g., for the result 
 
 |Version|Change details|
 |----|----|
+|[v30.0.0](Changelog-latest#v3000-2023-02-10)|- Supports for description of background and mask motion for another key modes|
 |[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multilingual support for backgrounds and mask motions|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|- Changed to allow HTML tags in the&lt;span&gt; tag version of Display.|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and depth|
