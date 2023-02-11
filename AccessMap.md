@@ -66,4 +66,4 @@
 |Credits|[tuning](dos-h0017-tuning) (Maker Credits)<br>[makerView](dos-h0050-makerView) (Display setting of maker's name by chart)<br>[hashTag](dos-h0018-hashTag) (Hash tag) / [releaseDate](dos-h0036-releaseDate) (Work release date)|
 
 ### Create your own custom key type
-- [Key type's specification](keys) / [Custom key types template](tips-0004-extrakeys)
+- [Key type's specification](keys) / [Custom key types template](tips-0004-extrakeys) / [Key types change](./dos-e0006-keychData)
