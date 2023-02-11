@@ -10,4 +10,4 @@ Compatible with ParaFla version specifications.
 - [Lyrics display (word_data)](dos-e0003-wordData) [:pencil:](dos-e0003-wordData/_edit) 
 - [Background and mask motion (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
 - [Arrow and freeze-arrow motion (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
-- [Key type change (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit) 
+- [Key types change (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit) 
