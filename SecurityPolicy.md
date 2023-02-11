@@ -6,8 +6,8 @@
 
 - The modified versions are below.
 - Basically, the latest versions of the same major version are supported.
-- from v1 to v23, and from v25 to v26 are **no longer updated**.  
-Support for v27 is scheduled to end at the start of v30 release. 
+- from v1 to v23, and from v25 to v27 are **no longer updated**.  
+Support for v28 is scheduled to end at the start of v31 release. 
 - The current status of updatability by version follows the [LifecyclePolicy](LifecyclePolicy).
 - An overview of each version is available at [Changelog](Changelog-latest).
 
@@ -17,9 +17,10 @@ Support for v27 is scheduled to end at the start of v30 release.
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
-| v29     | :heavy_check_mark: |[v29.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.1)          |[:memo:](Changelog-latest)|2022-11-05|-|
-| v28     | :heavy_check_mark: |[v28.6.5](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.5)          |[:memo:](Changelog-v28)|2022-08-21|(At Release v31)|
-| v27     | :warning:          |[v27.8.7](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.7)          |[:memo:](Changelog-v27)|2022-03-18|(At Release v30)|
+| v30     | :heavy_check_mark: |[v29.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)          |[:memo:](Changelog-latest)|2023-02-10|-|
+| v29     | :heavy_check_mark: |[v29.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.1)          |[:memo:](Changelog-latest)|2022-11-05|(At Release v38)|
+| v28     | :warning:          |[v28.6.5](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.5)          |[:memo:](Changelog-v28)|2022-08-21|(At Release v31)|
+| v27     | :x:                |[v27.8.7 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.7)          |[:memo:](Changelog-v27)|2022-03-18|2023-02-10|
 | v26     | :x:                |[v26.7.6 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.6)          |[:memo:](Changelog-v26)|2022-01-30|2022-11-05|
 | v25     | :x:                |[v25.5.10 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.10)          |[:memo:](Changelog-v25)|2022-01-04|2022-08-21|
 | v24     | :heavy_check_mark: |[v24.6.14](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.14)          |[:memo:](Changelog-v24)|2021-10-24|(At Release v33)|
