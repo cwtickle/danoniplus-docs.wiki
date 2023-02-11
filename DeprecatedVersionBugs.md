@@ -6,6 +6,9 @@ We will include the information so that you can deal with the situation even in 
 - This is information about defects in the last version at the end of the update.  
 Earlier versions may still have other defects.
 
+## v27
+- (nothing)
+
 ## v26
 - If the second element of "divX" in a definition of custom key types is not the maximum value of the following "posX" element, the step zone (bottom row) will be shifted after saving the key config. -> ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - Timing may deviate from step zone position when speed changes violently. -> ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
