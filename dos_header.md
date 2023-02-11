@@ -34,6 +34,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [displayChainOFF](dos-h0064-displayChainOFF) [:pencil:](dos-h0064-displayChainOFF/_edit) Linkage OFF setting of Display item
    - backgroundChainOFF, arrowEffectChainOFF, specialChainOFF, ... etc
 - [transKeyUse](dos-h0024-transKeyUse) (◇) [:pencil:](dos-h0024-transKeyUse/_edit) Availability of another key mode
+- [keyGroupOrder](dos-h0092-keyGroupOrder) (◇) [:pencil:](dos-h0092-keyGroupOrder/_edit) Setting of partial key type groups that can be configured in Key Config
 - [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) General screen fonts
 - [**customGauge**](dos-h0053-customGauge) ([🔧](dos-s0003-initialGauge), ◆) [:pencil:](dos-h0053-customGauge/_edit) Custom Gauge Settings
 - [**gaugeX**](dos-h0022-gaugeX) ([🔧](dos-s0003-initialGauge), ◇, ◆) [:pencil:](dos-h0022-gaugeX/_edit) Gauge Setting Details
