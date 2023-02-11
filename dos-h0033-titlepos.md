@@ -40,7 +40,7 @@ The y-coordinate can be applied simultaneously with the titlelineheight.
 
 |Version|Change details|
 |----|----|
-|[v29.3.0](Changelog-latest#v2930-2022-11-15)|- Support for language-specific settings|
+|[v29.3.0](Changelog-v29#v2930-2022-11-15)|- Support for language-specific settings|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|- Add position setting for the second line|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|- Initial implementation|
 
