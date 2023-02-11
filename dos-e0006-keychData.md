@@ -16,7 +16,7 @@
 |keyGroupTr=5,5,5,5,5,11L,11L,11L,11L,11L,11L,11L,11L,11L,11L,11L|
  ^ The custom key types "keyGroupX" must be specified in advance. "5" and "11L" defined here can be used as the key group for "keych_data".
 ```
-- First, create a [custom key type](. /keys) that covers the entire key for which you want to display a partial key type, and that you have already assigned **keyGroupX** (partial key type assignment).
+- First, create a [custom key type](./keys) that covers the entire key for which you want to display a partial key type, and that you have already assigned **keyGroupX** (partial key type assignment).
 - Specify the change time in the odd number and the key type group specified by **keyGroupX** in the even number to switch the partial key type.
 
 ### Descriptive specification
@@ -24,7 +24,7 @@
 |No|Logical name|Example|Description|
 |----|----|----|----|
 |1|Frame|1436|Specifies the number of time frames to change.|
-|2|keyGroup|11L|Specify the key type group specified in **keyGroupX** (partial key assignment) in the [custom key type](. /keys) definition. It is also possible to specify a setting other than key type group (such as `X`) to display nothing.|
+|2|keyGroup|11L|Specify the key type group specified in **keyGroupX** (partial key assignment) in the [custom key type](./keys) definition. It is also possible to specify a setting other than key type group (such as `X`) to display nothing.|
 
 ### Related pages
 - [Key type's specification](./keys)
