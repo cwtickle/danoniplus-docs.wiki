@@ -2,7 +2,7 @@
 
 [^ Return to Screen effects specification](dos_effect)
 
-| [< Arrow and freeze-arrow motion](dos-e0005-motionData) || **Speed change** | [Color change >](dos-e0002-colorData) |
+| [< Key types change](dos-e0006-keychData) || **Speed change** | [Color change >](dos-e0002-colorData) |
 
 ## Speed change ( speed_data, boost_data )
 ### Overview
