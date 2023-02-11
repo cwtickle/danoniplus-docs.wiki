@@ -2,7 +2,7 @@
 
 [^ Return to Screen effects specification](dos_effect)
 
-| [< Background and mask motion](dos-e0004-animationData) | **Arrow and freeze-arrow motion** || [Speed change >](dos-e0001-speedData) |
+| [< Background and mask motion](dos-e0004-animationData) | **Arrow and freeze-arrow motion** | [Key types change >](dos-e0006-keychData) |
 
 ## Arrow and freeze-arrow motion ( arrowMotion_data, frzMotion_data )
 ### Overview
@@ -77,4 +77,4 @@ However, the `animation-duration` attribute is automatically set and does not ne
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|- Support for more than 20 keys|
 |[v7.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.0.0)|- Initial implementation|
 
-| [< Background and mask motion](dos-e0004-animationData) | **Arrow and freeze-arrow motion** || [Speed change >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0001-speedData) |
+| [< Background and mask motion](dos-e0004-animationData) | **Arrow and freeze-arrow motion** | [Key types change >](dos-e0006-keychData) |
