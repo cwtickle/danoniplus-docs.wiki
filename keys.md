@@ -31,8 +31,7 @@ The order in which the arrays are listed must always be listed **left to right, 
 |keyTitleBackX_Y|Title-back key|Specify the key code of the key on which the title back can be performed in the playing shortcut. Default is 46 (Delete).|
 |scrollDirX_Y|Scroll Extension Direction Setting|Direction setting for each arrow. 1" flows from bottom to top, "-1" flows from top to bottom.|
 |assistPosX_Y|Set keys to assist|Assist setting for each arrow. "1" is for auto play, "0" is not for auto play.|
-|keyGroupX_Y|Designation of partial key types assignment destination|Specifies how partial key types (key labels) are assigned to each arrow.
-Default is all 0 (same group).|
+|keyGroupX_Y|Designation of partial key types assignment destination|Specifies how partial key types (key labels) are assigned to each arrow. Default is all 0 (same group).|
 
 ## Example (11key case)
 
