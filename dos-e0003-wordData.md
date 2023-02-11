@@ -94,6 +94,7 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 
 |Version|Change details|
 |----|----|
+|[v30.0.0](Changelog-latest#v3000-2023-02-10)|- Supports for description of lyrics display for another key modes|
 |[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multi-language support for lyrics display|
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|- Support for changing the font size of lyrics display|
 |[v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0)|- Changed to conditionally display lyrics in upside-down position when reverse|
