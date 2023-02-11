@@ -33,6 +33,6 @@
 
 |Version|Change details|
 |----|----|
-|[v30.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0)|- Initial implementation|
+|[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Initial implementation|
 
 | [< Arrow and freeze-arrow motion](dos-e0005-motionData) | **Key types change** || [Speed change >](dos-e0001-speedData) |

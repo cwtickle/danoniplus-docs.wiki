@@ -163,7 +163,7 @@ For motions other than the title motion, if not specified, e.g., for the result 
 
 |Version|Change details|
 |----|----|
-|[v30.0.0](Changelog-latest#v3000-2023-02-10)|- Supports for description of background and mask motion for another key modes|
+|[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Supports for description of background and mask motion for another key modes|
 |[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multilingual support for backgrounds and mask motions|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|- Changed to allow HTML tags in the&lt;span&gt; tag version of Display.|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and depth|

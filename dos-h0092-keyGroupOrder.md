@@ -33,6 +33,6 @@ It is intended for use in charts with key changes.
 
 |Version|Change details|
 |----|----|
-|[v30.0.0](Changelog-latest#v3000-2023-02-10)|- Initial implementation|
+|[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Initial implementation|
 
 | [<- transKeyUse](dos-h0024-transKeyUse) | **keyGroupOrder** | [customFont ->](dos-h0020-customFont) |
