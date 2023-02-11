@@ -35,9 +35,9 @@ Both have different names, but the usage is the same.
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
 - [Speed change specification](SpeedChange) [:pencil:](SpeedChange/_edit)  
 
-### 更新履歴
+### Changelog
 
-|Version|変更内容|
+|Version|Change details|
 |----|----|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Added a method for specifying mathematical expressions for frame count and speed change.|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Eliminate distinction between speed_data and speed_change by key types|
