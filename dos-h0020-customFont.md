@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 
-| [<- transKeyUse](dos-h0024-transKeyUse) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
+| [<- keyGroupOrder](dos-h0092-keyGroupOrder) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
 
 ## customFont
 - General screen fonts
@@ -27,4 +27,4 @@ We recommend specifying web fonts such as [Google Fonts](https://fonts.google.co
 |----|----|
 |[v1.12.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.12.0)|- Initial implementation|
 
-| [<- transKeyUse](dos-h0024-transKeyUse) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
+| [<- keyGroupOrder](dos-h0092-keyGroupOrder) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
