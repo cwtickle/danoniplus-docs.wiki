@@ -22,6 +22,8 @@
 If the key group name spans multiple charts, use a `$` delimiter.
 - This setting allows the key configuration function to be displayed only to the extent intended by the creator.
 It is intended for use in charts with key changes.
+- If not specified, the key group names are converted to numbers and then sorted in ascending order.
+If the chart does not have a key change, it is assigned to key group "0" uniformly.
 
 <img src="https://user-images.githubusercontent.com/44026291/217821439-4dc8a7c1-459e-4fd9-9593-d139c183b994.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/217821591-9ea4b9ca-9dff-4c02-a52d-b77469fb49b7.png" width="50%">
 
