@@ -13,7 +13,7 @@
 ### Usage &amp; Specification
 - Basically, `back_data` is defined as the background layer and `mask_data` as the layer covering the top of the screen. 
 Each of these layers has a multilayered structure that allows for a variety of expressions.
-- Both `back_data` and `mask_data` are described as one set per line.  
+- Both `back_data` and `mask_data` are described as one set per line. 
 Each is comma-separated and can be omitted except for the first two.  
 - Depending on the settings, there are 6 types, including `<img>` tag version, `<span>` tag version, and colored objects.
 - Other motions besides the main screen include `backtitle_data` and `backresult_data` for the title and result screens. These allow frame moving and looping operations in addition to the main screen functions.
