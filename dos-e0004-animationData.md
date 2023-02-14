@@ -10,37 +10,126 @@
 
 <img src="https://user-images.githubusercontent.com/44026291/216014204-881497ec-49f0-4eff-ad45-9158c7b3a99f.png" width="70%">
 
-### Usage
+### Usage &amp; Specification
+#### 1. `<img>` tag version (Image)
+- Static image
 ```
 |mask_data=
 400,0,../img/frzbar.png,,0,250,500,250,1
 700,0
 |
-
+```
+- Animation image
+```
 |back_data=
-200,0,../img/c_600.png,,20,20,200,200,0.5,leftToRightFade,120
-200,1,../img/iyo_600.png,,220,220,200,200,1,spinY,120
+200,0,../img/c_600.png,,20,20,200,200,0.5,leftToRightFade,120,forwards
+200,1,../img/iyo_600.png,,220,220,200,200,1,spinY,120,forwards
 300,0
-320,1,../img/iyo_600.png,,220,220,200,200,0,leftToRightFade,120
-400,2,Flow test,,100,140,36,0,0,fromBig,100
-500,2,Flow test,,100,140,36,0,0,upToDown,100
-600,2,Flow test,,100,140,36,0,1,spinX,100
-700,2,Flow test,,100,140,36,0,1,spinY,100
-800,2,Flow test,,100,140,36,0,1,spinZ,100
+|
+```
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specifies the number of timing frames to be changed.|
+|2|Depth|0|Specifies the depth of the background as a number; a value greater than or equal to 0. The depth can be increased, but this will increase the number of background sprites, which may make it heavier.|
+|3|**Img Source**|../img/c.png|Specify the directory path of the image to be displayed. Relative paths are acceptable. The image must be a png, jpg, gif, or bmp with a file extension.|
+|4|**Img Class**|imgMotion|Sets the CSS Class to be attached to the "img" tag. This is used when there are not enough settings below.|
+|5|Left(X)|25|Specifies the X coordinate at which the image is to be displayed.|
+|6|Top(Y)|30|Specifies the Y coordinate at which the image is to be displayed.|
+|7|**Width(X)**|200|Specifies the horizontal size of the image in "px". The default is the horizontal size of the image itself.|
+|8|**Height(Y)**|200|Specifies the vertical size of the image in "px". The default is the height size of the image itself.|
+|9|Opacity|0.5|Specifies the transparency of the image between 0 and 1. Default is 1 (no transparency); if you want the image to disappear after CSS animation, specify 0.|
+|10|Animation-Name|leftToRightFade|Specify a CSS animation name. The content is defined by CSS. Default is none.|
+|11|Animation-Duration|120|Specify the interval between CSS animations in frames.|
+|12|Animation-Fill-Mode|forwards|Sets how the CSS animation is displayed at the end of the animation.<br>- `forwards`: Apply "100%(to)" style of the last @keyframes at the end of the animation<br>- `backwards`: Apply the style of the first @keyframes "0%(from)" after the animation is completed<br>Default is unspecified.|
+
+#### 2. `<span>` tag version (Text)
+```
+|back_data=
+400,2,Flow test,,100,140,36,0,0,fromBig,100,forwards
+500,2,Flow test,,100,140,36,0,0,upToDown,100,forwards
+600,2,Flow test,,100,140,36,0,1,spinX,100,forwards
+700,2,Flow test,,100,140,36,0,1,spinY,100,forwards
+800,2,Flow test,,100,140,36,0,1,spinZ,100,forwards
 900,2,Flow test,,100,140,36,0,1
 950,2
 |
+```
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specifies the number of timing frames to be changed.|
+|2|Depth|0|Specifies the depth of the background as a number; a value greater than or equal to 0. The depth can be increased, but this will increase the number of background sprites, which may make it heavier.|
+|3|**Display**|Flow Test|If you put text instead of the directory path of the image, it will be treated as a &lt;span&gt; tag. HTML tags can be used.|
+|4|**Span Class**|spanMotion|Sets the CSS Class to be attached to the "span" tag. This is used when there are not enough settings below.|
+|5|Left(X)|25|Specifies the X coordinate at which the image is to be displayed.|
+|6|Top(Y)|30|Specifies the Y coordinate at which the image is to be displayed.|
+|7|**FontSize**|36|Specifies the horizontal size of the image in px. Default is the horizontal size of the screen. (Not the width of the image itself.)|
+|8|**FontColor**|#ffff00|Specify the color of the text by color code.|
+|9|Opacity|0.5|Specifies the transparency of the image between 0 and 1. Default is 1 (no transparency); if you want the image to disappear after CSS animation, specify 0.|
+|10|Animation-Name|leftToRightFade|Specify a CSS animation name. The content is defined by CSS. Default is none.|
+|11|Animation-Duration|120|Specify the interval between CSS animations in frames.|
+|12|Animation-Fill-Mode|forwards|Sets how the CSS animation is displayed at the end of the animation.<br>- `forwards`: Apply "100%(to)" style of the last @keyframes at the end of the animation<br>- `backwards`: Apply the style of the first @keyframes "0%(from)" after the animation is completed<br>Default is unspecified.|
 
+#### 3. Color Object (Arrow, Onigiri, Ascii art)
+```
 |backtitle_data=
-200,0,../img/c_600.png,,20,20,200,200,0.5,leftToRightFade,120
-200,1,../img/iyo_600.png,,220,220,200,200,1,spinY,120
-300,0
-320,1,../img/iyo_600.png,,220,220,200,200,0,leftToRightFade,120
+330,3,[c]giko/#ff9999:yellow,,5,200,200,200,0,spinY,120,forwards
+480,3
+|
+```
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specifies the number of timing frames to be changed.|
+|2|Depth|0|Specifies the depth of the background as a number; a value greater than or equal to 0. The depth can be increased, but this will increase the number of background sprites, which may make it heavier.|
+|3|**ColorObject/Color**|[c]giko/#ff9999|Specify in the format `[c]color object name:rotation amount/color code`. The color object name is the property name of `g_imgObj` (arrow, giko, c, etc.).|
+|4|**ColorObject Class**|imgMotion|Sets the Class to be added to the color object. This is used when there are not enough settings below.|
+|5|Left(X)|25|Specifies the X coordinate at which to display the color object.|
+|6|Top(Y)|30|Specifies the Y coordinate at which to display the color object.|
+|7|**Width(X)**|200|Specifies the horizontal size of the color object in "px". |
+|8|**Height(Y)**|200|Specifies the vertical size of the color object in "px". |
+|9|Opacity|0.5|Specifies the transparency of the color object between 0 and 1. Default is 1 (no transparency); Disabled if opacity setting is present in CSS animation.|
+|10|Animation-Name|leftToRightFade|Specify a CSS animation name. The content is defined by CSS. Default is none.|
+|11|Animation-Duration|120|Specify the interval between CSS animations in frames.|
+|12|Animation-Fill-Mode|forwards|Sets how the CSS animation is displayed at the end of the animation.<br>- `forwards`: Apply "100%(to)" style of the last @keyframes at the end of the animation<br>- `backwards`: Apply the style of the first @keyframes "0%(from)" after the animation is completed<br>Default is unspecified.|
+
+#### 4. Clear Display
+```
+|backtitle_data=
+200,0,../img/c_600.png,,20,20,200,200,0.5,leftToRightFade,120,forwards
+200,1,../img/iyo_600.png,,220,220,200,200,1,spinY,120,forwards
 400,2,Flow test,,100,140,36,0,0,fromBig,100
-500,2,Flow test,,100,140,36,#ff9999,0,upToDown,100
-600,2,Flow test,,100,140,36,#ffff99,1,spinX,100
-700,2,Flow test,,100,140,36,#99ff99,1,spinY,100
-800,2,Flow test,,100,140,36,#99ffff,1,spinZ,100
+500,ALL
+```
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specifies the number of timing frames to be changed.|
+|2|Depth|0|Specifies the background depth as a number, 0 or greater. "ALL" will clear the display set at all depths.|
+|3|Display||Empty to erase images and text. No further specification is required.|
+
+#### 5. Comments
+```
+|back_data=
+200,-,"This is a comment."
+|
+```
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specify the number of frames. Specification is optional.|
+|2|Position|-|Hyphen fixed.|
+|3|Comment|<Comment input>|Comment text can be freely entered.|
+
+#### 6. Loop and Frame Jump (Title and Results only)
+```
+|backtitle_data=
+200,0,../img/c_600.png,,20,20,200,200,0.5,leftToRightFade,120,forwards
+200,1,../img/iyo_600.png,,220,220,200,200,1,spinY,120,forwards
+300,0
+320,1,../img/iyo_600.png,,220,220,200,200,0,leftToRightFade,120,forwards
+400,2,Flow test,,100,140,36,0,0,fromBig,100,forwards
+500,2,Flow test,,100,140,36,#ff9999,0,upToDown,100,forwards
+600,2,Flow test,,100,140,36,#ffff99,1,spinX,100,forwards
+700,2,Flow test,,100,140,36,#99ff99,1,spinY,100,forwards
+800,2,Flow test,,100,140,36,#99ffff,1,spinZ,100,forwards
 900,2,Flow test,,100,140,36,0,1
 1000,0,[jump],1100,3
 1050,0,[loop],200:700:700
@@ -48,6 +137,13 @@
 1300,0
 |
 ```
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specify the number of frames. Specification is optional.|
+|2|-|0|No designation|
+|3|Keyword|[jump]|Keyword Designation.<br>[loop]Returns to the specified frame.<br>[jump]Moves to the specified frame with loop condition.|
+|4|gotoAndPlay|1200|Specifies the destination frame. By specifying a colon (:), you can branch by probability which frame to jump to.<br>例）Example: 300:1500 → 300 frames at 1/2 probability, 1500 frames at 1/2 probability<br>Example: 300:300:1200 → 300 frames with 2/3 probability, 1200 frames with 1/3 probability|
+|5|LoopCondition|2|Only [jump] is specified. If the loop has completed the number of times specified here, it moves to the frame specified in 4.|
 
 ### Data Name Type
 The data name differs depending on the screen where the settings are made.  
@@ -94,61 +190,16 @@ For motions other than the title motion, if not specified, e.g., for the result 
 |7|backresult2_data|Second chart of result (cleared, language **not** specified)|
 |8|backresult_data|First chart of result (cleared, language **not** specified)|
 
-### &lt;img&gt; tag version
+### Embedded variable specification
+- Variables can be embedded for the coordinate system and size of the background and mask motion.
+Specify in the form `{variable}`. Mathematical expressions can be inserted as long as they are within `{variable}`.
 
-|No|Logical name|Example|Description|
-|----|----|----|----|
-|1|Frame|200|Specifies the number of timing frames to be changed.|
-|2|Depth|0|Specifies the depth of the background as a number; a value greater than or equal to 0. The depth can be increased, but this will increase the number of background sprites, which may make it heavier.|
-|3|**Img Source**|../img/c.png|Specify the directory path of the image to be displayed. Relative paths are acceptable. The image must be a png, jpg, gif, or bmp with a file extension.|
-|4|**Img Class**|imgMotion|Sets the CSS Class to be attached to the "img" tag. This is used when there are not enough settings below.|
-|5|Left(X)|25|Specifies the X coordinate at which the image is to be displayed.|
-|6|Top(Y)|30|Specifies the Y coordinate at which the image is to be displayed.|
-|7|**Width(X)**|200|Specifies the horizontal size of the image in "px". The default is the horizontal size of the image itself.|
-|8|**Height(Y)**|200|Specifies the vertical size of the image in "px". The default is the height size of the image itself.|
-|9|Opacity|0.5|Specifies the transparency of the image between 0 and 1. Default is 1 (no transparency); if you want the image to disappear after CSS animation, specify 0.|
-|10|Animation-Name|leftToRightFade|Specify a CSS animation name. The content is defined by CSS. Default is none.|
-|11|Animation-Duration|120|Specify the interval between CSS animations in frames.|
-
-### &lt;span&gt; tag version
-
-|No|Logical name|Example|Description|
-|----|----|----|----|
-|1|Frame|200|Specifies the number of timing frames to be changed.|
-|2|Depth|0|Specifies the depth of the background as a number; a value greater than or equal to 0. The depth can be increased, but this will increase the number of background sprites, which may make it heavier.|
-|3|**Display**|Flow Test|If you put text instead of the directory path of the image, it will be treated as a &lt;span&gt; tag. HTML tags can be used.|
-|4|**Span Class**|spanMotion|Sets the CSS Class to be attached to the "span" tag. This is used when there are not enough settings below.|
-|5|Left(X)|25|Specifies the X coordinate at which the image is to be displayed.|
-|6|Top(Y)|30|Specifies the Y coordinate at which the image is to be displayed.|
-|7|**FontSize**|36|Specifies the horizontal size of the image in px. Default is the horizontal size of the screen. (Not the width of the image itself.)|
-|8|**FontColor**|#ffff00|Specify the color of the text by color code.|
-|9|Opacity|0.5|Specifies the transparency of the image between 0 and 1. Default is 1 (no transparency); if you want the image to disappear after CSS animation, specify 0.|
-|10|Animation-Name|leftToRightFade|Specify a CSS animation name. The content is defined by CSS. Default is none.|
-|11|Animation-Duration|120|Specify the interval between CSS animations in frames.|
-
-### Clear Display
-
-|No|Logical name|Example|Description|
-|----|----|----|----|
-|1|Frame|200|Specifies the number of timing frames to be changed.|
-|2|Depth|0|Specifies the background depth as a number, 0 or greater. "ALL" will clear the display set at all depths.|
-|3|Display||Empty to erase images and text. No further specification is required.|
-
-### Comments
-|No|Logical name|Example|Description|
-|----|----|----|----|
-|1|Frame|200|Specify the number of frames. Specification is optional.|
-|2|Position|-|Hyphen fixed.|
-|3|Comment|<Comment input>|Comment text can be freely entered.|
-
-### Loop and Frame Jump (Title and Results only)
-|No|Logical name|Example|Description|
-|----|----|----|----|
-|1|Frame|200|Specify the number of frames. Specification is optional.|
-|2|-|0|No designation|
-|3|Keyword|[jump]|Keyword Designation.<br>[loop]Returns to the specified frame.<br>[jump]Moves to the specified frame with loop condition.|
-|4|gotoAndPlay|1200|Specifies the destination frame. By specifying a colon (:), you can branch by probability which frame to jump to.<br>例）Example: 300:1500 → 300 frames at 1/2 probability, 1500 frames at 1/2 probability<br>Example: 300:300:1200 → 300 frames with 2/3 probability, 1200 frames with 1/3 probability|
-|5|LoopCondition|2|Only [jump] is specified. If the loop has completed the number of times specified here, it moves to the frame specified in 4.|
+```
+|mask_data=
+330,3,[c]arrowSpecial/red:#ffff6666,,{g_workObj.stepX[3]},200,50,50,0,leftToRightFade,120
+700,0
+|
+```
 
 ### Related pages
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
@@ -163,6 +214,7 @@ For motions other than the title motion, if not specified, e.g., for the result 
 
 |Version|Change details|
 |----|----|
+|[v30.1.1](Changelog-latest#v3011-2023-02-14)|- Implemented colored objects in background and mask motion<br>- Supports variable embedding for coordinates and size of background and mask motion<br>- Implemented "Animation-Fill-Mode" for background and mask motion|
 |[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Supports for description of background and mask motion for another key modes|
 |[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multilingual support for backgrounds and mask motions|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|- Changed to allow HTML tags in the&lt;span&gt; tag version of Display.|
