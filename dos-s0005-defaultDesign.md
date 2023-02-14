@@ -61,11 +61,23 @@ For instance, if you specify `ball`, you need to prepare the following images.
 g_presetObj.customImageList = [`ball`, `square`];
 ```
 
+### g_presetObj.animationFillMode - Default value of "animationFillMode" used for background and mask motion
+-> Priority chart settings if specified : None
+- Sets the initial value of the setting corresponding to the "animation-fill-mode" css style.
+    - none: Return to initial image
+    - forwards : Apply "100%(to)" style of the last @keyframes at the end of the animation
+    - backwards : Apply the style of the first @keyframes "0%(from)" after the animation is completed
+
+```javascript
+g_presetObj.animationFillMode = `forwards`;
+```
+
 ## Changelog
 
 |Version|Change details|
 |----|----|
-|[v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0)|- Rotation support for the list of images to be added (g_presetCustomImageList).|
+|[v30.1.1](Changelog-latest#v3011-2023-02-14)|- Added "Animation-Fill-Mode" default settings for background and mask motions.|
+|[v27.4.0](Changelog-v27#v2740-2022-04-16)|- Rotation support for the list of images to be added (g_presetCustomImageList).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetCustomDesignUse -> g_presetObj.customDesignUse<br>　- g_presetImageSets -> g_presetObj.imageSets<br>　- g_presetOverrideExtension -> g_presetObj.overrideExtension<br>　- g_presetCustomImageList -> g_presetObj.customImageList|
 |[v23.1.0](Changelog-v23#v2310-2021-09-11)|- Added third and fourth items to default image set settings (g_presetImageSets)|
 |[v23.0.0](Changelog-v23#v2300-2021-09-04)|- Change default image set setting name and definition method<br> (g_presetImageSet -> g_presetImageSets)|
