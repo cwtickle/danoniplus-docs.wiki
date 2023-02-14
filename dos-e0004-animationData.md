@@ -11,6 +11,11 @@
 <img src="https://user-images.githubusercontent.com/44026291/216014204-881497ec-49f0-4eff-ad45-9158c7b3a99f.png" width="70%">
 
 ### Usage &amp; Specification
+- One set per line. Unlike the others, it is line break delimited.  
+Each is comma-separated and can be omitted except for the first two.  
+- Depending on the settings, there are 6 versions: the &lt;img&gt; tag version and the &lt;span&gt; tag version, the colored objects, etc.  
+For motions other than the main screen, the usage is the same as for "back_data" and "mask_data", but frame movement and loop operations are possible.  
+
 #### 1. `<img>` tag version (Image)
 - Static image
 ```
@@ -170,12 +175,6 @@ The same applies to main (Cross, Split, etc.).
 |Main(Normal)|back**A**_data, <br>back**A**2_data, <br>...|mask**A**_data, <br>mask**A**2_data, <br>...|mask**A**En_data, <br>mask**A**En2_data, <br>...|
 |Main(Reverse)|backRev**A**_data, <br>backRev**A**2_data, <br>...|maskRev**A**_data, <br>maskRev**A**2_data, <br>...|maskRev**A**En_data, <br>maskRev**A**En2_data, <br>...|
 |Main(Cross, Split etc.)|backAlt**A**_data, <br>backAlt**A**2_data, <br>...|maskAlt**A**_data, <br>maskAlt**A**2_data, <br>...|maskAlt**A**En_data, <br>maskAlt**A**En2_data, <br>...|
-
-One set per line. Unlike the others, it is line break delimited.  
-Each is comma-separated and can be omitted except for the first two.  
-
-Depending on the settings, there are two versions: the &lt;img&gt; tag version and the &lt;span&gt; tag version.  
-For motions other than the main screen, the usage is the same as for "back_data" and "mask_data", but frame movement and loop operations are possible.  
 
 For motions other than the title motion, if not specified, e.g., for the result of the second chart (on quota failure), they are applied in the following order.
 
