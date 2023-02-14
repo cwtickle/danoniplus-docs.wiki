@@ -24,9 +24,33 @@
 9120,0,[fadeout],120
 |
 ```
-One set of three. Line breaks are required at the end of each line. 
-
+- One set of three or four. Line breaks are required at the end of each line.  
 If you use commas in your lyrics, please write `*comma*`.
+
+#### 1. Usual notation
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|1436|Specifies the number of frames at which to display the lyrics.|
+|2|Position|0|Position at which lyrics are to be displayed." 0", "2", ... (even numbers) are in the upper row, and "1", "3", ...(odd numbers) are in the lower row. (odd numbers) are in the lower row.|
+|3|Lyrics|Twinkle\*comma\* twinkle\*comma\* little star|Lyrics display. Tags such as text color are available. If you use commas in your lyrics, please write `*comma*`.|
+
+#### 2. Fade in/out, change display position
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|1436|Specifies the number of timing frames to be changed.|
+|2|Position|0|Position at which lyrics are to be displayed." 0", "2", ... (even numbers) are in the upper row, and "1", "3", ...(odd numbers) are in the lower row. (odd numbers) are in the lower row.|
+|3|Fadein/Out|[fadein]|Keyword Designation.<br>[fadein] Lyrics fade-in (gradual display)<br>[fadeout] Lyrics fade out (gradually hidden)<br>[left] Left-align lyrics display<br>[center] Center the lyrics display<br>[right] Right-align lyrics display<br>[fontSize=XX] Change font size to XXpx|
+|4|FadeFrame|60|Specifies the number of frames to fade in and out of lyrics. Effective only when "[fadein]" or "[fadeout]" is specified as a keyword. Default is 30 frames.|
+
+#### 3. Comments
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specify the number of frames. Specification is optional.|
+|2|Position|-|Hyphen fixed.|
+|3|Comment|<Comment input>|Comment text can be freely entered.|
+
 
 ### Data Name Type
 - The usage is the same, just in different situations. 
@@ -52,30 +76,6 @@ For instance, the following order is applied for the second chart and reverse.
 |6|wordEn_data / wordJa_data|First chart of lyrics display (in normal, language specified)|
 |7|word2_data|Second chart of lyrics display (in normal, language **not** specified)|
 |8|word_data|First chart of lyrics display (in normal, language **not** specified)|
-
-### Usual notation
-
-|No|Logical name|Example|Description|
-|----|----|----|----|
-|1|Frame|1436|Specifies the number of frames at which to display the lyrics.|
-|2|Position|0|Position at which lyrics are to be displayed." 0", "2", ... (even numbers) are in the upper row, and "1", "3", ...(odd numbers) are in the lower row. (odd numbers) are in the lower row.|
-|3|Lyrics|Twinkle\*comma\* twinkle\*comma\* little star|Lyrics display. Tags such as text color are available. If you use commas in your lyrics, please write `*comma*`.|
-
-### Fade in/out, change display position
-
-|No|Logical name|Example|Description|
-|----|----|----|----|
-|1|Frame|1436|Specifies the number of timing frames to be changed.|
-|2|Position|0|Position at which lyrics are to be displayed." 0", "2", ... (even numbers) are in the upper row, and "1", "3", ...(odd numbers) are in the lower row. (odd numbers) are in the lower row.|
-|3|Fadein/Out|[fadein]|Keyword Designation.<br>[fadein] Lyrics fade-in (gradual display)<br>[fadeout] Lyrics fade out (gradually hidden)<br>[left] Left-align lyrics display<br>[center] Center the lyrics display<br>[right] Right-align lyrics display<br>[fontSize=XX] Change font size to XXpx|
-|4|FadeFrame|60|Specifies the number of frames to fade in and out of lyrics. Effective only when "[fadein]" or "[fadeout]" is specified as a keyword. Default is 30 frames.|
-
-### Comments
-|No|Logical name|Example|Description|
-|----|----|----|----|
-|1|Frame|200|Specify the number of frames. Specification is optional.|
-|2|Position|-|Hyphen fixed.|
-|3|Comment|<Comment input>|Comment text can be freely entered.|
 
 ### Additional information
 - Starting from ver15.3.0, the lyrics display is reversed up and down only when all of the following conditions are met.  
