@@ -165,7 +165,7 @@ The same applies to main (Cross, Split, etc.).
 |Title|backtitle_data|masktitle_data|masktitle**En**_data|
 |Main(Normal)|back_data, <br>back2_data, <br>...|mask_data, <br>mask2_data, <br>...|mask**En**_data, <br>mask**En**2_data, <br>...|
 |Main(Reverse)|backRev_data, <br>backRev2_data, <br>...|maskRev_data, <br>maskRev2_data, <br>...|maskRev**En**_data, <br>maskRev**En**2_data, <br>...|
-|Main(Cross, Split etc.)|backAlt_data, <br>backAlt2_data, <br>...|maskAlt_data, <br>maskAlt2_data, <br>...|maskAlt**En**_data, <br>maskAlt**En**2_data, <br>...|
+|Main(Cross, Split etc.)|backAlt_data, <br>backAlt2_data, <br>...<br>backCross_data, <br>backFlat_data, <br>...|maskAlt_data, <br>maskAlt2_data, <br>...<br>maskCross_data, <br>maskFlat_data, <br>...|maskAlt**En**_data, <br>maskAlt**En**2_data, <br>...<br>maskCross**En**_data, <br>maskFlat**En**_data, <br>...|
 |Result(Cleared)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|maskresult**En**_data<br>maskresult**En**2_data<br>...|
 |Result(Terminate midway)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|maskfailedS**En**_data<br>maskfailedS**En**2_data<br>...|
 |Result(Quota failure)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|maskfailedB**En**_data<br>maskfailedB**En**2_data<br>...|
@@ -176,7 +176,7 @@ The same applies to main (Cross, Split, etc.).
 |----|----|----|----|
 |Main(Normal)|back**A**_data, <br>back**A**2_data, <br>...|mask**A**_data, <br>mask**A**2_data, <br>...|mask**A**En_data, <br>mask**A**En2_data, <br>...|
 |Main(Reverse)|backRev**A**_data, <br>backRev**A**2_data, <br>...|maskRev**A**_data, <br>maskRev**A**2_data, <br>...|maskRev**A**En_data, <br>maskRev**A**En2_data, <br>...|
-|Main(Cross, Split etc.)|backAlt**A**_data, <br>backAlt**A**2_data, <br>...|maskAlt**A**_data, <br>maskAlt**A**2_data, <br>...|maskAlt**A**En_data, <br>maskAlt**A**En2_data, <br>...|
+|Main(Cross, Split etc.)|backAlt**A**_data, <br>backAlt**A**2_data, <br>...<br>backCross**A**_data, <br>backFlat**A**_data, <br>...|maskAlt**A**_data, <br>maskAlt**A**2_data, <br>...<br>maskCross**A**_data, <br>maskFlat**A**_data, <br>...|maskAlt**A**En_data, <br>maskAlt**A**En2_data, <br>...<br>maskCross**A**En_data, <br>maskFlat**A**En_data, <br>...|
 
 For motions other than the title motion, if not specified, e.g., for the result of the second chart (on quota failure), they are applied in the following order.
 
@@ -215,6 +215,7 @@ Specify in the form `{variable}`. Mathematical expressions can be inserted as lo
 
 |Version|Change details|
 |----|----|
+|[v30.2.0](Changelog-latest#v3020-2023-02-17)|- Support for background and mask motion by scroll setting.|
 |[v30.1.1](Changelog-latest#v3011-2023-02-14)|- Implemented colored objects in background and mask motion<br>- Supports variable embedding for coordinates and size of background and mask motion<br>- Implemented "Animation-Fill-Mode" for background and mask motion|
 |[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Supports for description of background and mask motion for another key modes|
 |[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multilingual support for backgrounds and mask motions|
