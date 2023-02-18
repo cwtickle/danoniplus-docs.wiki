@@ -2,7 +2,7 @@
 
 [^ Return to Screen effects specification](dos_effect)
 
-| [< Arrow and freeze-arrow motion](dos-e0005-motionData) | **Key types change** || [Speed change >](dos-e0001-speedData) |
+| [< Arrow and freeze-arrow motion](dos-e0005-motionData) | **Key types change** | [Scroll reversal >](dos-e0007-scrollchData) |
 
 ## Key types change (keych_data)
 ### Overview
@@ -37,4 +37,4 @@
 |[v30.2.0](Changelog-latest#v3020-2023-02-17)|- Support for line break notation|
 |[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Initial implementation|
 
-| [< Arrow and freeze-arrow motion](dos-e0005-motionData) | **Key types change** || [Speed change >](dos-e0001-speedData) |
+| [< Arrow and freeze-arrow motion](dos-e0005-motionData) | **Key types change** | [Scroll reversal >](dos-e0007-scrollchData) |
