@@ -1,0 +1,45 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-e0007-scrollchData)** 
+
+[^ Return to Screen effects specification](./dos_effect)
+
+| [< Key types change](./dos-e0006-keychData) | **Scroll reversal** || [Speed change >](./dos-e0001-speedData) |
+
+## Scroll reversal (scrollch_data)
+### Overview
+- Reverses the scrolling of the lanes of the target arrow, freeze arrow, and step zone by frame specification.
+
+### Usage
+```
+|scrollch_data=
+1100,20,-1
+1200,21,-1
+1300,22,-1
+2000,20,1
+2000,21,1
+2000,22,1
+|
+```
+
+### Descriptive specification
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specifies the number of timing frames to be changed.|
+|2|ColorNo|20|Specify the object (arrow number) to be changed, such as an arrow or freeze arrow. See below.|
+|3|Scroll Direction|-1|Scroll reversal setting. `-1` to reverse, `1` to undo.|
+
+### Arrow number
+The color change specifies an arrow number indicating the target. The specifications are as follows.
+
+|Arrow Number|Logical name|Description|
+|----|----|----|
+|0-19 or<br>1000-|Arrows (individual)|Specifies how many arrows are in the step zone when arranged in left-to-right and top-to-bottom order. Starts at 0. Used to apply arrows individually. Pattern 0 for each key is the standard. Other patterns are automatically selected in the source.|
+|20-24|Arrow groups 1-5|Set the arrow group specified by "setColor" from 1 to 5.|
+
+### Changelog
+
+|Version|Change details|
+|----|----|
+|[v30.2.0](./Changelog-latest#v3020-2023-02-17)|- Initial implementation|
+
+| [< Key types change](./dos-e0006-keychData) | **Scroll reversal** || [Speed change >](./dos-e0001-speedData) |
