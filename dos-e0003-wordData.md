@@ -62,7 +62,7 @@ Cross, Split, etc. are for when Scroll is specified other than `---` (usually wh
 |----|----|----|----|
 |Normal|word_data, <br>word2_data, <br>word**A**_data,<br>word**A**2_data, <br>...|word**En**_data, <br>word**En**2_data, <br>word**A**En_data,<br>word**A**En2_data, <br>...|word**Ja**_data, <br>word**Ja**2_data, <br>word**A**Ja_data,<br>word**A**Ja2_data, <br>...|
 |Reverse|wordRev_data, <br>wordRev2_data, <br>...|wordRev**En**_data, <br>wordRev**En**2_data, <br>...|wordRev**Ja**_data, <br>wordRev**Ja**2_data, <br>...|
-|Cross, Split etc.|wordAlt_data, <br>wordAlt2_data, <br>...|wordAlt**En**_data, <br>wordAlt**En**2_data, <br>...|wordAlt**Ja**_data, <br>wordAlt**Ja**2_data, <br>...|
+|Cross, Split etc.|wordAlt_data, <br>wordAlt2_data, <br>...<br>wordCross_data, <br>wordFlat_data, <br>...|wordAlt**Ja**_data, <br>wordAlt**Ja**2_data, <br>...<br>wordCross**Ja**_data, <br>wordFlat**Ja**_data, <br>...|wordAlt**En**_data, <br>wordAlt**En**2_data, <br>...<br>wordCross**En**_data, <br>wordFlat**En**_data, <br>...|
 
 For instance, the following order is applied for the second chart and reverse.
 
@@ -94,6 +94,7 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 
 |Version|Change details|
 |----|----|
+|[v30.2.0](Changelog-latest#v3020-2023-02-17)|- Support for lyrics display by scroll setting|
 |[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Supports for description of lyrics display for another key modes|
 |[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multi-language support for lyrics display|
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|- Support for changing the font size of lyrics display|
