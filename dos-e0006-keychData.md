@@ -34,6 +34,7 @@
 
 |Version|Change details|
 |----|----|
+|[v30.2.0](Changelog-latest#v3020-2023-02-17)|- Support for line break notation|
 |[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Initial implementation|
 
 | [< Arrow and freeze-arrow motion](dos-e0005-motionData) | **Key types change** || [Speed change >](dos-e0001-speedData) |
