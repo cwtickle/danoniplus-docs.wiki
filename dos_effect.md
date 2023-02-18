@@ -11,3 +11,4 @@ Compatible with ParaFla version specifications.
 - [Background and mask motion (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
 - [Arrow and freeze-arrow motion (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
 - [Key types change (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit) 
+- [Scroll reversal (scrollch_data)](dos-e0007-scrollchData) [:pencil:](dos-e0007-scrollchData/_edit) 
