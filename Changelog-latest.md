@@ -65,7 +65,7 @@
 ## v30.1.1 ([2023-02-14](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v30.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.1.1...master#files_bucket)
 - ⭐ Implemented colored objects in background and mask motion. ( PR [#1399](https://github.com/cwtickle/danoniplus/pull/1399), Issue [#900](https://github.com/cwtickle/danoniplus/pull/900) )
-- ⭐ Supports variable embedding for coordinates and size of background and mask motion. ( PR [#1401](https://github.com/cwtickle/danoniplus/pull/1401) )
+- ⭐ Supports variable embedding for coordinates of background and mask motion. ( PR [#1401](https://github.com/cwtickle/danoniplus/pull/1401) )
 - ⭐ Implemented "Animation-Fill-Mode" for background and mask motion. ( PR [#1399](https://github.com/cwtickle/danoniplus/pull/1399) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.1.1)
