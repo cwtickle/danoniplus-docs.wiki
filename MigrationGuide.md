@@ -46,7 +46,7 @@ If necessary, initialize with 1 for the additional lanes.
 g_workObj.judgFrzHitCnt = [...Array(keyNum)].fill(1);
 ```
 
-### 2. id: Start using diffFJ
+### 2. Id: diffFJ
 - With the implementation of Fast/Slow for freeze-arrow starting points, we now use "diffFJ", which was previously unused.  
 If you are switching between displaying and not displaying "diffJ", Fast/Slow notation for arrows, you must also control "diffFJ", the Fast/Slow notation for freeze-arrow starting points.
 - If you simply do not want to display Fast/Slow from the beginning, you can do so from [Display's chart settings](./dos-h0057-displayUse).
