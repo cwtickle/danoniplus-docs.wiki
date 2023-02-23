@@ -35,24 +35,24 @@ In this example, they are `9` and `16`.
 - Since the key types change timing is planned to be animated, the number of key types in that part is defined by `X`.
 ```
 |keych_data=0,11,7520,X,7540,11L,12879,X,12899,11F,13754,X,13925,9C|
-//    0フレーム: 11key mode
-// 7520フレーム: (invisible)
-// 7540フレーム: 11Lkey mode
-//12879フレーム: (invisible)
-//12899フレーム: 11Fkey mode　*Half of the top row of 11 and 11L
-//13754フレーム: (invisible)
-//13925フレーム: 9Ckey mode　 *11 and 11L upper section + rice balls
+//    0 frames: 11key mode
+// 7520 frames: (invisible)
+// 7540 frames: 11Lkey mode
+//12879 frames: (invisible)
+//12899 frames: 11Fkey mode　*Half of the top row of 11 and 11L
+//13754 frames: (invisible)
+//13925 frames: 9Ckey mode　 *11 and 11L upper section + rice balls
 ```
 - In fact, for the 7520 and 12879 frame locations, the lower 7keys (and part of the upper 11Lkeys) were not moved, so the key types change data was reviewed as follows.
 ```
 |keych_data=0,11,7520,7,7540,11L,12879,11LL,12899,11F,13754,X,13925,9C|
-//    0フレーム: 11key mode
-// 7520フレーム: (Fixed display of bottom 7 keys -> keyGroup: 7)
-// 7540フレーム: 11Lkey mode
-//12879フレーム: (Fixed display of lower 7keys + upper left 2 of 11Lkeys -> keyGroup: 11LL)
-//12899フレーム: 11Fkey mode　*Half of the top row of 11 and 11L -> keyGroup: 11F
-//13754フレーム: (invisible)
-//13925フレーム: 9Ckey mode　 ※11と11Lの上段＋おにぎり
+//    0 frames: 11key mode
+// 7520 frames: (Fixed display of bottom 7 keys -> keyGroup: 7)
+// 7540 frames: 11Lkey mode
+//12879 frames: (Fixed display of lower 7keys + upper left 2 of 11Lkeys -> keyGroup: 11LL)
+//12899 frames: 11Fkey mode　*Half of the top row of 11 and 11L -> keyGroup: 11F
+//13754 frames: (invisible)
+//13925 frames: 9Ckey mode　 ※11と11Lの上段＋おにぎり
 ```
 - To accommodate this result, **keyGroupX** in the custom key definition is modified as follows.
 - Newly created keygroups: 7, 11LL, 11F are added.
