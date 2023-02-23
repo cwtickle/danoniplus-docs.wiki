@@ -70,7 +70,7 @@ If you have changed the design externally, you need to review the id names.
 ## ⭐ v26 -> v27
 See the "Files Changed" section of the "Changelog".
 
-### 1. elimination of transition frame from play screen to result screen
+### 1. Elimination of transition frame from play screen to result screen
 - Eliminate 100 millisecond transition frame from play screen to results screen.
 
 #### 🛠 Corrections
@@ -78,7 +78,7 @@ See the "Files Changed" section of the "Changelog".
 Please review the number of frames in the result motion. 
 (backresult_data, maskresult_data)
 
-### 2. functions moved to "danoni_legacy_function.js"
+### 2. Functions moved to "danoni_legacy_function.js"
 - The following functions that are not used in the current source have been moved to "danoni_legacy_function.js". 
 Target: loadScript, importCssFile, loadMultipleFiles  
 
@@ -105,7 +105,7 @@ See the "Files Changed" section of the "Changelog".
 ## ⭐ v24 -> v25
 See the "Files Changed" section of the "Changelog".
 
-### 1. change in retention of data before fade-in
+### 1. Change in retention of data before fade-in
 - Starting with v25.0.0, the data before fade-in is retained for lyrics and background/mask motion in principle. 
 However, those on the same level are excluded, as they are not needed in principle.  
 - Most of the changes are unaffected by this change, but if you are using CSS fade-out in the background/mask display a lot, you may find it difficult to use the fade-out in the background/mask display.
@@ -163,7 +163,7 @@ The handling of internal variables has been changed.
 ## ⭐ v23 -> v24
 See the "Files Changed" section of the "Changelog".
 
-### 1. partial change of label and message definition override specification (danoni_setting.js)
+### 1. Partial change of label and message definition override specification (danoni_setting.js)
 - Due to the multi-language support introduced in v24.0.0, there are changes in the definitions of g_local_msgObj and g_local_lblNameObj.
 
 |Previous|After change|
@@ -237,7 +237,7 @@ See the "Files Changed" section of the "Changelog".
 #### 🛠 Corrections
 - If an overall design change is to be made, please modify the coordinates of the above ID name.
 
-### 2. functions moved to "danoni_legacy_function.js"
+### 2. Functions moved to "danoni_legacy_function.js"
 - The following functions that are not used in the current source have been moved to "danoni_legacy_function.js". 
 Target: createSprite 
 
@@ -261,7 +261,7 @@ See the "Files Changed" section of the "Changelog".
 #### 🛠 Corrections
 - Note that if you are using "customJs", etc.
 
-### 2. functions moved to "danoni_legacy_function.js"
+### 2. Functions moved to "danoni_legacy_function.js"
 - The following functions that are not used in the current source have been moved to "danoni_legacy_function.js". 
 Target: checkArrayVal, getStrLength, paddingLeft, createDivCustomLabel  
 
@@ -349,14 +349,14 @@ See the "Files Changed" section of the "Changelog".
 #### 🛠 Corrections
 - If you have a custom group of applicable variables, please change them to the new variables.
 
-### 2. functions moved to "danoni_legacy_function.js"
+### 2. Functions moved to "danoni_legacy_function.js"
 - The following functions that are not used in the current source have been moved to "danoni_legacy_function.js". 
 Target: createLabel  
 
 #### 🛠 Corrections
 - If you wish to use this function in the future, please upload "lib/danoni_legacy_function.js" to your server. 
 
-### 3. g_resultMsgObj is obsolete (since ver19.5.1)
+### 3. `g_resultMsgObj` is obsolete (since ver19.5.1)
 - g_resultMsgObj`, which manages the html part of the display part of "FULL COMBO" and "Perfect", is obsolete.
 
 #### 🛠 Corrections
