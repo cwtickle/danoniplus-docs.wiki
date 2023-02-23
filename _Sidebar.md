@@ -39,6 +39,7 @@
 ## Tips
 * [Custom key types template](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit) 
 * [Overwrite key pattern of regular key types](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit) 
+* [Example of implementation of a key types change work](./En/tips-0009-key-types-change) [:pencil:](./En/tips-0009-key-types-change/_edit)
 
 ## Repository Local Rules
 * [Security Policy](SecurityPolicy) [:pencil:](SecurityPolicy/_edit) 
