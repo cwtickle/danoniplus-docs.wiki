@@ -1,0 +1,278 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/UpdateInfo)** 
+
+# Update Info
+- This section focuses on new features.
+- Please use Changelog (links by version below) for the latest information.
+- For more information on upgrading, see also [Migration Guide](./MigrationGuide).
+
+## ⭐ v30 ([Changelog](./Changelog-latest))
+- Added ability to define partial key types within custom key types.
+- Added setting to consider "R-Flat" as "Flat" when "Reverse" setting is disabled.
+- Impremented lyrics display and background/mask motion for another key mode.
+- Implemented colored objects in background and mask motion.
+- Supports variable embedding for coordinates of background and mask motion.
+- Implemented "Animation-Fill-Mode" for background and mask motion.
+- Implemented scroll reversal of arrows and freeze arrows.
+- Added word, back, and mask data by scroll setting.
+
+### 💡 Feature Updates
+- [**v30.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0) / [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
+
+### 📔 Documentation
+- [Key type's specification](./keys)
+- [Lyrics display (word_data)](./dos-e0003-wordData)
+- [Background and mask motion (back_data, mask_data)](./dos-e0004-animationData)
+- [Key types change (keych_data)](./dos-e0006-keychData)
+- [Scroll reversal (scrollch_data)](./dos-e0007-scrollchData)
+- Chart settings specification ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
+- Common setting file specification ( [Default design and image settings](./dos-s0005-defaultDesign) )
+- [Colored objects specification](./AboutColorObject)
+
+## ⭐ v29 ([Changelog](./Changelog-v29))
+- Changed to always count Fast and Slow against the starting point of Freeze Arrow.
+- Expanded the starting point of Freeze Arrow to *Good* and *Bad*.
+- Changed to use clear judgment even at the end of the process.
+- Multi-language support for music credit display and creators' credits.
+- Changed to display Fast and Slow for *Bad*.
+- Changed to disable the "Reverse" setting when "Reverse" is added to the "Scroll" setting.
+
+### 💡 Feature Updates
+- [v29.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.1) / [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0) / [**v29.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0) / [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
+
+### 📔 Documentation
+- [Judgment specification](./AboutJudgment)
+- Chart settings specification ( [musicTitle](./dos-h0001-musicTitle) / [tuning](./dos-h0017-tuning) / [titlesize](./dos-h0030-titlesize) / [titlefont](./dos-h0031-titlefont) / [titlepos](./dos-h0033-titlepos) / [titlelineheight](./dos-h0034-titlelineheight) )
+- Common setting file specification ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
+
+## ⭐ v28 ([Changelog](./Changelog-v28))
+- Added a shortcut for moving the cursor on the chart details screen.
+- Support for batch saving of color sets, color groups and shuffle groups by key types.
+- Implementation of color groups and shuffle groups for custom key types.
+- Revised size of 17key(KeyPattern: 1).
+- Changed so that the orbit-adding portion of Motion is not affected by individual acceleration.
+- Added *Hi-Boost* to Motion options.
+- Added a process to force the judgment of the arrow to be shifted to the later arrow when the judgment of the previous arrow seems to take precedence, mainly in vertical strikes.
+- Changed the number of frames in the upper left corner of the play screen and the elapsed time in the lower left corner to be based on the chart data (baseFrame).
+
+### 💡 Feature Updates
+- [**v28.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [**v28.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+
+### 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
+- [Key type's specification](./keys)
+- [Local storage specification](./LocalStorage)
+- [Speed change and motion orbits specification](./SpeedChange)
+- [Judgment specification](./AboutJudgment)
+- [Pseudo-frame processing specification](./AboutFrameProcessing)
+
+## ⭐ v27 ([Changelog](./Changelog-v27))
+- Eliminate 100 milliseconds when transitioning from play screen to results screen.
+- Implemented automatic control of window width and placement by key types.
+- Added ability to reference common settings for work-specific custom file designations.
+- Implemented the ability to change the arrow and freeze-arrow color to any color for ColorType 1-4.
+- Changed to allow custom functions to be inserted before the title screen is displayed.
+- Rotation support for color objects except for arrows.
+- Supported line feed delimitation for some $-delimited chart settings.
+- Expanded method of adding custom key patterns.
+- D rank added, B and C rank criteria revised.
+- Implemented direct buttons and shortcuts to chart details (speed change, chart density graph, etc.).
+
+### 💡 Feature Updates
+- [v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0) / [v27.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.7.0) / [v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0) / [v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0) / [v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0) / [v27.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.1) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
+
+### 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [How to make chart overview](./HowtoMake)
+- Common setting file specification ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
+- Chart settings specification ( [autoSpread](./dos-h0089-autoSpread) / [windowWidth](./dos-h0090-windowWidth) / [windowAlign](./dos-h0091-windowAlign) / [customjs](./dos-h0019-customjs) / [customcss](./dos-h0086-customcss) / [musicTitle](./dos-h0001-musicTitle) / [difData](./dos-h0002-difData) / [musicUrl](./dos-h0011-musicUrl) / [frzColor](./dos-h0004-frzColor) / [gaugeX](./dos-h0022-gaugeX) / [imgType](./dos-h0082-imgType) )
+- [Objects reference](./ObjectReferenceIndex) ( [setShortcutEvent](./fnc-c0035-setShortcutEvent) / [commonKeyDown](./fnc-c0007-commonKeyDown) )
+- [Key type's specification](./keys)
+
+## ⭐ v26 ([Changelog](./Changelog-v26))
+- Implemented color change and motion data for dummy arrows and freeze arrows.
+- Added the ability to embed predefined variables in comment text.
+- Changed the chart density graph to show chords and triads.
+- Changed the method of calculating the estimated adjustment from a simple average to an estimate based on the assumption that the errors are normally distributed.
+- Added support for common definition of custom key typess in "danoni_setting.js".
+- Make the *keyExtraList* specification optional for definition of custom key typess by work.
+- Migrate variables in "danoni_setting.js" to *g_presetObj*.
+- Change the reading position of *customjs* to before the *headerConvert* function.
+- Support decimal point for "posX" in definition of custom key types.
+- URL information is no longer added to the result copy during local play.
+
+### 💡 Feature Updates
+- [v26.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.0) / [v26.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.6.0) / [v26.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.5.0) / [v26.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.4.0) / [**v26.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1) / [**v26.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0) / [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
+
+### 📔 Documentation
+- [Common setting file specification](./dos_setting)
+- Chart settings specification ( [commentVal](./dos-h0066-commentVal) )
+- [Objects reference](./ObjectReferenceIndex) ( [loadScript2](./fnc-c0010-loadScript) / [importCssFile2](./fnc-c0020-importCssFile) / [loadMultipleFiles](./fnc-c0044-loadMultipleFiles) / [loadChartFile](./fnc-c0011-loadChartFile) )
+- [Special characters specification](./SpecialCharacters)
+- [Key type's specification](./keys)
+
+## ⭐ v25 ([Changelog](./Changelog-v25))
+- Changed to retain the lyrics, background, and mask motion when fading in.
+- Implemented a conditional function to apply the same color change to freeze arrows following the color change of arrows.
+- Changed so that color change is reflected even when individual color change and overall color change are mixed during fade-in.
+- Added support for horizontal scrolling when some objects are hidden in the key configuration screen.
+- Removed the two-file limit for *customjs* and *skinType*.
+- Changed custom functions, *XXXInit*, *XXXInit2*, etc., so that *XXXInit2* can be called directly without *XXXInit*.
+- Implemented settings to load your own css files.
+- Set alternate key for Ascii Art part of 14i, 16ikey.
+- Support for specifying the current directory for the image path used in background and mask motion.
+- Added the ability to display the estimated adjustment value on the result screen.
+
+### 💡 Feature Updates
+- [**v25.5.1**](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1) / [v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0) / [**v25.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0) / [v25.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0) / [**v25.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0) / [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
+
+### 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [Common setting file specification](./dos_setting)
+- [Custom function specification](./AboutCustomFunction)
+- [Processing interrupt by customjs (skinjs)](./AboutCustomJs)
+- Chart settings specification ( [unStockCategory](./dos-h0084-unStockCategory) / [wordStockForceDel / backStockForceDel / maskStockForceDel](./dos-h0085-stockForceDel) / [customjs](./dos-h0019-customjs) / [customcss](./dos-h0086-customcss) / [skinType](./dos-h0054-skinType) / [syncBackPath](./dos-h0087-syncBackPath) / [frzScopeFromAC](./dos-h0088-frzScopeFromAC) / [defaultFrzColorUse](./dos-h0063-defaultFrzColorUse) )
+
+## ⭐ v24 ([Changelog](./Changelog-v24))
+- Added the ability to switch between English and Japanese for various messages.
+- Added shuffle name to the name of the chart on the play screen.
+- Changed so that settings will be inherited even when moving to other key types if the corresponding expansion scroll is present.
+- Added the ability to change the name of the setting for assisted play.
+- Multi-language support for lyrics display, background and mask motion.
+- Changed so that fractional frame values are taken into account when using *playbackRate*.
+- Implemented a function that allows scroll expansion and assist settings for individual key configuration patterns.
+- Added partial scroll extension for 9ikey, 17key.
+- Support abbreviation specification for custom key pattern settings.
+- Implemented Twist and Asymmetry in 9A, 9B, 9i and 11ikey.
+- Implemented settings for initial position and lock of lane covers for *Hidden+*, *Sudden+*, and *Hid&Sud+*.
+- Changed to retain the color change and motion data up to that point when fading in.
+- Added *Cross* to 13key scroll extension.
+
+### 💡 Feature Updates
+- [**v24.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.0) / [**v24.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.0) / [v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0) / 
+ [**v24.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0) / [v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1) / [v24.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0) / [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
+
+### 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [About game system](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
+- [Object reference](./ObjectReferenceIndex) ( [makeWarningWindow](./fnc-c0013-makeWarningWindow) )
+- [Key type's specification](./keys)
+- Screen effects specification ( [Lyrics display (word_data)](./dos-e0003-wordData) / [Background and mask motion (back_data, mask_data)](./dos-e0004-animationData) )
+- Chart settings specification ( [commentVal / commentValJa / commentValEn ](./dos-h0066-commentVal) / [autoPreload](./dos-h0055-autoPreload) )
+
+## ⭐ v23 ([Changelog](./Changelog-v23))
+- Added the ability to set Adjustment in pseudo 0.1 frame increments.
+- Changed Adjustment button and shortcut key specifications in the settings screen.
+- Adjustment (screen) can now be adjusted by 0.1f using the label button or Alt + "+" or "-".
+- Changed to allow multiple default image sets (ImgType) to be specified.
+- Added "note" as an additional image set for "ImgType", and added various settings.
+- Support for changing the position of "ImgType" *Original* freely.
+- Added 7ikey as another key mode for 7key.
+- Changed speed setting to be limited to shortcut keys in 0.05x increments.
+- Added key patterns using the left side of the keyboard for 12 and 14 keys.
+- Implementation of Rank AP.
+- Displayed the name of the chart on the play screen and revised the layout accordingly.
+- Added play button on key config screen, modified layout.
+- Added ability to rename custom key types.
+- Changed so that Reverse/Scroll/AutoPlay/Key Patterns are inherited if the key is the same when the chart is changed.
+- Eliminated grace frames for retry keys during play.
+
+### 💡 Feature Updates
+- [v23.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0) / [**v23.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0) / [v23.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.0) / [**v23.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0) / [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
+
+### 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [Common setting file specification](./dos_setting)
+- Chart settings specification ( [imgType](./dos-h0082-imgType) / [adjustment](./dos-h0009-adjustment) / [customCreditWidth](./dos-h0083-customCreditWidth) )
+- [Colored objects specification](./AboutColorObject)
+- [Key type's specification](./keys) 
+- [Shortcuts](./Shortcut)
+
+## ⭐ v22 ([Changelog](./Changelog-v22))
+- Multiple shuffle groups and color groups can be specified in the normal key.
+- Implemented the ability to temporarily change the initial arrow color and shuffle group assignment.
+- Changed the on-mouse explanation for the setting buttons in the key configuration screen.
+- Asymmetric mirror is implemented in the Shuffle setting.
+- Added a setting in the Shuffle settings that allows only swapping within a shuffle group. 
+- Added "Type3" and "Type4" to ColorType.
+- Support for switching and resetting the default image set on the server.
+- Partial support for adding character images.
+
+### 💡 Feature Updates
+- [**v22.5.1**](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1) / [**v22.4.1**](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1) / [**v22.3.2**](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.2) / [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
+
+### 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [ID reference](./IdReferenceIndex)
+- [Objects reference](./ObjectReferenceIndex) ( [g_lblNameObj / g_local_lblNameObj](./obj-v0015-g_lblNameObj) / [g_msgObj / g_lbl_msgObj](./obj-v0016-g_msgObj) )
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+- [Colored objects specification](./AboutColorObject)
+
+## ⭐ v21 ([Changelog](./Changelog-v21))
+- Initial arrow and freeze arrow color (setColor/frzColor) settings for each chart.
+- When chart file is split and chart number is fixed, if there is a description of setColor/frzColor/setShadowColor/frzShadowColor in each chart file, the value is used.
+- Implemented shortcut keys when displaying the chart selector.
+- Support for more than 20 keys for arrow and freeze-arrow motion.
+- Changed the shadow arrow portion of the key configuration screen to correspond to the ColorType change.
+- Changed so that a custom gauge list can be created for each chart.
+- Support for separate notation for each chart for individual gauge settings in chart settings.
+- Custom gauge lists can now be set for life-based gauges, quota-based gauges, and specified lists in the common settings file.
+- Changed to use light and dark color sets depending on background conditions.
+- Refactor the source code around message display.
+- Empty sprite creation process is moved to *createEmptySprite* function.
+- Changed the corresponding key point in the key configuration to a button.
+- Reversed display of chart details, right-click support for Save and Display switching buttons.
+
+### 💡 Feature Updates
+- [v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0) / [**v21.4.2**](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2) / [v21.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.3.0) / [**v21.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0) / [**v21.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0) / [**v21.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)
+
+### 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [Shortcuts](./Shortcut)
+- [Object reference](./ObjectReferenceIndex) ( [g_shortcutObj](./obj-v0017-g_shortcutObj) / [g_gaugeOptionObj](./obj-v0007-g_gaugeOptionObj) / [fuzzyListMatching](./fnc-c0039-fuzzyListMatching) / [makeWarningWindow](./fnc-c0013-makeWarningWindow) / [importCssFile](./fnc-c0020-importCssFile) / [createEmptySprite](./fnc-c0043-createEmptySprite) / [g_errMsgObj](./obj-v0026-g_errMsgObj) )
+- Chart settings specification ( [customGauge](./dos-h0053-customGauge) / [gaugeX](./dos-h0022-gaugeX) / [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) / [baseBright](./dos-h0081-baseBright) / [defaultColorgrd](./dos-h0061-defaultColorgrd) )
+- Screen effects specification ( [Arrow and freeze-arrow motion (arrowMotion_data, frzMotion_data)](./dos-e0005-motionData) )
+
+## ⭐ v20 ([Changelog](./Changelog-v20))
+- Separate button processing into screen movement and other types of processing.
+- Changed so that button interrupt processing can be inserted before the main body processing.
+- Changed so that processing can be added to buttons without right-click operation.
+- Improved automatic font size setting method for title text and chart names.
+- Implemented setting of number of frames before activation of buttons and shortcut keys.
+- Added key patterns with different directional indications to 11ikey.
+- Implemented the ability to replace simplified names for setting names and result screens.
+- Added shortcut keys for the title screen and the load screen that appears only on iOS.
+
+### 💡 Feature Updates
+- [v20.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.1) / [v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0) / [**v20.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1) / [**v20.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0) / [v20.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2) / [**v20.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v20.0.0)
+
+### 📔 Documentation
+- [Shortcuts](./Shortcut)
+- [Common setting file specification](./dos_setting)
+- [Objects reference](./ObjectReferenceIndex) ( [createCss2Button](./fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](./obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](./obj-v0019-g_btnDeleteFlg) / [g_shortcutObj](./obj-v0017-g_shortcutObj) / [g_btnWaitFrame](./obj-v0020-g_btnWaitFrame) / [g_btnPatterns](./obj-v0021-g_btnPatterns) / [g_lblNameObj / g_local_lblNameObj](./obj-v0015-g_lblNameObj) / [getBasicFont](./fnc-c0029-getBasicFont) / [setShortcutEvent](./fnc-c0035-setShortcutEvent) /  [clearWindow](./fnc-c0021-clearWindow) )
+
+## ⭐ v19 ([Changelog](./Changelog-v19))
+- Supports input completion by gauge type and chart in Gauge settings.
+- Added custom gauge list, default skin and default *customjs* to "danoni_setting.js".
+- Changed so that the transparency of the background arrow in the title can be specified.
+- Changed so that when specifying a color name in a gradient, the transparency can be specified as well.
+- Move and consolidate label text and descriptions to "danoni_constants.js".
+- Support for specifying the current directory for *musicFolder*.
+- Support for current directory notation for *settingType*, *skinType*, and *customjs*.
+- Added a setting to directly rewrite the "Ready?" character.
+- Support for changing the placement location of work html.
+- Implemented Enter Onigiri as left side in 8key and 12key mode.
+- Implemented shortcut keys by screen. 
+- Changed the text width of "Ready?" to fit the screen width.
+
+### 💡 Feature Updates
+- [**v19.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0) / [**v19.4.1**](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1) / [**v19.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0) / [**v19.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0) / [v19.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0) / [v19.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.0.0)
+
+### 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [Shortcuts](./Shortcut)
+- Chart settings specification ( [gaugeX](./dos-h0022-gaugeX) / [titlegrd / titlearrowgrd](./dos-h0032-titlegrd) / [musicFolder](./dos-h0013-musicFolder) / [settingType](./dos-h0056-settingType) / [skinType](./dos-h0054-skinType) / [customjs](./dos-h0019-customjs) / [readyHtml](./dos-h0080-readyHtml) )
+- [Common setting file specification](./dos_setting)
+- [Color gradation specification](./dos-c0001-gradation)
+- [Objects reference](./ObjectReferenceIndex) ( [g_lblNameObj](./obj-v0015-g_lblNameObj) / [g_msgObj](./obj-v0016-g_msgObj) / [g_shortcutObj](./obj-v0017-g_shortcutObj) / [commonKeyDown](./fnc-c0007-commonKeyDown) )
