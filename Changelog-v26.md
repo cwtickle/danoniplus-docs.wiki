@@ -173,7 +173,7 @@
 ## v26.1.0 ([2022-02-05](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v26.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v26.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.0...support/v26#files_bucket) 
 - ⭐ Added the ability to embed predefined variables in comment text. ( PR [#1222](https://github.com/cwtickle/danoniplus/pull/1222), Issue [#1195](https://github.com/cwtickle/danoniplus/pull/1195) )
-- ⭐ Changed the chart density graph to show double-press and multiple-press status. ( PR [#1223](https://github.com/cwtickle/danoniplus/pull/1223) )
+- ⭐ Changed the chart density graph to show chords and triads. ( PR [#1223](https://github.com/cwtickle/danoniplus/pull/1223) )
 - ⭐ Changed the method of calculating the estimated adjustment from a simple average to an estimate based on the assumption that the errors are normally distributed. ( PR [#1224](https://github.com/cwtickle/danoniplus/pull/1224) )
 - 🛠️ Changed comment area to be selectable, adjusted button size. ( PR [#1221](https://github.com/cwtickle/danoniplus/pull/1221) )
 - 🐞**C)** Fixed an issue where the main screen skin extension was not working. ( PR [#1220](https://github.com/cwtickle/danoniplus/pull/1220) ) <- :boom: [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
