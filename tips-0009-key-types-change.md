@@ -144,5 +144,5 @@ The arrow object is itself rotated, so it is moved with `translateX` and then ro
 ## Related pages
 - [Key types' specification](./keys)
 - [Background and mask motion (back_data, mask_data)](./dos-e0004-animationData)
-- [Key types change (keych_data)](./dos-e0005-keychData)
+- [Key types change (keych_data)](./dos-e0006-keychData)
 - [keyGroupOrder](./dos-h0092-keyGroupOrder) (◇) - Setting of partial key type groups that can be configured in Key Config
