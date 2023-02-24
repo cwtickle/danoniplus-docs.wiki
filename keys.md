@@ -268,6 +268,7 @@ In the following case, there are already 4 patterns from `12_0` to `12_3`, so if
 ## Related Pages
 - [Custom key types template](tips-0004-extrakeys)
 - [Overwrite key pattern of regular key types](tips-0006-keypattern-update)
+- [Example of implementation of a key types change work](tips-0009-key-types-change)
 
 ## Changelog
 
