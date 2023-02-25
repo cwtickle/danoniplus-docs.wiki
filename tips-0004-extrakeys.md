@@ -8,7 +8,23 @@
 ## Common settings (Chart data)
 - To apply all the keys defined below, use the following `keyExtraList`.
 ```
-|keyExtraList=6,8i,9v,10,10p,11j,11f,11g,12i,20,21i|
+|keyExtraList=5p,6,7e,8i,9v,10,10p,11j,11f,11g,12i,14e,20,21i|
+```
+
+## 5pkey
+<img src="https://user-images.githubusercontent.com/44026291/221357788-4b92a28a-f7a2-4352-9f92-a6329749b0d2.png" width="50%">
+
+### Chart data
+```
+|color5p=0,1,2,1,0$5p_0$5_0$5_1$5_2|
+|chara5p=left,down,space,up,right$5p_0$5_0$5_1$5_2|
+|div5p=5$5$5$5$5|
+|stepRtn5p=-45,45,onigiri,135,-135$5p_0$5_0$5_1$5_2|
+|keyCtrl5p=88/90,69/87,68/70/83,84/82,86/67$66/78,89/85,72/74/75,73/79,77/188$5_0$5_1$5_2|
+|shuffle5p=0,0,0,0,0$5p_0$5_0$5_1$5_2|
+|transKey5p=$$5$5$5|
+|blank5p=57.5$57.5$57.5$57.5$57.5|
+|scroll5p=5_2$5p_0$5_0$5_1$5_2|
 ```
 
 ## 6key
@@ -22,6 +38,21 @@
 |stepRtn6=0,45,-90,135,180,onigiri$onigiri,0,45,-90,135,180|
 |keyCtrl6=75/0,79/0,76/0,80/0,187/0,32/0$32/0,75/0,79/0,76/0,80/0,187/0|
 |shuffle6=1,1,1,1,1,0$0,1,1,1,1,1|
+```
+
+## 7ekey
+<img src="https://user-images.githubusercontent.com/44026291/221357898-f16a7765-d4d6-4c8f-82d9-4ff8fa382d52.png" width="70%">
+
+### Chart data
+```
+|color7e=2,0,1,0,1,0,2,3,3$3,3,2,0,1,0,1,0,2|
+|chara7e=oni,left,down,gor,up,right,space,sleft,sright$sright,sleft,space,right,up,gor,down,left,oni|
+|div7e=9$9|
+|stepRtn7e=onigiri,0,45,-90,135,180,onigiri,iyo,giko$giko,iyo,onigiri,0,45,-90,135,180,onigiri|
+|keyCtrl7e=9/0,83/0,69/0,68/0,82/0,70/0,78/0,54/0,55/0$55/0,56/0,78/0,76/0,80/0,187/0,192/0,186/0,13/0|
+|blank7e=52.5$52.5|
+|shuffle7e=2,0,0,0,0,0,1,0,0$0,0,1,0,0,0,0,0,2|
+|scroll7e=Cross::1,-1,-1,-1,-1,-1,-1,1,1$Cross::1,1,-1,-1,-1,-1,-1,-1,1|
 ```
 
 ## 8ikey
@@ -88,8 +119,8 @@ https://github.com/suzme/danoni-9t
 |div10p=10$10$10|
 |keyCtrl10p=88/90,69/87,68/70/83,84/82,86/67,66/78,89/85,72/74/75,73/79,77/188$88/90,87/81,68/83/70,82/84,67/86,77/78,85/89,75/74/76,79/80,188/190$83/0,88/67,68/0,69/82,70/0,74/0,77/188,75/0,73/79,76/0|
 |blank10p=50$50$50|
-|scale10p=1$1$1| 
 |shuffle10p=0,0,0,0,0,0,0,0,0,0$0,0,0,0,0,0,0,0,0,0$0,0,0,0,0,2,2,2,2,2|
+|scroll10p=Cross::1,1,1,-1,-1,-1,-1,1,1,1/Split::1,1,1,1,1,-1,-1,-1,-1,-1/Alternate::1,-1,1,-1,1,1,-1,1,-1,1$10p_0$10p_0|
 |transKey10p=$$11i|
 ```
 
@@ -183,19 +214,36 @@ Please note that if the number of key patterns increases when the unit is update
 |transKey12=12i$12i|
 ```
 
+## 14ekey
+<img src="https://user-images.githubusercontent.com/44026291/221357975-acf6d090-52d8-4693-90d0-b940d4e340d3.png" width="90%">
+
+### Chart data
+```
+|minWidth14e=950|
+|color14e=2,0,1,0,1,0,3,3,3,3,0,1,0,1,0,2|
+|chara14e=aleft,bleft,adown,bdown,aup,bup,aright,bright,cleft,dleft,cdown,ddown,cup,dup,cright,dright|
+|div14e=17|
+|stepRtn14e=onigiri,0,45,-90,135,180,giko,onigiri,iyo,c,0,45,-90,135,180,onigiri|
+|pos14e=0,1,2,3,4,5,6.5,7.5,8.5,9.5,11,12,13,14,15,16|
+|keyCtrl14e=9/0,88/0,68/0,67/0,70/0,86/0,84/0,89/0,85/0,73/0,188/0,76/0,190/0,187/0,191/0,13/0|
+|shuffle14e=1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1|
+|blank14e=50|
+|scroll14e=Cross::1,-1,-1,-1,-1,-1,1,1,1,1,-1,-1,-1,-1,-1,1|
+```
+
 ## 20key
 <img src="https://user-images.githubusercontent.com/44026291/221349992-ae02b4e5-1b4a-48e2-ad76-503223b0716c.png" width="80%">
 
 ### Chart data
 ```
-|minWidth20=900|
+|minWidth20=850|
 |color20=4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0$20_0|
 |chara20=aleft,adown,aup,aright,sleft,sdown,sup,sright,bleft,bdown,bup,bright,oni,left,leftdia,down,space,up,rightdia,right$20_0|
 |stepRtn20=0,-90,90,180,0,-90,90,180,0,-90,90,180,onigiri,0,30,60,90,120,150,180$20_0|
-|pos20=1,2,3,4,6,7,8,9,11,12,13,14,15,16,17,18,19,20,21,22$1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|
-|div20=15$13|
+|pos20=0,1,2,3,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21$0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19|
+|div20=14,23$12,21|
 |keyCtrl20=87/0,69/0,51/52,82/0,85/0,73/0,56/57,79/0,37/0,40/0,38/0,39/0,32/0,78/0,74/0,77/0,75/0,188/0,76/0,190/0$20_0|
-|blank20=55$55|
+|blank20=50$50|
 |scale20=1$1| 
 |shuffle20=3,3,3,3,0,0,0,0,4,4,4,4,1,2,2,2,2,2,2,2$20_0|
 ```
@@ -302,7 +350,6 @@ map=11110121212133331111
 |shuffle21i=0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,3,3,3,3|
 |stepRtn21i=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225,45,0,-45,-90,onigiri,90,135,180,225|
 ```
-
 
 ## Related pages
 - [Key type's specification](keys)
