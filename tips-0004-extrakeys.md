@@ -8,7 +8,7 @@
 ## Common settings (Chart data)
 - To apply all the keys defined below, use the following `keyExtraList`.
 ```
-|keyExtraList=5g,5p,6,7e,8i,9g,9v,10,10p,11j,11f,11g,12i,14e,20,21i|
+|keyExtraList=5g,5p,6,7e,8i,9j,9g,9v,10,10p,11j,11f,11g,12i,14e,20,21i|
 ```
 
 ## 5gkey
@@ -16,7 +16,7 @@
 
 ### Chart data
 ```
-|color5g=0,0,0,0,2$5g_0$5_0$5_1$5_2|
+|color5g=5_0$5g_0$5_0$5_1$5_2|
 |chara5g=5_0$5g_0$5_0$5_1$5_2|
 |div5g=5$5$5$5$5|
 |stepRtn5g=0,45,135,180,giko$5g_0$5_0$5_1$5_2|
@@ -84,6 +84,21 @@
 |keyCtrl8i=65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |shuffle8i=0,0,0,2,1,1,1,1$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |transKey8i=$$8$8$12$12$12$12|
+```
+
+## 9jkey
+<img src="https://user-images.githubusercontent.com/44026291/221361969-48acb80f-b78d-4f90-9f86-8159caba3bed.png" width="70%">
+
+### Chart data
+```
+|color9j=2,0,1,0,2,0,1,0,2$9A_0$9A_1$9A_2|
+|chara9j=9A_0$9A_0$9A_1$9A_2|
+|div9j=9$9$9$9|
+|stepRtn9j=giko,0,-45,-90,onigiri,90,135,180,iyo$9A_0$9A_1$9A_2|
+|keyCtrl9j=9/0,83/0,68/0,70/0,32/0,74/0,75/0,76/0,13/0$9A_0$9A_1$9A_2|
+|shuffle9j=1,0,0,0,1,0,0,0,1$9A_0$9A_1$9A_2|
+|scroll9j=9A_0$9A_0$9A_1$9A_2|
+|transKey9j=$9A$9A$9B|
 ```
 
 ## 9gkey
