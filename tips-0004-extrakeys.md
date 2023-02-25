@@ -5,10 +5,17 @@
 - When multiple custom keys are used, only "keyExtraList" needs to be summarized like `|keyExtraList=6,11j|` when written in the [common settings file](dos-s0010-customKeys). If you want to use the defined custom keys for other pieces, it is convenient to write them in the common settings file, not in the chart settings.
 - For more information on how to define the Dancing Onigiri Editor (CW Edition compatible), please see [this page](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81).
 
+## Common settings (Chart data)
+- To apply all the keys defined below, use the following `keyExtraList`.
+```
+|keyExtraList=6,8i,9v,10,10p,11j,11f,11g,12i,20|
+```
+
 ## 6key
+<img src="https://user-images.githubusercontent.com/44026291/221349590-689c9f8b-f0e5-4ee9-8430-460d91e09418.png" width="60%">
+
 ### Chart data
 ```
-|keyExtraList=6|
 |color6=0,1,0,1,0,2$2,0,1,0,1,0|
 |chara6=left,leftdia,down,rightdia,right,space$space,left,leftdia,down,rightdia,right|
 |div6=6$6|
@@ -18,9 +25,10 @@
 ```
 
 ## 8ikey
+<img src="https://user-images.githubusercontent.com/44026291/221349785-4c17952a-35e0-44dd-934e-876658c9a3b4.png" width="60%">
+
 ### Chart data
 ```
-|keyExtraList=8i|
 |color8i=1,1,1,2,0,0,0,0$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |chara8i=left,leftdia,down,space,up,rightdia,right,sleft$8i_0$left,leftdia,down,up,rightdia,right,sleft,space$space,left,leftdia,down,up,rightdia,right,sleft$8i_3$8i_3$8i_3$8i_3|
 |pos8i=0,1,2,3,4,5,6,7$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
@@ -32,9 +40,10 @@
 ```
 
 ## 9vkey
+<img src="https://user-images.githubusercontent.com/44026291/221349811-b692ccbf-9581-4332-9f52-10b016029a24.png" width="70%">
+
 ### Chart data
 ```
-|keyExtraList=9v|
 |chara9v=9B_0$9B_0|
 |color9v=1,0,1,0,2,0,1,0,1$9B_0|
 |div9v=9$9|
@@ -47,9 +56,10 @@
 ```
 
 ## 10key
+<img src="https://user-images.githubusercontent.com/44026291/221349843-63ec207f-6f2f-4d8d-b747-bef4f711b0af.png" width="70%">
+
 ### Chart data
 ```
-|keyExtraList=10|
 |minWidth10=650|
 |color10=0,0,0,0,2,1,1,1,1,2|
 |chara10=left,down,up,right,space,sleft,sdown,sup,sright,sspace|
@@ -62,9 +72,10 @@
 ```
 
 ## 10pkey
+<img src="https://user-images.githubusercontent.com/44026291/221349870-272e0ede-c691-4eb5-8508-bd97bff397c3.png" width="70%">
+
 ### Chart data
 ```
-|keyExtraList=10p|
 |minWidth10p=650|
 |color10p=0,1,2,1,0,0,1,2,1,0$0,1,2,1,0,0,1,2,1,0$0,0,2,0,0,3,3,2,3,3|
 |chara10p=left,down,gor,up,right,sleft,sdown,siyo,sup,sright$left,down,gor,up,right,sleft,sdown,siyo,sup,sright$left,down,gor,up,right,sleft,sdown,siyo,sup,sright|
@@ -79,9 +90,10 @@
 ```
 
 ## 11jkey
+<img src="https://user-images.githubusercontent.com/44026291/221349884-3f1497f6-8fa8-470b-8ff8-c51e41a7b884.png" width="70%">
+
 ### Chart data
 ```
-|keyExtraList=11j|
 |minWidth11j=650|
 |color11j=2,0,0,0,0,2,3,3,3,3,2|
 |chara11j=gor,left,down,up,right,space,sleft,sdown,sup,sright,siyo|
@@ -94,9 +106,10 @@
 ```
 
 ## 11fkey
+<img src="https://user-images.githubusercontent.com/44026291/221349907-d8388d66-09b7-4dc1-8d4d-ec6462b7b0b0.png" width="70%">
+
 ### Chart data
 ```
-|keyExtraList=11f|
 |minWidth11f=650|
 |color11f=0,1,0,1,0,2,0,1,0,1,0$11f_0$3,3,3,3,0,1,0,2,0,1,0$0,0,2,0,0,2,3,3,2,3,3|
 |chara11f=left,leftdia,down,space,up,rightdia,right,sleft,sdown,sup,sright$11f_0$leftdia,space,sleft,sup,left,down,up,rightdia,right,sdown,sright$11f_0|
@@ -112,9 +125,10 @@
 ```
 
 ## 11gkey
+<img src="https://user-images.githubusercontent.com/44026291/221349937-86fe3ce9-5ac3-40d0-9e5f-a40209ff9c1b.png" width="70%">
+
 ### Chart data
 ```
-|keyExtraList=11g|
 |minWidth11g=650|
 |color11g=0,1,0,1,0,2,0,1,0,1,0$11g_0$3,3,3,3,0,1,0,2,0,1,0$0,0,2,0,0,2,3,3,2,3,3|
 |chara11g=left,down,up,right,space,tspace,sleft,sdown,sup,sright,sspace$11g_0$down,right,sdown,sright,left,up,space,tspace,sleft,sup,sspace$11g_0|
@@ -130,9 +144,10 @@
 ```
 
 ## 12ikey
+<img src="https://user-images.githubusercontent.com/44026291/221349966-82a28036-ecb6-405d-82c2-4be089a501b5.png" width="80%">
+
 ### Chart data
 ```
-|keyExtraList=12i|
 |minWidth12i=675|
 |color12i=1,0,1,0,3,3,3,3,0,1,0,1$12i_0|
 |chara12i=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12i_0|
@@ -165,9 +180,10 @@ Please note that if the number of key patterns increases when the unit is update
 ```
 
 ## 20key
+<img src="https://user-images.githubusercontent.com/44026291/221349992-ae02b4e5-1b4a-48e2-ad76-503223b0716c.png" width="80%">
+
 ### Chart data
 ```
-|keyExtraList=20|
 |minWidth20=900|
 |color20=4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0$20_0|
 |chara20=aleft,adown,aup,aright,sleft,sdown,sup,sright,bleft,bdown,bup,bright,oni,left,leftdia,down,space,up,rightdia,right$20_0|
