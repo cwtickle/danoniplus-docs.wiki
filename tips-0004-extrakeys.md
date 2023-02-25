@@ -287,3 +287,4 @@ map=11110121212133331111
 ## Related pages
 - [Key type's specification](keys)
 - [Overwrite key pattern of regular key types](tips-0006-keypattern-update)
+- [Common setting file specification](./dos_setting) &gt; [Definition of custom key types](./dos-s0010-customKeys)
