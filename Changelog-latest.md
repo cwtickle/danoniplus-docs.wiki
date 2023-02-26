@@ -7,7 +7,7 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.2.2/danoni_main.js)|**v30.2.2**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.2.3/danoni_main.js)|**v30.2.3**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.2.0/danoni_constants.js)|[v30.2.0](./Changelog-latest#v3020-2023-02-17)|
 
 <details>
