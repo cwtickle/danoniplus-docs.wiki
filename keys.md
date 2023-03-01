@@ -123,6 +123,7 @@ Since ver 28.2.0, multiple patterns can be created with the same key pattern sep
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0|  <- Slash to pluralize
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0| <- Pluralization & specify for each key pattern ("$" delimited)
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$8i_0| <- Multiple & specify for each key pattern ("$" delimited, abbreviation spec)
+|shuffle10p=$$11i_0$11i_1| <- The first and second are all for the same shuffle group, the third and fourth are inherited from 11ikey's settings
 ```
 
 ### divX
@@ -131,6 +132,10 @@ Specify divX_Y, divMaxX_Y in this order, separated by commas.
 If omitted, the maximum value of posX is applied. 
 If there are multiple key patterns, separate them with "$".
 
+Since ver 30.3.0, partial omission can be specified for each pattern.
+```
+|div11f=$$6$|  // Apply the maximum value of posX + 1 for the 1st, 2nd, and 4th, and 6 for the 3rd.
+```
 ### scrollX, assistX
 Two colons are connected to each other so that the first colon is the name and the second colon is the setting for each arrow. 
 To add more settings, separate them with a slash (/). 
