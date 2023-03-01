@@ -274,8 +274,9 @@ In the following case, there are already 4 patterns from `12_0` to `12_3`, so if
 
 |Version|Change details|
 |----|----|
-|[v30.0.1](Changelog-latest#v3001-2022-02-11)|- Added partial key assignment setting (keyGroupX) for each arrow.|
-|[v28.2.0](Changelog-v28#v2820-2022-10-04)|- Support for multiple definition of custom key typess (colorX,shuffleX) with the same key pattern.|
+|[v30.3.0](Changelog-latest#v3030-2023-03-01)|- Supports partial abbreviation of "divX" and "shuffleX" in custom key definitions.|
+|[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Added partial key assignment setting (keyGroupX) for each arrow.|
+|[v28.2.0](Changelog-v28#v2820-2022-10-04)|- Support for multiple definition of custom key types (colorX,shuffleX) with the same key pattern.|
 |[v27.6.0](Changelog-v27#v2760-2022-06-07)|- Added key pattern append setting (appendX)|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Some definition of custom key types (colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX) support newline delimitation as an alternative to "$" delimitation.|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Added minimum width by key types (minWidthX).|
