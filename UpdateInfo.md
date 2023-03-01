@@ -14,9 +14,10 @@
 - Implemented "Animation-Fill-Mode" for background and mask motion.
 - Implemented scroll reversal of arrows and freeze arrows.
 - Added word, back, and mask data by scroll setting.
+- Supports partial abbreviation of "divX" and "shuffleX" in custom key definitions.
 
 ### 💡 Feature Updates
-- [**v30.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0) / [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
+- [v30.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0) / [**v30.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0) / [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
 
 ### 📔 Documentation
 - [Key type's specification](./keys)
