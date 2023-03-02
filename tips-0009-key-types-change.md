@@ -4,7 +4,7 @@
 - Since ver 30, key types change works can be created without using "customjs".
 However, since prerequisite knowledge such as custom key definitions is required for actual creation, we have compiled a list of tips based on actual examples.
 
-## custom key definition
+## Custom key definition
 - Define overlapping subkeys. 
 The position of the overlap is described by **posX** and the subkey definition by **keyGroupX**. 
 It is difficult to understand the value of **posX**, but we will use the following image.
@@ -52,7 +52,7 @@ In this example, they are `9` and `16`.
 //12879 frames: (Fixed display of lower 7keys + upper left 2 of 11Lkeys -> keyGroup: 11LL)
 //12899 frames: 11Fkey mode　*Half of the top row of 11 and 11L -> keyGroup: 11F
 //13754 frames: (invisible)
-//13925 frames: 9Ckey mode　 ※11と11Lの上段＋おにぎり
+//13925 frames: 9Ckey mode　 *11 and 11L upper section + rice balls
 ```
 - To accommodate this result, **keyGroupX** in the custom key definition is modified as follows.
 - Newly created keygroups: 7, 11LL, 11F are added.
