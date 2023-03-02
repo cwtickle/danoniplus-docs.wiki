@@ -28,6 +28,7 @@
 
 ### Related pages
 - [Key type's specification](./keys)
+- [Example of implementation of a key types change work](./tips-0009-key-types-change)
 - [keyGroupOrder](dos-h0092-keyGroupOrder) (◇) [:pencil:](dos-h0092-keyGroupOrder/_edit) Setting of partial key type groups that can be configured in Key Config
 
 ### Changelog
