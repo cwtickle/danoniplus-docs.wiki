@@ -36,9 +36,9 @@
 
 ## v30.2.3 ([2023-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.2.3/total)](https://github.com/cwtickle/danoniplus/archive/v30.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.2.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.2.3...master#files_bucket)
-- 🐞 **C)** Fixed an issue where the "divMax" value of a custom types key did not get the maximum value of "posX". ( PR [#1413](https://github.com/cwtickle/danoniplus/pull/1413) ) <- :boom: [**v30.2.2**](./Changelog-latest#v3022-2023-02-20)
-- 🐞 **C)** Fixed an issue with step zones not lining up when custom types key "divX" is undefined. ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
-- 🐞 **C)** Fixed an issue in which "shuffleX" custom types key was undefined and the program stopped with an error. ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
+- 🐞 **C)** Fixed an issue where the "divMax" value of a custom key types did not get the maximum value of "posX". ( PR [#1413](https://github.com/cwtickle/danoniplus/pull/1413) ) <- :boom: [**v30.2.2**](./Changelog-latest#v3022-2023-02-20)
+- 🐞 **C)** Fixed an issue with step zones not lining up when custom key types "divX" is undefined. ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
+- 🐞 **C)** Fixed an issue in which "shuffleX" custom key types was undefined and the program stopped with an error. ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.2...v30.2.3#files_bucket)
