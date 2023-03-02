@@ -19,6 +19,12 @@
 2000,22,1
 |
 ```
+- To ensure that scroll reversal is completed in the specified number of frames, the change timing is different for arrows, freeze arrows and step zones.
+
+|Type|Change Timing|
+|----|----|
+|StepZone|Number of frames specified (immediate change)|
+|Arrow/Freeze Arrow|Number of frames specified minus the number of frames until the arrow/freeze arrow appears and reaches the step zone|
 
 ### Descriptive specification
 
