@@ -1,14 +1,14 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v24)** 
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 [25 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+(**🔖 [26 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
 
 ## 🔃 Files changed (v24)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.15/danoni_main.js)|**v24.6.15**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.14/danoni_constants.js)|[v24.6.14](./Changelog-v24#v24614-2023-01-20)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.16/danoni_main.js)|**v24.6.16**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.16/danoni_constants.js)|**v24.6.16**|
 
 <details>
 <summary>Changed file list before v23</summary>
@@ -25,6 +25,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## v24.6.16 ([2023-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.16))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.16/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.16.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.16/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.16...support/v24#files_bucket) 
+- 🐞 **C)** Corrected a setting error when Flat is selected in another key mode for 11 and 11Lkey. <- :boom: [**v10.2.1**](Changelog-v19#v1021-2019-11-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.16)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.15...v24.6.16#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.16.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.16.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.16/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v24.6.16/js/lib/danoni_constants.js)
+/ 🎣 [**v29.4.3**](./Changelog-v29#v2943-2023-03-04)
+
 ## v24.6.15 ([2023-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.15))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.15/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.15.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.15/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.15...support/v24#files_bucket) 
 - 🐞 **C)** Fixed an issue with step zones not lining up when custom types key "divX" is undefined. ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
@@ -33,6 +42,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.15)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.14...v24.6.15#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.15/js/danoni_main.js)
+/ 🎣 [**v30.2.3**](./Changelog-latest#v3023-2023-02-26)
 
 ## v24.6.14 ([2023-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.14))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.14/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.14.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.14/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.14...support/v24#files_bucket) 
