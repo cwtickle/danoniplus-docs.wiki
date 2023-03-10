@@ -17,7 +17,7 @@ Support for v28 is scheduled to end at the start of v31 release.
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
-| v30     | :heavy_check_mark: |[v30.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.1)          |[:memo:](Changelog-latest)|2023-02-10|-|
+| v30     | :heavy_check_mark: |[v30.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0)          |[:memo:](Changelog-latest)|2023-02-10|-|
 | v29     | :heavy_check_mark: |[v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3)          |[:memo:](Changelog-v29)|2022-11-05|(At Release v38)|
 | v28     | :warning:          |[v28.6.7](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.7)          |[:memo:](Changelog-v28)|2022-08-21|(At Release v31)|
 | v27     | :x:                |[v27.8.7 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.7)          |[:memo:](Changelog-v27)|2022-03-18|2023-02-10|
