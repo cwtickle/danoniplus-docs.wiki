@@ -125,6 +125,21 @@ Since ver 28.2.0, multiple patterns can be created with the same key pattern sep
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$8i_0| <- Multiple & specify for each key pattern ("$" delimited, abbreviation spec)
 |shuffle10p=$$11i_0$11i_1| <- The first and second are all for the same shuffle group, the third and fourth are inherited from 11ikey's settings
 ```
+Since ver 30.4.0, the following partial abbreviations can also be specified.
+```
+|shuffle8i=8_0/0,0,0,2,0,0,0,3|
+// Shuffle group1: Refer to 8key group 1
+// Shuffle group2: Apply specified pattern (0,0,0,2,0,0,0,0,3)
+
+|color11j=2,0,0,0,0,2,3,3,3,3,2/11_0/11W_0$11j_0/11L_0|
+// Key Pattern1:
+//      Color group 1: Apply specified pattern (2,0,0,0,0,2,3,3,3,3,2)
+//      Color group 2: Refer to 11key group 1
+//      Color group 3: Refer to 11Wkey group 1
+// Key Pattern2:
+//      Color group 1~3: Referenced from group 1 of 11jkey defined earlier
+//      Color group 4: Refer to 11Lkey group 1
+```
 
 ### divX
 This format specifies divX_Y and divMaxX_Y as a set. 
@@ -279,7 +294,8 @@ In the following case, there are already 4 patterns from `12_0` to `12_3`, so if
 
 |Version|Change details|
 |----|----|
-|[v30.3.0](Changelog-latest#v3030-2023-03-01)|- Supports partial abbreviation of "divX" and "shuffleX" in custom key definitions.|
+|[v30.4.0](Changelog-latest#v3040-2023-03-10)|- Supports partial abbreviation of "colorX" and "shuffleX" in custom key definitions.|
+|[v30.3.0](Changelog-latest#v3030-2023-03-01)|- Supports partial empty of "divX" and "shuffleX" in custom key definitions.|
 |[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Added partial key assignment setting (keyGroupX) for each arrow.|
 |[v28.2.0](Changelog-v28#v2820-2022-10-04)|- Support for multiple definition of custom key types (colorX,shuffleX) with the same key pattern.|
 |[v27.6.0](Changelog-v27#v2760-2022-06-07)|- Added key pattern append setting (appendX)|
