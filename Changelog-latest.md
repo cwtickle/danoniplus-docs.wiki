@@ -28,7 +28,7 @@
 ## v30.4.0 ([2023-03-10](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v30.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.4.0...master#files_bucket)
 - ⭐ Support for combination references for color and shuffle groups in custom key types. ( PR [#1425](https://github.com/cwtickle/danoniplus/pull/1425) )
-- ⭐ Support for omission of colorX on custom key types. ( PR [#1425](https://github.com/cwtickle/danoniplus/pull/1425) )
+- ⭐ Support for omission of "colorX" on custom key types. ( PR [#1425](https://github.com/cwtickle/danoniplus/pull/1425) )
 - ⭐ Added scroll extension settings for 12 and 23 keys. ( PR [#1424](https://github.com/cwtickle/danoniplus/pull/1424), [#1426](https://github.com/cwtickle/danoniplus/pull/1426) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.4.0)
