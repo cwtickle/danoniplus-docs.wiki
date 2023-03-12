@@ -238,20 +238,20 @@ https://github.com/suzme/danoni-9t
 
 ### Chart data (defined as another key mode)
 - The following method is to append to the regular key types settings. 
-Please note that if the number of key patterns increases when the unit is updated in the future, it may be necessary to revise them.
+- For ver30.4.0 or earlier, replace `12_(0)` with `12_4`.
 ```
 |keyExtraList=12|
 |minWidth12=675|
 |append12=true|
-|chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_4|
-|color12=1,0,1,0,3,3,3,3,0,1,0,1$12_4|
-|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_4|
+|chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_(0)|
+|color12=1,0,1,0,3,3,3,3,0,1,0,1$12_(0)|
+|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_(0)|
 |div12=12$12|
-|stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_4|
+|stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_(0)|
 |keyCtrl12=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
-|shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_4|
+|shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_(0)|
 |blank12=50$50|
-|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_4|
+|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_(0)|
 |transKey12=12i$12i|
 ```
 
