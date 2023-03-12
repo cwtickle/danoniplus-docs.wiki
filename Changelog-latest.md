@@ -27,7 +27,7 @@
 
 ## v30.5.0 ([2023-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v30.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.5.0...master#files_bucket)
-- ⭐ Changed so that relative pattern numbers can be specified as abbreviations when overwriting existing key types. ( PR [#1428](https://github.com/cwtickle/danoniplus/pull/1428) )
+- ⭐ Changed so that relative pattern numbers can be specified as abbreviations when appending key patterns to existing key types. ( PR [#1428](https://github.com/cwtickle/danoniplus/pull/1428) )
 - ⭐ Support for partial references to scroll extensions and assist settings in custom key types. ( PR [#1428](https://github.com/cwtickle/danoniplus/pull/1428) )
 - ⭐ Added a button to skip key patterns in the key configuration screen. ( PR [#1431](https://github.com/cwtickle/danoniplus/pull/1431) )
 - 🛠️ Automate the process so that at least two keys can be assigned per key. ( PR [#1429](https://github.com/cwtickle/danoniplus/pull/1429) )
