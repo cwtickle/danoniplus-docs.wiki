@@ -32,6 +32,7 @@
 - Chart settings specification ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - Common setting file specification ( [Default design and image settings](./dos-s0005-defaultDesign) )
 - [Colored objects specification](./AboutColorObject)
+- [Overwrite key pattern of regular key types](./tips-0006-keypattern-update)
 
 ## ⭐ v29 ([Changelog](./Changelog-v29))
 - Changed to always count Fast and Slow against the starting point of Freeze Arrow.
