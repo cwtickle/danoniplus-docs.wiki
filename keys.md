@@ -267,21 +267,22 @@ If written without abbreviation, it is equivalent to the following.
 Since ver27.6.0, it is possible to add a key pattern to regular key types while maintaining its settings. 
 The key pattern description for regular key types can be omitted by specifying |appendX=true| (where X is an regular key types).
 
-When using the abbreviation spec, the numbering of existing patterns must be considered. 
-In the following case, there are already 4 patterns from `12_0` to `12_3`, so if you want to copy the first original designation, you need to specify `12_4`.
+For abbreviated designations, existing pattern numbers must be considered until ver 30.4.0. 
+In the following case, there are already 4 patterns from `12_0` to `12_3`, so if you want to copy the first original designation, you need to specify `12_4`.  
+Since ver 30.5.0, it is also possible to specify the same as other custom definitions by specifying `12_(0)` with parentheses.
 ```
 |keyExtraList=12|
 |minWidth12=675|
 |append12=true|
-|chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_4|
-|color12=1,0,1,0,3,3,3,3,0,1,0,1$12_4|
-|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_4|
+|chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_(0)|
+|color12=1,0,1,0,3,3,3,3,0,1,0,1$12_(0)|
+|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_(0)|
 |div12=12$12|
-|stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_4|
+|stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_(0)|
 |keyCtrl12=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
-|shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_4|
+|shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_(0)|
 |blank12=50$50|
-|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_4|
+|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_(0)|
 |transKey12=12i$12i|
 ```
 
@@ -294,6 +295,7 @@ In the following case, there are already 4 patterns from `12_0` to `12_3`, so if
 
 |Version|Change details|
 |----|----|
+|[v30.5.0](Changelog-latest#v3050-2023-03-12)|- Changed so that relative pattern numbers can be specified as abbreviations when appending key patterns to existing key types.<br>- Supports partial abbreviation of "scrollX" and "assistX" in custom key definitions.|
 |[v30.4.0](Changelog-latest#v3040-2023-03-10)|- Supports partial abbreviation of "colorX" and "shuffleX" in custom key definitions.|
 |[v30.3.0](Changelog-latest#v3030-2023-03-01)|- Supports partial empty of "divX" and "shuffleX" in custom key definitions.|
 |[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Added partial key assignment setting (keyGroupX) for each arrow.|
