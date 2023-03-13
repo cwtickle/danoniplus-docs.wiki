@@ -294,6 +294,8 @@
 - lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj)]
 - btnPtnChangeR
 - btnPtnChangeL
+- btnPtnChangeRR
+- btnPtnChangeLL
 - btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj)]
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
 
