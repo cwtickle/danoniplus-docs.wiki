@@ -34,10 +34,25 @@ g_presetObj.keysData = `
 `;
 ```
 
+### g_presetObj.keysDataLib - Custom key definitions for libraries
+- Set a custom key definition to be set for the library.
+Since `g_presetObj.keysDataLib` is defined as an array, the custom definition method is the same, but the custom definition itself must be pushed.
+```javascript
+const customLibData = `
+
+|keyExtraList=27k|
+|chara27k=...|
+|color27k=...|
+
+`;
+g_presetObj.keysDataLib.push(customLibData);
+```
+
 ## Changelog
 
 |Version|Change details|
 |----|----|
+|[v30.6.0](Changelog-latest#v3060-2023-03-18)|- Added custom key definitions for libraries (g_presetKeysData).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetKeysData -> g_presetObj.keysData|
 |[v26.2.0](Changelog-v26#v2620-2022-02-20)|- Add common definition of custom key types (g_presetKeysData).|
 
