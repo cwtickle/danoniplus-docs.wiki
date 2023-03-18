@@ -19,7 +19,7 @@
 |[Play screen control](dos-s0007-viewControl) [:pencil:](dos-s0007-viewControl/_edit)|**wordAutoReverse** (Automatic reversal control setting of lyrics during reverse)<br>**unStockCategories** (Set the type of data that is not retained before fade-in.)<br>**stockForceDelList** (Set pattern to not retain data before fade-in)|
 |[Results data](dos-s0008-resultVals) [:pencil:](dos-s0008-resultVals/_edit)|**resultFormat** (Result data format settings)<br>**resultVals** (Custom group of variables for results data)|
 |[Label text and message](dos-s0009-labelUpdate) [:pencil:](dos-s0009-labelUpdate/_edit)|**lblName** (Label text setting)<br>**msg** (On mouse text, confirmation message definition setting)<br> **lblRenames** (Setting whether or not the setting name can be overwritten)|
-|[Definition of custom key types](dos-s0010-customKeys) [:pencil:](dos-s0010-customKeys/_edit)|**keysData** (Common definition of custom key types)<br>**keysDataLib* (Custom key definitions for libraries)|
+|[Definition of custom key types](dos-s0010-customKeys) [:pencil:](dos-s0010-customKeys/_edit)|**keysData** (Common definition of custom key types)<br>**keysDataLib** (Custom key definitions for libraries)|
 
 ## Changelog
 
