@@ -31,7 +31,7 @@
 - [Key types change (keych_data)](./dos-e0006-keychData)
 - [Scroll reversal (scrollch_data)](./dos-e0007-scrollchData)
 - Chart settings specification ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
-- Common setting file specification ( [Default design and image settings](./dos-s0005-defaultDesign) )
+- Common setting file specification ( [Default design and image settings](./dos-s0005-defaultDesign) / [Definition of custom key types](./dos-s0010-customKeys) )
 - [Colored objects specification](./AboutColorObject)
 - [Overwrite key pattern of regular key types](./tips-0006-keypattern-update)
 
