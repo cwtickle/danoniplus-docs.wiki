@@ -295,10 +295,10 @@ Since ver 30.5.0, it is also possible to specify the same as other custom defini
 
 |Version|Change details|
 |----|----|
-|[v30.5.0](Changelog-latest#v3050-2023-03-12)|- Changed so that relative pattern numbers can be specified as abbreviations when appending key patterns to existing key types.<br>- Supports partial abbreviation of "scrollX" and "assistX" in custom key definitions.|
-|[v30.4.0](Changelog-latest#v3040-2023-03-10)|- Supports partial abbreviation of "colorX" and "shuffleX" in custom key definitions.|
-|[v30.3.0](Changelog-latest#v3030-2023-03-01)|- Supports partial empty of "divX" and "shuffleX" in custom key definitions.|
-|[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Added partial key assignment setting (keyGroupX) for each arrow.|
+|[v30.5.0](Changelog-v30#v3050-2023-03-12)|- Changed so that relative pattern numbers can be specified as abbreviations when appending key patterns to existing key types.<br>- Supports partial abbreviation of "scrollX" and "assistX" in custom key definitions.|
+|[v30.4.0](Changelog-v30#v3040-2023-03-10)|- Supports partial abbreviation of "colorX" and "shuffleX" in custom key definitions.|
+|[v30.3.0](Changelog-v30#v3030-2023-03-01)|- Supports partial empty of "divX" and "shuffleX" in custom key definitions.|
+|[v30.0.1](Changelog-v30#v3001-2023-02-11)|- Added partial key assignment setting (keyGroupX) for each arrow.|
 |[v28.2.0](Changelog-v28#v2820-2022-10-04)|- Support for multiple definition of custom key types (colorX,shuffleX) with the same key pattern.|
 |[v27.6.0](Changelog-v27#v2760-2022-06-07)|- Added key pattern append setting (appendX)|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Some definition of custom key types (colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX) support newline delimitation as an alternative to "$" delimitation.|

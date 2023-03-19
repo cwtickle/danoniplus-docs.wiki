@@ -46,6 +46,6 @@ The color change specifies an arrow number indicating the target. The specificat
 
 |Version|Change details|
 |----|----|
-|[v30.2.0](./Changelog-latest#v3020-2023-02-17)|- Initial implementation|
+|[v30.2.0](./Changelog-v30#v3020-2023-02-17)|- Initial implementation|
 
 | [< Key types change](./dos-e0006-keychData) | **Scroll reversal** || [Speed change >](./dos-e0001-speedData) |

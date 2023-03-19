@@ -215,9 +215,9 @@ Specify in the form `{variable}`. Mathematical expressions can be inserted as lo
 
 |Version|Change details|
 |----|----|
-|[v30.2.0](Changelog-latest#v3020-2023-02-17)|- Support for background and mask motion by scroll setting.|
-|[v30.1.1](Changelog-latest#v3011-2023-02-14)|- Implemented colored objects in background and mask motion<br>- Supports variable embedding for coordinates of background and mask motion<br>- Implemented "Animation-Fill-Mode" for background and mask motion|
-|[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Supports for description of background and mask motion for another key modes|
+|[v30.2.0](Changelog-v30#v3020-2023-02-17)|- Support for background and mask motion by scroll setting.|
+|[v30.1.1](Changelog-v30#v3011-2023-02-14)|- Implemented colored objects in background and mask motion<br>- Supports variable embedding for coordinates of background and mask motion<br>- Implemented "Animation-Fill-Mode" for background and mask motion|
+|[v30.0.1](Changelog-v30#v3001-2023-02-11)|- Supports for description of background and mask motion for another key modes|
 |[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multilingual support for backgrounds and mask motions|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|- Changed to allow HTML tags in the&lt;span&gt; tag version of Display.|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and depth|

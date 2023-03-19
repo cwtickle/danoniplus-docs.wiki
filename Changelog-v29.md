@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v29)** 
 
-[**<- v30**](Changelog-latest) | **v29** | [**v28 ->**](Changelog-v28)  
+[**<- v30**](Changelog-v30) | **v29** | [**v28 ->**](Changelog-v28)  
 (**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
 
 ## 🔃 Files changed (v29)
@@ -136,4 +136,4 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.0...v29.0.1#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.0.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v29.0.1/js/lib/danoni_constants.js)
 
-[**<- v30**](Changelog-latest) | **v29** | [**v28 ->**](Changelog-v28)  
+[**<- v30**](Changelog-v30) | **v29** | [**v28 ->**](Changelog-v28)  

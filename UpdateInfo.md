@@ -5,7 +5,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v30 ([Changelog](./Changelog-latest))
+## ⭐ v30 ([Changelog](./Changelog-v30))
 - Added ability to define partial key types within custom key types.
 - Added setting to consider "R-Flat" as "Flat" when "Reverse" setting is disabled.
 - Impremented lyrics display and background/mask motion for another key mode.

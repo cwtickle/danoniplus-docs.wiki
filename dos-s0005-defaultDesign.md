@@ -76,7 +76,7 @@ g_presetObj.animationFillMode = `forwards`;
 
 |Version|Change details|
 |----|----|
-|[v30.1.1](Changelog-latest#v3011-2023-02-14)|- Added "Animation-Fill-Mode" default settings for background and mask motions.|
+|[v30.1.1](Changelog-v30#v3011-2023-02-14)|- Added "Animation-Fill-Mode" default settings for background and mask motions.|
 |[v27.4.0](Changelog-v27#v2740-2022-04-16)|- Rotation support for the list of images to be added (g_presetCustomImageList).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetCustomDesignUse -> g_presetObj.customDesignUse<br>　- g_presetImageSets -> g_presetObj.imageSets<br>　- g_presetOverrideExtension -> g_presetObj.overrideExtension<br>　- g_presetCustomImageList -> g_presetObj.customImageList|
 |[v23.1.0](Changelog-v23#v2310-2021-09-11)|- Added third and fourth items to default image set settings (g_presetImageSets)|

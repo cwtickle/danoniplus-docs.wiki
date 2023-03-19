@@ -35,6 +35,6 @@ If the chart does not have a key change, it is assigned to key group "0" uniform
 
 |Version|Change details|
 |----|----|
-|[v30.0.1](Changelog-latest#v3001-2023-02-11)|- Initial implementation|
+|[v30.0.1](Changelog-v30#v3001-2023-02-11)|- Initial implementation|
 
 | [<- transKeyUse](dos-h0024-transKeyUse) | **keyGroupOrder** | [customFont ->](dos-h0020-customFont) |
