@@ -164,48 +164,50 @@
 
 <img src="https://user-images.githubusercontent.com/44026291/193053461-47c77dc3-4509-4a6e-923f-1f8e1a440b16.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193053721-93c59089-daf0-47ed-9192-3c0ab0b21ff0.png" width="45%">
 
-### Opacity (Transparency of judgment character)
+### Opacity (Transparency of judgment character and the border line display of "Hidden+" and "Sudden+")
 - Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".
+
+### HitPosition (Adjust hit position of arrows and freeze arrow)
+If you have a tendency to press the arrow or freeze arrow too early or too late, you can change the judgment position by changing this value.  
+Positive values change the position to the front side, and negative values change it to the back side.
 
 ## KeyConfig（Key assignments corresponding to arrows）
 - While the screen is displayed, you can change the assigned key by pressing the corresponding key. The changed key is displayed in "yellow". If "Data Save" is set to "ON" in the setting screen, the set key configuration will be saved as an entire pattern from the next time. Saved keys will be displayed in "blue".
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
 
-### ConfigType
-- Switches sequences for key configuration. *Dan Oni* may be able to assign more than one key per sequence, in this case, you can change it by setting "ConfigType" on the top left to "Replaced" or "ALL".
+### ColorType
+- You can change the color scheme of the arrow color. For Types 1-4, the color palette on the left side can be used to temporarily set a favorite color for each group. At this time, the arrow color and freeze arrow color can be set to the same color by pressing the [↓] button.
+
+<img src="https://user-images.githubusercontent.com/44026291/226272384-d7ea01cf-5ad3-475d-86fa-dce720464047.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272450-a855bec6-6138-4dd3-9fbe-d32bd705bafa.png" width="45%">
 
 ### ImgType
 - You can change the skin of arrows, Onigiris, and other notes. Depending on the site, you may not be able to set them.
 
-<img src="https://user-images.githubusercontent.com/44026291/193057740-8968cf40-bf88-4e01-8e93-f7e0de61f86d.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193057878-0f4a2c42-5c60-4733-8c74-b11f5e3bddb6.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
 
-### ColorType
-- You can change the color scheme of the arrow color. For Types 1-4, the color palette on the left side can be used to temporarily set a favorite color for each group. At this time, the arrow color and freeze arrow color can be set to the same color by pressing the [↓] button.
+### ShuffleGr. / ColorGr. / ShapeGr.
+- Some key types can be used to change the shuffle, color and shape group patterns. These changes affect the Shuffle setting and color change, respectively.
 
-<img src="https://user-images.githubusercontent.com/44026291/193058182-9c650be9-66b5-4d3c-8f9c-01c846f7ec08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193058317-e9be7c26-5713-448f-88eb-8f453c7807e1.png" width="45%">
-
-### ShuffleGr. / ColorGr.
-- Some key types can be used to change the shuffle and color group patterns. These changes affect the Shuffle setting and color change, respectively.
-
-<img src="https://user-images.githubusercontent.com/44026291/193059585-cef784d4-ebbf-4a04-8e96-b258844ef392.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193059780-8aed2aa3-11df-4e6c-b50f-795bccaa0dcf.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226272761-246f90d7-98fc-41b4-83b2-0c7ffcc4c14e.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272868-6a2a40a4-8824-4f3f-9dc0-526397f02669.png" width="45%">
 
 #### Availability of shuffle group and color group change functions by key types
 
-|Parameter|9A, 11, 11L, 11i, 15A, 15Bkey|9Bkey|17key|Others|
-|----|----|----|----|----|
-|ShuffleGr.|:heavy_check_mark:||:heavy_check_mark:||
-|ColorGr.||:heavy_check_mark:|:heavy_check_mark:||
+|Parameter|9A, 11, 11L, 15A, 15Bkey|9Bkey|11ikey|17key|Others|
+|----|----|----|----|----|----|
+|ShuffleGr.|:heavy_check_mark:|||:heavy_check_mark:||
+|ColorGr.||:heavy_check_mark:||:heavy_check_mark:||
+|ShapeGr.|||:heavy_check_mark:|:heavy_check_mark:||
 
 ### KeyConfig pattern change (<< >> Button)
 - Change the array pattern of key configuration. "Previous key configuration pattern" → "pattern 1" (→ "pattern 2" → ...) It changes in order of.
 
-<img src="https://user-images.githubusercontent.com/44026291/193061429-c5bea01c-99d3-4e56-a5eb-fce55bf69681.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193061590-4b48f9b9-8799-4b3d-bd19-741de598031a.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226273343-f774a3e8-2f17-4f4f-b08d-96c834800121.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273432-e1ccd84a-54f2-4522-bcfc-ba80dd7b3bd6.png" width="45%">
 
 #### Another Key Mode
-- Depending on the key type, you can play with another key type that has a similar shape. However, the key config and high score will not be saved because it is not a regular chart. See [this page](AnotherKeysMode) for details.
+- Depending on the key type, you can play with another key type that has a similar shape. However, the key config and high score will not be saved because it is not a regular chart. See [this page](./AnotherKeysMode) for details.
 
-<img src="https://user-images.githubusercontent.com/44026291/193061901-cbc42b0c-8b96-4c19-a35b-584d203c84d8.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193062032-6f472daa-c266-44b8-a10d-19adf4ea7b71.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226273587-7804ca76-c1a5-490b-9f29-d8f370217d08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273658-7afdc349-4e0c-4ae8-9d70-2f30eb80ab5f.png" width="45%">
 
 |Key type|Another key type|
 |----|----|
@@ -216,6 +218,11 @@
 |11key|11Lkey, 12key|
 |11Lkey|11key, 12key|
 |11Wkey|12key|
+
+### KeySwitch (Switching config keys, key type changes works only)
+The buttons on the right side can be used to switch between the respective key types, limited to works with key type changes.
+
+<img src="https://user-images.githubusercontent.com/44026291/226274137-89f87f01-f1e3-48db-a862-b20adc92df9f.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226274215-ff43be88-0529-44a8-b953-242ea3165f93.png" width="45%">
 
 ### Reset (Reset KeyConfig)
 - Restore key configuration key layout to default key pattern.
