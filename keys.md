@@ -117,8 +117,8 @@ The name used for the partial key types (key label) specified in "keyGroup" can 
 |keyGroupTr=5,5,5,5,5,7i,7i,7i,7i,7i,7i,7i,11,11,11,11,11L,11L,11L,11L,11W,11W,11W,11W,12,12,12,12,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,12,12,12,12,12,12,12,12|
 ```
 
-#### Specify multiple patterns for colorX and shuffleX
-Since ver 28.2.0, multiple patterns can be created with the same key pattern separated by a slash (/).
+#### Specify multiple patterns for colorX, shuffleX and stepRtnX
+Multiple patterns can be created with the same key pattern separated by a slash (/).  
 ```
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0|  <- Slash to pluralize
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0| <- Pluralization & specify for each key pattern ("$" delimited)
@@ -295,6 +295,7 @@ Since ver 30.5.0, it is also possible to specify the same as other custom defini
 
 |Version|Change details|
 |----|----|
+|[v31.0.0](Changelog-latest#v3100-2023-03-20)|- Support for multiple definition of custom key types (stepRtnX) with the same key pattern.|
 |[v30.5.0](Changelog-v30#v3050-2023-03-12)|- Changed so that relative pattern numbers can be specified as abbreviations when appending key patterns to existing key types.<br>- Supports partial abbreviation of "scrollX" and "assistX" in custom key definitions.|
 |[v30.4.0](Changelog-v30#v3040-2023-03-10)|- Supports partial abbreviation of "colorX" and "shuffleX" in custom key definitions.|
 |[v30.3.0](Changelog-v30#v3030-2023-03-01)|- Supports partial empty of "divX" and "shuffleX" in custom key definitions.|
