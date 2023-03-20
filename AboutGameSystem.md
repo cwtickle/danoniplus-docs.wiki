@@ -129,7 +129,7 @@
 - Set the in-game volume.
 
 ## Display Settings
-<img src="https://user-images.githubusercontent.com/44026291/203457776-bd00c6bf-ad83-4448-936b-9fdcec2f5267.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/226270273-379250a7-c325-4cb9-9fc4-4f992a824025.png" width="70%">
 
 ### Display (Show and hide objects, etc.)
 - Switch between showing and hiding what exists on the play screen.
@@ -168,7 +168,7 @@
 - Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".
 
 ### HitPosition (Adjust hit position of arrows and freeze arrow)
-If you have a tendency to press the arrow or freeze arrow too early or too late, you can change the judgment position by changing this value.  
+- If you have a tendency to press the arrow or freeze arrow too early or too late, you can change the judgment position by changing this value.  
 Positive values change the position to the front side, and negative values change it to the back side.
 
 ## KeyConfig（Key assignments corresponding to arrows）
