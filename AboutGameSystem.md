@@ -259,7 +259,7 @@ Positive values change the position to the front side, and negative values chang
 |B|Clear with a score of 650,000 or more|
 |C|Clear with a score of 600,000 or more|
 |D|Clear with a score of less than 600,000 points|
-|F|Clear Failure|
+|F|Stage failed|
 
 ## Screen Transition Diagram
 
