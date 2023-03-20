@@ -220,7 +220,7 @@ Positive values change the position to the front side, and negative values chang
 |11Wkey|12key|
 
 ### KeySwitch (Switching config keys, key type changes works only)
-The buttons on the right side can be used to switch between the respective key types, limited to works with key type changes.
+- The buttons on the right side can be used to switch between the respective key types, limited to works with key type changes.
 
 <img src="https://user-images.githubusercontent.com/44026291/226274137-89f87f01-f1e3-48db-a862-b20adc92df9f.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226274215-ff43be88-0529-44a8-b953-242ea3165f93.png" width="45%">
 
