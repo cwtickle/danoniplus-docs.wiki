@@ -4,6 +4,59 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v30 -> v31
+See the "Files Changed" section of the "Changelog".
+
+### 1. Items to be changed in skin files due to additional setting items
+- Starting with ver 31.0.0, a new setting item "HitPosition" has been added. 
+This change requires additional settings if you have defined your own skin files.
+
+#### 🛠 Corrections
+- Define colors for "HitPosition" and add them to "danoni_skin_XXX.css" with reference to the following.  
+* `XXX` is the skin name.
+```css
+.settings_HitPosition::first-letter {
+	color: #ff99ff;
+}
+```
+- Also, the "Opacity" setting is also color-changed, so please change the color if necessary.
+```css
+.settings_Opacity::first-letter {
+	color: #ee99ff;
+}
+```
+
+### 2. Change the vertical size of buttons for settings on the settings screen (including Display settings)
+- The vertical size of buttons for settings has been changed from "23px" to "22px". 
+If you have your own design, you may need to adjust the vertical spacing between setting items as it will become narrower.
+- Before the change is on the left side, and after the change is on the right side.
+
+<img src="https://user-images.githubusercontent.com/44026291/226182004-8c0abcbf-9ad9-4e3d-9327-8045a91fb93d.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/226181963-30faddfd-36a8-4d19-8861-c6a01bbd99e1.png" width="50%">
+
+#### 🛠 Corrections
+- For unique designs, please adjust the vertical size of the setting item to fit within `22px`.
+
+### 3. 11ikey pattern 2 abolished by adding "ShapeGroup", and "ConfigType" abolished
+- "ShapeGroup" has been added since ver31, which eliminates 11ikey pattern 2.
+- If you have specified 11ikey pattern 2 (`11i_1`) as an abbreviation in your custom key definition, you cannot use it from now on.
+- From now on, Pattern 2 can be reproduced by changing the "ShapeGroup" in Pattern 1 of 11ikey.
+
+<img src="https://user-images.githubusercontent.com/44026291/226166916-ff173fbc-b1a4-43ad-960a-b11d1fef179f.png" width="70%">
+
+- In addition, the related buttons for "ConfigType" have been eliminated and the buttons for "ColorType," "ColorGr." and "ShuffleGr." have been rearranged accordingly.
+
+#### 🛠 Corrections
+- If you have specified the 11ikey pattern 2 (`11i_1`) as an abbreviation in the custom key definition, delete the specification.
+- If the related button in "ConfigType" is specified as coordinates, modify it so that it does not refer to them.
+
+### 4. Add button to skip key pattern (ver30.5.0 or later)
+- Starting with ver 30.5.0, a button for skipping key patterns has been implemented in the key configuration screen. 
+This has increased the number of buttons, so if you have a custom design, you will need to accommodate the additional buttons.
+- The IDs corresponding to the skip buttons are "btnPtnChangeRR" and "btnPtnChangeLL".
+
+#### 🛠 Corrections
+- If you are specifying individual coordinates for each design, please modify the above as well.
+
 ## ⭐ v29 -> v30
 See the "Files Changed" section of the "Changelog".
 
