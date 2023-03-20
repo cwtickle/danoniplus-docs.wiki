@@ -85,7 +85,7 @@
 |<kbd>Tab</kbd>|Go to display setting screen|
 
 ## Display Settings
-<img src="https://user-images.githubusercontent.com/44026291/107326981-b61cc980-6aef-11eb-9371-2e8330523e4e.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/226278720-e0a28ebb-40d2-4e24-94b5-87f017da2ff1.png" width="70%">
 
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
@@ -106,6 +106,10 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (Previous item)|
 |<kbd>O</kbd>|Opacity (Next item)|
 |<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (Previous item)|
+|<kbd>B</kbd> or <kbd>Num+</kbd>|HitPosition (Next item, every 1px)|
+|<kbd>T</kbd> or <kbd>Num-</kbd>|HitPosition (Previous item, every 1px)|
+|<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (Next item, every 5px)|
+|<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (Previous item, every 5px)|
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Go to next screen|
@@ -155,6 +159,7 @@
 
 |Version|Change details|
 |----|----|
+|[v31.0.0](Changelog-latest#v3100-2023-03-20)|- Assigned shortcut keys with the addition of "HitPosition".|
 |[v28.0.1](Changelog-v28#v2801-2022-08-21)|- Restore shortcut keys to toggle speed change, chart density graph, and chart level display on the chart details screen (also hides the screen).|
 |[v27.8.0](Changelog-v27#v2780-2022-07-31)|- Assigned shortcut keys to move to velocity change graph, density graph, and chart level display on the chart details screen.<br>- Eliminated shortcut keys for switching pages on the chart details screen.|
 |[v24.4.0](Changelog-v24#v2440-2021-12-03)|- Assign shortcut keys to the Play button on the Key Configuration screen.|
