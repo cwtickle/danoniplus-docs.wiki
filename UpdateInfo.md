@@ -5,6 +5,17 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v31 ([Changelog](./Changelog-latest))
+- Implemented the ability to shift the hit position of arrows and freeze arrows out of the step zone.
+- Implemented the rotation of arrows and groups (ShapeGroup) about characters.
+- Added shuffle, color, and shape groups in 17keys.
+
+### 💡 Feature Updates
+- [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
+
+### 📔 Documentation
+- [About game system](./AboutGameSystem)
+
 ## ⭐ v30 ([Changelog](./Changelog-v30))
 - Added ability to define partial key types within custom key types.
 - Added setting to consider "R-Flat" as "Flat" when "Reverse" setting is disabled.
