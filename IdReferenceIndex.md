@@ -245,8 +245,8 @@
   - scSave
 
 ## Key configuration screen
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id04_keyconfig.png" width="70%">  
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id04_keyconfig02.png" width="70%">  
+<img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
+<img src="https://user-images.githubusercontent.com/44026291/226300458-69eab142-a16a-49f6-b505-07d7b5111bdc.png" width="70%">    
 
 - divBack
 - lblTitle
@@ -261,8 +261,6 @@
   - cursor
 - scMsg - Shortcut key description area
 - kcMsg - Description area for Another key mode
-- lblKcType [[lbl.ConfigType](obj-v0015-g_lblNameObj)]
-- lnkKcType
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj)]
 - lnkColorType
 - lnkColorTypeL
@@ -279,6 +277,10 @@
 - lnkShuffleGroup
 - lnkShuffleGroupL
 - lnkShuffleGroupR
+- lblstepRtnGroup [[lbl.StepRtnGroup](obj-v0015-g_lblNameObj)]
+- lnkStepRtnGroup
+- lnkStepRtnGroupL
+- lnkStepRtnGroupR
 - colorPickSprite
   - lblPickArrow
   - lblPickFrz
