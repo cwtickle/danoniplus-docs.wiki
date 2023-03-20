@@ -79,6 +79,7 @@
 |<kbd>1</kbd> or <kbd>Num1</kbd>|View speed graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|View density graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|View difficulty calculated value|
+|<kbd>Q</kbd>|Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|Output charts detail data|
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|Go to the key config screen|
@@ -106,8 +107,8 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (Previous item)|
 |<kbd>O</kbd>|Opacity (Next item)|
 |<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (Previous item)|
-|<kbd>B</kbd> or <kbd>Num+</kbd>|HitPosition (Next item, every 1px)|
-|<kbd>T</kbd> or <kbd>Num-</kbd>|HitPosition (Previous item, every 1px)|
+|<kbd>B</kbd>|HitPosition (Next item, every 1px)|
+|<kbd>T</kbd>|HitPosition (Previous item, every 1px)|
 |<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (Next item, every 5px)|
 |<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (Previous item, every 5px)|
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
