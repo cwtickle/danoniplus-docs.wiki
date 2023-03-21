@@ -176,12 +176,12 @@ Positive values change the position to the front side, and negative values chang
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
 
-### ColorType
+### ColorType (Color scheme settings for arrows and freeze arrows)
 - You can change the color scheme of the arrow color. For Types 1-4, the color palette on the left side can be used to temporarily set a favorite color for each group. At this time, the arrow color and freeze arrow color can be set to the same color by pressing the [↓] button.
 
 <img src="https://user-images.githubusercontent.com/44026291/226272384-d7ea01cf-5ad3-475d-86fa-dce720464047.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272450-a855bec6-6138-4dd3-9fbe-d32bd705bafa.png" width="45%">
 
-### ImgType
+### ImgType (Noteskins settings)
 - You can change the skin of arrows, Onigiris, and other notes. Depending on the site, you may not be able to set them.
 
 <img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
