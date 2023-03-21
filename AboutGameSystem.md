@@ -199,7 +199,7 @@ Positive values change the position to the front side, and negative values chang
 |ColorGr.||:heavy_check_mark:||:heavy_check_mark:||
 |ShapeGr.|||:heavy_check_mark:|:heavy_check_mark:||
 
-### KeyConfig pattern change (<< >> Button)
+### KeyConfig pattern change (< > Button)
 - Change the array pattern of key configuration. "Previous key configuration pattern" → "pattern 1" (→ "pattern 2" → ...) It changes in order of.
 
 <img src="https://user-images.githubusercontent.com/44026291/226273343-f774a3e8-2f17-4f4f-b08d-96c834800121.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273432-e1ccd84a-54f2-4522-bcfc-ba80dd7b3bd6.png" width="45%">
