@@ -141,6 +141,8 @@
 |----|----|
 |<kbd>Delete</kbd>|Return to title (<kbd>Shift</kbd>+<kbd>Delete</kbd> in MacOS, iPad)|
 |<kbd>Backspace</kbd>|Play again (<kbd>Delete</kbd> in MacOS, iPad)|
+|<kbd>PageUp</kbd>|When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the far side.|
+|<kbd>PageDown</kbd>|When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the front side.|
 
 ## Result
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/shortcut_result.png" width="70%">
