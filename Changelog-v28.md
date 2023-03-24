@@ -24,6 +24,10 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## [Warning] Defect information for unsupported versions
+- See [Defect information for unsupported versions#v28](./DeprecatedVersionBugs#v28).
+
 ## v28.6.7 ([2023-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v28.6.7/total)](https://github.com/cwtickle/danoniplus/archive/v28.6.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.7/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.7...support/v28#files_bucket)
 - 🐞 **C)** Corrected a setting error when Flat is selected in another key mode for 11 and 11Lkey. <- :boom: [**v10.2.1**](./Changelog-v10#v1021-2019-11-20)
