@@ -18,6 +18,7 @@
 - [About game system](./AboutGameSystem)
 - [Shortcuts](./Shortcut)
 - [Key type's specification](./keys)
+- [ID Reference](./IdReferenceIndex)
 
 ## ⭐ v30 ([Changelog](./Changelog-v30))
 - Added ability to define partial key types within custom key types.
