@@ -9,9 +9,10 @@
 - Implemented the ability to shift the hit position of arrows and freeze arrows out of the step zone.
 - Implemented the rotation of arrows and groups (ShapeGroup) about characters.
 - Added shuffle, color, and shape groups in 17keys.
+- Changed the coloring of the top 3 on the chart density graph.
 
 ### 💡 Feature Updates
-- [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
+- [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
