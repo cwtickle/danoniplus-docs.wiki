@@ -179,7 +179,7 @@ Positive values change the position to the front side, and negative values chang
 ### ColorType (Color scheme settings for arrows and freeze arrows)
 - You can change the color scheme of the arrow color. For Types 1-4, the color palette on the left side can be used to temporarily set a favorite color for each group. At this time, the arrow color and freeze arrow color can be set to the same color by pressing the [↓] button.
 
-<img src="https://user-images.githubusercontent.com/44026291/226272384-d7ea01cf-5ad3-475d-86fa-dce720464047.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272450-a855bec6-6138-4dd3-9fbe-d32bd705bafa.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/227936823-16fb4efe-05e4-4773-b290-1712d1cbaaef.png" width="95%">
 
 ### ImgType (Noteskins settings)
 - You can change the skin of arrows, Onigiris, and other notes. Depending on the site, you may not be able to set them.
@@ -211,7 +211,7 @@ Positive values change the position to the front side, and negative values chang
 #### Another Key Mode
 - Depending on the key type, you can play with another key type that has a similar shape. However, the key config and high score will not be saved because it is not a regular chart. See [this page](./AnotherKeysMode) for details.
 
-<img src="https://user-images.githubusercontent.com/44026291/226273587-7804ca76-c1a5-490b-9f29-d8f370217d08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273658-7afdc349-4e0c-4ae8-9d70-2f30eb80ab5f.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/227932815-16131b18-40d1-4f2b-8b09-afa56e540048.png" width="95%">
 
 |Key type|Another key type|
 |----|----|
