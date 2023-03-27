@@ -189,11 +189,11 @@ Positive values change the position to the front side, and negative values chang
 ### ShuffleGr. / ColorGr. / ShapeGr.
 - Some key types can be used to change the shuffle, color and shape group patterns. These changes affect the Shuffle setting and color change, respectively.
 
-<img src="https://user-images.githubusercontent.com/44026291/227780141-55ae6f29-3277-4e5a-a043-6d314714b800.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/227780166-fa8bf233-82cb-45ed-bf57-8c9b12877552.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/227834597-ae036b16-9a99-4c70-99bc-cf7e0f3fcf80.png" width="95%">
 
-<img src="https://user-images.githubusercontent.com/44026291/226272761-246f90d7-98fc-41b4-83b2-0c7ffcc4c14e.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272868-6a2a40a4-8824-4f3f-9dc0-526397f02669.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/227834678-201e2d74-7f50-46bd-91ef-00ba0b2b20bb.png" width="95%">
 
-<img src="https://user-images.githubusercontent.com/44026291/227780236-596fafd6-95ce-49df-b72f-6556803ff120.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/227780267-9a1d1668-6a4b-4221-a12b-d6682800f742.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/227834739-4f7f4fe8-1cc4-442e-8602-75937e9f268d.png" width="95%">
 
 #### Availability of shuffle group and color group change functions by key types
 
