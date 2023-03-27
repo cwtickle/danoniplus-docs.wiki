@@ -171,6 +171,8 @@
 - If you have a tendency to press the arrow or freeze arrow too early or too late, you can change the judgment position by changing this value.  
 Positive values change the position to the front side, and negative values change it to the back side.
 
+<img src="https://user-images.githubusercontent.com/44026291/226108006-0fe47d5c-8d20-4394-b1f6-7e0801309a05.png" width="60%">
+
 ## KeyConfig（Key assignments corresponding to arrows）
 - While the screen is displayed, you can change the assigned key by pressing the corresponding key. The changed key is displayed in "yellow". If "Data Save" is set to "ON" in the setting screen, the set key configuration will be saved as an entire pattern from the next time. Saved keys will be displayed in "blue".
 
