@@ -193,7 +193,7 @@ Positive values change the position to the front side, and negative values chang
 
 <img src="https://user-images.githubusercontent.com/44026291/227834678-201e2d74-7f50-46bd-91ef-00ba0b2b20bb.png" width="95%">
 
-<img src="https://user-images.githubusercontent.com/44026291/227834739-4f7f4fe8-1cc4-442e-8602-75937e9f268d.png" width="95%">
+<img src="https://user-images.githubusercontent.com/44026291/227974243-e4e466e9-3b7f-4a07-bca4-17f9723bf2ec.png" width="95%">
 
 #### Availability of shuffle, color and shape group change functions by key types
 
