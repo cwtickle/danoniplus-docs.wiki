@@ -195,7 +195,7 @@ Positive values change the position to the front side, and negative values chang
 
 <img src="https://user-images.githubusercontent.com/44026291/227834739-4f7f4fe8-1cc4-442e-8602-75937e9f268d.png" width="95%">
 
-#### Availability of shuffle group and color group change functions by key types
+#### Availability of shuffle, color and shape group change functions by key types
 
 |Parameter|9A, 11, 11L, 15A, 15Bkey|9Bkey|11ikey|17key|Others|
 |----|----|----|----|----|----|
