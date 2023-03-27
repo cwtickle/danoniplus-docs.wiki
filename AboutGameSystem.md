@@ -174,7 +174,7 @@ Positive values change the position to the front side, and negative values chang
 ## KeyConfig（Key assignments corresponding to arrows）
 - While the screen is displayed, you can change the assigned key by pressing the corresponding key. The changed key is displayed in "yellow". If "Data Save" is set to "ON" in the setting screen, the set key configuration will be saved as an entire pattern from the next time. Saved keys will be displayed in "blue".
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/227970428-ad8d3fb1-6e32-43f5-b7f0-5dcbfecf8f40.png" width="70%">
 
 ### ColorType (Color scheme settings for arrows and freeze arrows)
 - You can change the color scheme of the arrow color. For Types 1-4, the color palette on the left side can be used to temporarily set a favorite color for each group. At this time, the arrow color and freeze arrow color can be set to the same color by pressing the [↓] button.
