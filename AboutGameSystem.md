@@ -181,6 +181,8 @@ Positive values change the position to the front side, and negative values chang
 ### ColorType (Color scheme settings for arrows and freeze arrows)
 - You can change the color scheme of the arrow color. For Types 1-4, the color palette on the left side can be used to temporarily set a favorite color for each group. At this time, the arrow color and freeze arrow color can be set to the same color by pressing the [↓] button.
 
+<img src="https://user-images.githubusercontent.com/44026291/228387047-cb5e1585-5fee-4100-8def-c848b318ad17.png" width="95%">
+
 <img src="https://user-images.githubusercontent.com/44026291/227936823-16fb4efe-05e4-4773-b290-1712d1cbaaef.png" width="95%">
 
 ### ImgType (Noteskins settings)
