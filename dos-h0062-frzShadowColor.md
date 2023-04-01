@@ -40,8 +40,8 @@ Basically, it is the same as the color completion method of `frzColor`.
 |----|----|
 |[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `frzShadowColor` name of other chart.|
 |[v21.1.0](Changelog-v21#v2110-2021-03-19)|- Supports individual settings for the second and subsequent charts (when splitting chart files and variable chart numbering)|
-|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|- Supports individual settings for the second and subsequent charts|
-|[v13.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1)|- Support for omitting some descriptions of arrow lanes (with implementation of "defaultFrzColorUse")|
-|[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|- Initial implementation|
+|[v21.0.0](Changelog-v21#v2100-2021-03-12)|- Supports individual settings for the second and subsequent charts|
+|[v13.1.1](Changelog-v13#v1311-2020-03-30)|- Support for omitting some descriptions of arrow lanes (with implementation of "defaultFrzColorUse")|
+|[v13.0.0](Changelog-v13#v1300-2020-03-29)|- Initial implementation|
 
 | [<- setShadowColor](dos-h0041-setShadowColor) | **frzShadowColor** | [defaultColorgrd ->](dos-h0061-defaultColorgrd) |
