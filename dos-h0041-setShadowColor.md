@@ -13,6 +13,9 @@
 |setShadowColor=#000000|
 |setShadowColor=Default|
 |setShadowColor=#ffcccc:#ffffff@radial-gradient,#ff9999:#ffff99@conic-gradient,#ffffff,#ffff99,#ff9966|
+
+|setShadowColor2=#331133,#111133,#000000,#331111,#113311|
+|setShadowColor3=setShadowColor2| // The third chart is a copy of the data of the second chart
 ```
 
 ### Overview
