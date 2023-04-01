@@ -18,6 +18,9 @@
 2000,21,1
 2000,22,1
 |
+
+|scrollch2_data=...|
+|scrollch3_data=scrollch2_data|  // The third chart is a copy of the data of the second chart
 ```
 - To ensure that scroll reversal is completed in the specified number of frames, the change timing is different for arrows, freeze arrows and step zones.
 
@@ -46,6 +49,7 @@ The color change specifies an arrow number indicating the target. The specificat
 
 |Version|Change details|
 |----|----|
+|[v31.2.0](./Changelog-latest#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `scrollch_data` name of other chart.|
 |[v30.2.0](./Changelog-v30#v3020-2023-02-17)|- Initial implementation|
 
 | [< Key types change](./dos-e0006-keychData) | **Scroll reversal** || [Speed change >](./dos-e0001-speedData) |
