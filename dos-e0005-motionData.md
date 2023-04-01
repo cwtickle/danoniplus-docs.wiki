@@ -20,6 +20,9 @@
 300,20,toRight,toLeft
 900,20,
 |
+
+|arrowMotion2_data=...|
+|arrowMotion3_data=arrowMotion2_data|  // The third chart is a copy of the data of the second chart
 ```
 One set of four. "arrowMotion_data" is for arrows and "frzMotion_data" is for freeze arrows. 
 Both have different names, but the usage is the same.
@@ -73,6 +76,7 @@ However, the `animation-duration` attribute is automatically set and does not ne
 
 |Version|Change details|
 |----|----|
+|[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added the ability to specify the data name of another arrow or freeze-arrow motion to refer to the settings of that data name.|
 |[v26.0.0](Changelog-v26#v2600-2022-01-30)|- Support for dummy arrow and freeze arrow motion change (usage is the same as normal)|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|- Support for more than 20 keys|
 |[v7.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.0.0)|- Initial implementation|
