@@ -13,6 +13,8 @@
 ### Usage
 ```
 |speed_data=5104,-0.50,5242,0.25,5408,0.50,5464,0.75,5491,1.00|
+
+|speed2_data=speed_data|  // The second chart is a copy of the data of the first chart
 ```
 **Two pieces make one set**." speed_data" is the speed change for the entire screen (applied immediately to the entire screen) and "boost_data" is the speed change for the arrow after the specified frame. 
 Both have different names, but the usage is the same. 
@@ -39,6 +41,7 @@ Both have different names, but the usage is the same.
 
 |Version|Change details|
 |----|----|
+|[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `speed_data` name and `boost_data` name of other chart.|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Added a method for specifying mathematical expressions for frame count and speed change.|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Eliminate distinction between speed_data and speed_change by key types|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implemented comment line|
