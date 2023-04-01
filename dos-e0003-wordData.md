@@ -51,6 +51,16 @@ If you use commas in your lyrics, please write `*comma*`.
 |2|Position|-|Hyphen fixed.|
 |3|Comment|<Comment input>|Comment text can be freely entered.|
 
+#### 4. Redirection of other preferences
+
+```
+|wordCross_data=wordRev_data|  // The lyrics displayed when the Scroll is "Cross" are the same as those displayed when the Scroll is "Reverse".
+```
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Data Name|wordRev2_data|Specify the name of the lyrics display setting from which to copy.|
+
 
 ### Data Name Type
 - The usage is the same, just in different situations. 
@@ -94,6 +104,7 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 
 |Version|Change details|
 |----|----|
+|[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `word_data` name of other chart.|
 |[v30.2.0](Changelog-v30#v3020-2023-02-17)|- Support for lyrics display by scroll setting|
 |[v30.0.1](Changelog-v30#v3001-2023-02-11)|- Supports for description of lyrics display for another key modes|
 |[v24.2.1](Changelog-v24#v2421-2021-11-19)|- Multi-language support for lyrics display|
