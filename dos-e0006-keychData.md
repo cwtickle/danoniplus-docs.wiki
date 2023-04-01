@@ -15,6 +15,9 @@
 |keyExtraList=Tr|
 |keyGroupTr=5,5,5,5,5,11L,11L,11L,11L,11L,11L,11L,11L,11L,11L,11L|
  ^ The custom key types "keyGroupX" must be specified in advance. "5" and "11L" defined here can be used as the key group for "keych_data".
+
+|keych2_data=...|
+|keych3_data=keych2_data|  // The third chart is a copy of the data of the second chart
 ```
 - First, create a [custom key type](./keys) that covers the entire key for which you want to display a partial key type, and that you have already assigned **keyGroupX** (partial key type assignment).
 - Specify the change time in the odd number and the key type group specified by **keyGroupX** in the even number to switch the partial key type.
@@ -35,6 +38,7 @@
 
 |Version|Change details|
 |----|----|
+|[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `keych_data` name of other chart.|
 |[v30.2.0](Changelog-v30#v3020-2023-02-17)|- Support for line break notation|
 |[v30.0.1](Changelog-v30#v3001-2023-02-11)|- Initial implementation|
 
