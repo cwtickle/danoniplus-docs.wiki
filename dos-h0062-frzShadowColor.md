@@ -13,6 +13,8 @@
 |frzShadowColor=Default$Default$Default$Default$Default|
 |frzShadowColor=#ffcccc:#ffffff@radial-gradient,#9999ff$...|
 |frzShadowColor2=#666666|
+
+|frzShadowColor3=frzShadowColor2|  // The third chart is a copy of the data of the second chart
 ```
 
 ### Overview
