@@ -13,6 +13,8 @@
 |frzColor=#00ffff,#6600ff,#ffff66,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
 |frzColor=#00ffff:#00ff00,#6600ff:#9900ff,#ffff66:#ffff99,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
 |frzColor2=#00ffff,#6666ff,#ffffcc,#ffffcc$#ff00ff,#ff6600,#ffff66,#ffff66|
+
+|frzColor3=frzColor2|  // The third chart is a copy of the data of the second chart
 ```
 
 ### Overview
@@ -56,6 +58,7 @@ If not specified, the value of "frzColor" is used as before.
 
 |Version|Change details|
 |----|----|
+|[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `frzColor` name of other chart.|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|- Supports individual settings for the second and subsequent charts (when splitting chart files and variable chart numbering)|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|- Supports individual settings for the second and subsequent charts|
