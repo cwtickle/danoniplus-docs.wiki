@@ -27,7 +27,7 @@
 
 ## v31.2.0 ([2023-04-01](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.2.0...master#files_bucket)
-- ⭐ Changed to refer to the variable for another chart if it is included in the screen effect data and initial arrow color data. ( PR [#1451](https://github.com/cwtickle/danoniplus/pull/1451) )
+- ⭐ Changed to refer to another chart's data if the screen effect data and initial arrow color data contain another chart's variable name. ( PR [#1451](https://github.com/cwtickle/danoniplus/pull/1451) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.1.0...v31.2.0#files_bucket)
