@@ -152,6 +152,17 @@ Each is comma-separated and can be omitted except for the first two.
 |4|gotoAndPlay|1200|Specifies the destination frame. By specifying a colon (:), you can branch by probability which frame to jump to.<br>例）Example: 300:1500 → 300 frames at 1/2 probability, 1500 frames at 1/2 probability<br>Example: 300:300:1200 → 300 frames with 2/3 probability, 1200 frames with 1/3 probability|
 |5|LoopCondition|2|Only [jump] is specified. If the loop has completed the number of times specified here, it moves to the frame specified in 4.|
 
+#### 7. Redirection of other preferences (Except for "Title motion")
+
+```
+|backCross_data=backRev_data|
+```
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Data Name|backRev_data|Specify the name of the background or mask motion setting from which to copy.|
+
+
 ### Data Name Type
 The data name differs depending on the screen where the settings are made.  
 back_data and mask_data are for the main screen and can have data for each chart.  
@@ -215,6 +226,7 @@ Specify in the form `{variable}`. Mathematical expressions can be inserted as lo
 
 |Version|Change details|
 |----|----|
+|[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added the ability to specify the data name of another background or mask motion to refer to the settings of that data name.|
 |[v30.2.0](Changelog-v30#v3020-2023-02-17)|- Support for background and mask motion by scroll setting.|
 |[v30.1.1](Changelog-v30#v3011-2023-02-14)|- Implemented colored objects in background and mask motion<br>- Supports variable embedding for coordinates of background and mask motion<br>- Implemented "Animation-Fill-Mode" for background and mask motion|
 |[v30.0.1](Changelog-v30#v3001-2023-02-11)|- Supports for description of background and mask motion for another key modes|
