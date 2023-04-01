@@ -20,6 +20,8 @@
 - [Shortcuts](./Shortcut)
 - [Key type's specification](./keys)
 - [ID Reference](./IdReferenceIndex)
+- Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) )
+- [Screen effects specification](./dos_effect)
 
 ## ⭐ v30 ([Changelog](./Changelog-v30))
 - Added ability to define partial key types within custom key types.
