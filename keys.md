@@ -94,9 +94,11 @@ If necessary, please also refer to [custom key types template](tips-0004-extrake
 ### keyExtraList
 List of key types to add. You can add as many key types as you like, separated by commas. 
 Since ver 26.2.0, only the settings for each work are optional.
-<pre>
+Since ver 31.3.1, it is no longer necessary in principle, unless you want to specify it intentionally.
+
+```
 |keyExtraList=6|
-</pre>
+```
 
 ### keyNameX, minWidthX
 No delimiter. Specify concrete values as they are.
@@ -295,6 +297,7 @@ Since ver 30.5.0, it is also possible to specify the same as other custom defini
 
 |Version|Change details|
 |----|----|
+|[v31.3.1](Changelog-latest#v3131-2023-04-05)|- Custom key list (keyExtraList) specification is no longer required in principle.<br>- Changed "charaX" prefix of read variable to optional.|
 |[v31.0.0](Changelog-latest#v3100-2023-03-20)|- Support for multiple definition of custom key types (stepRtnX) with the same key pattern.|
 |[v30.5.0](Changelog-v30#v3050-2023-03-12)|- Changed so that relative pattern numbers can be specified as abbreviations when appending key patterns to existing key types.<br>- Supports partial abbreviation of "scrollX" and "assistX" in custom key definitions.|
 |[v30.4.0](Changelog-v30#v3040-2023-03-10)|- Supports partial abbreviation of "colorX" and "shuffleX" in custom key definitions.|
