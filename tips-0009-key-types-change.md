@@ -14,20 +14,18 @@ In this example, they are `9` and `16`.
 <img src="https://user-images.githubusercontent.com/44026291/219953589-c8dab174-7d84-4696-a312-70f9af9efdb8.png" width="100%">
 
 ```
-|keyExtraList=11D_2|
-|keyName11D_2=11D|  // Key type's name
-|minWidth11D_2=650| // Minimum width (in px) required by this key type
-|pos11D_2=1.5,2.5,3.5,4.5,3.5,4.5,5.5,6.5,9,10,11,12,13,14,15,0,1,2,3,4,5,6,7,8|
-|keyGroup11D_2=11L,11L,11L,11L,11,11,11,11,11/11L,11/11L,11/11L,11/11L,11/11L,11/11L,11/11L,9C,9C,9C,9C,9C,9C,9C,9C,9C|
-|div11D_2=9,16|
+|minWidth11D=650| // Minimum width (in px) required by this key type
+|pos11D=1.5,2.5,3.5,4.5,3.5,4.5,5.5,6.5,9,10,11,12,13,14,15,0,1,2,3,4,5,6,7,8|
+|keyGroup11D=11L,11L,11L,11L,11,11,11,11,11/11L,11/11L,11/11L,11/11L,11/11L,11/11L,11/11L,9C,9C,9C,9C,9C,9C,9C,9C,9C|
+|div11D=9,16|
 ```
 - Along with the mapping specified above, assign a color number (colorX), a variable name to be assigned (charaX), an arrow display rotation amount (stepRtnX), and a key assignment (keyCtrlX).
 ```
 // For convenience of display order, 11Lkey (upper row) -> 11key (upper row) -> 7key (lower row) -> 9Ckey (upper row) are specified in this order
-|color11D_2=3,3,3,3,4,4,4,4,0,1,0,2,0,1,0,3,3,3,3,2,4,4,4,4|
-|chara11D_2=sleft,sdown,sup,sright,tleft,tdown,tup,tright,left,leftdia,down,space,up,rightdia,right,aleft,adown,aup,aright,aspace,bleft,bdown,bup,bright|
-|stepRtn11D_2=0,-90,90,180,0,-90,90,180,0,-45,-90,onigiri,90,135,180,0,-90,90,180,onigiri,0,-90,90,180|
-|keyCtrl11D_2=87/0,69/0,51/52,82/0,37/0,40/0,38/0,39/0,83/0,68/0,70/0,32/0,74/0,75/0,76/0,87/0,69/0,51/52,82/0,32/0,37/0,40/0,38/0,39/0|
+|color11D=3,3,3,3,4,4,4,4,0,1,0,2,0,1,0,3,3,3,3,2,4,4,4,4|
+|chara11D=sleft,sdown,sup,sright,tleft,tdown,tup,tright,left,leftdia,down,space,up,rightdia,right,aleft,adown,aup,aright,aspace,bleft,bdown,bup,bright|
+|stepRtn11D=0,-90,90,180,0,-90,90,180,0,-45,-90,onigiri,90,135,180,0,-90,90,180,onigiri,0,-90,90,180|
+|keyCtrl11D=87/0,69/0,51/52,82/0,37/0,40/0,38/0,39/0,83/0,68/0,70/0,32/0,74/0,75/0,76/0,87/0,69/0,51/52,82/0,32/0,37/0,40/0,38/0,39/0|
 ```
 
 ## Insert key types change data
@@ -57,7 +55,7 @@ In this example, they are `9` and `16`.
 - To accommodate this result, **keyGroupX** in the custom key definition is modified as follows.
 - Newly created keygroups: 7, 11LL, 11F are added.
 ```
-|keyGroup11D_2=11L/11LL/11F,11L/11LL/11F,11L,11L,11,11,11/11F,11/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,9C,9C,9C,9C,9C,9C,9C,9C,9C|
+|keyGroup11D=11L/11LL/11F,11L/11LL/11F,11L,11L,11,11,11/11F,11/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,9C,9C,9C,9C,9C,9C,9C,9C,9C|
 ```
 <img src="https://user-images.githubusercontent.com/44026291/219977493-da70a936-17cb-4ee4-9089-9cff68a8dcc4.png" width="100%">
 
