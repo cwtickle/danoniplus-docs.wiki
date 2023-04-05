@@ -6,7 +6,8 @@
 - For more information on how to define the Dancing Onigiri Editor (CW Edition compatible), please see [this page](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81).
 
 ## Common settings (Chart data)
-- To apply all the keys defined below, use the following `keyExtraList`.
+- To apply all the keys defined below, use the following `keyExtraList`.  
+-> Since ver 31.3.1, the `keyExtraList` specification is no longer required.
 ```
 |keyExtraList=1,5g,5p,6,7e,8i,9j,9g,9v,10,10p,11j,11f,11g,12i,14e,20,21i|
 ```
