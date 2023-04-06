@@ -29,6 +29,7 @@
 * [Common setting file specification](dos_setting) [:pencil:](dos_setting/_edit)
 * [Special characters specification](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
 * [Key type's specification](keys) [:pencil:](keys/_edit)  
+* [Key code used in "KeyCtrl" attribute](KeyCtrlCodeList) [:pencil:](KeyCtrlCodeList/_edit)  
 
 ## Specification (for developers)
 * [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
