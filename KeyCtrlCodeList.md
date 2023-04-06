@@ -11,9 +11,9 @@
 |9|Tab|`Tab`|
 |12|Clear|`Clear`|
 |13|Enter|`Enter`|
-|16|ShiftLeft, ShiftRight|`Shift`(Left and Right)|
-|17|ControlLeft, ControlRight|`Ctrl`(Left and Right)|
-|18|AltLeft, AltRight|`Alt`(Left and Right)|
+|16|ShiftLeft (, ShiftRight)|`Shift`(Left and Right)|
+|17|ControlLeft (, ControlRight)|`Ctrl`(Left and Right)|
+|18|AltLeft (, AltRight)|`Alt`(Left and Right)|
 |19|Pause|`Pause`|
 |27|Escape|`Esc`|
 |28|Convert|`Convert`|
