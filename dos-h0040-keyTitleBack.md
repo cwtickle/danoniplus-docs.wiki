@@ -6,24 +6,27 @@
 | [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** || [commentVal ->](dos-h0066-commentVal) |
 
 ## keyTitleBack
-- Key code for shortcut key to perform title back
+- Set shortcut key to return to title screen
 
 ### Usage
 ```
 |keyTitleBack=46|
+|keyTitleBack=Delete|
 ```
 ### Overview
-Specifies the key code of the key to be assigned to title back in the in-play shortcut. Default is 46 (Delete). 
-It takes precedence over [keyRetryX_Y](keys), which is a per-key setting.
+Specifies the key code or key name of the key to be assigned to title back in the in-play shortcut. Default is 46 (Delete). 
+It takes precedence over [keyRetryX_Y](./keys), which is a per-key setting.
 
 ### 関連項目
-- [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) Key code for shortcut key to perform retry
-- [Key type's specification](keys) [:pencil:](keys/_edit)
+- [keyRetry](./dos-h0039-keyRetry) [:pencil:](./dos-h0039-keyRetry/_edit) Set shortcut keys for retries
+- [Key type's specification](./keys)
+- [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
 ### Related pages
 
 |Version|Change details|
 |----|----|
+|[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|- Support for specifying with [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviations.|
 |[v5.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0)|- Initial implementation|
 
 | [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** || [commentVal ->](dos-h0066-commentVal) |
