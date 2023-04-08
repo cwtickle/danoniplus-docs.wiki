@@ -29,7 +29,7 @@
 |40|Down|ArrowDown|`↓`|
 |44|PrintScreen|PrintScreen|`PrintScreen`|
 |45|Insert|Insert|`Insert`|
-|46|-|Delete|`Delete` (Invalid in Mac)|
+|46|Delete|Delete|`Delete` (Invalid in Mac)|
 |47|Help|Help|`Help`|
 |48|D0|Digit0|`0`|
 |49|D1|Digit1|`1`|
