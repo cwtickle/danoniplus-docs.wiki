@@ -4,7 +4,7 @@
 - [Key type's specification](./keys) used in **keyCtrlX** in the custom key definitions. Corresponding table of key codes (KeyCode), [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and corresponding keys on Japanese keyboards.
 
 |KeyCode|Code abbreviation|Code Name|Key Name(Ja)|
-|----|----|----|
+|----|----|----|----|
 |0|-|-|(key invalidation)|
 |1|-|-|Unknown *Key Assignment Not Allowed|
 |8|Backspace|Backspace|`Backspace` (`Delete` in Mac)|
