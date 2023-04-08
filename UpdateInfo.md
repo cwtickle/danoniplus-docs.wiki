@@ -11,16 +11,18 @@
 - Added shuffle, color, and shape groups in 17keys.
 - Changed the coloring of the top 3 on the chart density graph.
 - Changed to refer to another chart's data if the screen effect data and initial arrow color data contain another chart's variable name.
+- **KeyboardEvent.code** values and abbreviation names can be used for key assignment settings.
+- Changed to use **KeyboardEvent.code** values and abbreviated names for retry and titleback shortcut key settings.
 
 ### 💡 Feature Updates
-- [v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1) / [v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0) / [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
+- [**v31.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0) / [v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1) / [v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0) / [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
 - [Shortcuts](./Shortcut)
 - [Key type's specification](./keys)
 - [ID Reference](./IdReferenceIndex)
-- Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) )
+- Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) / [keyRetry](./dos-h0039-keyRetry) / [keyTitleBack](./dos-h0040-keyTitleBack) )
 - [Screen effects specification](./dos_effect)
 
 ## ⭐ v30 ([Changelog](./Changelog-v30))
