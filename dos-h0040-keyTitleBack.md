@@ -26,7 +26,7 @@ It takes precedence over [keyRetryX_Y](./keys), which is a per-key setting.
 
 |Version|Change details|
 |----|----|
-|[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|- Support for specifying with [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviations.|
+|[v31.4.0](./Changelog-latest#v3140-2023-04-08)|- Support for specifying with [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviations.|
 |[v5.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0)|- Initial implementation|
 
 | [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** || [commentVal ->](dos-h0066-commentVal) |
