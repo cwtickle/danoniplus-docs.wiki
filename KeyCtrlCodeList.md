@@ -67,7 +67,7 @@
 |88|X|KeyX|`X`|
 |89|Y|KeyY|`Y`|
 |90|Z|KeyZ|`Z`|
-|91|-|MataLeft|`Windows` *Key Assignment Not Allowed|
+|91|-|(MataLeft)|`Windows` *Key Assignment Not Allowed|
 |93|ContextMenu|ContextMenu|`Application`|
 |96|N0|Numpad0|Numeric keypad`0`|
 |97|N1|Numpad1|Numeric keypad`1`|
@@ -115,8 +115,8 @@
 |221|Backslash|Backslash|`] }`|
 |222|Equal|Equal|`^ ~`|
 |226|IntlRo|IntlRo|`\ _`|
-|229|-|Backquote|`IME` *Key Assignment Not Allowed|
-|240|-|CapsLock|`CapsLock` *Key Assignment Not Allowed|
+|229|-|(Backquote)|`IME` *Key Assignment Not Allowed|
+|240|-|(CapsLock)|`CapsLock` *Key Assignment Not Allowed|
 
 ### Related pages
 - [Key type's specification](./keys)
