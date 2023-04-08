@@ -17,12 +17,12 @@
 Specifies the key code or key name of the key to be assigned to title back in the in-play shortcut. Default is 46 (Delete). 
 It takes precedence over [keyRetryX_Y](./keys), which is a per-key setting.
 
-### 関連項目
+### Related pages
 - [keyRetry](./dos-h0039-keyRetry) [:pencil:](./dos-h0039-keyRetry/_edit) Set shortcut keys for retries
 - [Key type's specification](./keys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
-### Related pages
+### Changelog
 
 |Version|Change details|
 |----|----|
