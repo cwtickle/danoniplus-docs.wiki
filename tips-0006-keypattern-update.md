@@ -29,34 +29,34 @@
 ```
 
 ### Method 2: Change some of the regular key patterns
-- The basic method is to define a key number with a different name (e.g., 12A) and change the name of that key number to the original key number (e.g., 12).  
-In the example, you can use |keyName12A=12| to set this up.
+- The basic method is to define a key number with a different name (e.g., 12X) and change the name of that key number to the original key number (e.g., 12).  
+In the example, you can use |keyName12X=12| to set this up.
 - However, if there are many existing works, it is troublesome to change all the key numbers. For this reason, the following solution is used.
 
 #### Definition in danoni_setting.js
 - Using `g_keyObj.keyTransPattern`, set the alternative key.
 ```javascript
-g_keyObj.keyTransPattern['12'] = `12A`; // If the key type in difData is 12key, read as "12Akey"
+g_keyObj.keyTransPattern['12'] = `12X`; // If the key type in difData is 12key, read as "12Xkey"
 ```
-- Redefine 12key as 12Akey by means of a definition of custom key types.  
-The 12key work will read the key settings as a 12Akey work, but will remain 12key on the display because of the |keyName12A=12|.
+- Redefine 12key as 12Xkey by means of a definition of custom key types.  
+The 12key work will read the key settings as a 12Xkey work, but will remain 12key on the display because of the |keyName12X=12|.
 ```javascript
 g_presetObj.keysData = `
 
-|keyExtraList=12A| <- In this case, only 12A is defined, but if there are others, continue with a comma delimiter.
+|keyExtraList=12X| <- In this case, only 12X is defined, but if there are others, continue with a comma delimiter.
 
-|keyName12A=12|
-|minWidth12A=675|
-|chara12A=12_0$12_1$12_2$12_3$oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12A_4|
-|color12A=12_0$12_1$12_2$12_3$1,0,1,0,3,3,3,3,0,1,0,1$12A_4|
-|pos12A=12_0$12_1$12_2$12_3$0,1,2,3,4,5,6,7,8,9,10,11$12A_4|
-|div12A=5$5$5$5$12$12|
-|stepRtn12A=12_0$12_1$12_2$12_3$45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12A_4|
-|keyCtrl12A=12_0$12_1$12_2$12_3$112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
-|shuffle12A=12_0$12_1$12_2$12_3$0,0,0,0,1,1,1,1,2,2,2,2$12A_4|
-|blank12A=55$55$55$55$50$50|
-|scroll12A=12_0$12_0$12_0$12_0$Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12A_4|
-|transKey12A=$$$$12i$12i|
+|keyName12X=12|
+|minWidth12X=675|
+|chara12X=12_0$12_1$12_2$12_3$oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12X_4|
+|color12X=12_0$12_1$12_2$12_3$1,0,1,0,3,3,3,3,0,1,0,1$12X_4|
+|pos12X=12_0$12_1$12_2$12_3$0,1,2,3,4,5,6,7,8,9,10,11$12X_4|
+|div12X=5$5$5$5$12$12|
+|stepRtn12X=12_0$12_1$12_2$12_3$45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12X_4|
+|keyCtrl12X=12_0$12_1$12_2$12_3$112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
+|shuffle12X=12_0$12_1$12_2$12_3$0,0,0,0,1,1,1,1,2,2,2,2$12X_4|
+|blank12X=55$55$55$55$50$50|
+|scroll12X=12_0$12_0$12_0$12_0$Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12X_4|
+|transKey12X=$$$$12i$12i|
 
 `;
 ```
