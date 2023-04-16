@@ -13,9 +13,11 @@
 - Changed to refer to another chart's data if the screen effect data and initial arrow color data contain another chart's variable name.
 - **KeyboardEvent.code** values and abbreviation names can be used for key assignment settings.
 - Changed to use **KeyboardEvent.code** values and abbreviated names for retry and titleback shortcut key settings.
+- Implemented "Turning" in the "Shuffle" setting.
+- Supports saving high scores in another key mode and mirror settings ("Mirror" or "Asym-Mirror").
 
 ### 💡 Feature Updates
-- [**v31.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0) / [v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1) / [v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0) / [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
+- [**v31.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0) / [**v31.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0) / [v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1) / [v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0) / [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
