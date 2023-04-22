@@ -215,7 +215,7 @@ Positive values change the position to the front side, and negative values chang
 <img src="https://user-images.githubusercontent.com/44026291/226273343-f774a3e8-2f17-4f4f-b08d-96c834800121.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273432-e1ccd84a-54f2-4522-bcfc-ba80dd7b3bd6.png" width="45%">
 
 #### Another Key Mode
-- Depending on the key type, you can play with another key type that has a similar shape. However, the key config and high score will not be saved because it is not a regular chart. See [this page](./AnotherKeysMode) for details.
+- Depending on the key type, you can play with another key type that has a similar shape. However, the key config and "ColorType" will not be saved because it is not a regular chart. See [this page](./AnotherKeysMode) for details.
 
 <img src="https://user-images.githubusercontent.com/44026291/227932815-16131b18-40d1-4f2b-8b09-afa56e540048.png" width="95%">
 
