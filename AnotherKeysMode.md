@@ -38,7 +38,7 @@
 ## How to set
 - It can be set by changing KeyPattern on the key config screen.
 
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/21game-keyconfig1-1_v23.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/226273587-7804ca76-c1a5-490b-9f29-d8f370217d08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273658-7afdc349-4e0c-4ae8-9d70-2f30eb80ab5f.png" width="45%">
 
 ### Related Pages
 - [Key type's specification](keys)
