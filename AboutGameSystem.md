@@ -134,6 +134,28 @@
 ### Volume
 - Set the in-game volume.
 
+### Chart Details
+- Displays detailed chart information.
+
+#### Speed change graph
+- Displays the trend of speed change over time.  
+Red represents "overall acceleration in a given frame" and yellow represents "individual arrow acceleration".
+
+<img src="https://user-images.githubusercontent.com/44026291/233783566-9e5ff6d6-35e3-42a2-a8eb-a8d90a511204.png" width="45%">
+
+#### Chart density graph
+- Displays how much variation there is in density when the chart is divided by time.
+The higher the bar in this bar graph, the higher the density of the notes.
+
+<img src="https://user-images.githubusercontent.com/44026291/233783670-4fad6d40-0b65-4b22-aa17-4ba6b12e6bf1.png" width="45%">
+
+#### Difficulty level
+- The difficulty (level) of the chart is indicated by a number from the chart information. 
+A "*" indicates that there are three or more simultaneous presses.
+- From "CopyData", you can copy the difficulty status of all charts to the clipboard.
+
+<img src="https://user-images.githubusercontent.com/44026291/233783751-6eaf9010-60e6-44a8-a061-a335593a2085.png" width="45%">
+
 ## Display Settings
 <img src="https://user-images.githubusercontent.com/44026291/226270273-379250a7-c325-4cb9-9fc4-4f992a824025.png" width="70%">
 
