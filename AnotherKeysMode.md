@@ -28,6 +28,8 @@
 |HitPosition|:heavy_check_mark:|:heavy_check_mark:|
 |High score|:heavy_check_mark:|:heavy_check_mark:|
 |Key configuration|:heavy_check_mark:||
+|Arrow and Freeze-arrow color configuration|:heavy_check_mark:||
+|Shuffle group configuration|:heavy_check_mark:||
 |ColorType|:heavy_check_mark:||
 |ShuffleGr.|:heavy_check_mark:||
 |ColorGr.|:heavy_check_mark:||
