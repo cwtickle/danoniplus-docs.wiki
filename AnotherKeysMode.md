@@ -27,7 +27,7 @@
 |Opacity|:heavy_check_mark:|
 |HitPosition|:heavy_check_mark:|
 |High score|:heavy_check_mark:|
-|key configuration|:x:|
+|Key configuration|:x:|
 |ColorType|:x:|
 |ShuffleGr.|:x:|
 |ColorGr.|:x:|
