@@ -15,6 +15,24 @@
 |11Lkey|11key, 12key|
 |11Wkey|12key|
 
+## Saving settings in another key mode
+- Some settings are restricted so that they do not overwrite the original key settings.
+
+|Saving settings|Available/Unavailable in another key mode|
+|----|----|
+|Reverse|:x:|
+|Adjustment|:heavy_check_mark:|
+|Volume|:heavy_check_mark:|
+|Appearance|:heavy_check_mark:|
+|Opacity|:heavy_check_mark:|
+|HitPosition|:heavy_check_mark:|
+|High score|:heavy_check_mark:|
+|key configuration|:x:|
+|ColorType|:x:|
+|ShuffleGr.|:x:|
+|ColorGr.|:x:|
+|ShapeGr.|:x:|
+
 ## How to set
 - It can be set by changing KeyPattern on the key config screen.
 
