@@ -20,18 +20,18 @@
 
 |Saving settings|Available/Unavailable in another key mode|
 |----|----|
-|Reverse|:x:|
+|Reverse||
 |Adjustment|:heavy_check_mark:|
 |Volume|:heavy_check_mark:|
 |Appearance|:heavy_check_mark:|
 |Opacity|:heavy_check_mark:|
 |HitPosition|:heavy_check_mark:|
 |High score|:heavy_check_mark:|
-|Key configuration|:x:|
-|ColorType|:x:|
-|ShuffleGr.|:x:|
-|ColorGr.|:x:|
-|ShapeGr.|:x:|
+|Key configuration||
+|ColorType||
+|ShuffleGr.||
+|ColorGr.||
+|ShapeGr.||
 
 ## How to set
 - It can be set by changing KeyPattern on the key config screen.
@@ -46,7 +46,7 @@
 
 |Version|Change details|
 |----|----|
-|[v31.5.0](./Changelog-latest#v3150-2023-04-16)|- Supports for saving the high scores in another key mode.|
+|[v31.5.0](./Changelog-latest#v3150-2023-04-16)|- Supports for saving the high scores and some settings in another key mode.|
 |[v23.1.0](./Changelog-v23#v2310-2021-09-11)|- Changed so that 7ikey can be played as a separate key in 7key.|
 |[v19.4.1](./Changelog-v19#v1941-20@9-02-06)|- Changed so that 12key can be played as a separate key on 8key.|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Changed some color schemes for 9A/9Bkey in alternate key mode.|
