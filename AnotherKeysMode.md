@@ -18,20 +18,20 @@
 ## Saving settings in another key mode
 - Some settings are restricted so that they do not overwrite the original key settings.
 
-|Saving settings|Available/Unavailable in another key mode|
-|----|----|
-|Reverse||
-|Adjustment|:heavy_check_mark:|
-|Volume|:heavy_check_mark:|
-|Appearance|:heavy_check_mark:|
-|Opacity|:heavy_check_mark:|
-|HitPosition|:heavy_check_mark:|
-|High score|:heavy_check_mark:|
-|Key configuration||
-|ColorType||
-|ShuffleGr.||
-|ColorGr.||
-|ShapeGr.||
+|Saving settings|Original key types|Another key mode|
+|----|----|----|
+|Reverse|:heavy_check_mark:||
+|Adjustment|:heavy_check_mark:|:heavy_check_mark:|
+|Volume|:heavy_check_mark:|:heavy_check_mark:|
+|Appearance|:heavy_check_mark:|:heavy_check_mark:|
+|Opacity|:heavy_check_mark:|:heavy_check_mark:|
+|HitPosition|:heavy_check_mark:|:heavy_check_mark:|
+|High score|:heavy_check_mark:|:heavy_check_mark:|
+|Key configuration|:heavy_check_mark:||
+|ColorType|:heavy_check_mark:||
+|ShuffleGr.|:heavy_check_mark:||
+|ColorGr.|:heavy_check_mark:||
+|ShapeGr.|:heavy_check_mark:||
 
 ## How to set
 - It can be set by changing KeyPattern on the key config screen.
