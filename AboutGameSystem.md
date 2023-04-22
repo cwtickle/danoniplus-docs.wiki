@@ -16,6 +16,10 @@
 
 ### Difficulty (Charts)
 - Set the charts if the works have multiple charts.
+- If there are many charts, click on a chart name to bring up a list of charts to choose from, as shown below.  
+- You can switch between the charts by pressing the up or down keys, narrow down the list by selecting the key types, or select a chart at random by pressing the "RANDOM" button.
+
+<img src="https://user-images.githubusercontent.com/44026291/233775299-1171a139-5e9f-4334-b427-8bfdaf1a307c.png" width="90%">
 
 ### Speed (Initial Speed)
 - Set the speed of the sequences between 1x and 10x.
