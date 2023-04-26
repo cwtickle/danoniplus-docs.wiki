@@ -11,7 +11,7 @@ Support for v24 and v30 are scheduled to end at the start of v33 release.
 - The current status of updatability by version follows the [LifecyclePolicy](LifecyclePolicy).
 - An overview of each version is available at [Changelog](Changelog-latest).
 
-:heavy_check_mark: currently supported / 
+:heavy_check_mark: Currently supported / 
 :warning: End of support in the near future / :x: End of support /  
 :anchor: Longer-than-usual supported versions   
 
