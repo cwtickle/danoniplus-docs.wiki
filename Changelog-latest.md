@@ -35,7 +35,7 @@
 
 ## v31.7.0 ([2023-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.7.0...master#files_bucket)
-- ⭐ Implemented interrupt processing for freeze arrow hits. ( PR [#1473](https://github.com/cwtickle/danoniplus/pull/1473) )
+- ⭐ Implemented interrupt processing when freeze-arrow starting point judgment succeeds. ( PR [#1473](https://github.com/cwtickle/danoniplus/pull/1473) )
 - 🛠️ Added an array that can limit the display range for the chart selection section. ( PR [#1475](https://github.com/cwtickle/danoniplus/pull/1475) )
 - 🛠️ Refactoring the source code. ( PR [#1474](https://github.com/cwtickle/danoniplus/pull/1474) )
 
