@@ -60,7 +60,7 @@ If not specified, the value of "setColor" is used as before.
 
 |Version|Change details|
 |----|----|
-|[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `setColor` name of other chart.|
+|[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `setColor` name of other chart.|
 |[v21.1.0](Changelog-v21#v2110-2021-03-19)|- Supports individual settings for the second and subsequent charts (when splitting chart files and variable chart numbering)|
 |[v21.0.0](Changelog-v21#v2100-2021-03-12)|- Supports individual settings for the second and subsequent charts|
 |[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|- Changed color completion specification when omitted|

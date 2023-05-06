@@ -5,7 +5,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v31 ([Changelog](./Changelog-latest))
+## ⭐ v31 ([Changelog](./Changelog-v31))
 - Implemented the ability to shift the hit position of arrows and freeze arrows out of the step zone.
 - Implemented the rotation of arrows and groups (ShapeGroup) about characters.
 - Added shuffle, color, and shape groups in 17keys.

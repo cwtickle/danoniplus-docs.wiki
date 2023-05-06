@@ -38,7 +38,7 @@
 
 |Version|Change details|
 |----|----|
-|[v31.2.0](Changelog-latest#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `keych_data` name of other chart.|
+|[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `keych_data` name of other chart.|
 |[v30.2.0](Changelog-v30#v3020-2023-02-17)|- Support for line break notation|
 |[v30.0.1](Changelog-v30#v3001-2023-02-11)|- Initial implementation|
 

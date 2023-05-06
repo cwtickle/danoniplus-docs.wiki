@@ -298,9 +298,9 @@ Since ver 30.5.0, it is also possible to specify the same as other custom defini
 
 |Version|Change details|
 |----|----|
-|[v31.4.0](Changelog-latest#v3140-2023-04-08)|- Supported [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviation for key assignment setting (keyCtrlX).|
-|[v31.3.1](Changelog-latest#v3131-2023-04-05)|- Custom key list (keyExtraList) specification is no longer required in principle.<br>- Changed "charaX" prefix of read variable to optional.|
-|[v31.0.0](Changelog-latest#v3100-2023-03-20)|- Support for multiple definition of custom key types (stepRtnX) with the same key pattern.|
+|[v31.4.0](Changelog-v31#v3140-2023-04-08)|- Supported [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviation for key assignment setting (keyCtrlX).|
+|[v31.3.1](Changelog-v31#v3131-2023-04-05)|- Custom key list (keyExtraList) specification is no longer required in principle.<br>- Changed "charaX" prefix of read variable to optional.|
+|[v31.0.0](Changelog-v31#v3100-2023-03-20)|- Support for multiple definition of custom key types (stepRtnX) with the same key pattern.|
 |[v30.5.0](Changelog-v30#v3050-2023-03-12)|- Changed so that relative pattern numbers can be specified as abbreviations when appending key patterns to existing key types.<br>- Supports partial abbreviation of "scrollX" and "assistX" in custom key definitions.|
 |[v30.4.0](Changelog-v30#v3040-2023-03-10)|- Supports partial abbreviation of "colorX" and "shuffleX" in custom key definitions.|
 |[v30.3.0](Changelog-v30#v3030-2023-03-01)|- Supports partial empty of "divX" and "shuffleX" in custom key definitions.|
