@@ -4,6 +4,26 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v31 -> v32
+See the "Files Changed" section of the "Changelog".
+
+### 1. Change custom key definitions by separating left and right key assignments for Shift, Ctrl, and Alt keys
+- Starting from ver32.0.0, the left and right keys for Shift, Ctrl, and Alt are now distinguished.
+As a result, the conventional Shift, Ctrl, and Alt keys are assigned only to the left side.
+If you want to assign them to the right keys, you will need to review the value of "keyCtrlX" in the custom key definition.
+
+|KeyCode|KeyboardEvent.code|
+|----|----|
+|16|ShiftLeft|
+|17|ControlLeft|
+|18|AltLeft|
+|256|ShiftRight|
+|257|ControlRight|
+|258|AltRight|
+
+#### 🛠 Corrections
+- Please revise the custom key definition "keyCtrlX" according to the table above when assigning it to the key on the right side.
+
 ## ⭐ v30 -> v31
 See the "Files Changed" section of the "Changelog".
 
