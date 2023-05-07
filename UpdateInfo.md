@@ -5,6 +5,17 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v32 ([Changelog](./Changelog-latest))
+- Separate left and right key assignments for Shift, Ctrl, and Alt keys.
+- Enhanced abbreviation specification for custom key definitions.
+
+### 💡 Feature Updates
+- [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+
+### 📔 Documentation
+- [Custom key types template](./tips-0004-extrakeys)
+- [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
+
 ## ⭐ v31 ([Changelog](./Changelog-v31))
 - Implemented the ability to shift the hit position of arrows and freeze arrows out of the step zone.
 - Implemented the rotation of arrows and groups (ShapeGroup) about characters.
