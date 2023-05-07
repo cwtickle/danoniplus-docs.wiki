@@ -1,136 +1,39 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)** 
 
-| **v31** | [**v30 ->**](Changelog-v30)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
+| **v32** | [**v31 ->**](./Changelog-v31)  
+(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
-## 🔃 Files changed (v31)
+## 🔃 Files changed (v32)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.7.1/danoni_main.js)|**v31.7.1**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.7.0/danoni_constants.js)|[v31.7.0](./Changelog-latest#v3170-2023-05-03)|
-|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/skin_css.zip)|[v31.0.0](./Changelog-latest#v3100-2023-03-20)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.0.0/danoni_main.js)|**v32.0.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.0.0/danoni_constants.js)|**v32.0.0**|
 
 <details>
-<summary>Changed file list before v30</summary>
+<summary>Changed file list before v31</summary>
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.3.1/danoni_main.css)|[v28.3.1](Changelog-v28#v2831-2022-10-16)|
 |/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
+|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/skin_css.zip)|[v31.0.0](./Changelog-latest#v3100-2023-03-20)|
 
 </details>
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v31.7.1 ([2023-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v31.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.7.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.7.1...master#files_bucket)
-- 🐞 **C)** Fixed a duplicate display of filters by key type in the chart list when there are multiple charts in the same key type. ( PR [#1477](https://github.com/cwtickle/danoniplus/pull/1477) ) <- :boom: [**v31.7.0**](./Changelog-latest#v3170-2023-05-03)
+## v32.0.0 ([2023-05-07](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.0.0...master#files_bucket)
+- ⭐ Separate left and right key assignments for Shift, Ctrl, and Alt keys. ( PR [#1481](https://github.com/cwtickle/danoniplus/pull/1481) )
+- 🛠️ Enhanced abbreviation specification for custom key definitions. ( PR [#1480](https://github.com/cwtickle/danoniplus/pull/1480), [#1481](https://github.com/cwtickle/danoniplus/pull/1481), [#1482](https://github.com/cwtickle/danoniplus/pull/1482) )
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.7.1)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.7.0...v31.7.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.7.1/js/danoni_main.js)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.0.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.7.1...v32.0.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.0.0/js/lib/danoni_constants.js)
 
-## v31.7.0 ([2023-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.7.0...master#files_bucket)
-- ⭐ Implemented interrupt processing when freeze-arrow starting point judgment succeeds. ( PR [#1473](https://github.com/cwtickle/danoniplus/pull/1473) )
-- 🛠️ Added an array that can limit the display range for the chart selection section. ( PR [#1475](https://github.com/cwtickle/danoniplus/pull/1475) )
-- 🛠️ Refactoring the source code. ( PR [#1474](https://github.com/cwtickle/danoniplus/pull/1474) )
+<img src="https://user-images.githubusercontent.com/44026291/236628807-ee7a8696-0829-4c0f-a8f1-cf4b845cbd59.png" width="70%">
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.7.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.6.0...v31.7.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.7.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.7.0/js/lib/danoni_constants.js)
-
-## v31.6.0 ([2023-04-26](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.6.0...master#files_bucket)
-- ⭐ Added 7key and 12key modes to 7ikey. ( PR [#1467](https://github.com/cwtickle/danoniplus/pull/1467) )
-- ⭐ Added shuffle group to 23key. ( PR [#1467](https://github.com/cwtickle/danoniplus/pull/1467) )
-- 🛠️ Changed sub-functions on the configuration screen to global functions. ( PR [#1466](https://github.com/cwtickle/danoniplus/pull/1466), [#1471](https://github.com/cwtickle/danoniplus/pull/1471) )
-- 🛠️ Changed the key types filter name in the chart list to reflect the name of the key type's unit (key) when it is changed. ( PR [#1468](https://github.com/cwtickle/danoniplus/pull/1468) )
-- 🐞 **C)** Fixed an issue that sometimes stopped at the key configuration screen when selecting the chart list. ( PR [#1470](https://github.com/cwtickle/danoniplus/pull/1470) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.6.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.5.0...v31.6.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.6.0/js/lib/danoni_constants.js)
-
-## v31.5.0 ([2023-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.5.0...master#files_bucket)
-- ⭐ Implemented "Turning" in the "Shuffle" setting. ( PR [#1464](https://github.com/cwtickle/danoniplus/pull/1464) )
-- ⭐ Supports saving high scores in another key mode and mirror settings ("Mirror" or "Asym-Mirror"). ( PR [#1464](https://github.com/cwtickle/danoniplus/pull/1464) )
-- 🛠️ Changed behavior so that "Appearance", "Opacity", "HitPosition", "Adjustment", and "Volume" are saved if local save is enabled in another key mode. ( PR [#1464](https://github.com/cwtickle/danoniplus/pull/1464) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.5.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.4.1...v31.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.5.0/js/lib/danoni_constants.js)<br>❤️ ★ぞろり★
-
-## v31.4.1 ([2023-04-15](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v31.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.4.1...master#files_bucket)
-- 🛠️ Improved processing of custom key types so that they are initialized when **posX** is set to empty. ( PR [#1462](https://github.com/cwtickle/danoniplus/pull/1462) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.4.1)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.4.0...v31.4.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.4.1/js/danoni_main.js)
-
-## v31.4.0 ([2023-04-08](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.4.0...master#files_bucket)
-- ⭐ **KeyboardEvent.code** values and abbreviation names can be used for key assignment settings. ( PR [#1460](https://github.com/cwtickle/danoniplus/pull/1460) )
-- ⭐ Changed to use **KeyboardEvent.code** values and abbreviated names for retry and titleback shortcut key settings. ( PR [#1460](https://github.com/cwtickle/danoniplus/pull/1460) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.4.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.3.1...v31.4.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.4.0/js/lib/danoni_constants.js)
-
-## v31.3.1 ([2023-04-05](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v31.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.3.1...master#files_bucket)
-- 🛠️ In principle, **keyExtraList** is no longer required in custom key definitions. ( PR [#1455](https://github.com/cwtickle/danoniplus/pull/1455) )
-- 🛠️ Changed **charaX** designation to optional in custom key definitions. ( PR [#1456](https://github.com/cwtickle/danoniplus/pull/1456), [#1458](https://github.com/cwtickle/danoniplus/pull/1458) )
-- 🛠️ Moved constants for setting screen position adjustment to "g_limitObj", "g_graphColor", and "g_settingPos". ( PR [#1454](https://github.com/cwtickle/danoniplus/pull/1454), Issue [#1453](https://github.com/cwtickle/danoniplus/pull/1453) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.3.1)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.2.0...v31.3.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.3.1/js/lib/danoni_constants.js)
-
-## v31.2.0 ([2023-04-01](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.2.0...master#files_bucket)
-- ⭐ Changed to refer to another chart's data if the screen effect data and initial arrow color data contain another chart's variable name. ( PR [#1451](https://github.com/cwtickle/danoniplus/pull/1451) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.2.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.1.0...v31.2.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.2.0/js/danoni_main.js)
-
-## v31.1.0 ([2023-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.1.0...master#files_bucket)
-- ⭐ Changed the coloring of the top 3 on the chart density graph. ( PR [#1449](https://github.com/cwtickle/danoniplus/pull/1449) )
-- 🛠️ Changed the on-mouse description of "ShapeGroup" and "ColorGroup" in the key configuration screen. ( PR [#1448](https://github.com/cwtickle/danoniplus/pull/1448) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.1.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.0.1...v31.1.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.1.0/js/lib/danoni_constants.js)
-
-## v31.0.1 ([2023-03-22](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v31.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.0.1...master#files_bucket)
-- 🐞 **C)** Fixed an issue in the chart list where the screen would stop when moving to the key configuration screen if the chart selected using the up or down keys had the different key types. ( PR [#1446](https://github.com/cwtickle/danoniplus/pull/1446) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.0.1)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v31.0.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.0.1/js/danoni_main.js)
-
-## v31.0.0 ([2023-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.0.0...master#files_bucket)
-- ⭐ Implemented the ability to shift the hit position of arrows and freeze arrows out of the step zone. ( PR [#1438](https://github.com/cwtickle/danoniplus/pull/1438) )
-- ⭐ Implemented the rotation of arrows and groups (ShapeGroup) about characters. ( PR [#1440](https://github.com/cwtickle/danoniplus/pull/1440) )
-- ⭐ Eliminated the ConfigType setting on the key configuration screen. ( PR [#1440](https://github.com/cwtickle/danoniplus/pull/1440), Issue [#1430](https://github.com/cwtickle/danoniplus/pull/1430) )
-- ⭐ Added shuffle, color, and shape groups in 17keys. ( PR [#1441](https://github.com/cwtickle/danoniplus/pull/1441), [#1442](https://github.com/cwtickle/danoniplus/pull/1442), [#1443](https://github.com/cwtickle/danoniplus/pull/1443), [#1444](https://github.com/cwtickle/danoniplus/pull/1444) )
-- 🛠️ Some key type patterns in 9Akeys and 11ikeys moved to shape group. ( PR [#1440](https://github.com/cwtickle/danoniplus/pull/1440) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.0.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v31.0.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.0.0/js/lib/danoni_constants.js)🔴<br>❤️ apoi, izkdic, すずめ (@suzme)
-
-<img src="https://user-images.githubusercontent.com/44026291/226108006-0fe47d5c-8d20-4394-b1f6-7e0801309a05.png" width="70%">
-<img src="https://user-images.githubusercontent.com/44026291/227749927-b1757ba9-dd28-4eb7-a235-0ac676a6cec3.png" width="70%">
-<img src="https://user-images.githubusercontent.com/44026291/227749942-4b905cbe-6e10-4cd0-966d-8b0f4e9460a3.png" width="70%">
-
-| **v31** | [**v30 ->**](Changelog-v30)  
+| **v32** | [**v31 ->**](./Changelog-v31)  
