@@ -34,18 +34,18 @@ Comment　
 ### Notes.
 - <u><b>DO NOT</b> post the uploaded URL</u> to social networking sites such as Twitter or Discord.
 
-## 3. Set a hashtag for your work
+## 4. Set a hashtag for your work
 - In order to distinguish the work as an event piece, the chart report will usually announce that a specific hashtag should be added to the chart.
 - In "Dancing☆Onigiri (CW Edition)", the chart will include a [hashTag](./dos-h0018-hashTag) item in the chart.
 ```
 |hashTag=#festa7_23|　*Hashtag names vary by event.
 ```
 
-## 4. Upgrade the main unit
+## 5. Upgrade the main unit
 - If the source of the main unit is old, there is a possibility that functional differences and defects may remain, so please upgrade the main unit unless there is any particular problem.
 - For details on how to update the main unit, please refer to [How to upgrade](./HowToUpdate) for how to update the main unit.
 
-## 5. Work submission
+## 6. Work submission
 - Submit your work according to the submission requirements of the event.  
 - The template to be used at the Multi-Key Festival will be used as a reference for the description.  
 (This may not always be the case, so please check the event page)
