@@ -36,7 +36,7 @@ Comment　
 
 ## 3. Set a hashtag for your work
 - In order to distinguish the work as an event piece, the chart report will usually announce that a specific hashtag should be added to the chart.
-- In "Dancing☆Onigiri (CW Edition)", the chart will include a [hashTag](. /dos-h0018-hashTag) item in the chart.
+- In "Dancing☆Onigiri (CW Edition)", the chart will include a [hashTag](./dos-h0018-hashTag) item in the chart.
 ```
 |hashTag=#festa7_23|　*Hashtag names vary by event.
 ```
