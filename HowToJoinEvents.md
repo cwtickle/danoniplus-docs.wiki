@@ -23,7 +23,7 @@ Comment　
 ## 2. Before creating your work
 - Rhythm games such as "Dancing☆Onigiri" use copyrighted materials such as music, images, and fonts.
 - There is no problem with original music and materials that you have created yourself, but there may be cases where other copyrighted materials may not be used.
-- Please make sure that there are no problems in accordance with the guidelines for the use of the copyright holder's website, and <u>if there is no specific statement, please ask the copyright holder for permission to publish the website</u>.
+- Please make sure that there are no problems in accordance with the guidelines for the use of the copyright holder's website, and <u>if there is no specific statement, please **ASK** the copyright holder for **PERMISSION** to publish the website</u>.
 - With a few exceptions, copyrighted songs (CD music, streaming music and songs, etc.) are not allowed at most events because they incur charges.
 
 ## 3. Create a piece of music
