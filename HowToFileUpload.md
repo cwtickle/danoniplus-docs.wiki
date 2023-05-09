@@ -17,7 +17,7 @@
 2. [FFFTP](https://github.com/ffftp/ffftp)
 
 ### Complete Directory of Works
-- The files under the [danoniplus] directory are the target files. The first time, all files under the directory must be uploaded to the server. After the second time, "page files (html)" and "music files (mp3, wav, ogg)" (or chart files (txt) if the files are separated) will be fine. (or chart files (txt) if the files are separated).
+- The files under the [danoniplus] directory are the target files. The first time, all files under the directory must be uploaded to the server. After the second time, "page files (html)" and "music files (mp3, wav, ogg)" (or chart files (txt) if the files are separated) will be fine.
 
 ## Publication Procedure
 - This section shows the procedure when "WinSCP" is used as the file transfer software.
