@@ -70,7 +70,7 @@ Work comment    (Enter the comment at the time of publication)
 |3|After the work correction deadline|:x:|:x:|:x:|:x:|:x:|
 
 ### 1. Deadline for submission of works
-- Usually set about a week before the event date. Closing time varies depending on the event.
+- Usually set about a week or two weeks before the event date. Closing time varies depending on the event.
 - There are no restrictions on submissions.
 - There tends to be a rush to submit just before the deadline.
 There is no need to submit in bulk. We recommend submitting your work as it is completed in order to reduce errors.
