@@ -2,7 +2,7 @@
 
 # Participation Guidelines for Online Events (Festivals)
 - Each year, there is an online event with a collection of works called the Festival.
-- The following is a summary of what you may need to know in order to participate.
+- The following is a summary of what you may need to know in order to participate as a creator.
 
 ## How to join
 ### 0. Prepare your email address
