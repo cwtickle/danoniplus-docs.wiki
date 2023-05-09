@@ -13,6 +13,7 @@
 * [How to make chart overview](HowtoMake) [:pencil:](HowtoMake/_edit)
 * [How to publish your work data on the Web](HowToFileUpload) [:pencil:](HowToFileUpload/_edit)
 * [Source hierarchy](AboutSource) [:pencil:](AboutSource/_edit)
+* [Participation Guidelines for Online Events (Festivals)](HowToJoinEvents) [:pencil:](HowToJoinEvents/_edit)
 
 ## How to upgrade? / What's New?
 * [How to upgrade](HowToUpdate) [:pencil:](HowToUpdate/_edit)
