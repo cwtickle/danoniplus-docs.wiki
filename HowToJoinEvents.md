@@ -6,7 +6,7 @@
 
 ## 0. Prepare your email address
 - The event will use your e-mail address to communicate with your work.
-- If you have not yet obtained an e-mail address, please obtain one from [Gmail](https://www.google.com/mail/) or [Yahoo! Mail](https://mail.yahoo.co.jp/).
+- If you have not yet obtained an e-mail address, please obtain one from [Gmail](https://www.google.com/mail/).
 
 ## 1. Declaration of participation
 - This is a statement of intent to participate in the event before submitting your work.  
