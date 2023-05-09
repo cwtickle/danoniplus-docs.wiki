@@ -27,8 +27,8 @@ Comment　
 - With a few exceptions, copyrighted songs (CD music, streaming music and songs, etc.) are not allowed at most events because they incur charges.
 
 ## 3. Create a piece of music
-- Please refer to [Overview of creating a music score](. /HowtoMake] and [How to publish your work data on the web] (. /HowToFileUpload).
-- For detailed settings such as staging, please refer to [Access Map](. /AccessMap] and the menu on the right are useful for detailed settings such as staging.
+- Please refer to [How to make chart overview](./HowtoMake) and [How to publish your work data on the web](./HowToFileUpload).
+- For detailed settings such as staging, please refer to [Access Map by Usage](./AccessMap) and the menu on the right are useful for detailed settings such as staging.
 - If you have any trouble, visit [Dancing☆Onigiri's Discord server](https://discord.gg/TegbHFY7zg) to get some hints.
 
 ### Notes.
