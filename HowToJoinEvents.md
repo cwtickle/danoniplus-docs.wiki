@@ -32,7 +32,7 @@ Comment　
 - If you have any trouble, visit [Dancing☆Onigiri's Discord server](https://discord.gg/TegbHFY7zg) to get some hints.
 
 ### Notes.
-- Do not post the uploaded URL to social networking sites such as Twitter or Discord.
+- <u>Do not post the uploaded URL</u> to social networking sites such as Twitter or Discord.
 
 ## 3. Set a hashtag for your work
 - In order to distinguish the work as an event piece, the chart report will usually announce that a specific hashtag should be added to the chart.
