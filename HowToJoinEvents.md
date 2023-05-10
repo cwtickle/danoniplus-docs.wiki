@@ -28,7 +28,7 @@ Comment　
 - With a few exceptions, copyrighted songs (CD music, streaming music and songs, etc.) are not allowed at most events because they incur charges.
 
 ### 3. Create your work
-- Please refer to [How to make chart overview](./HowtoMake) and [How to publish your work data on the web](./HowToFileUpload).
+- Please refer to [How to make chart overview](./HowtoMake).
 - For detailed settings such as staging, please refer to [Access Map by Usage](./AccessMap) and the menu on the right are useful for detailed settings such as staging.
 - If you have any trouble, visit [Dancing☆Onigiri's Discord server](https://discord.gg/TegbHFY7zg) to get some hints.
 
@@ -46,7 +46,10 @@ Comment　
 - If the source of the main unit is old, there is a possibility that functional differences and defects may remain, so please upgrade the main unit unless there is any particular problem.
 - For details on how to update the main unit, please refer to [How to upgrade](./HowToUpdate) for how to update the main unit.
 
-### 6. Work submission
+### 6. Publish your work data on the web
+- Please refer to [How to publish your work data on the web](./HowToFileUpload).
+
+### 7. Work submission
 - Follow the submission requirements of the event and submit your work prior to the submission deadline.
 - The template to be used at the Multi-Key Festival will be used as a reference for the description.  
 (This may not always be the case, so please check the event page)
