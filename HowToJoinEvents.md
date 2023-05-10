@@ -32,9 +32,6 @@ Comment　
 - For detailed settings such as staging, please refer to [Access Map by Usage](./AccessMap) and the menu on the right are useful for detailed settings such as staging.
 - If you have any trouble, visit [Dancing☆Onigiri's Discord server](https://discord.gg/TegbHFY7zg) to get some hints.
 
-#### Notes.
-- <u><b>DO NOT</b> post the uploaded URL</u> to social networking sites such as Twitter or Discord.
-
 ### 4. Set a hashtag for your work
 - In order to distinguish the work as an event piece, the chart report will usually announce that a specific hashtag should be added to the chart.
 - In "Dancing☆Onigiri (CW Edition)", the chart will include a [hashTag](./dos-h0018-hashTag) item in the chart.
@@ -48,6 +45,9 @@ Comment　
 
 ### 6. Publish your work data on the web
 - Please refer to [How to publish your work data on the web](./HowToFileUpload).
+
+#### Notes.
+- <u><b>DO NOT</b> post the uploaded URL</u> to social networking sites such as Twitter or Discord.
 
 ### 7. Work submission
 - Follow the submission requirements of the event and submit your work prior to the submission deadline.
