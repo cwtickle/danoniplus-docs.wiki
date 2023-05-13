@@ -28,7 +28,7 @@
 ## v32.1.0 ([2023-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.1.0...master#files_bucket)
 - ⭐ Added the ability to refer to the default processing of buttons. ( PR [#1485](https://github.com/cwtickle/danoniplus/pull/1485) )
-- ⭐ Supported `blankFrame` setting (number of blank frames before the start of the music) for each chart. ( PR [#1484](https://github.com/cwtickle/danoniplus/pull/1484) )
+- ⭐ Supported **blankFrame** setting (number of blank frames before the start of the music) for each chart. ( PR [#1484](https://github.com/cwtickle/danoniplus/pull/1484) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.0.0...v32.1.0#files_bucket)
