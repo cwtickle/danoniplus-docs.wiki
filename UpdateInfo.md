@@ -8,11 +8,14 @@
 ## ⭐ v32 ([Changelog](./Changelog-latest))
 - Separate left and right key assignments for Shift, Ctrl, and Alt keys.
 - Enhanced abbreviation specification for custom key definitions.
+- Added the ability to refer to the default processing of buttons.
+- Supported **blankFrame** setting (number of blank frames before the start of the music) for each chart.
 
 ### 💡 Feature Updates
-- [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
+- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) )
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
