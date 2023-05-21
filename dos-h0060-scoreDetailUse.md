@@ -10,17 +10,21 @@
 
 ### Usage
 ```
-|scoreDetailUse=false|
+|scoreDetailUse=false|            // Hide all
+|scoreDetailUse=Density,ToolDif|  // Display chart density and chart level information only
 ```
 
 ### Overview
 Enable/disable chart details display, such as transition graph of speed change and density distribution of chart. 
-If not specified, `true` (chart details are displayed). 
+If not specified, all are displayed.
+Select from "Speed", "Density", or "ToolDif" and separate multiple items with a comma.
 
 |Value|Default|Description|
 |----|----|----|
 |false||Do not show the chart details display|
-|true|*|Show the chart details display<br>(A button will be added to display speed change graphs, chart density graphs, etc.)|
+|Speed||Display speed change graph|
+|Density||Display chart density graph|
+|ToolDif||Display density level information|
 
 ### Related pages
 - [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) Number of frames to start playing
@@ -29,6 +33,7 @@ If not specified, `true` (chart details are displayed).
 
 |Version|Change details|
 |----|----|
+|[v32.2.0](./Changelog-latest#v3220-2023-05-21)|- Added settings to show/hide chart details by child screens|
 |[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|- Initial implementation|
 
 | [<- difSelectorUse](dos-h0051-difSelectorUse) | **scoreDetailUse** | [settingUse ->](dos-h0035-settingUse) |
