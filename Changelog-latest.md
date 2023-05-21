@@ -8,7 +8,7 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.0/danoni_main.js)|**v32.2.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.0.0/danoni_constants.js)|**v32.2.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.0/danoni_constants.js)|**v32.2.0**|
 
 <details>
 <summary>Changed file list before v31</summary>
