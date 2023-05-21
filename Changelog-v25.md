@@ -201,4 +201,11 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.0...v25.0.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.0.0/js/lib/danoni_constants.js)<br>❤️ MFV2 (@MFV2)
 
+## 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [Common setting file specification](./dos_setting)
+- [Custom function specification](./AboutCustomFunction)
+- [Processing interrupt by customjs (skinjs)](./AboutCustomJs)
+- Chart settings specification ( [unStockCategory](./dos-h0084-unStockCategory) / [wordStockForceDel / backStockForceDel / maskStockForceDel](./dos-h0085-stockForceDel) / [customjs](./dos-h0019-customjs) / [customcss](./dos-h0086-customcss) / [skinType](./dos-h0054-skinType) / [syncBackPath](./dos-h0087-syncBackPath) / [frzScopeFromAC](./dos-h0088-frzScopeFromAC) / [defaultFrzColorUse](./dos-h0063-defaultFrzColorUse) )
+
 [**<- v26**](Changelog-v26) | **v25** | [**v24 ->**](Changelog-v24)  
