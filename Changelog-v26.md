@@ -193,4 +193,11 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.2...v26.0.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.0.0/js/danoni_main.js)<br>❤️ eintritt. (decresc.)
 
+## 📔 Documentation
+- [Common setting file specification](./dos_setting)
+- Chart settings specification ( [commentVal](./dos-h0066-commentVal) )
+- [Objects reference](./ObjectReferenceIndex) ( [loadScript2](./fnc-c0010-loadScript) / [importCssFile2](./fnc-c0020-importCssFile) / [loadMultipleFiles](./fnc-c0044-loadMultipleFiles) / [loadChartFile](./fnc-c0011-loadChartFile) )
+- [Special characters specification](./SpecialCharacters)
+- [Key type's specification](./keys)
+
 [**<- v27**](Changelog-v27) | **v26** | [**v25 ->**](Changelog-v25)  
