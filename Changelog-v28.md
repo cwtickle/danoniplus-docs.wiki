@@ -208,4 +208,13 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.8.1...v28.0.1#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.0.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.0.1/js/lib/danoni_constants.js) 
 
+## 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
+- [Key type's specification](./keys)
+- [Local storage specification](./LocalStorage)
+- [Speed change and motion orbits specification](./SpeedChange)
+- [Judgment specification](./AboutJudgment)
+- [Pseudo-frame processing specification](./AboutFrameProcessing)
+
 [**<- v29**](Changelog-v29) | **v28** | [**v27 ->**](Changelog-v27)  
