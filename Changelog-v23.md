@@ -209,4 +209,12 @@
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v23_0002.png" alt="v23_0002" width="80%">
 
+## 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [Common setting file specification](./dos_setting)
+- Chart settings specification ( [imgType](./dos-h0082-imgType) / [adjustment](./dos-h0009-adjustment) / [customCreditWidth](./dos-h0083-customCreditWidth) )
+- [Colored objects specification](./AboutColorObject)
+- [Key type's specification](./keys) 
+- [Shortcuts](./Shortcut)
+
 [**<- v24**](Changelog-v24) | **v23** | [**v22 ->**](Changelog-v22)
