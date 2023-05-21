@@ -303,4 +303,13 @@
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v24_0001.png" alt="v24_0001" width="80%">
 
+## 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [About game system](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
+- [Object reference](./ObjectReferenceIndex) ( [makeWarningWindow](./fnc-c0013-makeWarningWindow) )
+- [Key type's specification](./keys)
+- Screen effects specification ( [Lyrics display (word_data)](./dos-e0003-wordData) / [Background and mask motion (back_data, mask_data)](./dos-e0004-animationData) )
+- Chart settings specification ( [commentVal / commentValJa / commentValEn ](./dos-h0066-commentVal) / [autoPreload](./dos-h0055-autoPreload) )
+
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)   
