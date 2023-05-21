@@ -171,4 +171,11 @@
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v21_0004.png" alt="v21_0004" width="80%">
 
+## 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [Shortcuts](./Shortcut)
+- [Object reference](./ObjectReferenceIndex) ( [g_shortcutObj](./obj-v0017-g_shortcutObj) / [g_gaugeOptionObj](./obj-v0007-g_gaugeOptionObj) / [fuzzyListMatching](./fnc-c0039-fuzzyListMatching) / [makeWarningWindow](./fnc-c0013-makeWarningWindow) / [importCssFile](./fnc-c0020-importCssFile) / [createEmptySprite](./fnc-c0043-createEmptySprite) / [g_errMsgObj](./obj-v0026-g_errMsgObj) )
+- Chart settings specification ( [customGauge](./dos-h0053-customGauge) / [gaugeX](./dos-h0022-gaugeX) / [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) / [baseBright](./dos-h0081-baseBright) / [defaultColorgrd](./dos-h0061-defaultColorgrd) )
+- Screen effects specification ( [Arrow and freeze-arrow motion (arrowMotion_data, frzMotion_data)](./dos-e0005-motionData) )
+
 [**<- v22**](Changelog-v22) | **v21** | [**v20 ->**](Changelog-v20)
