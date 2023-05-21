@@ -160,4 +160,11 @@
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v22_0003.png" alt="v22_0003" width="45%"><img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v22_0004.png" alt="v22_0004" width="55%">
 
+## 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [ID reference](./IdReferenceIndex)
+- [Objects reference](./ObjectReferenceIndex) ( [g_lblNameObj / g_local_lblNameObj](./obj-v0015-g_lblNameObj) / [g_msgObj / g_lbl_msgObj](./obj-v0016-g_msgObj) )
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+- [Colored objects specification](./AboutColorObject)
+
  [**<- v23**](Changelog-v23)  | **v22** | [**v21 ->**](Changelog-v21)
