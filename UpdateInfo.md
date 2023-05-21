@@ -10,12 +10,16 @@
 - Enhanced abbreviation specification for custom key definitions.
 - Added the ability to refer to the default processing of buttons.
 - Supported "blankFrame" setting (number of blank frames before the start of the music) for each chart.
+- Added display of average value of speed change in speed change graph.
+- Support for partial display of chart details screen.
+- Shuffle option "Asym-Mirror" extended and renamed "X-Mirror".
 
 ### 💡 Feature Updates
-- [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
-- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) )
+- [About game system](./AboutGameSystem)
+- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) )
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
