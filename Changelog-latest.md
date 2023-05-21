@@ -57,4 +57,11 @@
 
 <img src="https://user-images.githubusercontent.com/44026291/236628807-ee7a8696-0829-4c0f-a8f1-cf4b845cbd59.png" width="70%">
 
+## 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [ID Reference](./IdReferenceIndex)
+- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) )
+- [Custom key types template](./tips-0004-extrakeys)
+- [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
+
 | **v32** | [**v31 ->**](./Changelog-v31)  
