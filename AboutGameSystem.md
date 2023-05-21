@@ -76,13 +76,13 @@
 
 ### Shuffle (Mirror, Random)
 - Flip the sequences left or right or make it random. If you make it random, it will be treated as another sequences, and the high score will not be saved.
-- Since ver 31.5.0, only "OFF", "Mirror", and "Asym-Mirror" save high scores.
+- Since ver 31.5.0, only "OFF", "Mirror", and "X-Mirror" save high scores.
 
 |Parameter|Description|
 |----|----|
 |OFF|No change|
 |Mirror|Flip the sequences horizontally for each group lane.|
-|Asym-Mirror|For Mirror, when the number of lanes in the group is a multiple of 4, only the 4n+2nd and 4n+3rd arrows (for example, for up/down and left/right arrows, only the up/down arrows are applicable) are further inverted. If there is no corresponding key, it is the same as for Mirror.|
+|X-Mirror|For Mirror, when the number of lanes in a group is a multiple of 4, 5, 6, or 7, only the center 2 or 3 lanes (for example, for up/down and left/right arrows, only the up/down arrows are applicable) are further inverted. If there is no corresponding key, it is the same as for Mirror.|
 |Turning|Shift the sequences left or right by the appearance lane for each group lane. It may be flipped on top of it.|
 |Random|Rearrange the sequences randomly for each group lane.|
 |Random+|Rearrange the sequences randomly for each lane regardless of the group.|
