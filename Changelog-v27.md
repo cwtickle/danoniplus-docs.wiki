@@ -197,5 +197,12 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.7.0...v27.0.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.0.0/js/lib/danoni_constants.js) 
 
+## 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [How to make chart overview](./HowtoMake)
+- Common setting file specification ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
+- Chart settings specification ( [autoSpread](./dos-h0089-autoSpread) / [windowWidth](./dos-h0090-windowWidth) / [windowAlign](./dos-h0091-windowAlign) / [customjs](./dos-h0019-customjs) / [customcss](./dos-h0086-customcss) / [musicTitle](./dos-h0001-musicTitle) / [difData](./dos-h0002-difData) / [musicUrl](./dos-h0011-musicUrl) / [frzColor](./dos-h0004-frzColor) / [gaugeX](./dos-h0022-gaugeX) / [imgType](./dos-h0082-imgType) )
+- [Objects reference](./ObjectReferenceIndex) ( [setShortcutEvent](./fnc-c0035-setShortcutEvent) / [commonKeyDown](./fnc-c0007-commonKeyDown) )
+- [Key type's specification](./keys)
 
 [**<- v28**](Changelog-v28) | **v27** | [**v26 ->**](Changelog-v26)  
