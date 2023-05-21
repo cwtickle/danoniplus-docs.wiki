@@ -133,4 +133,12 @@
 <img src="https://user-images.githubusercontent.com/44026291/227749927-b1757ba9-dd28-4eb7-a235-0ac676a6cec3.png" width="70%">
 <img src="https://user-images.githubusercontent.com/44026291/227749942-4b905cbe-6e10-4cd0-966d-8b0f4e9460a3.png" width="70%">
 
+## 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
+- [Key type's specification](./keys)
+- [ID Reference](./IdReferenceIndex)
+- Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) / [keyRetry](./dos-h0039-keyRetry) / [keyTitleBack](./dos-h0040-keyTitleBack) )
+- [Screen effects specification](./dos_effect)
+
 [**<- v32**](Changelog-latest) | **v31** | [**v30 ->**](Changelog-v30)  
