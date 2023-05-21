@@ -1,14 +1,14 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)** 
 
 | **v32** | [**v31 ->**](./Changelog-v31)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.1.0/danoni_main.js)|**v32.1.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.0.0/danoni_constants.js)|[v32.0.0](./Changelog-latest#v3200-2023-05-07)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.0/danoni_main.js)|**v32.2.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.0.0/danoni_constants.js)|**v32.2.0**|
 
 <details>
 <summary>Changed file list before v31</summary>
@@ -24,6 +24,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v32.2.0 ([2023-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.0...master#files_bucket)
+- ⭐ Added display of average value of speed change in speed change graph. ( PR [#1489](https://github.com/cwtickle/danoniplus/pull/1489) )
+- ⭐ Support for partial display of chart details screen. ( PR [#1487](https://github.com/cwtickle/danoniplus/pull/1487) )
+- ⭐ Shuffle option "Asym-Mirror" extended and renamed "X-Mirror". ( PR [#1488](https://github.com/cwtickle/danoniplus/pull/1488) )
+- 🛠️ Separate "Mirror" and "X-Mirror" high score storage locations. ( PR [#1488](https://github.com/cwtickle/danoniplus/pull/1488) )
+- 🛠️ Corrected 14key shuffle sequence to previous one. ( PR [#1488](https://github.com/cwtickle/danoniplus/pull/1488) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.1.0...v32.2.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.2.0/js/lib/danoni_constants.js)
 
 ## v32.1.0 ([2023-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.1.0...master#files_bucket)
