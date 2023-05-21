@@ -19,6 +19,7 @@
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
+- [ID Reference](./IdReferenceIndex)
 - Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) )
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
