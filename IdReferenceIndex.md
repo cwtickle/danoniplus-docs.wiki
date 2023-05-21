@@ -30,7 +30,7 @@
 
 ## Setup screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id02_settings01.png" width="100%">  
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id02_settings02.png" width="100%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/9051b6c6-be8d-49f3-9eb9-2378c578376c" width="100%">
 
 - divBack
 - lblTitle
@@ -137,10 +137,16 @@
       - scToolDifG
     - detailSpeed - graph area for speed variation
       - graphSpeed
-      - lblSpeedS [[lbl.s_speed](obj-v0015-g_lblNameObj)]
-      - dataSpeedS
-      - lblBoostS [[lbl.s_boost](obj-v0015-g_lblNameObj)]
-      - dataBoostS
+      - lblspeedS [[lbl.s_speed](obj-v0015-g_lblNameObj)]
+      - dataspeedS
+      - lblboostS [[lbl.s_boost](obj-v0015-g_lblNameObj)]
+      - databoostS
+      - lblavgS [[lbl.s_avg](obj-v0015-g_lblNameObj)]
+      - dataavgS
+      - lblavgDspeed [[lbl.s_avgDspeed](obj-v0015-g_lblNameObj)]
+      - dataavgDspeed
+      - lblavgDboost [[lbl.s_avgDboost](obj-v0015-g_lblNameObj)]
+      - dataavgDboost
     - detailDensity - graph density graph drawing area
       - graphDensity
       - lblAPM [[lbl.s_apm](obj-v0015-g_lblNameObj)]
