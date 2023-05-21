@@ -278,4 +278,12 @@ const g_presetGaugeList = {
 -> |gaugeEasy=70,2,5,40$80,2,7,40$70,2,5,40$...$70,2,5,40|
 ```
 
+## 📔 Documentation
+- [ID reference](./IdReferenceIndex)
+- [Shortcuts](./Shortcut)
+- Chart settings specification ( [gaugeX](./dos-h0022-gaugeX) / [titlegrd / titlearrowgrd](./dos-h0032-titlegrd) / [musicFolder](./dos-h0013-musicFolder) / [settingType](./dos-h0056-settingType) / [skinType](./dos-h0054-skinType) / [customjs](./dos-h0019-customjs) / [readyHtml](./dos-h0080-readyHtml) )
+- [Common setting file specification](./dos_setting)
+- [Color gradation specification](./dos-c0001-gradation)
+- [Objects reference](./ObjectReferenceIndex) ( [g_lblNameObj](./obj-v0015-g_lblNameObj) / [g_msgObj](./obj-v0016-g_msgObj) / [g_shortcutObj](./obj-v0017-g_shortcutObj) / [commonKeyDown](./fnc-c0007-commonKeyDown) )
+
 [**<- v20**](Changelog-v20) | **v19** | [**v18 (Ja)** ->](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18)
