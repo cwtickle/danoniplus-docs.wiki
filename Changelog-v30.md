@@ -165,4 +165,16 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v30.0.1#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.0.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.0.1/js/lib/danoni_constants.js)
 
+## 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [Key type's specification](./keys)
+- [Lyrics display (word_data)](./dos-e0003-wordData)
+- [Background and mask motion (back_data, mask_data)](./dos-e0004-animationData)
+- [Key types change (keych_data)](./dos-e0006-keychData)
+- [Scroll reversal (scrollch_data)](./dos-e0007-scrollchData)
+- Chart settings specification ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
+- Common setting file specification ( [Default design and image settings](./dos-s0005-defaultDesign) / [Definition of custom key types](./dos-s0010-customKeys) )
+- [Colored objects specification](./AboutColorObject)
+- [Overwrite key pattern of regular key types](./tips-0006-keypattern-update)
+
 [**<- v31**](Changelog-v31) | **v30** | [**v29 ->**](Changelog-v29)  
