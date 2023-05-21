@@ -145,4 +145,9 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.2..v20.0.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v20.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v20.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v20.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v20.0.0/js/lib/danoni_constants.js)
 
+## 📔 Documentation
+- [Shortcuts](./Shortcut)
+- [Common setting file specification](./dos_setting)
+- [Objects reference](./ObjectReferenceIndex) ( [createCss2Button](./fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](./obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](./obj-v0019-g_btnDeleteFlg) / [g_shortcutObj](./obj-v0017-g_shortcutObj) / [g_btnWaitFrame](./obj-v0020-g_btnWaitFrame) / [g_btnPatterns](./obj-v0021-g_btnPatterns) / [g_lblNameObj / g_local_lblNameObj](./obj-v0015-g_lblNameObj) / [getBasicFont](./fnc-c0029-getBasicFont) / [setShortcutEvent](./fnc-c0035-setShortcutEvent) /  [clearWindow](./fnc-c0021-clearWindow) )
+
 [**<- v21**](Changelog-v21) | **v20** | [**v19 ->**](Changelog-v19)
