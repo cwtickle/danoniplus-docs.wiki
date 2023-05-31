@@ -13,8 +13,7 @@ Copy "danoni_skin_background.css", and create "danoni_skin_**backgroundTest**.cs
 
 - Open "danoni_skin_**backgroundTest**.css" and uncomment the background-image line.  
 Specify the path where the background file is located.  
-Below, create a new "background" folder,  
-and place a background image named "back123.png" in it.
+Below, create a new "background" folder, and place a background image named "back123.png" in it.
 
 ```css
 @charset "UTF-8";.
