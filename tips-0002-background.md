@@ -9,8 +9,7 @@ In this case, you need to create a file "danoni_skin_**backgroundTest**.css" in 
 
 - For the sake of easy implementation, we will use the following file in the "skin" folder.  
 In order to make it easy to implement, we will use "danoni_skin_background.css" in the "skin" folder.  
-Copy "danoni_skin_background.css",  
-Create "danoni_skin_**backgroundTest**.css".
+Copy "danoni_skin_background.css", and create "danoni_skin_**backgroundTest**.css".
 
 - Open "danoni_skin_**backgroundTest**.css" and uncomment the background-image line.  
 Specify the path where the background file is located.  
