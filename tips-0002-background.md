@@ -5,8 +5,7 @@
 ## Usage
 ### 1. How to display the background using a background skin
 - Let us assume that the skin name is "**backgroundTest**".  
-In this case, you need to create a file "danoni_skin_**backgroundTest**.css" in the "skin" folder  
-in the "skin" folder.  
+In this case, you need to create a file "danoni_skin_**backgroundTest**.css" in the "skin" folder.  
 
 - For the sake of easy implementation, we will use the following file in the "skin" folder.  
 In order to make it easy to implement, we will use "danoni_skin_background.css" in the "skin" folder.  
