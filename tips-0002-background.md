@@ -43,7 +43,7 @@ By not including the canvas element, the background div element (divBack) will b
 In this example, we create a new "background" folder and place a background image named "back123.png" in it.
 ```
 |back_data=
-0,0,. /background/back123.png,,0,0,600,500
+0,0,./background/back123.png,,0,0,600,500
 |
 ```
 - In this case, the background size must match the vertical and horizontal size of the game (600x500 in this case).  
