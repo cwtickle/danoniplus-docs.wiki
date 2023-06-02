@@ -28,7 +28,7 @@
 ## v32.3.0 ([2023-06-02](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.3.0...master#files_bucket)
 - ⭐ Changed default shuffle group for 9Akey, 11ikey, 17key. ( PR [#1497](https://github.com/cwtickle/danoniplus/pull/1497) )
-- ⭐ Change default color group for 17key. ( PR [#1497](https://github.com/cwtickle/danoniplus/pull/1497) )
+- ⭐ Changed default color group for 17key. ( PR [#1497](https://github.com/cwtickle/danoniplus/pull/1497) )
 - 🐞 **C)** Fixed an issue with "customCreditWidth" in chart settings. ( PR [#1496](https://github.com/cwtickle/danoniplus/pull/1496) ) <- :boom: [**v23.4.0**](./Changelog-v23#v2340-2021-10-02)
 - 🐞 **C)** Fixed an issue with tool value being NaN when the number of arrows is zero. ( PR [#1498](https://github.com/cwtickle/danoniplus/pull/1498) ) <- :boom: [**v31.7.0**](./Changelog-v31#v3170-2023-05-03)
 
