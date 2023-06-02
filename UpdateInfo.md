@@ -13,14 +13,16 @@
 - Added display of average value of speed change in speed change graph.
 - Support for partial display of chart details screen.
 - Shuffle option "Asym-Mirror" extended and renamed "X-Mirror".
+- Changed default shuffle group for 9Akey, 11ikey, 17key.
+- Changed default color group for 17key.
 
 ### 💡 Feature Updates
-- [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [v32.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0) / [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
 - [ID Reference](./IdReferenceIndex)
-- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) )
+- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) / [customCreditWidth](./dos-h0083-customCreditWidth) )
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
