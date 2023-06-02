@@ -5,7 +5,7 @@
 
 | [<- playingWidth](dos-h0071-playingWidth) | **customCreditWidth** | [stepY ->](dos-h0014-stepY) |
 
-## customCreditWidth
+## customCreditWidth (customViewWidth)
 - Width of custom credit area
 
 ### Usage
@@ -17,6 +17,7 @@
 Of the credit display on the play screen, you can specify the width in "px" that you do not want the credit display to **cover** for custom reasons, such as score or speed change display.
 
 The default is 0px.
+Before ver32.2.2, please set as "customViewWidth" due to misconfiguration.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0083-01.png" width="80%">
 
