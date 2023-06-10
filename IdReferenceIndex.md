@@ -94,11 +94,13 @@
            - lblGaugeBorder [[lbl.g_border](obj-v0015-g_lblNameObj)]
            - lblGaugeRecovery [[lbl.g_recovery](obj-v0015-g_lblNameObj)]
            - lblGaugeDamage [[lbl.g_damage](obj-v0015-g_lblNameObj)]
+           - lblGaugeRate [[lbl.g_damage](obj-v0015-g_lblNameObj)]
          - dataGaugeDivTable - Gauge detail screen numeric portion
            - dataGaugeStart
            - dataGaugeBorder
            - dataGaugeRecovery
            - dataGaugeDamage
+           - dataGaugeRate
     - lnkGauge
     - lnkGaugeR
     - lnkGaugeL
