@@ -13,7 +13,7 @@
 - You can change the charts (Difficulty) and the speed of the sequences. In *Dan Oni*, we call the sequences "arrows".  
 - Press the PLAY button to start the game. If the timing of the score shifts, try moving the "Adjustment" setting up or down.
 
-<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/288d0b03-e107-4762-9363-26fecce7cb4a" width="90%">
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/6e89c029-044c-41bb-a80d-18384a6d5102" width="90%">
 
 ### Difficulty (Charts)
 - Set the charts if the works have multiple charts.
