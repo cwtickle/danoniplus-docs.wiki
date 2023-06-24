@@ -26,6 +26,13 @@
 |(ﾟ∀ﾟ)ｷﾀ-!!|:) O.K.|- 0 to ±4 Frames (starting point) and press Freeze Arrow to the end|±2 to ±4 Frames (starting point)|
 |(・A・)ｲｸﾅｲ|:( N.G.|Match any of the following<br>- ±5～±8 Frames (starting point)<br>- +9 Frames or higher (out of frame)<br>- Release the freeze arrow midway<br>- The next freeze arrow (starting point) arrives before the decision is made|±5～±8 Frames (starting point)|
 
+### Excessive miss judgment
+- Excessive miss judgment executes when the arrow is pressed faster than it flows. This is only applicable when the "Excessive" setting is turned on.
+
+|Judgment name|Judgment conditions|
+|----|----|
+|Excessive|-16～-9 Frames|
+
 ## Judgment flow
 - The arrow and freeze arrow names to be judged are defined for each lane to prevent duplicate judgments.
 - After judgment is completed, the next arrow or freeze arrow name is designated as the judgment target.
@@ -66,6 +73,7 @@ However, if the timing of the press is within ±2 frames of the previous arrow o
 
 |Version|Change details|
 |----|----|
+|[v32.5.0](Changelog-latest#v3250-2023-06-24)|- Implemented excessive miss judgment.|
 |[v29.0.1](Changelog-v29#v2901-2022-11-05)|- Changed to count Fast and Slow for the starting point of Freeze Arrow, regardless of the starting point determination.<br>- Extended the judgment range of the starting point of the freeze arrow to the front of the frame.|
 |[v28.5.0](Changelog-v28#v2850-2022-10-29)|- Added an exceptional process to transfer judgment from the previous arrow if the later arrow reaches the step zone before the judgment of the previous arrow is completed.|
 |[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|- Fixed an issue in which the judgment of the normal arrow took precedence over the freeze arrow when a normal arrow and a freeze arrow existed in the same lane with a short interval between them.|

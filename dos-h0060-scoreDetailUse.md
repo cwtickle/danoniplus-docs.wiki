@@ -10,21 +10,21 @@
 
 ### Usage
 ```
-|scoreDetailUse=false|            // Hide all
-|scoreDetailUse=Density,ToolDif|  // Display chart density and chart level information only
+|scoreDetailUse=false|             // Hide all
+|scoreDetailUse=Density,DifLevel|  // Display chart density and chart level information only
 ```
 
 ### Overview
 Enable/disable chart details display, such as transition graph of speed change and density distribution of chart. 
 If not specified, all are displayed.
-Select from "Speed", "Density", or "ToolDif" and separate multiple items with a comma.
+Select from "Density", "Velocity", or "DifLevel" and separate multiple items with a comma.
 
 |Value|Default|Description|
 |----|----|----|
 |false||Do not show the chart details display|
-|Speed||Display speed change graph|
 |Density||Display chart density graph|
-|ToolDif||Display density level information|
+|Velocity||Display speed change graph|
+|DifLevel||Display density level information|
 
 ### Related pages
 - [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) Number of frames to start playing
@@ -33,6 +33,7 @@ Select from "Speed", "Density", or "ToolDif" and separate multiple items with a 
 
 |Version|Change details|
 |----|----|
+|[v32.5.0](./Changelog-latest#v3250-2023-06-24)|- Added velocity change graph and chart information setting names (Velocity, DifLevel)|
 |[v32.2.0](./Changelog-latest#v3220-2023-05-21)|- Added settings to show/hide chart details by child screens|
 |[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|- Initial implementation|
 
