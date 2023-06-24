@@ -16,6 +16,7 @@
 |shuffleUse=false|
 |autoPlayUse=false|
 |gaugeUse=false|
+|excessiveUse=false|
 |appearanceUse=false|
 ```
 
@@ -47,6 +48,7 @@ This setting is for chart settings only and cannot be used in danoni_setting.js.
 
 |Version|Change details|
 |----|----|
+|[v32.5.0](Changelog-latest#v3250-2023-06-24)|- Added "Excessive" availability setting with the implementation of excessive miss judgment.|
 |[v22.1.0](Changelog-v22#v2210-2021-05-03)|- Added an option to partially apply "Shuffle" settings.|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Added "Scroll" availability setting with the implementation of scroll extensions.|
 |[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|- Added "Appearance" availability setting with the implementation of "Appearance".|

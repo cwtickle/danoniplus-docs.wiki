@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Screen display and key Controls](dos_header#screen-display-and-key-controls)
 
-| [<- frzAttempt](dos-h0038-frzAttempt) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
+| [<- excessiveJdgUse](dos-h0093-excessiveJdgUse) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
 
 ## readyDelayFrame
 - Number of delayed frames until "Ready?" text
@@ -30,4 +30,4 @@ Specifies the number of frames to delay the Ready display. Default is 0 frames.
 |----|----|
 |[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|- Initial implementation|
 
-| [<- frzAttempt](dos-h0038-frzAttempt) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
+| [<- excessiveJdgUse](dos-h0093-excessiveJdgUse) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |

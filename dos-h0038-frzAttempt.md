@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Life gauge and judgment related settings](dos_header#life-gauge-and-judgment-related-settings)
 
-| [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** || [readyDelayFrame ->](dos-h0052-readyDelayFrame) |
+| [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** | [excessiveJdgUse ->](dos-h0093-excessiveJdgUse) |
 
 ## frzAttempt
 - Number of frames allowed for freeze-arrow hit
@@ -28,4 +28,4 @@ Default is 5 frames.
 |----|----|
 |[v5.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0)|- Initial implementation|
 
-| [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** || [readyDelayFrame ->](dos-h0052-readyDelayFrame) |
+| [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** | [excessiveJdgUse ->](dos-h0093-excessiveJdgUse) |

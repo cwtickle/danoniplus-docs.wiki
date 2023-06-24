@@ -67,6 +67,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) Maximum life value
 - [frzStartjdgUse](dos-h0037-frzStartjdgUse) ([🔧](dos-s0004-frzArrow)) [:pencil:](dos-h0037-frzStartjdgUse/_edit) Freeze-arrow starting point judgment setting
 - [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) Number of frames allowed for freeze-arrow hit
+- [excessiveJdgUse](dos-h0093-excessiveJdgUse) ([🔧](dos-s0003-initialGauge)) [:pencil:](dos-h0093-excessiveJdgUse/_edit) Excessive miss judgment setting
 
 ### Screen display and key Controls
 - [readyDelayFrame](dos-h0052-readyDelayFrame) [:pencil:](dos-h0052-readyDelayFrame/_edit) Number of delayed frames until "Ready?" text

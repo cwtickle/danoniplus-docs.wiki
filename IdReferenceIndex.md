@@ -105,6 +105,7 @@
     - lnkGaugeR
     - lnkGaugeL
     - scGauge
+    - lnkExcessive - Excessive miss judgment setting
   - adjustmentSprite
     - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj)]
     - lnkAdjustment
@@ -401,7 +402,9 @@
   - lblFastS - Fast count
   - lblSlowS - Slow count
   - lblAdj [[lbl.j_adj](obj-v0015-g_lblNameObj)] - Estimated "Adjustment" value (Label)
-  - lblAdjS - Estimated "Adjustment" value
+  - lblAdjS - Estimated "Adjustment" 
+  - lblExcessive [[lbl.j_excessive](./obj-v0015-g_lblNameObj)] - Excessive miss (Label)
+  - lblExcessiveS - Excessive miss count
   - lblRank - Rank
   - lbl*Judge*L1 - High score difference (left bracket)
   - lbl*Judge*LS - High score difference value
