@@ -26,6 +26,8 @@ Select from "Density", "Velocity", or "DifLevel" and separate multiple items wit
 |Velocity||Display speed change graph|
 |DifLevel||Display density level information|
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d2cd2d6b-a031-4590-bbb3-d055ddefa8b9" width="60%">
+
 ### Related pages
 - [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) Number of frames to start playing
 
