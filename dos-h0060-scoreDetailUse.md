@@ -23,7 +23,7 @@ Select from "Density", "Velocity", or "DifLevel" and separate multiple items wit
 |----|----|----|
 |false||Do not show the chart details display|
 |Density||Display chart density graph|
-|Velocity||Display speed change graph|
+|Velocity||Display velocity change graph|
 |DifLevel||Display density level information|
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/d2cd2d6b-a031-4590-bbb3-d055ddefa8b9" width="60%">
