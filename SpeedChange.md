@@ -10,7 +10,7 @@
 |3|Motion option<br>(Boost/Hi-Boost/Brake)|Motion<br>from Settings|The entire trajectory of the arrow and freeze arrow is subjected to a motion of acceleration and deceleration.|
 
 ## Formula to move in 1 frame
-- ((initial speed from Settings) x (1: Overall gear shift) x (2: Individual acceleration ) + (3: Motion from Settings (size)) x (3: Motion from Settings (direction))
+- ((initial speed from Settings) x (1: Overall gear shift) x (2: Individual acceleration) + (3: Motion from Settings (size)) x (3: Motion from Settings (direction))
 
 ## How to calculate the start position of drawing in individual acceleration
 - Arrows and freeze arrows are judged in the order in which they are generated.  
