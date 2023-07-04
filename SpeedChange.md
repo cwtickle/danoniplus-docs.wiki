@@ -31,6 +31,6 @@ Internally, `g_workObj.motionOnFrames` manages the amount of movement per frame.
 
 |Version|Change details|
 |----|----|
-|[v28.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0)|- Changed the formula for orbit addition in Motion option from Settings.<br>- Added "Hi-Boost" setting to Motion option from Settings.|
-|[v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1)|- Changed the formula for orbit addition in "Boost" of Motion option from Settings.|
+|[v28.4.0](./Changelog-v28#v2840-2022-10-20)|- Changed the formula for orbit addition in Motion option from Settings.<br>- Added "Hi-Boost" setting to Motion option from Settings.|
+|[v23.1.1](./Changelog-v23#v2311-2021-09-17)|- Changed the formula for orbit addition in "Boost" of Motion option from Settings.|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.0)|- initial implementation|
