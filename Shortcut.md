@@ -50,8 +50,8 @@
 |<kbd>V</kbd>|Volume (Next item)|
 |<kbd>Shift</kbd>+<kbd>V</kbd>|Volume (Previous item)|
 |<kbd>I</kbd>|View charts detail data (speed graph, density graph and difficulty calculated value)|
-|<kbd>1</kbd> or <kbd>Num1</kbd>|View speed graph|
-|<kbd>2</kbd> or <kbd>Num2</kbd>|View density graph|
+|<kbd>1</kbd> or <kbd>Num1</kbd>|View chart density graph|
+|<kbd>2</kbd> or <kbd>Num2</kbd>|View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|View difficulty calculated value|
 |<kbd>Q</kbd>|Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|Output charts detail data|
