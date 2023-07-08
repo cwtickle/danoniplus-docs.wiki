@@ -38,6 +38,7 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|AutoPlay (Previous item)|
 |<kbd>G</kbd>|Gauge (Next item)|
 |<kbd>Shift</kbd>+<kbd>G</kbd>|Gauge (Previous item)|
+|<kbd>E</kbd>|Excessive|
 |<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (Next item, every 1frame)|
 |<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (Previous item, every 1frame)|
 |<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (Next item, every 5frame)|
@@ -164,6 +165,7 @@
 
 |Version|Change details|
 |----|----|
+|[v32.6.1](Changelog-latest#v3261-2023-07-08)|- Assigned shortcut keys with the addition of "Excessive".|
 |[v31.0.0](Changelog-v31#v3100-2023-03-20)|- Assigned shortcut keys with the addition of "HitPosition".|
 |[v28.0.1](Changelog-v28#v2801-2022-08-21)|- Restore shortcut keys to toggle speed change, chart density graph, and chart level display on the chart details screen (also hides the screen).|
 |[v27.8.0](Changelog-v27#v2780-2022-07-31)|- Assigned shortcut keys to move to velocity change graph, density graph, and chart level display on the chart details screen.<br>- Eliminated shortcut keys for switching pages on the chart details screen.|
