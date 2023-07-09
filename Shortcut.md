@@ -49,11 +49,11 @@
 |<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (Previous item, every 0.1frame)|
 |<kbd>V</kbd>|Volume (Next item)|
 |<kbd>Shift</kbd>+<kbd>V</kbd>|Volume (Previous item)|
-|<kbd>I</kbd>|View charts detail data (speed graph, density graph and difficulty calculated value)|
+|<kbd>I</kbd>|View charts detail data (chart density graph, velocity change graph and difficulty calculated value)|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|View chart density graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|View difficulty calculated value|
-|<kbd>Q</kbd>|Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
+|<kbd>Q</kbd>|Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|Output charts detail data|
 |<kbd>Z</kbd>|Switch with or without save|
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
@@ -78,11 +78,11 @@
 |<kbd>↓</kbd>|Next chart|
 |<kbd>R</kbd>|Select chart randomly|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Close the charts list|
-|<kbd>I</kbd>|View charts detail data (speed graph, density graph and difficulty calculated value)|
+|<kbd>I</kbd>|View charts detail data (chart density graph, velocity change graph and difficulty calculated value)|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|View chart density graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|View difficulty calculated value|
-|<kbd>Q</kbd>|Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
+|<kbd>Q</kbd>|Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|Output charts detail data|
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|Go to the key config screen|
