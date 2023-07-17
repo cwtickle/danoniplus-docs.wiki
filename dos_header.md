@@ -26,7 +26,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) Minimum speed that can be set
 - [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) Maximum speed that can be set
 - [difSelectorUse](dos-h0051-difSelectorUse) [:pencil:](dos-h0051-difSelectorUse/_edit) Enable/disable chart selection selector
-- [scoreDetailUse](dos-h0060-scoreDetailUse) [:pencil:](dos-h0060-scoreDetailUse/_edit) Enable/disable chart details display
+- [scoreDetailUse (chartDetailUse)](dos-h0060-scoreDetailUse) (🌎) [:pencil:](dos-h0060-scoreDetailUse/_edit) Enable/disable chart details display
 - [**settingUse**](dos-h0035-settingUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
    - motionUse, scrollUse, shuffleUse, ... etc
 - [displayUse](dos-h0057-displayUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0057-displayUse/_edit) Availability of Display item, initial value setting
@@ -90,8 +90,8 @@ Settings that are frequently used or may be used at key points are bolded.
 - [**resultFormat**](dos-h0072-resultFormat) ([🔧](dos-s0008-resultVals)) [:pencil:](dos-h0072-resultFormat/_edit) Result data Format setting
 
 ## 🏙 Importing custom data
-- [**customjs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
-- [customcss](dos-h0086-customcss) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0086-customcss/_edit) Specify custom css file
+- [**customJs**](dos-h0019-customjs) (🌎) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
+- [customCss](dos-h0086-customcss) (🌎) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0086-customcss/_edit) Specify custom css file
 - [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) Preload image file settings
 - [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) Auto loading settings for image files
 - [**skinType**](dos-h0054-skinType) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0054-skinType/_edit) Skin setting
@@ -109,13 +109,13 @@ Settings that are frequently used or may be used at key points are bolded.
 - [customReadyUse](dos-h0029-customReadyUse) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0029-customReadyUse/_edit) Play Direction at start
 
 ## 🌟 Title text effect (default design) 
-- [**titlesize**](dos-h0030-titlesize) (🌎) [:pencil:](dos-h0030-titlesize/_edit) Title character's font size
-- [**titlefont**](dos-h0031-titlefont) (🌎) [:pencil:](dos-h0031-titlefont/_edit) Font setting for title character
-- [titlegrd / titlearrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) Gradient settings for title text and background arrows in title screen
-- [titlepos](dos-h0033-titlepos) (🌎) [:pencil:](dos-h0033-titlepos/_edit) Set X, Y coordinate position of title character
-- [**titlelineheight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) Line spacing size for multiple lines of title text
-- [**titleanimation**](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) Title animation setting
-- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) Title animation class setting
+- [**titleSize**](dos-h0030-titlesize) (🌎) [:pencil:](dos-h0030-titlesize/_edit) Title character's font size
+- [**titleFont**](dos-h0031-titlefont) (🌎) [:pencil:](dos-h0031-titlefont/_edit) Font setting for title character
+- [titlegrd / titleArrowgrd](dos-h0032-titlegrd) (🌎) [:pencil:](dos-h0032-titlegrd/_edit) Gradient settings for title text and background arrows in title screen
+- [titlePos](dos-h0033-titlepos) (🌎) [:pencil:](dos-h0033-titlepos/_edit) Set X, Y coordinate position of title character
+- [**titleLineHeight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) Line spacing size for multiple lines of title text
+- [**titleAnimation**](dos-h0077-titleanimation)  (🌎)[:pencil:](dos-h0077-titleanimation/_edit) Title animation setting
+- [titleAnimationClass](dos-h0079-titleanimationclass)  (🌎)[:pencil:](dos-h0079-titleanimationclass/_edit) Title animation class setting
 
 ## 📋 Game window and credits
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting

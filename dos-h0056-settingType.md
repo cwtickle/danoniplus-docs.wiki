@@ -49,7 +49,7 @@ In the first case above, it will be `danoni_setting_original.js`, and in the sec
 ### Related pages
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
-- [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
+- [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) Skin setting
 
 ### Changelog

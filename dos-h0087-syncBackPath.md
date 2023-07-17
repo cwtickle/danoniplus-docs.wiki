@@ -14,7 +14,7 @@
 |syncBackPath=true|
 ```
 ### Overview
-Specify whether the image path specified in the background/mask motion should be the current directory specification as specified in customjs and skinType. 
+Specify whether the image path specified in the background/mask motion should be the current directory specification as specified in customJs and skinType. 
 If specified, the current directory will always be "/danoniplus/js/", so there is no need to review the image path specified for background/mask motion if the path to "danoni_main.js" is set correctly even if the directory is moved.  
 If you want to specify the path to your own work, you can use the current designation `(...) ` can be used.
 
@@ -35,7 +35,7 @@ If you want to specify the path to your own work, you can use the current design
 
 ### Related pages
 - [Common setting file specification](dos_setting)
-- [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
+- [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) Skin setting
 
 ### Changelog

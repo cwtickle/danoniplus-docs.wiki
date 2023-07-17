@@ -1,7 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0009-key-types-change)** 
 
 # Example of implementation of a key types change work
-- Since ver 30, key types change works can be created without using "customjs".
+- Since ver 30, key types change works can be created without using "customJs".
 However, since prerequisite knowledge such as custom key definitions is required for actual creation, we have compiled a list of tips based on actual examples.
 
 ## Custom key definition

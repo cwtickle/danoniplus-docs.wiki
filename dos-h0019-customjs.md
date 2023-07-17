@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 
-| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
+| [<- resultFormat](dos-h0072-resultFormat) || **customJs** | [customcss ->](dos-h0086-customcss) |
 
-## customjs
+## customJs (customjs)
 - Specify custom js file
 - **Common settings -> [g_presetObj.customJs](dos-s0002-customFile)**
 
@@ -36,6 +36,12 @@ it has the same meaning as the following definition.
 |customjs=init.js,initX.js,special.js|
 ```
 
+#### Language-specific settings (Since ver32.7.0)
+
+|Common Setting|Language (En)|Language (Ja)|
+|----|----|----|
+|customJs|customJs**En**|customJs**Ja**|
+
 ### Related pages
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) Enable/disable a set of buttons on the title screen
 - [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) Enable/disable a group of buttons on result screen
@@ -48,6 +54,7 @@ it has the same meaning as the following definition.
 
 |Version|Change details|
 |----|----|
+|[v32.7.0](Changelog-latest#v3270-2023-07-17)|- Supports for camel notation designation.<br>- Support for language-specific settings.|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
 |[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Eliminate the maximum 2-file limit|
 |[v19.3.0](Changelog-v19#v1930-2021-01-30)|- Supports combination of current directory specification and subdirectories|

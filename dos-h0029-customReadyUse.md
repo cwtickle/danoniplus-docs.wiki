@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
 
-| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** || [titlesize ->](dos-h0030-titlesize) |
+| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** || [titleSize ->](dos-h0030-titlesize) |
 
 ## customReadyUse
 - Play Direction at start
@@ -33,4 +33,4 @@ Specify whether the "Ready?" on the main screen should be set individually (or h
 |[v3.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0)|- Change default value (true -> false)|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|- Initial implementation|
 
-| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** || [titlesize ->](dos-h0030-titlesize) |
+| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** || [titleSize ->](dos-h0030-titlesize) |

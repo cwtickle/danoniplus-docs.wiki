@@ -21,7 +21,7 @@ We recommend specifying web fonts such as [Google Fonts](https://fonts.google.co
 <img src="https://user-images.githubusercontent.com/44026291/218242731-a8f5e3fd-4fb4-44ca-bece-1ba11cab5a5e.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/218242751-224c71bf-96de-4067-a63c-559fb8f5f830.png" width="50%">
 
 ### Related pages
-- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) Font setting for title character
+- [**titleFont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) Font setting for title character
 
 ### Changelog
 

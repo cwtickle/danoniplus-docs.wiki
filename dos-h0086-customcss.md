@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 
-| [<- customjs](dos-h0019-customjs) | **customcss** | [preloadImages ->](dos-h0021-preloadImages) |
+| [<- customJs](dos-h0019-customjs) | **customCss** | [preloadImages ->](dos-h0021-preloadImages) |
 
-## customcss
+## customCss (customcss)
 - Specify custom css file
 - **Common settings -> [g_presetObj.customCss](dos-s0002-customFile)**
 
@@ -33,6 +33,13 @@ it has the same meaning as the following definition.
 ```
 |customcss=init.css,special.css|
 ```
+
+#### Language-specific settings (Since ver32.7.0)
+
+|Common Setting|Language (En)|Language (Ja)|
+|----|----|----|
+|customCss|customCss**En**|customCss**Ja**|
+
 ### Related pages
 - [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 - [Common settings](dos_setting) &gt; [Custom file settings](dos-s0002-customFile)
@@ -41,6 +48,7 @@ it has the same meaning as the following definition.
 
 |Version|Change details|
 |----|----|
+|[v32.7.0](Changelog-latest#v3270-2023-07-17)|- Supports for camel notation designation.<br>- Support for language-specific settings.|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
 |[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Initial implementation|
 

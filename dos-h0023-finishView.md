@@ -23,7 +23,7 @@ If you want to turn off the combo display as well, use "danoni_custom.js" or oth
 |none||Disable full combo direction|
 
 ### Related pages
-- [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
+- [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 
 ### Changelog
 

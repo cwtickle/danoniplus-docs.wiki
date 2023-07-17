@@ -15,7 +15,7 @@
 ```
 
 ### Overview
-Enable/disable the use of the `titleanimation` and `titleanimationclass` chart settingss for animating the title character.
+Enable/disable the use of the `titleAnimation` and `titleAnimationClass` chart settingss for animating the title character.
 
 |Value|Default|Description|
 |----|----|----|
@@ -23,8 +23,8 @@ Enable/disable the use of the `titleanimation` and `titleanimationclass` chart s
 |true||Individual settings (specified directly by CSS)|
 
 ### Related pages
-- [titleanimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) Title animation setting
-- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) Title animation class setting
+- [titleAnimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) Title animation setting
+- [titleAnimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimationclass/_edit) Title animation class setting
 
 ### Changelog
 

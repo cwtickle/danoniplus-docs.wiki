@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
 
-| [<- titlesize](dos-h0030-titlesize) | **titlefont** | [titlegrd ->](dos-h0032-titlegrd) |
+| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd ->](dos-h0032-titlegrd) |
 
-## titlefont
+## titleFont (titlefont)
 - Font setting for title character
 
 ### Usage
@@ -34,15 +34,16 @@ Starting from ver17.3.0, it is possible to specify a font limited to the second 
 - [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) General screen fonts
 - [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) Title character's font size
 - [titlegrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) Gradient settings for title text and background arrows in title screen
-- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) Set X, Y coordinate position of title character
-- [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) Line spacing size for multiple lines of title text
+- [titlePos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) Set X, Y coordinate position of title character
+- [**titleLineHeight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) Line spacing size for multiple lines of title text
 
 ### Changelog
 
 |Version|Change details|
 |----|----|
+|[v32.7.0](Changelog-latest#v3270-2023-07-17)|- Supports for camel notation designation.|
 |[v29.3.0](Changelog-v29#v2930-2022-11-15)|- Support for language-specific settings|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|- Add second line font setting|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|- Initial implementation|
 
-| [<- titlesize](dos-h0030-titlesize) | **titlefont** | [titlegrd ->](dos-h0032-titlegrd) |
+| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd ->](dos-h0032-titlegrd) |

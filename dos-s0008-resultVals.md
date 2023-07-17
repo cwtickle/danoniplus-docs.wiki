@@ -27,7 +27,7 @@ g_presetObj.resultVals = {
 };
 ```
 
-- Definitions on customjs files
+- Definitions on customJs files
 ```javascript
 g_resultObj.exScores = 300;  // [exScore] is replaced by `300
 ```

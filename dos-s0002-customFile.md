@@ -15,7 +15,7 @@ g_presetObj.skinType = `light`;
 ```
 
 ### g_presetObj.customJs - Default custom JS files
--> Priority chart settings if specified : [customjs](dos-h0019-customjs)
+-> Priority chart settings if specified : [customJs](dos-h0019-customjs)
 - Multiple default custom JS files can be set up, separated by commas. 
 If a chart settings is specified, it will be overwritten. 
 The method of specifying the current directory, etc. is the same as that of the chart settings.
@@ -24,7 +24,7 @@ g_presetObj.customJs = `mainCustom.js,groupCustom.js`;
 ```
 
 ### g_presetObj.customCss - Default custom CSS files
--> Priority chart settings if specified : [customcss](dos-h0086-customcss)
+-> Priority chart settings if specified : [customCss](dos-h0086-customcss)
 - Multiple default custom CSS files can be set up, separated by commas. 
 If a chart settings is specified, it will be overwritten. 
 The method of specifying the current directory, etc. is the same as that of the chart settings.

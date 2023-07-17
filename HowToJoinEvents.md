@@ -77,7 +77,7 @@ Work comment    (Enter the comment at the time of publication)
 - There are no restrictions on submissions.
 - There tends to be a rush to submit just before the deadline.
 There is no need to submit in bulk. We recommend submitting your work as it is completed in order to reduce errors.
-- If you are going to make major changes using customjs, it is best to inform the event before completion.
+- If you are going to make major changes using customJs, it is best to inform the event before completion.
 
 ### 2. Until the work revision deadline
 - This will only be set for a few days after the work submission deadline has passed. No work can be added at this time.
