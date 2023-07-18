@@ -21,14 +21,15 @@
 - Changed the order and name of the chart details display.
 - Changed the display of "Velocity" and "DifLevel" in the chart details screen when the starting point of Freeze Arrow is valid.
 - Gauge settings are no longer initialized when Difficulty settings are changed if the same gauge settings are available.
+- Multilingual support for title display settings and custom function settings.
 
 ### 💡 Feature Updates
-- [v32.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.0) / [**v32.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0) / [**v32.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0) / [v32.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0) / [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0) / [v32.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.0) / [**v32.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0) / [**v32.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0) / [v32.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0) / [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
 - [ID Reference](./IdReferenceIndex)
-- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) / [customCreditWidth](./dos-h0083-customCreditWidth) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) / [settingUse](./dos-h0035-settingUse) )
+- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) / [customCreditWidth](./dos-h0083-customCreditWidth) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) / [settingUse](./dos-h0035-settingUse) / [titleSize](./dos-h0030-titlesize) / [titleFont](./dos-h0031-titlefont) / [titlegrd / titleArrowgrd](./dos-h0032-titlegrd) / [titlePos](./dos-h0033-titlepos) / [titleLineHeight](./dos-h0034-titlelineheight) / [titleAnimation](./dos-h0077-titleanimation) / [titleAnimationClass](./dos-h0079-titleanimationclass) / [customJs](./dos-h0019-customjs) / [customCss](./dos-h0086-customcss) )
 - Common setting file specification ( [Gauge settings](./dos-s0003-initialGauge) / [Option Enable](./dos-s0006-settingUse) )
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
