@@ -35,6 +35,6 @@ Default is `false` (not linked).
 
 |Version|Change details|
 |----|----|
-|[v11.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.1)|- Initial implementation|
+|[v11.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.2)|- Initial implementation|
 
 | [<- jdgPosReset](dos-h0065-jdgPosReset) | **bottomWordSet** | [wordAutoReverse ->](dos-h0069-wordAutoReverse) |
