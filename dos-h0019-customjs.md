@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 
-| [<- resultFormat](dos-h0072-resultFormat) || **customJs** | [customcss ->](dos-h0086-customcss) |
+| [<- resultFormat](dos-h0072-resultFormat) || **customJs** | [customCss ->](dos-h0086-customcss) |
 
 ## customJs (customjs)
 - Specify custom js file
@@ -61,4 +61,4 @@ it has the same meaning as the following definition.
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Change to refer to the same directory as the work page by specifying `(..)` at the beginning|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
-| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
+| [<- resultFormat](dos-h0072-resultFormat) || **customJs** | [customCss ->](dos-h0086-customcss) |
