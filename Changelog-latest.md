@@ -138,7 +138,7 @@
 ## 📔 Documentation
 - [About game system](./AboutGameSystem)
 - [ID Reference](./IdReferenceIndex)
-- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) / [customCreditWidth](./dos-h0083-customCreditWidth) )
+- Chart settings specification ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) / [customCreditWidth](./dos-h0083-customCreditWidth) / [titleSize](./dos-h0030-titlesize) / [titleFont](./dos-h0031-titlefont) / [titlegrd / titleArrowgrd](./dos-h0032-titlegrd) / [titlePos](./dos-h0033-titlepos) / [titleLineHeight](./dos-h0034-titlelineheight) / [titleAnimation](./dos-h0077-titleanimation) / [titleAnimationClass](./dos-h0079-titleanimationclass) / [customJs](./dos-h0019-customjs) / [customCss](./dos-h0086-customcss) )
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
