@@ -10,9 +10,9 @@
 
 ### Usage
 ```
-|titlesize=40|
-|titlesize=40,20|
-|titlesize=40$20|
+|titleSize=40|
+|titleSize=40,20|
+|titleSize=40$20|
 ```
 
 ### Overview
@@ -24,6 +24,7 @@ Starting from ver 3.5.0, the music title display has a maximum of two lines, and
 
 |Common Setting|Language (En)|Language (Ja)|
 |----|----|----|
+|titleSize|titleSize**En**|titleSize**Ja**|
 |titlesize|titlesize**En**|titlesize**Ja**|
 
 ### About music title text (default design)

@@ -10,8 +10,8 @@
 
 ### Usage
 ```
-|titlefont=Century,Meiryo UI|
-|titlefont=Century,Meiryo UI$Century Gothic,Meiryo UI|
+|titleFont=Century,Meiryo UI|
+|titleFont=Century,Meiryo UI$Century Gothic,Meiryo UI|
 ```
 
 ### Overview
@@ -25,6 +25,7 @@ Starting from ver17.3.0, it is possible to specify a font limited to the second 
 
 |Common Setting|Language (En)|Language (Ja)|
 |----|----|----|
+|titleFont|titleFont**En**|titleFont**Ja**|
 |titlefont|titlefont**En**|titlefont**Ja**|
 
 ### About music title text (default design)

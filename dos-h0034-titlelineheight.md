@@ -21,6 +21,7 @@ This value is ignored when "customTitleUse" is set to "false".
 
 |Common Setting|Language (En)|Language (Ja)|
 |----|----|----|
+|titleLineHeight|titleLineHeight**En**|titleLineHeight**Ja**|
 |titlelineheight|titlelineheight**En**|titlelineheight**Ja**|
 
 ### About music title text (default design)

@@ -10,7 +10,7 @@
 
 ### Usage
 ```
-|titleanimationclass=title|
+|titleAnimationClass=title|
 ```
 
 ### Overview

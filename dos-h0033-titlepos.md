@@ -10,8 +10,8 @@
 
 ### Usage
 ```
-|titlepos=-5,10|
-|titlepos=5,10$30,0|
+|titlePos=-5,10|
+|titlePos=5,10$30,0|
 ```
 
 ### Overview
@@ -26,6 +26,7 @@ The y-coordinate can be applied simultaneously with the "titleLineHeight".
 
 |Common Setting|Language (En)|Language (Ja)|
 |----|----|----|
+|titlePos|titlePos**En**|titlePos**Ja**|
 |titlepos|titlepos**En**|titlepos**Ja**|
 
 ### About music title text (default design)

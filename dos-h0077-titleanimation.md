@@ -10,7 +10,7 @@
 
 ### Usage
 ```
-|titleanimation=upToDown,120,0,linear$spinY,120,0|
+|titleAnimation=upToDown,120,0,linear$spinY,120,0|
 ```
 ### Overview
 Sets the animation method for the title character. You can set the second line by separating by "$".  

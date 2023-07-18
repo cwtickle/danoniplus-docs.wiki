@@ -16,7 +16,7 @@
 |titlegrd=0xffff99,0xffffff|
 |titlegrd=180deg,#9999ff,#ffffff$180deg,#ffff66,#888888,#ff9999|
 |titlegrd=90deg:#ffff99:#ffffff|
-|titlearrowgrd=#ffff99:#ffffff@radial-gradient|
+|titleArrowgrd=#ffff99:#ffffff@radial-gradient|
 ```
 
 ### Overview
@@ -42,6 +42,7 @@ When "customTitleUse" is set to `false`, this value is ignored.
 |----|----|----|
 |titlegrd|titlegrd**En**|titlegrd**Ja**|
 |titleArrowgrd|titleArrowgrd**En**|titleArrowgrd**Ja**|
+|titlearrowgrd|titlearrowgrd**En**|titlearrowgrd**Ja**|
 
 ### About music title text (default design)
 ![dos-h0030-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0030-01.png)
