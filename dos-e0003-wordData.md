@@ -114,8 +114,11 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Implementation of lyrics display for scroll extension setting (wordAlt_data)|
 |[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|- Implementation of lyrics display for reverse (wordRev_data)|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implemented comment line|
+|[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|- Support for multiple simultaneous drawing of the same frame.|
 |[v5.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0)|- Changed so that the number of frames to fade in and out of lyrics can be specified only for each set of line breaks (added a fourth item for lyric changes).|
+|[v5.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.4.0)|- Supports multiple levels of hierarchy.|
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|- Supports line break separations for each set, and arbitrarily changes the comma at the end of lines when line breaks are used.|
+|[v1.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.9.0)|- Supports left-align, center-align, and right-align settings.<br>Expanded lyrics display types from 2 to 4.|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
 | [< Color change](dos-e0002-colorData) | **Lyrics display** | [Background and mask motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |
