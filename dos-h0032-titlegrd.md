@@ -24,7 +24,7 @@
 |Chart settings|Description|
 |----|----|
 |titlegrd|Gradation of music title letters|
-|titlearrowgrd|Gradation of background arrows|
+|titleArrowgrd|Gradation of background arrows|
 
 You can set the gradation of the title text (background arrow) when the default music title display is used. 
 You can specify any number of them separated by commas. 
