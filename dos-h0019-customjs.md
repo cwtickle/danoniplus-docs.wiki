@@ -11,9 +11,9 @@
 
 ### Usage
 ```
-|customjs=danoni_custom.js,danoni_custom-0190.js|
-|customjs=danoni_custom.js,(..)special.js|  // The second refers to the same directory as the works page
-|customjs=*,special.js|  // The first applies the file specified in "g_presetObj.customJs"
+|customJs=danoni_custom.js,danoni_custom-0190.js|
+|customJs=danoni_custom.js,(..)special.js|  // The second refers to the same directory as the works page
+|customJs=*,special.js|  // The first applies the file specified in "g_presetObj.customJs"
 ```
 
 ### Overview
@@ -29,11 +29,11 @@ g_presetObj.customJs = `init.js,initX.js`;
 ```
 and if you specify the following in the chart settings,
 ```
-|customjs=*,special.js|
+|customJs=*,special.js|
 ```
 it has the same meaning as the following definition.
 ```
-|customjs=init.js,initX.js,special.js|
+|customJs=init.js,initX.js,special.js|
 ```
 
 #### Language-specific settings (Since ver32.7.0)
