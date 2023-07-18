@@ -11,8 +11,8 @@
 
 ### Usage
 ```
-|customcss=danoni_custom.css,(..)special.css| // The second refers to the same directory as the work page
-|customcss=*,special.css|  // The first applies the file specified in "g_presetObj.customCss"
+|customCss=danoni_custom.css,(..)special.css| // The second refers to the same directory as the work page
+|customCss=*,special.css|  // The first applies the file specified in "g_presetObj.customCss"
 ```
 ### Overview
 Specify a css file to be loaded separately from the existing css file. 
@@ -27,11 +27,11 @@ g_presetObj.customCss = `init.css`;
 ```
 and if you specify the following in the chart settings,
 ```
-|customcss=*,special.css|
+|customCss=*,special.css|
 ```
 it has the same meaning as the following definition.
 ```
-|customcss=init.css,special.css|
+|customCss=init.css,special.css|
 ```
 
 #### Language-specific settings (Since ver32.7.0)
@@ -39,9 +39,10 @@ it has the same meaning as the following definition.
 |Common Setting|Language (En)|Language (Ja)|
 |----|----|----|
 |customCss|customCss**En**|customCss**Ja**|
+|customcss|customcss**En**|customcss**Ja**|
 
 ### Related pages
-- [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
+- [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 - [Common settings](dos_setting) &gt; [Custom file settings](dos-s0002-customFile)
 
 ### Changelog
