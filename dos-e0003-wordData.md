@@ -98,6 +98,7 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 ### Related pages
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
 - [wordAutoReverse](dos-h0069-wordAutoReverse) [:pencil:](dos-h0069-wordAutoReverse/_edit) Setting for conditional reversal of lyrics display at reverse
+- [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) Setting to link the bottom lyric display position to the step zone position
 - [Background and mask motion (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
 
 ### Changelog
@@ -111,6 +112,7 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|- Support for changing the font size of lyrics display|
 |[v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0)|- Changed to conditionally display lyrics in upside-down position when reverse|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and depth|
+|[v11.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.2)|- Added setting for the lower lyrics display position to follow the step zone position.|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Implementation of lyrics display for scroll extension setting (wordAlt_data)|
 |[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|- Implementation of lyrics display for reverse (wordRev_data)|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implemented comment line|
