@@ -237,7 +237,7 @@ Specify in the form `{variable}`. Mathematical expressions can be inserted as lo
 |[v9.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.1.0)|- Added background and mask motion application order settings (similar to result motion)|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Result motion settings by chart are implemented.|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Result motion for failed attempts implemented.<br>- Implemented comment line|
-|[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|- Depth "ALL" (clear all) was implemented for display erasure.|
+|[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|- Support for multiple simultaneous drawing of the same frame.<br>- Depth "ALL" (clear all) was implemented for display erasure.|
 |[v7.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.6.0)|- Extended loop and frame jumps for title and result motions|
 |[v6.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.3.0)|- Implemented title motion (masktitle_data), result motion (backresult_data, maskresult_data)<br>- Implementation of background and mask motion for reverse (backRev_data, maskRev_data)|
 |[v4.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.7.0)|- Implemented loop and frame jump for title motion (backtitle_data)|
