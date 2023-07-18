@@ -112,7 +112,7 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|- Support for changing the font size of lyrics display|
 |[v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0)|- Changed to conditionally display lyrics in upside-down position when reverse|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Supports mathematical notation in terms of number of frames and depth|
-|[v11.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.2)|- Added setting for the lower lyrics display position to follow the step zone position.|
+|[v11.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.2)|- Added setting for the bottom lyrics display position to follow the step zone position.|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|- Implementation of lyrics display for scroll extension setting (wordAlt_data)|
 |[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|- Implementation of lyrics display for reverse (wordRev_data)|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|- Implemented comment line|
