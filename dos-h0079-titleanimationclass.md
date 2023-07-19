@@ -5,7 +5,7 @@
 
 | [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** || [autoSpread ->](dos-h0089-autoSpread) |
 
-## titleAnimationClass (titleAnimationClass)
+## titleAnimationClass (titleanimationclass)
 - Title character animation class setting
 
 ### Usage
