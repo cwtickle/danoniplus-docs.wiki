@@ -90,8 +90,8 @@ Settings that are frequently used or may be used at key points are bolded.
 - [**resultFormat**](dos-h0072-resultFormat) ([🔧](dos-s0008-resultVals)) [:pencil:](dos-h0072-resultFormat/_edit) Result data Format setting
 
 ## 🏙 Importing custom data
-- [**customJs**](dos-h0019-customjs) (🌎) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
-- [customCss](dos-h0086-customcss) (🌎) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0086-customcss/_edit) Specify custom css file
+- [**customJs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile), 🌎) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
+- [customCss](dos-h0086-customcss) ([🔧](dos-s0002-customFile), 🌎) [:pencil:](dos-h0086-customcss/_edit) Specify custom css file
 - [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) Preload image file settings
 - [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) Auto loading settings for image files
 - [**skinType**](dos-h0054-skinType) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0054-skinType/_edit) Skin setting
