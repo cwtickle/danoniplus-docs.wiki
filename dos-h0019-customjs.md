@@ -41,6 +41,7 @@ it has the same meaning as the following definition.
 |Common Setting|Language (En)|Language (Ja)|
 |----|----|----|
 |customJs|customJs**En**|customJs**Ja**|
+|customjs|customjs**En**|customjs**Ja**|
 
 ### Related pages
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) Enable/disable a set of buttons on the title screen
