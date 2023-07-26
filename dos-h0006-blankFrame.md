@@ -28,7 +28,7 @@ If the time until the music starts is long, a small adjustment can be made by de
 
 |Version|Change details|
 |----|----|
-|[v32.1.0](./Changelog-latest#v3210-2023-05-13)|- Changed to be able to specify by chart with "$" delimiters.|
+|[v32.1.0](./Changelog-v32#v3210-2023-05-13)|- Changed to be able to specify by chart with "$" delimiters.|
 |[v1.0.0<br>(v0.42.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
 | [<- startFrame](dos-h0005-startFrame) | **blankFrame** | [endFrame ->](dos-h0007-endFrame) |

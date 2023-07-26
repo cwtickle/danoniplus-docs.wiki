@@ -49,7 +49,7 @@ it has the same meaning as the following definition.
 
 |Version|Change details|
 |----|----|
-|[v32.7.0](Changelog-latest#v3270-2023-07-17)|- Supports for camel notation designation.<br>- Support for language-specific settings.|
+|[v32.7.0](Changelog-v32#v3270-2023-07-17)|- Supports for camel notation designation.<br>- Support for language-specific settings.|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
 |[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Initial implementation|
 

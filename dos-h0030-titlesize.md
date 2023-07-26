@@ -43,7 +43,7 @@ Starting from ver 3.5.0, the music title display has a maximum of two lines, and
 
 |Version|Change details|
 |----|----|
-|[v32.7.0](Changelog-latest#v3270-2023-07-17)|- Supports for camel notation designation.|
+|[v32.7.0](Changelog-v32#v3270-2023-07-17)|- Supports for camel notation designation.|
 |[v29.3.0](Changelog-v29#v2930-2022-11-15)|- Support for language-specific settings|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|- Support for two lines of title title display with $ separator|
 |[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|- Implemented two-line support for music title display. Changed to be able to specify each line size by separating them with a comma.|

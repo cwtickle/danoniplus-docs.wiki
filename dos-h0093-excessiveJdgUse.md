@@ -26,6 +26,6 @@
 
 |Version|Change details|
 |----|----|
-|[v32.5.0](Changelog-latest#v3250-2023-06-24)|- Initial implementation|
+|[v32.5.0](Changelog-v32#v3250-2023-06-24)|- Initial implementation|
 
 | [<- frzAttempt](dos-h0038-frzAttempt) | **excessiveJdgUse** || [readyDelayFrame ->](dos-h0052-readyDelayFrame) |

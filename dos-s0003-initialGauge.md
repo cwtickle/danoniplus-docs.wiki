@@ -93,7 +93,7 @@ g_presetObj.excessiveJdgUse = `false`;
 
 |Version|Change details|
 |----|----|
-|[v32.5.0](Changelog-latest#v3250-2023-06-24)|- Implemented default setting of excessive miss judgment (g_presetObj.excessiveJdgUse)|
+|[v32.5.0](Changelog-v32#v3250-2023-06-24)|- Implemented default setting of excessive miss judgment (g_presetObj.excessiveJdgUse)|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetGauge -> g_presetObj.gauge<br>　- g_presetGaugeCustom -> g_presetObj.gaugeCustom<br>　- g_presetGaugeList -> g_presetObj.gaugeList|
 |[v19.1.0](Changelog-v19#v1910-2021-01-18)|- Implemented custom gauge list (g_presetGaugeList)|
 |[v9.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.2)|- Update contents of default non-default gauge value (g_presetGaugeCustom) - with variable life limits due to the implementation of custom gauges|

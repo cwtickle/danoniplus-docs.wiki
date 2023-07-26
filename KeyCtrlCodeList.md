@@ -128,6 +128,6 @@
 
 |Version|Change details|
 |----|----|
-|[v32.0.0](./Changelog-latest#v3200-2023-05-07)|- Separated left and right key assignments for Shift, Ctrl, and Alt keys.<br>- Added aliases for keys with different correspondence from Japanese keyboard (Quote, BracketLeft, BracketRight, Backslash, Equal).|
+|[v32.0.0](./Changelog-v32#v3200-2023-05-07)|- Separated left and right key assignments for Shift, Ctrl, and Alt keys.<br>- Added aliases for keys with different correspondence from Japanese keyboard (Quote, BracketLeft, BracketRight, Backslash, Equal).|
 |[v31.4.0](./Changelog-v31#v3140-2023-04-08)|- "KeyboardEvent.code" values and abbreviation names can be used for key assignment settings.|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|- Migrate internal settings from "KeyBoardEvent.keyCode" to "KeyBoardEvent.code".<br>(Only conventional key codes can be specified at this point)|

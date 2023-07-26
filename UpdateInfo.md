@@ -5,7 +5,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v32 ([Changelog](./Changelog-latest))
+## ⭐ v32 ([Changelog](./Changelog-v32))
 - Separate left and right key assignments for Shift, Ctrl, and Alt keys.
 - Enhanced abbreviation specification for custom key definitions.
 - Added the ability to refer to the default processing of buttons.

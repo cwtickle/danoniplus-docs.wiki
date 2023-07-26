@@ -36,7 +36,7 @@ This value is ignored when "customTitleUse" is set to "false".
 
 |Version|Change details|
 |----|----|
-|[v32.7.0](Changelog-latest#v3270-2023-07-17)|- Supports for camel notation designation.|
+|[v32.7.0](Changelog-v32#v3270-2023-07-17)|- Supports for camel notation designation.|
 |[v29.3.0](Changelog-v29#v2930-2022-11-15)|- Support for language-specific settings|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|- Initial implementation|
 

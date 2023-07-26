@@ -35,9 +35,9 @@ Select from "Density", "Velocity", or "DifLevel" and separate multiple items wit
 
 |Version|Change details|
 |----|----|
-|[v32.7.0](./Changelog-latest#v3270-2023-07-17)|- Supports for "chartDetailUse" spcification (usage is the same as "scoreDetailUse").|
-|[v32.5.0](./Changelog-latest#v3250-2023-06-24)|- Added velocity change graph and chart information setting names (Velocity, DifLevel)|
-|[v32.2.0](./Changelog-latest#v3220-2023-05-21)|- Added settings to show/hide chart details by child screens|
+|[v32.7.0](./Changelog-v32#v3270-2023-07-17)|- Supports for "chartDetailUse" spcification (usage is the same as "scoreDetailUse").|
+|[v32.5.0](./Changelog-v32#v3250-2023-06-24)|- Added velocity change graph and chart information setting names (Velocity, DifLevel)|
+|[v32.2.0](./Changelog-v32#v3220-2023-05-21)|- Added settings to show/hide chart details by child screens|
 |[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|- Initial implementation|
 
 | [<- difSelectorUse](dos-h0051-difSelectorUse) | **scoreDetailUse** | [settingUse ->](dos-h0035-settingUse) |

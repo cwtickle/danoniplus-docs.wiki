@@ -40,7 +40,7 @@ Therefore, if you apply CSS animation directly to `lblmusicTitle`, both settings
 
 |Version|Change details|
 |----|----|
-|[v32.7.0](Changelog-latest#v3270-2023-07-17)|- Supports for camel notation designation.<br>- Support for language-specific settings.|
+|[v32.7.0](Changelog-v32#v3270-2023-07-17)|- Supports for camel notation designation.<br>- Support for language-specific settings.|
 |[v18.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0)|- Add a fourth element (animation method)|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Initial implementation|
 
