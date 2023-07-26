@@ -1,6 +1,6 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)** 
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v32)** 
 
-[**<- v33**](./Changelog-latest) | **v32** | [**v31 ->**](./Changelog-v31)  
+[**<- v33**](./Changelog-v32) | **v32** | [**v31 ->**](./Changelog-v31)  
 (**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
@@ -8,9 +8,9 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.7.0/danoni_main.js)|**v32.7.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.1/danoni_constants.js)|[v32.6.1](./Changelog-latest#v3261-2023-07-08)|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.0/danoni_main.css)|[v32.6.0](./Changelog-latest#v3260-2023-06-30)|
-|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.5.0/skin_css.zip)|[v32.5.0](./Changelog-latest#v3250-2023-06-24)|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.1/danoni_constants.js)|[v32.6.1](./Changelog-v32#v3261-2023-07-08)|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.0/danoni_main.css)|[v32.6.0](./Changelog-v32#v3260-2023-06-30)|
+|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.5.0/skin_css.zip)|[v32.5.0](./Changelog-v32#v3250-2023-06-24)|
 
 <details>
 <summary>Changed file list before v31</summary>
@@ -88,7 +88,7 @@
 
 ## v32.2.2 ([2023-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.2...master#files_bucket)
-- 🐞 **B)** Fixed an issue where "blankFrame" was not properly reflected when "blankFrame" was not specified. ( PR [#1494](https://github.com/cwtickle/danoniplus/pull/1494) ) <- :boom: [**v32.1.0**](./Changelog-latest#v3210-2023-05-13)
+- 🐞 **B)** Fixed an issue where "blankFrame" was not properly reflected when "blankFrame" was not specified. ( PR [#1494](https://github.com/cwtickle/danoniplus/pull/1494) ) <- :boom: [**v32.1.0**](./Changelog-v32#v3210-2023-05-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.2.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.2.1...v32.2.2#files_bucket)
@@ -97,7 +97,7 @@
 ## v32.2.1 ([2023-05-25](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.1...master#files_bucket)
 - 🛠️ Changed the notation of overall acceleration and individual acceleration in the graph of speed change when there is no speed change. ( PR [#1492](https://github.com/cwtickle/danoniplus/pull/1492) )
-- 🐞 **C)** Fixed an issue where the cursor does not move when the Q key is pressed on the chart details screen. ( PR [#1491](https://github.com/cwtickle/danoniplus/pull/1491) ) <- :boom: [**v32.2.0**](./Changelog-latest#v3220-2023-05-21)
+- 🐞 **C)** Fixed an issue where the cursor does not move when the Q key is pressed on the chart details screen. ( PR [#1491](https://github.com/cwtickle/danoniplus/pull/1491) ) <- :boom: [**v32.2.0**](./Changelog-v32#v3220-2023-05-21)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.2.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.2.0...v32.2.1#files_bucket)
@@ -142,4 +142,4 @@
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
-[**<- v33**](./Changelog-latest) | **v32** | [**v31 ->**](./Changelog-v31)  
+[**<- v33**](./Changelog-v32) | **v32** | [**v31 ->**](./Changelog-v31)  
