@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v32)** 
 
-[**<- v33**](./Changelog-v32) | **v32** | [**v31 ->**](./Changelog-v31)  
+[**<- v33**](./Changelog-latest) | **v32** | [**v31 ->**](./Changelog-v31)  
 (**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
@@ -26,7 +26,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## v32.7.0 ([2023-07-17](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.7.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.7.0/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.7.0...support/v32#files_bucket)
 - ⭐ Multilingual support for title display settings and custom function settings. ( PR [#1517](https://github.com/cwtickle/danoniplus/pull/1517) )
 - 🛠️ Refactoring source code. ( PR [#1516](https://github.com/cwtickle/danoniplus/pull/1516) )
 
@@ -35,7 +35,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.7.0/js/danoni_main.js)
 
 ## v32.6.1 ([2023-07-08](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.6.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.6.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.6.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.6.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.6.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.6.1/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.6.1...support/v32#files_bucket)
 - 🛠️ Assign shortcut keys to "Excessive" settings. ( PR [#1512](https://github.com/cwtickle/danoniplus/pull/1512) )
 - 🛠️ Added dynamic deletion of "g_attrObj" value when an arrow or freeze arrow is deleted. ( PR [#1514](https://github.com/cwtickle/danoniplus/pull/1514) )
 - 🛠️ Refactoring source code. ( PR [#1514](https://github.com/cwtickle/danoniplus/pull/1514) )
@@ -45,7 +45,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.6.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.6.1/js/lib/danoni_constants.js)
 
 ## v32.6.0 ([2023-06-30](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.6.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.6.0/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.6.0...support/v32#files_bucket)
 - ⭐ Changed the display of "Velocity" and "DifLevel" in the chart details screen when the starting point of Freeze Arrow is valid. ( PR [#1508](https://github.com/cwtickle/danoniplus/pull/1508) )
 - ⭐ Gauge settings are no longer initialized when Difficulty settings are changed if the same gauge settings are available. ( PR [#1509](https://github.com/cwtickle/danoniplus/pull/1509) )
 
@@ -54,7 +54,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.6.0/js/danoni_main.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v32.6.0/css/danoni_main.css)
 
 ## v32.5.0 ([2023-06-24](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.5.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.5.0/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.5.0...support/v32#files_bucket)
 - ⭐ Implemented excessive miss judgment. ( PR [#1503](https://github.com/cwtickle/danoniplus/pull/1503), [#1505](https://github.com/cwtickle/danoniplus/pull/1505), [#1506](https://github.com/cwtickle/danoniplus/pull/1506) )
 - ⭐ Changed the order and name of the chart details display. ( PR [#1504](https://github.com/cwtickle/danoniplus/pull/1504) )
 
@@ -65,7 +65,7 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/49dcfddd-29b5-4280-9cd3-fe5be17b0693" width="60%">
 
 ## v32.4.0 ([2023-06-09](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.4.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.4.0/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.4.0...support/v32#files_bucket)
 - ⭐ Added "Accuracy" to gauge details on settings screen. ( PR [#1500](https://github.com/cwtickle/danoniplus/pull/1500), [#1502](https://github.com/cwtickle/danoniplus/pull/1502), Issue [#744](https://github.com/cwtickle/danoniplus/pull/744) )
 - ⭐ Changed to always display actual values for the amount of recovery and damage displayed in the gauge details on the settings screen. ( PR [#1500](https://github.com/cwtickle/danoniplus/pull/1500) )
 
@@ -76,7 +76,7 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/d923f11c-9f60-457d-98fb-73f25d8a9923" width="60%">
 
 ## v32.3.0 ([2023-06-02](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.3.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.3.0/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.3.0...support/v32#files_bucket)
 - ⭐ Changed default shuffle group for 9Akey, 11ikey, 17key. ( PR [#1497](https://github.com/cwtickle/danoniplus/pull/1497) )
 - ⭐ Changed default color group for 17key. ( PR [#1497](https://github.com/cwtickle/danoniplus/pull/1497) )
 - 🐞 **C)** Fixed an issue with "customCreditWidth" in chart settings. ( PR [#1496](https://github.com/cwtickle/danoniplus/pull/1496) ) <- :boom: [**v23.4.0**](./Changelog-v23#v2340-2021-10-02)
@@ -87,7 +87,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.3.0/js/lib/danoni_constants.js)<br>❤️ MFV2 (@MFV2)
 
 ## v32.2.2 ([2023-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.2))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.2...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.2/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.2...support/v32#files_bucket)
 - 🐞 **B)** Fixed an issue where "blankFrame" was not properly reflected when "blankFrame" was not specified. ( PR [#1494](https://github.com/cwtickle/danoniplus/pull/1494) ) <- :boom: [**v32.1.0**](./Changelog-v32#v3210-2023-05-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.2.2)
@@ -95,7 +95,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.2.2/js/danoni_main.js)<br>❤️ MFV2 (@MFV2)
 
 ## v32.2.1 ([2023-05-25](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.1/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.1...support/v32#files_bucket)
 - 🛠️ Changed the notation of overall acceleration and individual acceleration in the graph of speed change when there is no speed change. ( PR [#1492](https://github.com/cwtickle/danoniplus/pull/1492) )
 - 🐞 **C)** Fixed an issue where the cursor does not move when the Q key is pressed on the chart details screen. ( PR [#1491](https://github.com/cwtickle/danoniplus/pull/1491) ) <- :boom: [**v32.2.0**](./Changelog-v32#v3220-2023-05-21)
 
@@ -104,7 +104,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.2.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.2.1/js/lib/danoni_constants.js)
 
 ## v32.2.0 ([2023-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.0/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.0...support/v32#files_bucket)
 - ⭐ Added display of average value of speed change in speed change graph. ( PR [#1489](https://github.com/cwtickle/danoniplus/pull/1489) )
 - ⭐ Support for partial display of chart details screen. ( PR [#1487](https://github.com/cwtickle/danoniplus/pull/1487) )
 - ⭐ Shuffle option "Asym-Mirror" extended and renamed "X-Mirror". ( PR [#1488](https://github.com/cwtickle/danoniplus/pull/1488) )
@@ -116,7 +116,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.2.0/js/lib/danoni_constants.js)
 
 ## v32.1.0 ([2023-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.1.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.1.0/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.1.0...support/v32#files_bucket)
 - ⭐ Added the ability to refer to the default processing of buttons. ( PR [#1485](https://github.com/cwtickle/danoniplus/pull/1485) )
 - ⭐ Supported "blankFrame" setting (number of blank frames before the start of the music) for each chart. ( PR [#1484](https://github.com/cwtickle/danoniplus/pull/1484) )
 
@@ -125,7 +125,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.1.0/js/danoni_main.js)
 
 ## v32.0.0 ([2023-05-07](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.0.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.0.0/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.0.0...support/v32#files_bucket)
 - ⭐ Separate left and right key assignments for Shift, Ctrl, and Alt keys. ( PR [#1481](https://github.com/cwtickle/danoniplus/pull/1481) )
 - 🛠️ Enhanced abbreviation specification for custom key definitions. ( PR [#1480](https://github.com/cwtickle/danoniplus/pull/1480), [#1481](https://github.com/cwtickle/danoniplus/pull/1481), [#1482](https://github.com/cwtickle/danoniplus/pull/1482) )
 
@@ -142,4 +142,4 @@
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
-[**<- v33**](./Changelog-v32) | **v32** | [**v31 ->**](./Changelog-v31)  
+[**<- v33**](./Changelog-latest) | **v32** | [**v31 ->**](./Changelog-v31)  
