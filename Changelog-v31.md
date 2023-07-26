@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v31)** 
 
-[**<- v32**](Changelog-latest) | **v31** | [**v30 ->**](Changelog-v30)  
+[**<- v32**](Changelog-v32) | **v31** | [**v30 ->**](Changelog-v30)  
 (**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
 
 ## 🔃 Files changed (v31)
@@ -32,7 +32,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.7.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.7.2...v31.7.3#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.7.3/js/danoni_main.js)
-/ 🎣 [**v32.3.0**](./Changelog-latest#v3230-2023-06-02)
+/ 🎣 [**v32.3.0**](./Changelog-v32#v3230-2023-06-02)
 
 ## v31.7.2 ([2023-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.7.2/total)](https://github.com/cwtickle/danoniplus/archive/v31.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.7.2/support/v31?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.7.2...support/v24#files_bucket) 
@@ -41,7 +41,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.7.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.7.1...v31.7.2#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.7.2/js/danoni_main.js)
-/ 🎣 [**v32.3.0**](./Changelog-latest#v3230-2023-06-02)
+/ 🎣 [**v32.3.0**](./Changelog-v32#v3230-2023-06-02)
 
 ----
 
@@ -161,4 +161,4 @@
 - Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) / [keyRetry](./dos-h0039-keyRetry) / [keyTitleBack](./dos-h0040-keyTitleBack) )
 - [Screen effects specification](./dos_effect)
 
-[**<- v32**](Changelog-latest) | **v31** | [**v30 ->**](Changelog-v30)  
+[**<- v32**](Changelog-v32) | **v31** | [**v30 ->**](Changelog-v30)  
