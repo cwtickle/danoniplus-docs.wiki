@@ -6,6 +6,9 @@ We will include the information so that you can deal with the situation even in 
 - This is information about defects in the last version at the end of the update.  
 Earlier versions may still have other defects.
 
+## v30
+- (Nothing)
+
 ## v28
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
@@ -31,6 +34,9 @@ Earlier versions may still have other defects.
 - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop. -> ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 - If the chart data value is extremely small, the baseFrame value will be out of sync. -> ( [v28.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1348) )
 - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged. -> ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
+
+## v24
+- (Nothing)
 
 ## v23
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
