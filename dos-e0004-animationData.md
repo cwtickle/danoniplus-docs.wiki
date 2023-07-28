@@ -2,7 +2,7 @@
 
 [^ Return to Screen effects specification](dos_effect)
 
-| [< Lyrics display](dos-e0003-wordData) | **Background and mask motion** | [Arrow and freeze-arrow motion >](dos-e0005-motionData) |
+| [< Lyrics display](dos-e0003-wordData) | **Background and mask motion** | [CSS skin change >](dos-e0008-styleData) |
 
 ## Background and mask motion (back_data, mask_data)
 ### Overview
@@ -245,4 +245,4 @@ Specify in the form `{variable}`. Mathematical expressions can be inserted as lo
 |[v4.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.0)|- Implemented mask display (mask_data)|
 |[v1.0.0<br>(v0.67.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|Background display (back_data) Initial implementation|
 
-| [< Lyrics display](dos-e0003-wordData) | **Background and mask motion** | [Arrow and freeze-arrow motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0005-motionData) |
+| [< Lyrics display](dos-e0003-wordData) | **Background and mask motion** | [CSS skin change >](dos-e0008-styleData) |
