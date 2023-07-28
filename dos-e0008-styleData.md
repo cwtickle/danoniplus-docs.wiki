@@ -94,6 +94,188 @@
 |7|styleresult2_data|Second chart of result (cleared, language **not** specified)|
 |8|styleresult_data|First chart of result (cleared, language **not** specified)|
 
+### List of CSS custom properties and default values
+```css
+:root {
+	/* background */
+	--background: linear-gradient(#000000, #222222);
+
+	/* common color of titles */
+	--title-base: #cccccc;
+
+	/* screen title colors */
+	--title-dancing-x: #6666ff;
+	--title-onigiri-x: #ff6666;
+	--title-star-x: #ffff66;
+	--title-display-x: #ffff66;
+
+	/* Size on title screen */
+	--title-siz-x: 40px;
+
+	/* colors by settings */
+	--settings-difficulty-x: #ff9999;
+	--settings-speed-x: #ffff99;
+	--settings-motion-x: #eeff99;
+	--settings-scroll-x: #ddff99;
+	--settings-shuffle-x: #99ff99;
+	--settings-autoPlay-x: #99ffbb;
+	--settings-gauge-x: #99ffdd;
+	--settings-adjustment-x: #99ffff;
+	--settings-fadein-x: #99eeff;
+	--settings-volume-x: #99ddff;
+	--settings-appearance-x: #cc99ff;
+	--settings-opacity-x: #ee99ff;
+	--settings-hitPosition-x: #ff99ff;
+
+	/* Background of chart selection section */
+	--settings-difselector: #111111;
+
+	/* Color when setting disabled */
+	--settings-disabled-x: #666666;
+
+	/* Fadein bar */
+	--settings-fadeinBar-x: #ffffff;
+
+	/* gauge settings */
+	--settings-lifeVal-x: #ff9966;
+
+	/* gauge's border */
+	--settings-gaugeTable-x: #666666;
+
+	/* related keyconfig */
+	--keyconfig-warning-x: #ffff99;
+	--keyconfig-imgType-x: #99ddff;
+	--keyconfig-colorType-x: #ffdd99;
+	--keyconfig-changekey-x: #ffff00;
+	--keyconfig-defaultkey-x: #99ccff;
+
+	/* judgment */
+	--common-ii-x: #66ffff;
+	--common-shakin-x: #99ff99;
+	--common-matari-x: #ff9966;
+	--common-shobon-x: #ccccff;
+	--common-uwan-x: #ff9999;
+	--common-kita-x: #ffff99;
+	--common-iknai-x: #99ff66;
+	--common-combo-x: #ffffff;
+	--common-score-x: #ffffff;
+
+	/* stepzone */
+	--main-stepKeyDown: #66ffff;
+	--main-stepDefault: #999999;
+	--main-stepDummy: #777777;
+	--main-stepIi: var(--common-ii-x);
+	--main-stepShakin: var(--common-shakin-x);
+	--main-stepMatari: var(--common-matari-x);
+	--main-stepShobon: var(--common-shobon-x);
+	--main-stepExcessive: #ffff99;
+	--main-objStepShadow: #000000;
+	--main-objFrzShadow: #000000;
+	--main-frzHitTop: #ffffff;
+
+	/* lifegauge */
+	--life-max: #444400;
+	--life-cleared: #004444;
+	--life-failed: #444444;
+
+	/* lifegauge main */
+	--life-background: #222222;
+	--life-bg-border: #555555;
+	--life-color-border-x: #cccccc;
+
+	/* result screen */
+	--result-lbl-x: #999999;
+	--result-style-x: #cccccc;
+
+	--result-playwindow-x: solid 0.5px #666666;
+	--result-score-x: #ffffff;
+	--result-scoreHiBracket-x: #999999;
+	--result-scoreHi-x: #cccccc;
+	--result-scoreHiPlus-x: #ffff99;
+	--result-noRecord-x: #999999;
+
+	--result-allPerfect-x: #ffffff;
+	--result-perfect-x: #ffffcc;
+	--result-fullCombo-x: #66ffff;
+	--result-cleared-x: #ffff66;
+	--result-failed-x: #ff6666;
+
+	/* Size of text displaying Cleared/Failed on the results screen */
+	--result-siz-window-x: 80px;
+
+	/* Button */
+	/* Click Here */
+	--button-bg-start: #333333;
+	--button-color-start-x: #ffffff;
+	--button-bgHover-start: #666666;
+	--button-colorHover-start-x: #ffffff;
+
+	/* Common */
+	--button-bg-default: #111111;
+	--button-color-default-x: #ffffff;
+	--button-bgHover-default: #666666;
+	--button-colorHover-default-x: #ffffff;
+
+	/* Common (Transparent background) */
+	--button-bg-defaultNo: #00000000;
+	--button-bgHover-defaultNo: #666666;
+
+	/* Mini-button for setting */
+	--button-bg-mini: #333333;
+	--button-color-mini-x: #ffffff;
+	--button-bgHover-mini: #999900;
+	--button-colorHover-mini-x: #ffffff;
+
+	/* Back button */
+	--button-bg-back: #111133;
+	--button-color-back-x: #cccccc;
+	--button-bgHover-back: #000099;
+	--button-colorHover-back-x: #cccccc;
+
+	/* Settings button */
+	--button-bg-setting: #333311;
+	--button-color-setting-x: #ffffff;
+	--button-bgHover-setting: #999900;
+	--button-colorHover-setting-x: #ffffff;
+
+	/* Play button */
+	--button-bg-next: #331111;
+	--button-color-next-x: #ffffff;
+	--button-bgHover-next: #990000;
+	--button-colorHover-next-x: #ffffff;
+
+	/* Reset button */
+	--button-bg-reset: #113311;
+	--button-color-reset-x: #ffffff;
+	--button-bgHover-reset: #009900;
+	--button-colorHover-reset-x: #ffffff;
+
+	/* SNS button */
+	--button-bg-tweet: #113333;
+	--button-color-tweet-x: #ffffff;
+	--button-bgHover-tweet: #009999;
+	--button-colorHover-tweet-x: #ffffff;
+
+	/* ON/OFF button */
+	--button-color-off-x: #666666;
+	--button-border-off-x: #000000 #333333;
+	--button-color-on-x: #ffffff;
+	--button-border-on-x: #000000 #cccccc;
+
+	/* ON/OFF button for Reverse */
+	--button-color-offRev-x: #cccccc;
+	--button-border-offRev-x: #000000 #999999;
+	--button-color-onRev-x: #ffffff;
+	--button-border-onRev-x: #000000 #ddff99;
+
+	/* ON/OFF button for disabled */
+	--button-bg-offDisabled: #333333;
+	--button-color-offDisabled-x: #999999;
+	--button-bg-onDisabled: #009999;
+	--button-color-onDisabled-x: #ffffff;
+}
+```
+
 ### Related pages
 - [Gradation specification](./dos-c0001-gradation)
 
