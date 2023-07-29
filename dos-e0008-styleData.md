@@ -104,10 +104,10 @@
 	--title-base: #cccccc;
 
 	/* screen title colors */
-	--title-dancing-x: #6666ff;
-	--title-onigiri-x: #ff6666;
-	--title-star-x: #ffff66;
-	--title-display-x: #ffff66;
+	--title-dancing: #6666ff;
+	--title-onigiri: #ff6666;
+	--title-star: #ffff66;
+	--title-display: #ffff66;
 
 	/* Size on title screen */
 	--title-siz-x: 40px;
@@ -140,7 +140,9 @@
 	--settings-lifeVal-x: #ff9966;
 
 	/* gauge's border */
-	--settings-gaugeTable-x: #666666;
+	--settings-bc-gaugeTable: #666666;
+	--settings-slice-gaugeTable-x: 1;
+	--settings-border-gaugeTable-x: 1px;
 
 	/* related keyconfig */
 	--keyconfig-warning-x: #ffff99;
@@ -187,18 +189,21 @@
 	--result-lbl-x: #999999;
 	--result-style-x: #cccccc;
 
-	--result-playwindow-x: solid 0.5px #666666;
+	--result-bc-playwindow: #666666;
+	--result-slice-playwindow-x: 1;
+	--result-border-playwindow-x: 1px;
+
 	--result-score-x: #ffffff;
 	--result-scoreHiBracket-x: #999999;
 	--result-scoreHi-x: #cccccc;
 	--result-scoreHiPlus-x: #ffff99;
 	--result-noRecord-x: #999999;
 
-	--result-allPerfect-x: #ffffff;
-	--result-perfect-x: #ffffcc;
-	--result-fullCombo-x: #66ffff;
-	--result-cleared-x: #ffff66;
-	--result-failed-x: #ff6666;
+	--result-allPerfect: #ffffff;
+	--result-perfect: #ffffcc;
+	--result-fullCombo: #66ffff;
+	--result-cleared: #ffff66;
+	--result-failed: #ff6666;
 
 	/* Size of text displaying Cleared/Failed on the results screen */
 	--result-siz-window-x: 80px;
