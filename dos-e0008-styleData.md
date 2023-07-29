@@ -308,6 +308,7 @@
 ```
 
 ### Related pages
+- [CSS skin specification](./AboutSkin)
 - [Gradation specification](./dos-c0001-gradation)
 
 ### Changelog
