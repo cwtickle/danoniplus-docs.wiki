@@ -115,7 +115,7 @@ In addition to specifying the property name in the skin css file, it is also pos
 |--life-bg-border|.life_BorderColor|background||
 |--life-color-border-x|.life_BorderColor|color||
 
-### Result
+### Judgment and Result
 ```
 |--common-ii=pink|
 |--result-bc-playwindow=#666666:#ffff99:#6666ff|
