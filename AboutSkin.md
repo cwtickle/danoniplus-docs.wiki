@@ -137,6 +137,12 @@ In addition to specifying the property name in the skin css file, it is also pos
 |--common-iknai|.common_iknai|**background**|Before v32, color|
 |--common-combo|.common_combo|**background**|Before v32, color|
 |--common-score-x|.common_score|color||
+|--common-comboJ|.common_comboJ|background|Default is `--common-kita`|
+|--common-comboFJ|.common_comboFJ|background|Default is `--common-ii`|
+|--common-diffFast|.common_diffFast|background|Default is `--common-matari`|
+|--common-diffSlow|.common_diffSlow|background|Default is `--common-shobon`|
+|--common-estAdj|.common_estAdj|background|Default is `--common-shakin`|
+|--common-excessive|.common_excessive|background|Default is `--common-kita`|
 |--result-bc-playwindow|.result_PlayDataWindow|border-image|Color of play setting display frame on results screen (gradient possible)|
 |--result-slice-playwindow-x|.result_PlayDataWindow|border-image|Range of use of the play setting display frame on the results screen (border-image-slice)|
 |--result-border-playwindow-x|.result_PlayDataWindow|border-image|Play settings display frame color on the results screen, settings other than border-image-slice|
