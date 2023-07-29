@@ -8,7 +8,7 @@
 
 ## 設定可能項目一覧
 - Starting from ver33, it can be changed by specifying the custom property name directly.
-In addition to specifying the property name in the skin css file, it is also possible to change it directly by specifying the custom property name in the chart header.
+In addition to specifying the property name in the skin css file, it is also possible to change it directly by specifying the custom property name in the chart settings.
 - If the setting attribute is "background", gradient or image files can be used to specify the color.
 
 ### Background and title screen
