@@ -5,6 +5,19 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v33 ([Changelog](./Changelog-latest))
+- Implemented the ability to temporarily change CSS skins.
+- Gradient specifications have been extended to include more than just gradients.
+- Separate CSS classes for combo display, Fast, Slow, Estimated Adjustment, Excessive display, chart detail screen background, chart selector screen background.
+
+### 💡 Feature Updates
+- [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+
+### 📔 Documentation
+- [CSS skin specification](./AboutSkin)
+- [CSS skin change (style_data)](./dos-e0008-styleData)
+- [Gradation specification](./dos-c0001-gradation)
+
 ## ⭐ v32 ([Changelog](./Changelog-v32))
 - Separate left and right key assignments for Shift, Ctrl, and Alt keys.
 - Enhanced abbreviation specification for custom key definitions.
