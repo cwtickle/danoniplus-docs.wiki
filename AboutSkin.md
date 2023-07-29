@@ -6,7 +6,7 @@
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/b2e01d41-9bca-4766-a7b4-f8bb078318ce" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/78b896f9-2108-4652-8dd9-e3c3d7b74391" width="50%">
 
-## Settings list
+## List of Configurable Items
 - Starting from ver33, it can be changed by specifying the custom property name directly.
 In addition to specifying the property name in the skin css file, it is also possible to change it directly by specifying the custom property name in the chart settings.
 - If the setting attribute is "background", gradient or image files can be used to specify the color.
