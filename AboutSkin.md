@@ -22,8 +22,8 @@ In addition to specifying the property name in the skin css file, it is also pos
 |----|----|----|----|
 |--background|#divBack|background||
 |--back-chartDetail|#chartDetail|background|Chart detail child screen<br>Default is the same color as #divBack|
-|--back-difCover|#difCover|background|Chart selector screen (left side)<br>Default is the same color as #divBack|
-|--back-difList|#difList|background|Chart selector screen (right side)<br>Default is the same color as #divBack|
+|--back-difListL|#difCover|background|Chart selector screen (left side)<br>Default is the same color as #divBack|
+|--back-difListR|#difList|background|Chart selector screen (right side)<br>Default is the same color as #divCover|
 |--title-base|.title_base|color||
 |--title-dancing|.settings_Title::first-letter|**background**|Before v32, color|
 |--title-onigiri|.settings_Title2::first-letter|**background**|Before v32, color|
