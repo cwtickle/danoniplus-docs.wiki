@@ -165,8 +165,8 @@ In addition to specifying the property name in the skin css file, it is also pos
 |----|----|----|----|
 |--button-color-default-x|.button_Default|color||
 |--button-bg-default|.button_Default|background||
-|--button-colorHover-default-x|.button_Default:hover|color|オンマウス用|
-|--button-bgHover-default|.button_Default:hover|background|オンマウス用|
+|--button-colorHover-default-x|.button_Default:hover|color|for hover|
+|--button-bgHover-default|.button_Default:hover|background|for hover|
 
 ### Button (for common, but default background is transparent)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/25b0f2a9-4e9a-4212-8c37-5b317ad56500" width="50%">
