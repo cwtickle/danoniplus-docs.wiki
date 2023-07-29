@@ -14,7 +14,7 @@ If you have created your own skin file, you must either change to the new method
 
 #### 🛠 Corrections
 - If changing to the new method, the skin file needs to be reworked.
-- When using a background image, the reference path must be changed from when specifying CSS directly (./css) and the score header (./js).
+- When using a background image, the reference path must be changed from when specifying CSS directly (./css) and the chart settings (./js).
 - Reference: [CSS Skin specification](./AboutSkin), [CSS skin change](./dos-e0008-styleData)
 
 ## ⭐ v31 -> v32
