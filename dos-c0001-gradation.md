@@ -9,6 +9,7 @@
 <pre>
 |setColor=<b>#99ff66:#66ff99</b>,#9999ff,#ffffff,#ff9999,#ffff99|
 |titlegrd=<b>#ffff99:#ff9999@radial-gradient</b>|
+|--background=url("(..)backImage001.png")|
 |color_data=
 300,20,<b>45deg:#ffff99:#ffffff:#9999ff</b>
 400,20,<b>#ffff99:#ffffff:#9999ff@radial-gradient</b>
@@ -20,11 +21,12 @@
 
 ### Description Specification
 ```
-Gradient description (separated by a colon)@Gradient type
+Gradient description (separated by a colon)@Gradient type;other setting1;other setting2;...
 ```
 - If the gradient type is omitted: linear-gradient is specified.
 - If linear-gradient and gradient direction is omitted: to right is specified.
 - If one arrow color type is specified: a single color without gradient is specified. (In fact, the start and end colors are the same for linear-gradient)
+- Gradient notation is **not applied** to settings after the semicolon (;). The value as is will be entered.
 
 ### Available gradient types
 
@@ -58,11 +60,13 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 - [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Initial color settings for freeze-arrows for each color group
 - [titlegrd / titleArrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) Gradient settings for title text and background arrows in title screen
 - [Color change (acolor_data, color_data)](dos-e0002-colorData) [:pencil:](dos-e0002-colorData/_edit) 
+- [CSS skin change (style_data)](dos-e0008-styleData) [:pencil:](dos-e0008-styleData/_edit)
 
 ### Changelog
 
 |Version|Change details|
 |----|----|
+|[v33.0.0](Changelog-latest#v3300-2023-07-29)|- Extended to allow descriptions other than gradients.|
 |[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|- Changed so that transparency can be specified when specifying a color name.|
 |[v14.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0)|- Supports color name specification|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|- Initial implementation|
