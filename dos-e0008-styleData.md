@@ -37,7 +37,22 @@
 |2|CSS-CustomProperty|--background|Specify the name of the CSS custom property.|
 |3|Style|-45deg:#993399:#000000:#993333|Specify the CSS style to be applied. Gradients can also be used.|
 
-#### 2. Comments
+
+#### 2. Quoting settings from other custom properties
+```
+|style_data=
+0,--background,-45deg:#993399:#000000:#993333
+700,--common-ii,--background
+|
+```
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specifies the number of timing frames to be changed.|
+|2|CSS-CustomProperty|--background|Specify the name of the CSS custom property.|
+|3|CSS-CustomProperty(Reference)|--common-ii|Specify the name of the CSS custom property to be quoted.|
+
+#### 3. Comments
 ```
 |styletitle_data=
 0,"This is a comment."
@@ -48,7 +63,7 @@
 |1|Frame|200|Specify the number of frames. Specification is optional.|
 |2|Comment|<Comment input>|Comment text can be freely entered.|
 
-#### 3. Redirection of other preferences (Except for "Title")
+#### 4. Redirection of other preferences (Except for "Title")
 ```
 |styleCross_data=styleRev_data|
 ```
