@@ -4,6 +4,19 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v32 -> v33
+See the "Files Changed" section of the "Changelog".
+
+### 1. skin file specification change
+- Starting with ver33.0.0, the positioning of skin files has changed and they are now files for setting custom properties.
+- If you have created your own skin file, you must either change to the new method or use the existing one.  
+If you have created your own skin file, you must either change to the new method or use the old one.
+
+#### 🛠 Corrections
+- If changing to the new method, the skin file needs to be reworked.
+- When using a background image, the reference path must be changed from when specifying CSS directly (./css) and the score header (./js).
+- Reference: [CSS Skin specification](./AboutSkin), [CSS skin change](./dos-e0008-styleData)
+
 ## ⭐ v31 -> v32
 See the "Files Changed" section of the "Changelog".
 
