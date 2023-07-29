@@ -110,10 +110,15 @@
 |8|styleresult_data|First chart of result (cleared, language **not** specified)|
 
 ### List of CSS custom properties and default values
+- Variables that are commented out are also available.
+- Initial values are commented out so that they can be overwritten by another set of values.
 ```css
 :root {
 	/* background */
 	--background: linear-gradient(#000000, #222222);
+	/* --back-chartDetail: var(--background); */
+	/* --back-difListL: var(--background); */
+	/* --back-difListR: var(--back-difListL, var(--background)); */
 
 	/* common color of titles */
 	--title-base: #cccccc;
@@ -176,6 +181,12 @@
 	--common-iknai-x: #99ff66;
 	--common-combo-x: #ffffff;
 	--common-score-x: #ffffff;
+	/* --common-comboJ: var(--common-kita); */
+	/* --common-comboFJ: var(--common-ii); */
+	/* --common-diffFast: var(--common-matari); */
+	/* --common-diffSlow: var(--common-shobon); */
+	/* --common-estAdj: var(--common-shakin); */
+	/* --common-excessive: var(--common-kita); */
 
 	/* stepzone */
 	--main-stepKeyDown: #66ffff;
