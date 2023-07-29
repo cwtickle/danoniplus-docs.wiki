@@ -243,10 +243,10 @@ In addition to specifying the property name in the skin css file, it is also pos
 
 |Custom property name|CSS style application destination|Setting attribute|Remarks|
 |----|----|----|----|
-|--button-color-tweet-x|.button_Tweet|color||
-|--button-bg-tweet|.button_Tweet|background||
-|--button-colorHover-tweet-x|.button_Tweet:hover|color|for hover|
-|--button-bgHover-tweet|.button_Tweet:hover|background|for hover|
+|--button-color-sns-x|.button_Tweet|color||
+|--button-bg-sns|.button_Tweet|background||
+|--button-colorHover-sns-x|.button_Tweet:hover|color|for hover|
+|--button-bgHover-sns|.button_Tweet:hover|background|for hover|
 
 ### Button (for ON/OFF switch button)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6f6b6135-b863-4ba4-89bd-3024bdcae8fa" width="50%">
