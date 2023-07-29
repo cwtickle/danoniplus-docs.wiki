@@ -21,7 +21,7 @@ In addition to specifying the property name in the skin css file, it is also pos
 |Custom property name|CSS style application destination|Setting attribute|Remarks|
 |----|----|----|----|
 |--background|#divBack|background||
-|--back-chartDetail|#chartDetail|background|Chart detail child screen<br>Default is the same color as #divBack|
+|--back-chartDetail|#scoreDetail|background|Chart detail child screen<br>Default is the same color as #divBack|
 |--back-difListL|#difCover|background|Chart selector screen (left side)<br>Default is the same color as #divBack|
 |--back-difListR|#difList|background|Chart selector screen (right side)<br>Default is the same color as #divCover|
 |--title-base|.title_base|color||
