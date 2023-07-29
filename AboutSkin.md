@@ -1,0 +1,281 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutSkin)** 
+
+# CSS skin specification  
+- The following is a list of items that can be set in "danoni_skin_XXX.css" (where XXX is the skin name) in the "skin" folder.
+- The configured skins will be stored in [Common setting file specification](./dos_setting] and the chart header:[skinType](.dos-h0054-skinType).
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b2e01d41-9bca-4766-a7b4-f8bb078318ce" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/78b896f9-2108-4652-8dd9-e3c3d7b74391" width="50%">
+
+## 設定可能項目一覧
+- Starting from ver33, it can be changed by specifying the custom property name directly.
+In addition to specifying the property name in the skin css file, it is also possible to change it directly by specifying the custom property name in the chart header.
+- If the setting attribute is "background", gradient or image files can be used to specify the color.
+
+### Background and title screen
+```
+|--background=45deg:#333399:#000000:#993333|
+```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/27e41b6c-9df8-40dc-a0de-51d7ec513469" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--background|#divBack|background||
+|--title-base|.title_base|color||
+|--title-dancing|.settings_Title::first-letter|**background**|Before v32, color|
+|--title-onigiri|.settings_Title2::first-letter|**background**|Before v32, color|
+|--title-star|.settings_TitleStar::first-letter|**background**|Before v32, color|
+|--title-display|.settings_Display::first-letter|**background**|Before v32, color|
+|--title-siz-x|.settings_Title::first-letter<br>.settings_Title2::first-letter<br>.settings_TitleStar::first-letter<br>.settings_Display::first-letter|font-size||
+
+### Settings
+```
+|--settings-lifeVal-x=#ff6666|
+|--settings-fadeinBar-x=#9999ff|
+|--settings-bc-gaugeTable=#ffff99:#ff9999 #ffff99:#ff9999|
+```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/64cd7cfc-e7f3-42bf-9468-0abb4f801106" width="70%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--settings-difficulty-x|.settings_Difficulty::first-letter|color||
+|--settings-speed-x|.settings_Speed::first-letter|color||
+|--settings-motion-x|.settings_Motion::first-letter|color||
+|--settings-scroll-x|.settings_Reverse::first-letter<br>.settings_Scroll::first-letter|color||
+|--settings-shuffle-x|.settings_Shuffle::first-letter|color||
+|--settings-autoPlay-x|.settings_AutoPlay::first-letter|color||
+|--settings-gauge-x|.settings_Gauge::first-letter|color||
+|--settings-adjustment-x|.settings_Adjustment::first-letter|color||
+|--settings-fadein-x|.settings_Fadein::first-letter|color||
+|--settings-volume-x|.settings_Volume::first-letter|color||
+|--settings-appearance-x|.settings_Appearance::first-letter|color||
+|--settings-opacity-x|.settings_Opacity::first-letter|color||
+|--settings-hitPosition-x|.settings_HitPosition::first-letter|color||
+|--settings-difSelector|.settings_DifSelector|background||
+|--settings-disabled-x|.settings_Disabled|color||
+|--settings-fadeinBar-x|.settings_FadeinBar|color|Fade-in setting character|
+|--settings-lifeVal-x|.settings_lifeVal|color|Variable display portion of gauge details|
+|--settings-bc-gaugeTable|.settings_gaugeDivCover|border-image|Border color of gauge details (gradation possible)|
+|--settings-slice-gaugeTable|.settings_gaugeDivCover|border-image|Border usage range for gauge details (border-image-slice)|
+|--settings-border-gaugeTable-x|.settings_gaugeDivCover|border-image|Setting of gauge details other than frame color and border-image-slice|
+
+### KeyConfig
+```
+|--keyconfig-defaultkey-x=#ff99cc|
+```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8edc546a-3fc2-42c7-8e33-689e0a0e1297" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--keyconfig-warning-x|.keyconfig_warning|color||
+|--keyconfig-imgType-x|.keyconfig_ConfigType::first-letter|color||
+|--keyconfig-colorType-x|.keyconfig_ColorType::first-letter|color||
+|--keyconfig-changekey-x|.keyconfig_Changekey|color||
+|--keyconfig-defaultkey-x|.keyconfig_Defaultkey|color||
+
+### Stepzone
+```
+|--main-stepKeyDown=#ff9999:#ffff99:#99ffff|
+```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/0549c266-e0e5-4832-a4b0-a36e4fe88bcf" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--main-stepKeyDown|.main_stepKeyDown|background||
+|--main-stepDefault|.main_stepDefault|background||
+|--main-stepDummy|.main_stepDummy|background||
+|--main-stepIi|.main_stepIi|background||
+|--main-stepShakin|.main_stepShakin|background||
+|--main-stepMatari|.main_stepMatari|background||
+|--main-stepShobon|.main_stepShobon|background||
+|--main-stepExcessive|.main_stepExcessive|background||
+|--main-objStepShadow|.main_objStepShadow|background||
+|--main-objFrzShadow|.main_objShadow|background||
+|--main-frzHitTop|.main_frzHitTop|background||
+
+### Life gauge
+```
+|--life-failed=#333333:#ff9999|
+```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/aff58f0b-cfb5-4991-9a0c-3008e3dbcb4b" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--life-max|.life_Max|background||
+|--life-cleared|.life_Cleared|background||
+|--life-failed|.life_Failed|background||
+|--life-background|.life_Background|background||
+|--life-bg-border|.life_BorderColor|background||
+|--life-color-border-x|.life_BorderColor|color||
+
+### Result
+```
+|--common-ii=pink|
+|--result-bc-playwindow=#666666:#ffff99:#6666ff|
+|--result-failed=180deg:#ff9999:#666666|
+```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/bb9bb4b3-62ba-4c53-bac9-074428a19d62" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--result-lbl-x|.result_lbl|color||
+|--result-style-x|.result_style|color||
+|--common-ii|.common_ii|**background**|Judgment display on result screen<br>Before v32, color|
+|--common-shakin|.common_shakin|**background**|Before v32, color|
+|--common-matari|.common_matari|**background**|Before v32, color|
+|--common-shobon|.common_shobon|**background**|Before v32, color|
+|--common-uwan|.common_uwan|**background**|Before v32, color|
+|--common-kita|.common_kita|**background**|Before v32, color|
+|--common-iknai|.common_iknai|**background**|Before v32, color|
+|--common-combo|.common_combo|**background**|Before v32, color|
+|--common-score-x|.common_score|color||
+|--result-bc-playwindow|.result_PlayDataWindow|border-image|Color of play setting display frame on results screen (gradient possible)|
+|--result-slice-playwindow-x|.result_PlayDataWindow|border-image|Range of use of the play setting display frame on the results screen (border-image-slice)|
+|--result-border-playwindow-x|.result_PlayDataWindow|border-image|Play settings display frame color on the results screen, settings other than border-image-slice|
+|--result-score-x|.result_score|color||
+|--result-scoreHiBracket-x|.result_scoreHiBlanket|color|High score difference (brackets)|
+|--result-scoreHi-x|.result_scoreHi|color|High score difference|
+|--result-scoreHiPlus-x|.result_scoreHiPlus|color|High score difference (at update)|
+|--result-allPerfect|.result_AllPerfect|**background**|Before v32, color|
+|--result-perfect|.result_Perfect|**background**|Before v32, color|
+|--result-fullCombo|.result_FullCombo|**background**|Before v32, color|
+|--result-cleared|.result_Cleared|**background**|Before v32, color|
+|--result-failed|.result_Failed|**background**|Before v32, color|
+|--result-siz-window-x|.result_Window::first-letter|color||
+
+### Button (for Click Here)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b978ca97-d37a-457f-b106-b78a32a1f57f" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-start-x|.button_Start|color||
+|--button-bg-start|.button_Start|background||
+|--button-colorHover-start-x|.button_Start:hover|color|for hover|
+|--button-bgHover-start|.button_Start:hover|background|for hover|
+
+### Button (for common)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/3f9c99e5-4c71-4a07-b63e-ba4e9e94fef6" width="70%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-default-x|.button_Default|color||
+|--button-bg-default|.button_Default|background||
+|--button-colorHover-default-x|.button_Default:hover|color|オンマウス用|
+|--button-bgHover-default|.button_Default:hover|background|オンマウス用|
+
+### Button (for common, but default background is transparent)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/25b0f2a9-4e9a-4212-8c37-5b317ad56500" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-bg-defaultNo|.button_Default_NoColor|background||
+|--button-bgHover-defaultNo|.button_Default_NoColor:hover|background|for hover|
+
+### Button (for settings cursor)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f1e9d206-305e-4351-85ae-3760e8cd850a" width="20%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-mini-x|.button_Mini|color||
+|--button-bg-mini|.button_Mini|background||
+|--button-colorHover-mini-x|.button_Mini:hover|color|for hover|
+|--button-bgHover-mini|.button_Mini:hover|background|for hover|
+
+### Button (for back button)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/fdfb58c2-eb14-41ac-8b61-c88df3ab0012" width="20%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/be71f51e-1364-4dd7-b16f-64a3a19647aa" width="20%">
+
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-back-x|.button_Back|color||
+|--button-bg-back|.button_Back|background||
+|--button-colorHover-back-x|.button_Back:hover|color|for hover|
+|--button-bgHover-back|.button_Back:hover|background|for hover|
+
+### Button (for settings button)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/eb98bdc7-dafd-4d3b-9146-5d5d9bc86e8f" width="20%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/1b482268-c2ae-42e0-bc8b-af583e350a2e" width="20%">
+
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-setting-x|.button_Setting|color||
+|--button-bg-setting|.button_Setting|background||
+|--button-colorHover-setting-x|.button_Setting:hover|color|for hover|
+|--button-bgHover-setting|.button_Setting:hover|background|for hover|
+
+### Button (for next button)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/05d2a9b3-db31-40eb-9a53-a1394743f5db" width="20%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/f0cc2530-d88a-4811-b775-3ab459213d3c" width="20%">
+
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-next-x|.button_Next|color||
+|--button-bg-next|.button_Next|background||
+|--button-colorHover-next-x|.button_Next:hover|color|for hover|
+|--button-bgHover-next|.button_Next:hover|background|for hover|
+
+### Button (for reset button)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b6ac51bc-69b8-4ebe-82ab-81b20a3864a7" width="20%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/bfeca1bf-f0a4-4141-94d5-9daadb0767dd" width="20%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-reset-x|.button_Reset|color||
+|--button-bg-reset|.button_Reset|background||
+|--button-colorHover-reset-x|.button_Reset:hover|color|for hover|
+|--button-bgHover-reset|.button_Reset:hover|background|for hover|
+
+### Button (SNS link button)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/540586b7-c918-4f9e-b9e8-883a16280295" width="20%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/0959b929-223c-46ca-bc5a-ca71b1279583" width="20%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-tweet-x|.button_Tweet|color||
+|--button-bg-tweet|.button_Tweet|background||
+|--button-colorHover-tweet-x|.button_Tweet:hover|color|for hover|
+|--button-bgHover-tweet|.button_Tweet:hover|background|for hover|
+
+### Button (for ON/OFF switch button)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6f6b6135-b863-4ba4-89bd-3024bdcae8fa" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-off-x|.button_OFF|color||
+|--button-border-off-x|.button_OFF|border-color||
+|--button-color-on-x|.button_ON|color||
+|--button-border-on-x|.button_ON|border-color||
+
+### Button (for ON/OFF switch button, reverse or excessive settings)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f33e966d-8efc-48a4-8464-bf807482b929" width="20%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ec7f31dd-8b8e-43ec-a451-191b35fedcab" width="20%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-offRev-x|.button_RevOFF|color||
+|--button-border-offRev-x|.button_RevOFF|border-color||
+|--button-color-onRev-x|.button_RevON|color||
+|--button-border-onRev-x|.button_RevON|border-color||
+
+### Button (for ON/OFF switch button, disabled button)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c56ce773-c9e6-4cca-86f6-d6e53b05a20b" width="50%">
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--button-color-offDisabled-x|.button_DisabledOFF|color||
+|--button-border-offDisabled-x|.button_DisabledOFF|border-color||
+|--button-color-onDisabled-x|.button_DisabledON|color||
+|--button-border-onDisabled-x|.button_DisabledON|border-color||
+
+## Related pages 
+- [CSS skin change](./dos-e0008-styleData)
+
+## Changelog
+
+|Version|Change details|
+|----|----|
+|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|- Implemented custom property name settings|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Initial implementation|
