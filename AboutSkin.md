@@ -93,7 +93,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--main-stepDummy|.main_stepDummy|background||
 |--main-stepIi|.main_stepIi|background|At `:D Perfect!!`|
 |--main-stepShakin|.main_stepShakin|background|At `:) Great!`|
-|--main-stepMatari|.main_stepMatari|background|At `:| Good`|
+|--main-stepMatari|.main_stepMatari|background|At `:\| Good`|
 |--main-stepShobon|.main_stepShobon|background|At `:( Bad`|
 |--main-stepExcessive|.main_stepExcessive|background||
 |--main-objStepShadow|.main_objStepShadow|background||
@@ -131,7 +131,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--result-style-x|.result_style|color||
 |--common-ii|.common_ii|**background**|Judgment display on result screen<br>Before v32, color<br>At `:D Perfect!!`|
 |--common-shakin|.common_shakin|**background**|Before v32, color<br>At `:) Great!`|
-|--common-matari|.common_matari|**background**|Before v32, color<br>At `:| Good`|
+|--common-matari|.common_matari|**background**|Before v32, color<br>At `:\| Good`|
 |--common-shobon|.common_shobon|**background**|Before v32, color<br>At `:( Bad`|
 |--common-uwan|.common_uwan|**background**|Before v32, color<br>At `:_( Miss...`|
 |--common-kita|.common_kita|**background**|Before v32, color<br>At `:) O.K.`|
