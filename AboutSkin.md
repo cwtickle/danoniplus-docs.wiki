@@ -281,7 +281,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--button-border-onDisabled-x|.button_DisabledON|border-color||
 
 ## Related pages 
-- [CSS skin change](./dos-e0008-styleData)
+- [CSS skin change (style_data)](./dos-e0008-styleData)
 
 ## Changelog
 
