@@ -282,6 +282,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 ## Related pages 
 - [CSS skin change (style_data)](./dos-e0008-styleData)
+- [Gradation specification](./dos-c0001-gradation)
 - [Using CSS custom properties (variables) [MDN]🔗](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
 - [border-image [MDN]🔗](https://developer.mozilla.org/en-US/docs/Web/CSS/border-image)
 
