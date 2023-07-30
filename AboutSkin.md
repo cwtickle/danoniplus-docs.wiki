@@ -91,10 +91,10 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--main-stepKeyDown|.main_stepKeyDown|background||
 |--main-stepDefault|.main_stepDefault|background||
 |--main-stepDummy|.main_stepDummy|background||
-|--main-stepIi|.main_stepIi|background||
-|--main-stepShakin|.main_stepShakin|background||
-|--main-stepMatari|.main_stepMatari|background||
-|--main-stepShobon|.main_stepShobon|background||
+|--main-stepIi|.main_stepIi|background|At `:D Perfect!!`|
+|--main-stepShakin|.main_stepShakin|background|At `:) Great!`|
+|--main-stepMatari|.main_stepMatari|background|At `:| Good`|
+|--main-stepShobon|.main_stepShobon|background|At `:( Bad`|
 |--main-stepExcessive|.main_stepExcessive|background||
 |--main-objStepShadow|.main_objStepShadow|background||
 |--main-objFrzShadow|.main_objShadow|background||
@@ -129,13 +129,13 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |----|----|----|----|
 |--result-lbl-x|.result_lbl|color||
 |--result-style-x|.result_style|color||
-|--common-ii|.common_ii|**background**|Judgment display on result screen<br>Before v32, color|
-|--common-shakin|.common_shakin|**background**|Before v32, color|
-|--common-matari|.common_matari|**background**|Before v32, color|
-|--common-shobon|.common_shobon|**background**|Before v32, color|
-|--common-uwan|.common_uwan|**background**|Before v32, color|
-|--common-kita|.common_kita|**background**|Before v32, color|
-|--common-iknai|.common_iknai|**background**|Before v32, color|
+|--common-ii|.common_ii|**background**|Judgment display on result screen<br>Before v32, color<br>At `:D Perfect!!`|
+|--common-shakin|.common_shakin|**background**|Before v32, color<br>At `:) Great!`|
+|--common-matari|.common_matari|**background**|Before v32, color<br>At `:| Good`|
+|--common-shobon|.common_shobon|**background**|Before v32, color<br>At `:( Bad`|
+|--common-uwan|.common_uwan|**background**|Before v32, color<br>At `:_( Miss...`|
+|--common-kita|.common_kita|**background**|Before v32, color<br>At `:) O.K.`|
+|--common-iknai|.common_iknai|**background**|Before v32, color<br>At `:( N.G.`|
 |--common-combo|.common_combo|**background**|Before v32, color|
 |--common-score-x|.common_score|color||
 |--common-comboJ|.common_comboJ|background|Default is `--common-kita`|
