@@ -22,9 +22,9 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |Custom property name|CSS style application destination|Setting attribute|Remarks|
 |----|----|----|----|
 |--background|#divBack|background||
-|--back-chartDetail|#scoreDetail|background|Chart detail child screen<br>Default is the same color as #divBack|
-|--back-difListL|#difCover|background|Chart selector screen (left side)<br>Default is the same color as #divBack|
-|--back-difListR|#difList|background|Chart selector screen (right side)<br>Default is the same color as #divCover|
+|--back-chartDetail|#scoreDetail|background|Chart detail child screen<br>Default is `--background`|
+|--back-difListL|#difCover|background|Chart selector screen (left side)<br>Default is `--background`|
+|--back-difListR|#difList|background|Chart selector screen (right side)<br>Default is `--back-difListL`|
 |--title-base|.title_base|color||
 |--title-dancing|.settings_Title::first-letter|**background**|Before v32, color|
 |--title-onigiri|.settings_Title2::first-letter|**background**|Before v32, color|
