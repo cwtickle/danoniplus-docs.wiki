@@ -56,7 +56,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--settings-appearance-x|.settings_Appearance::first-letter|color||
 |--settings-opacity-x|.settings_Opacity::first-letter|color||
 |--settings-hitPosition-x|.settings_HitPosition::first-letter|color||
-|--settings-difSelector|.settings_DifSelector|background||
+|--settings-difSelector|.settings_DifSelector|background|(Not available)|
 |--settings-disabled-x|.settings_Disabled|color||
 |--settings-fadeinBar-x|.settings_FadeinBar|color|Fade-in setting character|
 |--settings-lifeVal-x|.settings_lifeVal|color|Variable display portion of gauge details|
