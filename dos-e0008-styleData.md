@@ -112,6 +112,8 @@
 ### List of CSS custom properties and default values
 - Variables that are commented out are also available.
 - Initial values are commented out so that they can be overwritten by another set of values.
+- See [CSS skin specification](./AboutSkin) for the meaning of each variable (CSS custom property).
+- Gradients cannot be specified for those ending in `-x`.
 ```css
 :root {
 	/* background */
