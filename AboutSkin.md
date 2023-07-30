@@ -9,7 +9,8 @@
 ## List of Configurable Items
 - Starting from ver33, it can be changed by specifying the custom property name directly.
 In addition to specifying the property name in the skin css file, it is also possible to change it directly by specifying the custom property name in the chart settings.
-- If the setting attribute is "background", gradient or image files can be used to specify the color.
+- If the setting attribute is "background" or "border-image", gradient or image files can be used for color specification.
+Gradient notation cannot be used for custom property names ending in "-x".
 
 ### Background and title screen
 ```
