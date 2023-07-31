@@ -2,7 +2,7 @@
 
 # CSS skin specification  
 - The following is a list of items that can be set in "danoni_skin_XXX.css" (where XXX is the skin name) in the "skin" folder.
-- The configured skins will be stored in [Common setting file specification](./dos_setting) and the chart settings: [skinType](.dos-h0054-skinType).
+- The configured skins will be stored in [Common setting file specification](./dos_setting) and the chart settings: [skinType](./dos-h0054-skinType).
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/b2e01d41-9bca-4766-a7b4-f8bb078318ce" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/78b896f9-2108-4652-8dd9-e3c3d7b74391" width="50%">
 
