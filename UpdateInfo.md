@@ -9,9 +9,10 @@
 - Implemented the ability to temporarily change CSS skins.
 - Gradient specifications have been extended to include more than just gradients.
 - Separate CSS classes for combo display, Fast, Slow, Estimated Adjustment, Excessive display, chart detail screen background, chart selector screen background.
+- Implemented image copy function for SNS posting on the results screen.
 
 ### 💡 Feature Updates
-- [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+- [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
 
 ### 📔 Documentation
 - [CSS skin specification](./AboutSkin)
