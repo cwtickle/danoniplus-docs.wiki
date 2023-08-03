@@ -129,7 +129,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |----|----|----|----|
 |--result-lbl-x|.result_lbl|color||
 |--result-style-x|.result_style|color||
-|--common-ii|.common_ii|**background**|Judgment display on result screen<br>At `:D Perfect!!`|
+|--common-ii|.common_ii|**color**|Judgment display on result screen<br>At `:D Perfect!!`|
 |--common-shakin|.common_shakin|**color**|At `:) Great!`|
 |--common-matari|.common_matari|**color**|At `:\| Good`|
 |--common-shobon|.common_shobon|**color**|At `:( Bad`|
@@ -290,5 +290,6 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 |Version|Change details|
 |----|----|
+|[v33.1.1](./Changelog-latest#v3311-2023-08-04)|- The gradient designation has been dropped in the notation of the judgment system.|
 |[v33.0.0](./Changelog-latest#v3300-2023-07-29)|- Implemented custom property name settings|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Initial implementation|
