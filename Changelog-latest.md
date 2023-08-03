@@ -27,8 +27,8 @@
 
 ## v33.1.1 ([2023-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.1...master#files_bucket)
-- 🛠️ 判定周りの表示部分においてグラデーション指定を取り止め ( PR [#1526](https://github.com/cwtickle/danoniplus/pull/1526) )
-- 🐞 **B)** 背景・マスクモーション、スキン変更においてフレーム計算誤りを修正 ( PR [#1527](https://github.com/cwtickle/danoniplus/pull/1527) ) <- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
+- 🛠️ The gradient specification was dropped in the display area around the judgment. ( PR [#1526](https://github.com/cwtickle/danoniplus/pull/1526) )
+- 🐞 **B)** Corrected frame calculation errors in background motion, mask motion and CSS skin changes. ( PR [#1527](https://github.com/cwtickle/danoniplus/pull/1527) ) <- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.1.0...v33.1.1#files_bucket)
@@ -37,7 +37,7 @@
 ## v33.1.0 ([2023-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.0...master#files_bucket)
 - ⭐ Implemented image copy function for SNS posting on the results screen. ( PR [#1521](https://github.com/cwtickle/danoniplus/pull/1521), [#1524](https://github.com/cwtickle/danoniplus/pull/1524) )
-- 🐞 Fixed an issue that prevented Firefox from starting when loading CSS files outside the domain. ( PR [#1522](https://github.com/cwtickle/danoniplus/pull/1522) ) <- :boom: [**v33.1.0**](./Changelog-latest#v3300-2023-07-29)
+- 🐞 **B)** Fixed an issue that prevented Firefox from starting when loading CSS files outside the domain. ( PR [#1522](https://github.com/cwtickle/danoniplus/pull/1522) ) <- :boom: [**v33.1.0**](./Changelog-latest#v3300-2023-07-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.0.0...v33.1.0#files_bucket)
