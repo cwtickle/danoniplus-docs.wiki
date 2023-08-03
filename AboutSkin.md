@@ -129,21 +129,21 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |----|----|----|----|
 |--result-lbl-x|.result_lbl|color||
 |--result-style-x|.result_style|color||
-|--common-ii|.common_ii|**background**|Judgment display on result screen<br>Before v32, color<br>At `:D Perfect!!`|
-|--common-shakin|.common_shakin|**background**|Before v32, color<br>At `:) Great!`|
-|--common-matari|.common_matari|**background**|Before v32, color<br>At `:\| Good`|
-|--common-shobon|.common_shobon|**background**|Before v32, color<br>At `:( Bad`|
-|--common-uwan|.common_uwan|**background**|Before v32, color<br>At `:_( Miss...`|
-|--common-kita|.common_kita|**background**|Before v32, color<br>At `:) O.K.`|
-|--common-iknai|.common_iknai|**background**|Before v32, color<br>At `:( N.G.`|
-|--common-combo|.common_combo|**background**|Before v32, color|
+|--common-ii|.common_ii|**background**|Judgment display on result screen<br>At `:D Perfect!!`|
+|--common-shakin|.common_shakin|**color**|At `:) Great!`|
+|--common-matari|.common_matari|**color**|At `:\| Good`|
+|--common-shobon|.common_shobon|**color**|At `:( Bad`|
+|--common-uwan|.common_uwan|**color**|At `:_( Miss...`|
+|--common-kita|.common_kita|**color**|At `:) O.K.`|
+|--common-iknai|.common_iknai|**color**|At `:( N.G.`|
+|--common-combo|.common_combo|**color**||
 |--common-score-x|.common_score|color||
-|--common-comboJ|.common_comboJ|background|Default is `--common-kita`|
-|--common-comboFJ|.common_comboFJ|background|Default is `--common-ii`|
-|--common-diffFast|.common_diffFast|background|Default is `--common-matari`|
-|--common-diffSlow|.common_diffSlow|background|Default is `--common-shobon`|
-|--common-estAdj|.common_estAdj|background|Default is `--common-shakin`|
-|--common-excessive|.common_excessive|background|Default is `--common-kita`|
+|--common-comboJ|.common_comboJ|color|Default is `--common-kita`|
+|--common-comboFJ|.common_comboFJ|color|Default is `--common-ii`|
+|--common-diffFast|.common_diffFast|color|Default is `--common-matari`|
+|--common-diffSlow|.common_diffSlow|color|Default is `--common-shobon`|
+|--common-estAdj|.common_estAdj|color|Default is `--common-shakin`|
+|--common-excessive|.common_excessive|color|Default is `--common-kita`|
 |--result-bc-playwindow|.result_PlayDataWindow|border-image|Color of play setting display frame on results screen (gradient possible)|
 |--result-slice-playwindow-x|.result_PlayDataWindow|border-image|Range of use of the play setting display frame on the results screen (border-image-slice)|
 |--result-border-playwindow-x|.result_PlayDataWindow|border-image|Play settings display frame color on the results screen, settings other than border-image-slice|
