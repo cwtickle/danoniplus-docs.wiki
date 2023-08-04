@@ -25,7 +25,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v33.1.1 ([2023-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1))
+## v33.1.1 ([2023-08-04](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.1...master#files_bucket)
 - 🛠️ The gradient specification was dropped in the display area around the judgment. ( PR [#1526](https://github.com/cwtickle/danoniplus/pull/1526) )
 - 🐞 **B)** Corrected frame calculation errors in background motion, mask motion and CSS skin changes. ( PR [#1527](https://github.com/cwtickle/danoniplus/pull/1527) ) <- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
