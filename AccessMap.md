@@ -27,7 +27,7 @@
 - [Changelog](./Changelog-latest) / [Security Policy](./SecurityPolicy)
 
 ### Learn how to upgrade
-- [How to upgrade](./HowToUpdate) / Migration Guide
+- [How to upgrade](./HowToUpdate) / [Migration Guide](./MigrationGuide)
 
 ### Learn about defects in past versions
 - [Defect information for unsupported versions](./DeprecatedVersionBugs)
