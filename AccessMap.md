@@ -50,7 +50,7 @@
 - [Special characters specification](./SpecialCharacters)
 
 ### Learn about customizing various settings in the work
-- [Chart settings specification](dos_header) / [Common setting file specification](dos_setting) / [CSS Skin specification](AboutSkin)
+- [Chart settings specification](dos_header) / [Common setting file specification](dos_setting) / [CSS skin specification](AboutSkin)
 
 |Type of use|Main settings|
 |----|----|
