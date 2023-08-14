@@ -17,11 +17,11 @@ Support for v31 are scheduled to end at the start of v34 release.
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
-| v33     | :heavy_check_mark: |[v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2)          |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)|2023-07-29|(At Release v36)|
-| v32     | :heavy_check_mark: |[v32.7.1](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.1)          |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v32)|2023-05-07|(At Release v35)|
-| v31     | :warning:          |[v31.7.4](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.4)          |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v31)|2023-03-20|(At Release v34)|
-| v30     | :x:                |[v30.6.3 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.3)          |[:memo:](https://github.com/cwtickle/danoniplus/wiki/Changelog-v30)|2023-02-10|2023-07-29|
-| v29 :anchor:    | :heavy_check_mark: |[v29.4.7](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.7)          |[:memo:](Changelog-v29)|2022-11-05|(At Release v38)|
+| v33     | :heavy_check_mark: |[v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2)          |[:memo:](./Changelog-latest)|2023-07-29|(At Release v36)|
+| v32     | :heavy_check_mark: |[v32.7.1](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.1)          |[:memo:](./Changelog-v32)|2023-05-07|(At Release v35)|
+| v31     | :warning:          |[v31.7.4](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.4)          |[:memo:](./Changelog-v31)|2023-03-20|(At Release v34)|
+| v30     | :x:                |[v30.6.3 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.3)          |[:memo:](./Changelog-v30)|2023-02-10|2023-07-29|
+| v29 :anchor:    | :heavy_check_mark: |[v29.4.7](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.7)          |[:memo:](./Changelog-v29)|2022-11-05|(At Release v38)|
 
 <details>
 <summary>End of support version</summary>
