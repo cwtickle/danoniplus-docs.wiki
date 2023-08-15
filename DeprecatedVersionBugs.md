@@ -7,7 +7,7 @@ We will include the information so that you can deal with the situation even in 
 Earlier versions may still have other defects.
 
 ## v30
-- (Nothing)
+- When the end point of a freeze-arrow and the start point of the next freeze-arrow are close, if the former freeze-arrow is judged NG in the window, the latter freeze-arrows may not respond. -> ( [v33.1.2](https://github.com/cwtickle/danoniplus/ releases/tag/v33.1.2), [fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
