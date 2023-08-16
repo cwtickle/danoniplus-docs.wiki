@@ -72,10 +72,10 @@
 |2|Top-2|up_data|frzUp_data|E (R)|0|0|
 |3|Top-3|right_data|frzRight_data|F|0|0|
 |4|Top-4|space_data|frzSpace_data|Space|2|1|
-|5|Top-5|sleft_data|sfrzLeft_data|J|3|2 (0)|
-|6|Top-6|sdown_data|sfrzDown_data|K|3|2 (0)|
-|7|Top-7|sup_data|sfrzUp_data|I|3|2 (0)|
-|8|Top-8|sright_data|sfrzRight_data|L|3|2 (0)|
+|5|Top-5|sleft_data|sfrzLeft_data|J|3|0 (2)|
+|6|Top-6|sdown_data|sfrzDown_data|K|3|0 (2)|
+|7|Top-7|sup_data|sfrzUp_data|I|3|0 (2)|
+|8|Top-8|sright_data|sfrzRight_data|L|3|0 (2)|
 
 ### 9Bkey
 |No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
@@ -146,11 +146,11 @@
 |3|Top-3|up_data|frzUp_data|E (R)|0|0|
 |4|Top-4|right_data|frzRight_data|F|0|0|
 |5|Top-5|space_data|frzSpace_data|Space|2|2|
-|6|Top-6|sleft_data|sfrzLeft_data|J|3|3 (0)|
-|7|Top-7|sdown_data|sfrzDown_data|M (&lt;)|3|3 (0)|
-|8|Top-8|siyo_data|sfrzIyo_data|K|2|4 (1)|
-|9|Top-9|sup_data|sfrzUp_data|I (O)|3|3 (0)|
-|10|Top-10|sright_data|sfrzRight_data|L|3|3 (0)|
+|6|Top-6|sleft_data|sfrzLeft_data|J|3|0 (3)|
+|7|Top-7|sdown_data|sfrzDown_data|M (&lt;)|3|0 (3)|
+|8|Top-8|siyo_data|sfrzIyo_data|K|2|1 (4)|
+|9|Top-9|sup_data|sfrzUp_data|I (O)|3|0 (3)|
+|10|Top-10|sright_data|sfrzRight_data|L|3|0 (3)|
 
 ### 12key
 |No|Position|Arrow<br>name|Freeze-arrow<br>name|Key<br>assignment|Color<br>group|Shuffle<br>group|
