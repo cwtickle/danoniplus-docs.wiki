@@ -7,7 +7,7 @@ We will include the information so that you can deal with the situation even in 
 Earlier versions may still have other defects.
 
 ## v30
-- Key type change does not reflect adjustment or playbackRate. ⇒ ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4), [fix](https://github.com/cwtickle/danoniplus/pull/1534) )
+- Key type change does not reflect adjustment or playbackRate. -> ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4), [fix](https://github.com/cwtickle/danoniplus/pull/1534) )
 - When the end point of a freeze-arrow and the start point of the next freeze-arrow are close, if the former freeze-arrow is judged NG in the window, the latter freeze-arrows may not respond. -> ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2), [fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
