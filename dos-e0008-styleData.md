@@ -42,7 +42,7 @@
 ```
 |style_data=
 0,--background,-45deg:#993399:#000000:#993333
-700,--common-ii,--background
+700,--main-stepDefault,--background
 |
 ```
 
