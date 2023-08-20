@@ -3,7 +3,19 @@
 # How to display background
 
 ## Usage
-### 1. How to display the background using a background skin
+### 1. How to display background using CSS skin change function (ver33 or later)
+- Use the CSS skin specification method. The method is simple, just put the following in the chart settings.
+|--background=#000000:#222222| // To specify a background color
+|--background=url("(..)back123.png")| // apply "back123.png" from the same folder to the background
+````
+- If you want to change the background only on the play screen, use the [CSS skin change](./dos-e0008-styleData).
+```
+|style_data=
+0,--background,#000000:#222222
+|
+```
+
+### 2. How to display the background using a background skin
 - Let us assume that the skin name is "**backgroundTest**".  
 In this case, you need to create a file "danoni_skin_**backgroundTest**.css" in the "skin" folder.  
 
@@ -37,7 +49,7 @@ By not including the canvas element, the background div element (divBack) will b
 </div>
 ```
 
-### 2. how to display background using chart data (back_data)
+### 3. how to display background using chart data (back_data)
 - This method is used when you want to display the background only on the main screen.  
 In this example, we create a new "background" folder and place a background image named "back123.png" in it.
 ```
