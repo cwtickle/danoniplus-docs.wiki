@@ -5,9 +5,10 @@
 ## Usage
 ### 1. How to display background using CSS skin change function (ver33 or later)
 - Use the CSS skin specification method. The method is simple, just put the following in the chart settings.
+```
 |--background=#000000:#222222| // To specify a background color
 |--background=url("(..)back123.png")| // apply "back123.png" from the same folder to the background
-````
+```
 - If you want to change the background only on the play screen, use the [CSS skin change](./dos-e0008-styleData).
 ```
 |style_data=
