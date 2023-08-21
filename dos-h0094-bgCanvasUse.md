@@ -7,7 +7,7 @@
 
 ## bgCanvasUse
 - Setting whether to use Canvas data as background for default skin (compatible with ver9 and earlier)
-- **Common setting -> [g_presetObj.bgCanvasUse](dos-s0002-customFile)
+- **Common setting -> [g_presetObj.bgCanvasUse](dos-s0002-customFile)**
 
 ### Usage
 ```
