@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 
-| [<- skinType](dos-h0054-skinType) | **settingType** | [imgType ->](dos-h0082-imgType) |
+| [<- bgCanvasUse](dos-h0094-bgCanvasUse) | **settingType** | [imgType ->](dos-h0082-imgType) |
 
 ## settingType
 - Type name of the common configuration file used in the work
@@ -59,4 +59,4 @@ In the first case above, it will be `danoni_setting_original.js`, and in the sec
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|- Supports combination of current directory specification and subdirectories|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Initial implementation|
 
-| [<- skinType](dos-h0054-skinType) | **settingType** | [imgType ->](dos-h0082-imgType) |
+| [<- bgCanvasUse](dos-h0094-bgCanvasUse) | **settingType** | [imgType ->](dos-h0082-imgType) |
