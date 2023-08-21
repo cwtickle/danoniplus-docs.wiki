@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 
-| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [settingType ->](dos-h0056-settingType) |
+| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [bgCanvasUse ->](dos-h0094-bgCanvasUse) |
 
 ## skinType
 - Set the skin to be applied to the work
@@ -46,4 +46,4 @@ Second skin > First skin > Page direct specification > danoni_main.css
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|- Supports combination of current directory specification and subdirectories|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Initial implementation|
 
-| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [settingType ->](dos-h0056-settingType) |
+| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [bgCanvasUse ->](dos-h0094-bgCanvasUse) |
