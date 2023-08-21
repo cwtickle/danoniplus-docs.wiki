@@ -95,6 +95,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) Preload image file settings
 - [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) Auto loading settings for image files
 - [**skinType**](dos-h0054-skinType) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0054-skinType/_edit) Skin setting
+- [bgCanvasUse](dos-h0094-bgCanvasUse) ([🔧](dos-s0002-customFile)) [:pencil:](dos-h0094-bgCanvasUse/_edit) Setting whether to use Canvas data as background for default skin
 - [**settingType**](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) Common setting name
 - [imgType](dos-h0082-imgType) ([🔧](dos-s0005-defaultDesign)) [:pencil:](dos-h0082-imgType/_edit) Basic image set names and settings for arrows, freeze arrows, etc.
 - [baseBright](dos-h0081-baseBright) [:pencil:](dos-h0081-baseBright/_edit) Lightness/darkness status of background
