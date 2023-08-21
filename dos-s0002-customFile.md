@@ -14,6 +14,13 @@ The method of specifying the current directory, etc. is the same as that of the 
 g_presetObj.skinType = `light`;
 ```
 
+### g_presetObj.bgCanvasUse - Setting whether to use Canvas data as background for default skin
+-> Priority chart settings if specified : [bgCanvasUse](dos-h0094-bgCanvasUse)
+- Sets whether or not to use the Canvas data as background when there is a Canvas tag for the main div (canvas-frame) of *DanOni* in the default skin. See the page of the same name in the chart settings for details.
+```javascript
+g_presetObj.bgCanvasUse = false;
+```
+
 ### g_presetObj.customJs - Default custom JS files
 -> Priority chart settings if specified : [customJs](dos-h0019-customjs)
 - Multiple default custom JS files can be set up, separated by commas. 
