@@ -24,6 +24,7 @@ g_presetObj.resultVals = {
     exScore: `exScores`; // corresponds to g_resultObj.exScores
 };
 ```
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/2ba43b21-1782-4f8c-bd3f-46868aa96917" width="50%">
 
 ### Related pages
 - [Common settings](dos_setting) &gt; [Result Data](dos-s0008-resultVals)
