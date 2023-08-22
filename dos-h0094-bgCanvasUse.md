@@ -40,6 +40,6 @@ In this case, it is treated as `false` regardless of whether this setting is mad
 
 |Version|Change details|
 |----|----|
-|[v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0)|- Initial implementation|
+|[v33.3.0](./Changelog-latest#v3330-2023-08-22)|- Initial implementation|
 
 | [<- skinType](dos-h0054-skinType) | **bgCanvasUse** | [settingType ->](dos-h0056-settingType) |
