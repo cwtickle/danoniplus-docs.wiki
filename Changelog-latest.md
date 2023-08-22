@@ -1,15 +1,15 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)** 
 
 | **v33** | [**v32 ->**](./Changelog-v32)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 
 ## 🔃 Files changed (v33)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.js)|**v33.2.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.0/danoni_constants.js)|[v33.1.0](./Changelog-latest#v3300-2023-08-03)|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|**v33.2.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.3.0/danoni_main.js)|**v33.3.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.0/danoni_constants.js)|[v33.1.0](./Changelog-latest#v3310-2023-08-03)|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-latest#v3320-2023-08-20)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|
 
 <details>
@@ -24,6 +24,13 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v33.3.0 ([2023-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.3.0...master#files_bucket)
+- ⭐ Added setting to enable or disable Canvas background for default skin. ( PR [#1539](https://github.com/cwtickle/danoniplus/pull/1539) )
+- ⭐ Added setting to display custom variables for result images. ( PR [#1541](https://github.com/cwtickle/danoniplus/pull/1541) )
+- 🛠️ Variables that should be defined as boolean in the common configuration file settings are changed from string type to boolean type. ( PR [#1542](https://github.com/cwtickle/danoniplus/pull/1542) )
+- 🐞 **C)** Fixed an issue where the URL of the music file reference displayed in case of an error is different from the actual one. ( PR [#1540](https://github.com/cwtickle/danoniplus/pull/1540) ) <- :boom: [**v29.4.1**](./Changelog-v29#v2941-2023-01-28)
 
 ## v33.2.0 ([2023-08-20](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.2.0...master#files_bucket)
