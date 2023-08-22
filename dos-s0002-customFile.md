@@ -50,6 +50,7 @@ g_presetObj.syncBackPath = true;
 
 |Version|Change details|
 |----|----|
+|[v33.3.0](Changelog-latest#v3330-2023-08-22)|- Added Canvas enable setting (g_presetObj.bgCanvasUse) for default skin|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetSkinType -> g_presetObj.skinType<br>　- g_presetCustomJs -> g_presetObj.customJs<br>　- g_presetCustomCss -> g_presetObj.customCss|
 |[v25.4.0](Changelog-v25#v2540-2022-01-22)|- Added reference directory setting (g_presetSyncBackPath) for image paths used in background and mask motion|
 |[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Implemented default custom Css files setting (g_presetCustomCss)|
