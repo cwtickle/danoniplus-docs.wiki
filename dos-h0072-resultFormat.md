@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings for title and result screens](dos_header#%EF%B8%8F-initial-settings-for-title-and-result-screens)
 
-| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customJs ->](dos-h0019-customjs) |
+| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** | [resultValsView ->](dos-h0095-resultValsView) |
 
 ## resultFormat
 - Result data Format setting
@@ -48,4 +48,4 @@ Please be careful not to remove data such as music titles, chart names, and numb
 |----|----|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|- Initial implementation|
 
-| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customJs ->](dos-h0019-customjs) |
+| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** | [resultValsView ->](dos-h0095-resultValsView) |
