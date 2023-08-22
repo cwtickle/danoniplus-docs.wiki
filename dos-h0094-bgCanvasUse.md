@@ -1,4 +1,4 @@
-**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0094-bgCanvasUse) | Japanese** 
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0094-bgCanvasUse)** 
 ---
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
