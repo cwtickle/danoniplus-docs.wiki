@@ -16,6 +16,7 @@
 ### Overview
 - Specify the custom variables to be displayed in the result image in array format from the `g_presetObj.resultVals` entry.
 Multiple selections can be comma-separated.
+- If not set, all items defined in `g_presetObj.resultVals` are output.
 
 #### Example implementation of g_presetObj.resultVals
 - In `resultValsView`, specify the following items (before the colon).
