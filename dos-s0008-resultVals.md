@@ -32,7 +32,7 @@ g_presetObj.resultVals = {
 g_resultObj.exScores = 300;  // [exScore] is replaced by `300
 ```
 
-### g_presetObj.resultValsView- Custom variable image display settings for result data
+### g_presetObj.resultValsView - Custom variable image display settings for result data
 -> Priority chart settings if specified :  [resultValsView](dos-h0095-resultValsView)
 - Specify custom variables to be displayed in the result image, in array format, from the entries in ``g_presetObj.resultVals``. 
 
