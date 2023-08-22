@@ -88,6 +88,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) Enable/disable a group of buttons on result screen
 - [resultMotionSet](dos-h0048-resultMotionSet) [:pencil:](dos-h0048-resultMotionSet/_edit) ON/OFF setting of result motion
 - [**resultFormat**](dos-h0072-resultFormat) ([🔧](dos-s0008-resultVals)) [:pencil:](dos-h0072-resultFormat/_edit) Result data Format setting
+- [resultValsView](dos-h0095-resultValsView) ([🔧](dos-s0008-resultVals)) [:pencil:](dos-h0095-resultValsView/_edit) Custom variable image display settings for results data
 
 ## 🏙 Importing custom data
 - [**customJs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile), 🌎) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
