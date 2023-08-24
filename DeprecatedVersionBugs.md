@@ -9,7 +9,7 @@ Earlier versions may still have other defects.
 ## v30
 - The URL of the music file reference displayed in the error message is different from the actual URL. -> ( [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1540) )
 - Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
-- Key type change does not reflect adjustment or playbackRate. -> ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4), [fix](https://github.com/cwtickle/danoniplus/pull/1534) )
+- Key type change does not reflect adjustment or playbackRate. -> ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4) / [fix](https://github.com/cwtickle/danoniplus/pull/1534) )
 - When the end point of a freeze-arrow and the start point of the next freeze-arrow are close, if the former freeze-arrow is judged NG in the window, the latter freeze-arrows may not respond. -> ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2), [fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
