@@ -3,7 +3,7 @@
 # Defect information for unsupported versions
 - If possible, we recommend updating to the supported version with the help of [the upgrade guide](MigrationGuide), but this may not be possible depending on the status of changes in the work.
 We will include the information so that you can deal with the situation even in that case.
-- When a bug is fixed in a supported version, it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
+- When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v30
