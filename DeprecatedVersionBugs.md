@@ -3,8 +3,8 @@
 # Defect information for unsupported versions
 - If possible, we recommend updating to the supported version with the help of [the upgrade guide](MigrationGuide), but this may not be possible depending on the status of changes in the work.
 We will include the information so that you can deal with the situation even in that case.
-- This is information about defects in the last version at the end of the update.  
-Earlier versions may still have other defects.
+- When a bug is fixed in a supported version, it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
+In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v30
 - The URL of the music file reference displayed in the error message is different from the actual URL. -> ( [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1540) )
