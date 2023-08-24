@@ -7,18 +7,23 @@ We will include the information so that you can deal with the situation even in 
 Earlier versions may still have other defects.
 
 ## v30
+- The URL of the music file reference displayed in the error message is different from the actual URL. -> ( [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1540) )
+- Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - Key type change does not reflect adjustment or playbackRate. -> ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4), [fix](https://github.com/cwtickle/danoniplus/pull/1534) )
 - When the end point of a freeze-arrow and the start point of the next freeze-arrow are close, if the former freeze-arrow is judged NG in the window, the latter freeze-arrows may not respond. -> ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2), [fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
+- Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
+- Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
+- Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
@@ -27,6 +32,7 @@ Earlier versions may still have other defects.
 - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop. -> ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
+- Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
