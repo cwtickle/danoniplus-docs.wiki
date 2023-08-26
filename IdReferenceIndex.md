@@ -422,5 +422,6 @@
   - scGitter
 - btnRetry [[lbl.b_retry](obj-v0015-g_lblNameObj)] - Retry button
   - scRetry
+- btnCopyImage - Result image copy button
 - maskResultSprite - Mask motion (main)
   - maskResultSprite*N*
