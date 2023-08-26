@@ -11,14 +11,18 @@
 - Separate CSS classes for combo display, Fast, Slow, Estimated Adjustment, Excessive display, chart detail screen background, chart selector screen background.
 - Implemented image copy function for SNS posting on the results screen.
 - Add a common border uniformly at the top and bottom of the screen.
+- Added setting to enable or disable Canvas background for default skin.
+- Added setting to display custom variables for result images.
 
 ### 💡 Feature Updates
-- [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+- [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
 
 ### 📔 Documentation
 - [CSS skin specification](./AboutSkin)
 - [CSS skin change (style_data)](./dos-e0008-styleData)
 - [Gradation specification](./dos-c0001-gradation)
+- Chart settings specification ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) )
+- [Common setting file specification](./dos_setting) ( [Custom file settings](./dos-s0002-customFile) /  [Results data](./dos-s0008-resultVals) )
 
 ## ⭐ v32 ([Changelog](./Changelog-v32))
 - Separate left and right key assignments for Shift, Ctrl, and Alt keys.
