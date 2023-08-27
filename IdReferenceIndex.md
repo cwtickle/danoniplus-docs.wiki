@@ -363,6 +363,10 @@
   - lblDifName - Name of chart (some music credits)
   - lblTime1 - Current elapsed time
   - lblTime2 - Total Time
+  - lblRetry \*
+  - lblRetrySc \*
+  - lblTitleBack \*
+  - lblTitleBackSc \*
   - charaJ - Judgment character (arrow)
   - comboJ - Number of combos (arrow)
   - diffJ - Fast/Slow display area (arrow)
@@ -375,6 +379,8 @@
   - maskSprite*N*
 - lblFrame - Current frame count
 - lblReady - Ready display
+
+\* Show only if the play shortcut key is different from the default.
 
 ## Result screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id07_result.png" width="100%">
