@@ -298,6 +298,7 @@ Since ver 30.5.0, it is also possible to specify the same as other custom defini
 
 |Version|Change details|
 |----|----|
+|[v33.4.0](Changelog-latest#v3340-2023-08-27)|- Wrap position setting (divX) and display position setting (posX) are now supported in relative position notation at the bottom.|
 |[v31.4.0](Changelog-v31#v3140-2023-04-08)|- Supported [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviation for key assignment setting (keyCtrlX).|
 |[v31.3.1](Changelog-v31#v3131-2023-04-05)|- Custom key list (keyExtraList) specification is no longer required in principle.<br>- Changed "charaX" prefix of read variable to optional.|
 |[v31.0.0](Changelog-v31#v3100-2023-03-20)|- Support for multiple definition of custom key types (stepRtnX) with the same key pattern.|
