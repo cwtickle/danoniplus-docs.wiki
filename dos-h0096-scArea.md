@@ -7,6 +7,7 @@
 
 ## scArea
 - Shortcut key display width expansion setting
+- **Common Settings -> [g_presetObj.scAreaWidth](./dos-s0007-viewControl), [g_presetObj.playingLayout](./dos-s0007-viewControl)**
 
 ### Usage
 ````
