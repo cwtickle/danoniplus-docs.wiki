@@ -13,16 +13,18 @@
 - Add a common border uniformly at the top and bottom of the screen.
 - Added setting to enable or disable Canvas background for default skin.
 - Added setting to display custom variables for result images.
+- Added a setting for the display of unusual shortcut keys and their display area.
+- Corresponds to the lower abbreviation of the custom key type position.
 
 ### 💡 Feature Updates
-- [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+- [**v33.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0) / [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
 
 ### 📔 Documentation
 - [CSS skin specification](./AboutSkin)
 - [CSS skin change (style_data)](./dos-e0008-styleData)
 - [Gradation specification](./dos-c0001-gradation)
-- Chart settings specification ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) )
-- [Common setting file specification](./dos_setting) ( [Custom file settings](./dos-s0002-customFile) /  [Results data](./dos-s0008-resultVals) )
+- Chart settings specification ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) / [scArea](./dos-h0096-scArea) )
+- [Common setting file specification](./dos_setting) ( [Custom file settings](./dos-s0002-customFile) / [Play screen control](./dos-s0007-viewControl) /  [Results data](./dos-s0008-resultVals) )
 
 ## ⭐ v32 ([Changelog](./Changelog-v32))
 - Separate left and right key assignments for Shift, Ctrl, and Alt keys.
