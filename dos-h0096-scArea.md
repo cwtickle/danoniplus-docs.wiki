@@ -27,13 +27,17 @@ The second setting allows you to specify whether the extension width should exte
 |1|80<br>(0)|Extended width for shortcut key display (in px)|
 |2|left<br>(center)|Play screen layout<br> left: left-aligned (extends to right side only)<br> center: centered (extends to both left and right)|
 
-- Extended layout in center view (extended to left and right)  
+#### Extended layout in center view (extended to left and right)  
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/81dff85c-1c74-488b-b670-6ccc26c429b1" width="70%">
 
-- Extended layout in left-justified view (extended only to the right)  
+#### Extended layout in left-justified view (extended only to the right)  
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/c24c3c77-20a2-4069-b59e-2806a3ad5fb4" width="60%">
 
-- Sample of lyrics display when left and right extended  
+#### Sample of lyrics display when left and right extended  
+- In this example, `|scArea=40|` is specified to extend the area by 40px to the left and right.
+- Note that only the play screen is expanded, and other screens are not affected.
+- The play screen will not change its width except for the position of the life gauge, lyrics, background, mask, etc., and the background color setting (`--background`).
+
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/8bf2e98d-854f-4052-b51e-0882ba817e8e" width="50%">
 
 ### Related pages
