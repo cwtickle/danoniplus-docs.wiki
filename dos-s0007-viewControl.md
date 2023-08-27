@@ -60,10 +60,33 @@ g_presetObj.stockForceDelList = {
 - Alphabetic characters must be specified in lowercase.
 - If specified at the same time as the chart settings, both settings are reflected.
 
+### g_presetObj.scAreaWidth - Shortcut key area width extension setting
+-> Priority chart settings if specified: [scArea](dos-h0096-scArea)
+- You can specify the width in px to extend for displaying shortcut keys on the play screen.  
+Default is 0px. Shortcut key display is shown when different from the default (Retry: BackSpace, Title Back: Delete).
+
+```javascript
+g_presetObj.scAreaWidth = 80;
+````
+
+### g_presetObj.playingLayout - Play screen display layout
+-> Priority chart settings if specified: [scArea](dos-h0096-scArea)
+- Sets whether the shortcut key display on the play screen should extend to the left or right, or only to the right.
+
+```javascript
+g_presetObj.playingLayout = `left`;
+```
+
+|Value|Default|Description|
+|----|----|----|
+|left||left-aligned (extended only to the right)|
+|center|*|centered (extends to both left and right)|
+
 ## Changelog
 
 |Version|Change details|
 |----|----|
+|[v33.4.0](Changelog-latest#v3340-2023-08-27)|- Added shortcut key area width extension setting (g_presetObj.scAreaWidth) and play screen display layout setting (g_presetObj.playingLayout).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　- g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　- g_presetStockForceDelList -> g_presetObj.stockForceDelList|
 |[v25.0.0](Changelog-v25#v2500-2022-01-04)|- Added settings to not keep data before fade-in (g_presetUnStockCategories, g_presetStockForceDelList).|
 |[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|- Automatic reversal control setting of lyrics in reverse (g_presetWordAutoReverse) is implemented.|
