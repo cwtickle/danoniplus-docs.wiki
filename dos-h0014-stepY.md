@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
-| [<- customCreditWidth](dos-h0083-customCreditWidth) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
+| [<- scArea](dos-h0096-scArea) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
 
 ## stepY
 - Y coordinate position of step zone
@@ -32,4 +32,4 @@ For reverse, place it at the bottom minus "stepY".
 |----|----|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
-| [<- customCreditWidth](dos-h0083-customCreditWidth) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
+| [<- scArea](dos-h0096-scArea) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
