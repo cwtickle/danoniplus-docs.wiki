@@ -28,9 +28,15 @@ The second setting allows you to specify whether the extension width should exte
 |2|left<br>(center)|Play screen layout<br> left: left-aligned (extends to right side only)<br> center: centered (extends to both left and right)|
 
 #### Extended layout in center view (extended to left and right)  
+```
+|scArea=80|
+```
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/81dff85c-1c74-488b-b670-6ccc26c429b1" width="70%">
 
 #### Extended layout in left-justified view (extended only to the right)  
+```
+|scArea=80,left|
+```
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/c24c3c77-20a2-4069-b59e-2806a3ad5fb4" width="60%">
 
 #### Sample of lyrics display when left and right extended  
