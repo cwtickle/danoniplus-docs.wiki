@@ -56,6 +56,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) X coordinate of game display area
 - [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of game display area
 - [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of custom credit area
+- [scArea](dos-h0096-scArea) [:pencil:](dos-h0096-scArea/_edit) Shortcut key display width expansion setting
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) Y coordinate position of step zone
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) Difference from the current Y coordinate position of the step zone (bottom)
 - [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) Y coordinate position of judgment character
