@@ -124,6 +124,7 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/64cd7cfc-e7f3-42bf-9468-0abb4f801106" width="70%">
 
 ## 📔 Documentation
+- [Shortcuts](./Shortcut)
 - [CSS skin specification](./AboutSkin)
 - [CSS skin change (style_data)](./dos-e0008-styleData)
 - [Gradation specification](./dos-c0001-gradation)
