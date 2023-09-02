@@ -156,6 +156,8 @@
 |<kbd>C</kbd>|Copy the result to the clipboard (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
 |<kbd>T</kbd>|Post the results to Twitter|
 |<kbd>G</kbd>|Post the results to Gitter (link only)|
+|<kbd>P</kbd>|Create the result as an image for SNS posting and copy it to the clipboard|
+|<kbd>Shift</kbd>+<kbd>P</kbd>|Display images for SNS posting (can be copied)|
 |<kbd>Backspace</kbd>|Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
 ### Related pages
@@ -165,6 +167,8 @@
 
 |Version|Change details|
 |----|----|
+|[v33.5.0](Changelog-latest#v3350-2023-09-02)|- Implemented a function to display images for SNS posting.|
+|[v33.1.0](Changelog-latest#v3310-2023-08-03)|- Implemented a function to create the result as an image for SNS posting and copy it to the clipboard<br>(If clipboard copy is not supported, the image for SNS posting is displayed.)|
 |[v32.6.1](Changelog-v32#v3261-2023-07-08)|- Assigned shortcut keys with the addition of "Excessive".|
 |[v32.5.0](Changelog-v32#v3250-2023-06-24)|- Changed the order of the chart details display.|
 |[v31.0.0](Changelog-v31#v3100-2023-03-20)|- Assigned shortcut keys with the addition of "HitPosition".|
