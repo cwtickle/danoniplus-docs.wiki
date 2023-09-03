@@ -136,7 +136,7 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Go to the next screen (iOS only)|
 
 ## Main (Playing window)
-- Shortcut keys on the play screen are for general cases. The key assignments may differ depending on the game. You can check them on the key configuration screen.
+- Shortcut keys on the play screen are for general cases. 
 
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
@@ -145,10 +145,14 @@
 |<kbd>PageUp</kbd>|When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the far side.|
 |<kbd>PageDown</kbd>|When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the front side.|
 
-## Result
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/shortcut_result.png" width="70%">
+### Special assignments for play screen shortcuts
+- The key assignments may differ depending on the game. You can check them on the key configuration screen.
+- Since ver33.4.0, the corresponding shortcut key is displayed in the bottom right corner only if it is different from the normal one.  
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/648f8ae2-05a8-4df3-97e2-86cfcbc9aaef" width="70%">
 
-- Only the results screen is activated after a 2-second wait time.
+## Result
+- Only the results screen is activated after a 2-second wait time.  
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/f42897d8-e5f9-4cca-aebf-6938c00393c4" width="70%">
 
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
