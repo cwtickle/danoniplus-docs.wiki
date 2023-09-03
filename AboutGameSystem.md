@@ -280,6 +280,8 @@ Positive values change the position to the front side, and negative values chang
 
 <img src="https://user-images.githubusercontent.com/44026291/203458139-72b652e4-bc2d-4e19-8e23-e8bc98f727d3.png" width="70%">
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/07e6cf4c-bbf0-43f3-9c38-5e03efc4b7ea" width="60%">
+
 ### Rank
 - Ranks will be determined based on the following criteria. Scores may contain unique specifications depending on the work.
 
