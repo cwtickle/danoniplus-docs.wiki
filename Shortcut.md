@@ -166,6 +166,7 @@
 
 ### Related pages
 - Object List &gt; [g_shortcutObj](obj-v0017-g_shortcutObj)
+- Chart settings specification ( [scArea](./dos-h0096-scArea) )
 
 ### Changelog
 
