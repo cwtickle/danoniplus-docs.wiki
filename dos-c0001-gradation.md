@@ -26,7 +26,7 @@ Gradient description (separated by a colon)@Gradient type;;other setting1;;other
 - If the gradient type is omitted: linear-gradient is specified.
 - If linear-gradient and gradient direction is omitted: to right is specified.
 - If one arrow color type is specified: a single color without gradient is specified. (In fact, the start and end colors are the same for linear-gradient)
-- Gradient notation is **not applied** to settings after the semicolon (;). The value as is will be entered.
+- Gradient notation is **not applied** to settings after the double-semicolon (;;). The value as is will be entered.
 
 ### Available gradient types
 
