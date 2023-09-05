@@ -21,7 +21,7 @@
 
 ### Description Specification
 ```
-Gradient description (separated by a colon)@Gradient type;other setting1;other setting2;...
+Gradient description (separated by a colon)@Gradient type;;other setting1;;other setting2;;...
 ```
 - If the gradient type is omitted: linear-gradient is specified.
 - If linear-gradient and gradient direction is omitted: to right is specified.
@@ -66,6 +66,7 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 
 |Version|Change details|
 |----|----|
+|[v33.5.1](Changelog-latest#v3351-2023-09-05)|- Changed the separator character from `;` to `;;` in descriptions other than gradients.|
 |[v33.0.0](Changelog-latest#v3300-2023-07-29)|- Extended to allow descriptions other than gradients.|
 |[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|- Changed so that transparency can be specified when specifying a color name.|
 |[v14.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0)|- Supports color name specification|
