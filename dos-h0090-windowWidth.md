@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
-| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowAlign ->](dos-h0091-windowAlign) |
+| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowHeight ->](dos-h0097-windowHeight) |
 
 ## windowWidth
 - Screen window width
@@ -27,4 +27,4 @@ Set the width of the screen window for this work in px.
 |----|----|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Initial implementation|
 
-| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowAlign ->](dos-h0091-windowAlign) |
+| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowHeight ->](dos-h0097-windowHeight) |
