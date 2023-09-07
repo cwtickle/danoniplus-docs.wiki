@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
-| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth ->](dos-h0071-playingWidth) |
+| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth / playingHeight ->](dos-h0071-playingWidth) |
 
 ## playingX / playingY
 - X, Y coordinate of game display area
@@ -35,4 +35,4 @@ Sets the X, Y coordinate of the game display area out of the play screen. Defaul
 |[v33.6.0](Changelog-latest#v3360-2023-09-07)|- Initial implementation (playingY)|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|- Initial implementation (playingX)|
 
-| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth ->](dos-h0071-playingWidth) |
+| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth / playingHeight ->](dos-h0071-playingWidth) |
