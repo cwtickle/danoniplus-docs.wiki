@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Arrow and freeze arrow color settings](dos_header#arrow-and-freeze-arrow-color-settings)
 
-| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX ->](dos-h0070-playingX) |
+| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX / playingY ->](dos-h0070-playingX) |
 
 ## frzScopeFromAC
 - Setting the range within which the arrow color change is automatically applied to the freeze-arrow color change
@@ -39,4 +39,4 @@ If not specified, it will not follow either.
 |----|----|
 |[v25.5.1](Changelog-v25#v2551-2022-01-26)|- Initial implementation|
 
-| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX ->](dos-h0070-playingX) |
+| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX / playingY ->](dos-h0070-playingX) |
