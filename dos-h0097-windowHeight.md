@@ -10,7 +10,7 @@
 
 ### Usage
 ```
-|windowWidth=700|
+|windowHeight=570|
 ```
 ### Overview
 Set the height of the screen window for this work in px. Default is 500px.
