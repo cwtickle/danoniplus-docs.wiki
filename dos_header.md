@@ -53,8 +53,8 @@ Settings that are frequently used or may be used at key points are bolded.
 - [frzScopeFromAC](dos-h0088-frzScopeFromAC) ([🔧](dos-s0004-frzArrow)) [:pencil:](dos-h0088-frzScopeFromAC/_edit) Setting the range within which the arrow color change is automatically applied to the freeze-arrow color change
 
 ### Setting the play screen position
-- [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) X coordinate of game display area
-- [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of game display area
+- [playingX / playingY](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) X, Y coordinate of game display area
+- [playingWidth / playingHeight](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width or height of game display area
 - [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of custom credit area
 - [scArea](dos-h0096-scArea) [:pencil:](dos-h0096-scArea/_edit) Shortcut key display width expansion setting
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) Y coordinate position of step zone
@@ -123,6 +123,7 @@ Settings that are frequently used or may be used at key points are bolded.
 ## 📋 Game window and credits
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
 - [**windowWidth**](dos-h0090-windowWidth) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0090-windowWidth/_edit) Screen window width
+- [windowHeight](dos-h0097-windowHeight) [:pencil:](dos-h0097-windowHeight/_edit) Screen window height
 - [**windowAlign**](dos-h0091-windowAlign) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0091-windowAlign/_edit) Screen window position
 - [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo)[🔧](dos-s0001-makerInfo), 🌎) [:pencil:](dos-h0017-tuning/_edit) Maker Credits
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) Display setting of maker's name by chart 
