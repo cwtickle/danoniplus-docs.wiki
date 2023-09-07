@@ -16,15 +16,15 @@
 ### Overview
 Set the width of the screen window for this work in px. 
 
-### 関連項目
+### Related pages
 - [windowHeight](dos-h0097-windowHeight) [:pencil:](dos-h0097-windowHeight/_edit) Screen window height
 - [**autoSpread**](dos-h0089-autoSpread) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
 - [**windowAlign**](dos-h0091-windowAlign) [:pencil:](dos-h0091-windowAlign/_edit) Screen window position
 - [Common setting file](dos_setting) &gt; [Maker credits and basic settings](dos-s0001-makerInfo)
 
-### 更新履歴
+### Changelog
 
-|Version|変更内容|
+|Version|Change details|
 |----|----|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Initial implementation|
 
