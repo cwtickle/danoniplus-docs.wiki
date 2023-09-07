@@ -17,12 +17,12 @@ Set the height of the screen window for this work in px. Default is 500px.
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/3ba6a858-cb7d-4bc5-aeea-a426094c1eaf" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/2c9eb38a-2f9d-46b4-937a-9522eb6b30d6" width="50%">
 
-### 関連項目
+### Related pages
 - [**windowWidth**](dos-h0090-windowWidth) [:pencil:](dos-h0090-windowWidth/_edit) Screen window width
 
-### 更新履歴
+### Changelog
 
-|Version|変更内容|
+|Version|Change details|
 |----|----|
 |[v33.6.0](Changelog-latest#v3360-2023-09-27)|- Initial implementation|
 
