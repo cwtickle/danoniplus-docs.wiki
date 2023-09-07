@@ -5,9 +5,8 @@
 
 | [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [windowAlign ->](dos-h0091-windowAlign) |
 
-## windowWidth
-- Screen window width
-- **Common settings -> [g_presetObj.autoMinWidth](dos-s0001-makerInfo)**
+## windowHeight
+- Screen window height
 
 ### Usage
 ```
