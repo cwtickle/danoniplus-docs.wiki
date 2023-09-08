@@ -40,6 +40,13 @@ This setting does not work when the automatic width extension setting is disable
 g_presetObj.autoMinWidth = 600;
 ```
 
+### g_presetObj.autoMinHeight - Minimum height setting
+-> Priority chart settings if specified : [windowHeight](dos-h0097-windowHeight)
+- Sets the minimum height common to all works. The default value is `500px`. 
+```javascript
+g_presetObj.autoMinHeight = 500;
+```
+
 ### g_presetObj.windowAlign - Window position
 -> Priority chart settings if specified : [windowAlign](dos-h0091-windowAlign)
 - Select the window position of the work section from `left`, `center`, or `right`. 
@@ -52,6 +59,7 @@ g_presetObj.windowAlign = `left`;
 
 |Version|Change details|
 |----|----|
+|[v33.7.0](Changelog-latest#v3370-2023-09-08)|- Added minimum height setting (g_presetObj.autoMinHeight)|
 |[v29.2.0](Changelog-v29#v2920-2022-11-09)|- Added language-specific settings for chart maker name (g_presetObj.tuning)|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Added automatic width expansion setting (g_presetObj.autoSpread), minimum width setting (g_presetObj.autoMinWidth), window position (g_presetObj.windowAlign)|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>    - g_presetTuning -> g_presetObj.tuning<br>   - g_presetTuningUrl -> g_presetObj.tuningUrl|
