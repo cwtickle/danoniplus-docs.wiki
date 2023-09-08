@@ -157,6 +157,6 @@
 - [CSS skin change (style_data)](./dos-e0008-styleData)
 - [Gradation specification](./dos-c0001-gradation)
 - Chart settings specification ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) / [scArea](./dos-h0096-scArea) / [playingX / playingY](./dos-h0070-playingX) / [playingWidth / playingHeight](./dos-h0071-playingWidth) / [windowHeight](./dos-h0097-windowHeight) )
-- [Common setting file specification](./dos_setting) ( [Custom file settings](./dos-s0002-customFile) / [Play screen control](./dos-s0007-viewControl) /  [Results data](./dos-s0008-resultVals) )
+- [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) / [Custom file settings](./dos-s0002-customFile) / [Play screen control](./dos-s0007-viewControl) /  [Results data](./dos-s0008-resultVals) )
 
 | **v33** | [**v32 ->**](./Changelog-v32) 
