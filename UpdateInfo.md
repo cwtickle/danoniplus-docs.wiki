@@ -18,7 +18,7 @@
 - Implemented the ability to adjust window height and Y-coordinate.
 
 ### 💡 Feature Updates
-- [v33.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.6.0) / [v33.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0) / [**v33.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0) / [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+- [v33.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0) / [v33.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.6.0) / [v33.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0) / [**v33.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0) / [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
 
 ### 📔 Documentation
 - [Shortcuts](./Shortcut)
@@ -26,7 +26,7 @@
 - [CSS skin change (style_data)](./dos-e0008-styleData)
 - [Gradation specification](./dos-c0001-gradation)
 - Chart settings specification ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) / [scArea](./dos-h0096-scArea) / [playingX / playingY](./dos-h0070-playingX) / [playingWidth / playingHeight](./dos-h0071-playingWidth) / [windowHeight](./dos-h0097-windowHeight) )
-- [Common setting file specification](./dos_setting) ( [Custom file settings](./dos-s0002-customFile) / [Play screen control](./dos-s0007-viewControl) /  [Results data](./dos-s0008-resultVals) )
+- [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) / [Custom file settings](./dos-s0002-customFile) / [Play screen control](./dos-s0007-viewControl) /  [Results data](./dos-s0008-resultVals) )
 
 ## ⭐ v32 ([Changelog](./Changelog-v32))
 - Separate left and right key assignments for Shift, Ctrl, and Alt keys.
