@@ -7,6 +7,7 @@
 
 ## playingWidth / playingHeight
 - Width or height of game display area
+- **Common settings -> [g_presetObj.playingWidth, playingHeight](dos-s0007-viewControl)**
 
 ### Usage
 ```
