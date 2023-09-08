@@ -7,6 +7,7 @@
 
 ## windowHeight
 - Screen window height
+- **Common settings -> [g_presetObj.autoMinHeight](dos-s0001-makerInfo)**
 
 ### Usage
 ```
