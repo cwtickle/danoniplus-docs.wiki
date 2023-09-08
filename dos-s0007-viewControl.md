@@ -82,10 +82,29 @@ g_presetObj.playingLayout = `left`;
 |left||left-aligned (extended only to the right)|
 |center|*|centered (extends to both left and right)|
 
+### g_presetObj.playingX, g_presetObj.playingY - X, Y coordinate of game display area
+-> Priority chart settings if specified: [playingX, playingY](dos-h0070-playingX)
+- Sets the X, Y coordinate of the game display area out of the play screen. Default is 0px.
+```javascript
+g_presetObj.playingX = 50;
+g_presetObj.playingY = 20;
+```
+
+### g_presetObj.playingWidth, g_presetObj.playingHeight - Width or height of game display area
+-> Priority chart settings if specified: [playingWidth, playingHeight](dos-h0071-playingWidth)
+- Specifies the width or height of the game display area of the play screen. Default is the width or height size of the play screen.
+```javascript
+g_presetObj.playingWidth = 600;
+g_presetObj.playingHeight = 570;
+```
+
+<img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
+
 ## Changelog
 
 |Version|Change details|
 |----|----|
+|[v33.7.0](Changelog-latest#v3370-2023-09-08)|- Added X, Y coordinate of game display area settings (g_presetObj.playingX, g_presetObj.playingY) and Width or height of game display area settings (g_presetObj.playingWidth, g_presetObj.playingHeight).|
 |[v33.4.0](Changelog-latest#v3340-2023-08-27)|- Added shortcut key area width extension setting (g_presetObj.scAreaWidth) and play screen display layout setting (g_presetObj.playingLayout).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　- g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　- g_presetStockForceDelList -> g_presetObj.stockForceDelList|
 |[v25.0.0](Changelog-v25#v2500-2022-01-04)|- Added settings to not keep data before fade-in (g_presetUnStockCategories, g_presetStockForceDelList).|
