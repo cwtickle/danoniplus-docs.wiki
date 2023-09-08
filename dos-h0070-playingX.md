@@ -7,6 +7,7 @@
 
 ## playingX / playingY
 - X, Y coordinate of game display area
+- **Common settings -> [g_presetObj.playingX, playingY](dos-s0007-viewControl)**
 
 ### Usage
 ```
