@@ -3,7 +3,7 @@
 
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Custom file settings ](dos-s0002-customFile) | Gauge settings | [Freeze arrow settings > ](dos-s0004-frzArrow)
+[ < Custom file settings ](dos-s0002-customFile) | **Gauge settings** | [Freeze arrow settings > ](dos-s0004-frzArrow)
 
 ## Gauge settings
 ### g_presetObj.gauge - Default gauge settings
@@ -100,4 +100,4 @@ g_presetObj.excessiveJdgUse = `false`;
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|- Update contents of default non-default gauge value (g_presetGaugeCustom)<br>(Added NoRecovery, SuddenDeath and Practice)|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|- Default gauge settings (g_presetGauge) and default non-default gauge values (g_presetGaugeCustom) initially implemented|
 
-[ < Custom file settings ](dos-s0002-customFile) | Gauge settings | [Freeze arrow settings > ](dos-s0004-frzArrow)
+[ < Custom file settings ](dos-s0002-customFile) | **Gauge settings** | [Freeze arrow settings > ](dos-s0004-frzArrow)
