@@ -3,7 +3,7 @@
 
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Gauge settings ](dos-s0003-initialGauge) | Freeze arrow settings | [Default design and image settings > ](dos-s0005-defaultDesign)
+[ < Gauge settings ](dos-s0003-initialGauge) | **Freeze arrow settings** | [Default design and image settings > ](dos-s0005-defaultDesign)
 
 ## Freeze arrow settings
 ### g_presetObj.frzColors - Availability of freeze arrow default color set
@@ -40,4 +40,4 @@ g_presetObj.frzStartjdgUse = true;
 |[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|- Implementation of whether or not the default color set for freeze-arrows is used (g_presetFrzColors)|
 |[v5.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.7.0)|- Implemented freeze-arrow starting point determination setting (g_presetFrzStartjdgUse)|
 
-[ < Gauge settings ](dos-s0003-initialGauge) | Freeze arrow settings | [Default design and image settings > ](dos-s0005-defaultDesign)
+[ < Gauge settings ](dos-s0003-initialGauge) | **Freeze arrow settings** | [Default design and image settings > ](dos-s0005-defaultDesign)
