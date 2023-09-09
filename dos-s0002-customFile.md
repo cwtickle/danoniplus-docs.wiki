@@ -3,7 +3,7 @@
 
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Maker credits and basic settings ](dos-s0001-makerInfo) | Custom file settings | [Gauge settings > ](dos-s0003-initialGauge)
+[ < Maker credits and basic settings ](dos-s0001-makerInfo) | **Custom file settings** | [Gauge settings > ](dos-s0003-initialGauge)
 
 ## Custom file settings
 ### g_presetObj.skinType - Default skin
@@ -56,4 +56,4 @@ g_presetObj.syncBackPath = true;
 |[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Implemented default custom Css files setting (g_presetCustomCss)|
 |[v19.3.0](Changelog-v19#v1930-2021-01-30)|- Implemented default skin/custom Js settings (g_presetSkinType, g_presetCustomJs)|
 
-[ < Maker credits and basic settings ](dos-s0001-makerInfo) | Custom file settings | [Gauge settings > ](dos-s0003-initialGauge)
+[ < Maker credits and basic settings ](dos-s0001-makerInfo) | **Custom file settings** | [Gauge settings > ](dos-s0003-initialGauge)
