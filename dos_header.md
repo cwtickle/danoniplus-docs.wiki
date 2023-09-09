@@ -56,7 +56,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [playingX / playingY](dos-h0070-playingX) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0070-playingX/_edit) X, Y coordinate of game display area
 - [playingWidth / playingHeight](dos-h0071-playingWidth) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0071-playingWidth/_edit) Width or height of game display area
 - [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of custom credit area
-- [scArea](dos-h0096-scArea) [:pencil:](dos-h0096-scArea/_edit) Shortcut key display width expansion setting
+- [scArea](dos-h0096-scArea) ([🔧](./dos-s0007-viewControl)) [:pencil:](dos-h0096-scArea/_edit) Shortcut key display width expansion setting
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) Y coordinate position of step zone
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) Difference from the current Y coordinate position of the step zone (bottom)
 - [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) Y coordinate position of judgment character
@@ -125,7 +125,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [**windowWidth**](dos-h0090-windowWidth) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0090-windowWidth/_edit) Screen window width
 - [windowHeight](dos-h0097-windowHeight) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0097-windowHeight/_edit) Screen window height
 - [**windowAlign**](dos-h0091-windowAlign) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0091-windowAlign/_edit) Screen window position
-- [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo)[🔧](dos-s0001-makerInfo), 🌎) [:pencil:](dos-h0017-tuning/_edit) Maker Credits
+- [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo), 🌎) [:pencil:](dos-h0017-tuning/_edit) Maker Credits
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) Display setting of maker's name by chart 
 - [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) Hash Tag
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) Work release date
