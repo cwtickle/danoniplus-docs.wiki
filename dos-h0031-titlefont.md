@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
 
-| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd ->](dos-h0032-titlegrd) |
+| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd / titleArrowgrd ->](dos-h0032-titlegrd) |
 
 ## titleFont (titlefont)
 - Font setting for title character
@@ -47,4 +47,4 @@ Starting from ver17.3.0, it is possible to specify a font limited to the second 
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|- Add second line font setting|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|- Initial implementation|
 
-| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd ->](dos-h0032-titlegrd) |
+| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd / titleArrowgrd ->](dos-h0032-titlegrd) |
