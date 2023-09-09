@@ -3,7 +3,7 @@
 
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Option Enable ](dos-s0006-settingUse) | Play screen control | [Results data > ](dos-s0008-resultVals)
+[ < Option Enable ](dos-s0006-settingUse) | **Play screen control** | [Results data > ](dos-s0008-resultVals)
 
 ## Play screen control
 ### g_presetObj.wordAutoReverse - Automatic reversal control setting of lyrics during reverse
@@ -110,4 +110,4 @@ g_presetObj.playingHeight = 570;
 |[v25.0.0](Changelog-v25#v2500-2022-01-04)|- Added settings to not keep data before fade-in (g_presetUnStockCategories, g_presetStockForceDelList).|
 |[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|- Automatic reversal control setting of lyrics in reverse (g_presetWordAutoReverse) is implemented.|
 
-[ < Option Enable ](dos-s0006-settingUse) | Play screen control | [Results data > ](dos-s0008-resultVals)
+[ < Option Enable ](dos-s0006-settingUse) | **Play screen control** | [Results data > ](dos-s0008-resultVals)
