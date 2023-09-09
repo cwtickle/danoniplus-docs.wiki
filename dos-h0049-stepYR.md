@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
-| [<- stepY](dos-h0014-stepY) | **stepYR** | [jdgY ->](dos-h0058-jdgY) |
+| [<- stepY](dos-h0014-stepY) | **stepYR** | [arrowJdgY / frzJdgY ->](dos-h0058-jdgY) |
 
 ## stepYR
 - Difference from the current Y coordinate position of the step zone (bottom)
@@ -33,4 +33,4 @@ Specifies the difference in Y-coordinates of the step zone (bottom). Unit is "px
 |----|----|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Initial implementation|
 
-| [<- stepY](dos-h0014-stepY) | **stepYR** | [jdgY ->](dos-h0058-jdgY) |
+| [<- stepY](dos-h0014-stepY) | **stepYR** | [arrowJdgY / frzJdgY ->](dos-h0058-jdgY) |
