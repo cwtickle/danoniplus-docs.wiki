@@ -3,7 +3,7 @@
 
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Default design and image settings ](dos-s0005-defaultDesign) | Option Enable | [Play screen control > ](dos-s0007-viewControl)
+[ < Default design and image settings ](dos-s0005-defaultDesign) | **Option Enable** | [Play screen control > ](dos-s0007-viewControl)
 
 ## Option Enable
 ### g_presetObj.settingUse - Option Enable Setting
@@ -51,4 +51,4 @@ g_presetObj.settingUse = {
 |[v3.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.1)|- Added Gauge setting for option activation settings (g_presetSettingUse).|
 |[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|- Option enable setting (g_presetSettingUse) is implemented.|
 
-[ < Default design and image settings ](dos-s0005-defaultDesign) | Option Enable | [Play screen control > ](dos-s0007-viewControl)
+[ < Default design and image settings ](dos-s0005-defaultDesign) | **Option Enable** | [Play screen control > ](dos-s0007-viewControl)
