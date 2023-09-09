@@ -3,7 +3,7 @@
 
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Label text and message ](dos-s0009-labelUpdate) | Definition of custom key types || [Maker credits and basic settings > ](dos-s0001-makerInfo)
+[ < Label text and message ](dos-s0009-labelUpdate) | **Definition of custom key types** || [Maker credits and basic settings > ](dos-s0001-makerInfo)
 
 ## Definition of custom key types
 ### g_presetObj.keysData - Common definition of custom key types
@@ -56,4 +56,4 @@ g_presetObj.keysDataLib.push(customLibData);
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetKeysData -> g_presetObj.keysData|
 |[v26.2.0](Changelog-v26#v2620-2022-02-20)|- Add common definition of custom key types (g_presetKeysData).|
 
-[ < Label text and message ](dos-s0009-labelUpdate) | Definition of custom key types || [Maker credits and basic settings > ](dos-s0001-makerInfo)
+[ < Label text and message ](dos-s0009-labelUpdate) | **Definition of custom key types** || [Maker credits and basic settings > ](dos-s0001-makerInfo)
