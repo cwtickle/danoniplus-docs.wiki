@@ -3,7 +3,7 @@
 
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Freeze arrow settings ](dos-s0004-frzArrow) | Default design and image settings | [Option Enable > ](dos-s0006-settingUse)
+[ < Freeze arrow settings ](dos-s0004-frzArrow) | **Default design and image settings** | [Option Enable > ](dos-s0006-settingUse)
 
 ## Default design and image settings
 ### g_presetObj.customDesignUse - Default design usage settings
@@ -86,5 +86,5 @@ g_presetObj.animationFillMode = `forwards`;
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|- Implemented default image extension setting (g_presetOverrideExtension)|
 |[v3.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0)|- Implemented default design use setting (g_presetCustomDesignUse)|
 
-[ < Freeze arrow settings ](dos-s0004-frzArrow) | Default design and image settings | [Option Enable > ](dos-s0006-settingUse)
+[ < Freeze arrow settings ](dos-s0004-frzArrow) | **Default design and image settings** | [Option Enable > ](dos-s0006-settingUse)
 
