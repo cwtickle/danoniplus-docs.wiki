@@ -3,7 +3,7 @@
 
 [^ Return to Common setting file specification](dos_setting)
 
-[ < Play screen control ](dos-s0007-viewControl) | Results data | [Label text and message > ](dos-s0009-labelUpdate)
+[ < Play screen control ](dos-s0007-viewControl) | **Results data** | [Label text and message > ](dos-s0009-labelUpdate)
 
 ## Results data
 ### g_presetObj.resultFormat - Result data format settings
@@ -48,4 +48,4 @@ g_presetObj.resultValsView = [`exScore`, `extra`];
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetResultFormat -> g_presetObj.resultFormat<br>　- g_presetResultVals -> g_presetObj.resultVals|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|- Result data format settings (g_presetResultFormat, g_presetResultVals) are implemented.|
 
-[ < Play screen control ](dos-s0007-viewControl) | Results data | [Label text and message > ](dos-s0009-labelUpdate)
+[ < Play screen control ](dos-s0007-viewControl) | **Results data** | [Label text and message > ](dos-s0009-labelUpdate)
