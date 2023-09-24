@@ -59,7 +59,7 @@ g_presetObj.windowAlign = `left`;
 
 |Version|Change details|
 |----|----|
-|[v33.7.0](Changelog-latest#v3370-2023-09-08)|- Added minimum height setting (g_presetObj.autoMinHeight)|
+|[v33.7.0](Changelog-v33#v3370-2023-09-08)|- Added minimum height setting (g_presetObj.autoMinHeight)|
 |[v29.2.0](Changelog-v29#v2920-2022-11-09)|- Added language-specific settings for chart maker name (g_presetObj.tuning)|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Added automatic width expansion setting (g_presetObj.autoSpread), minimum width setting (g_presetObj.autoMinWidth), window position (g_presetObj.windowAlign)|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>    - g_presetTuning -> g_presetObj.tuning<br>   - g_presetTuningUrl -> g_presetObj.tuningUrl|

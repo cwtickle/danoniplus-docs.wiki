@@ -54,6 +54,6 @@ The second setting allows you to specify whether the extension width should exte
 
 |Version|Change details|
 |----|----|
-|[v33.4.0](Changelog-latest#v3340-2023-08-27)|- Initial implementation|
+|[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Initial implementation|
 
 | [<- customCreditWidth](dos-h0083-customCreditWidth) | **scArea** | [stepY ->](dos-h0014-stepY) |

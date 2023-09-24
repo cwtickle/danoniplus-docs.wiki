@@ -34,6 +34,6 @@ g_presetObj.resultVals = {
 
 |Version|Change details|
 |----|----|
-|[v33.3.0](./Changelog-latest#v3330-2023-08-22)|- Initial implementation|
+|[v33.3.0](./Changelog-v33#v3330-2023-08-22)|- Initial implementation|
 
 | [<- resultFormat](dos-h0072-resultFormat) | **resultValsView** || [customJs ->](dos-h0019-customjs) |

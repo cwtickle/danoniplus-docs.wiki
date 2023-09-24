@@ -33,7 +33,7 @@ Sets the X, Y coordinate of the game display area out of the play screen. Defaul
 
 |Version|Change details|
 |----|----|
-|[v33.6.0](Changelog-latest#v3360-2023-09-07)|- Initial implementation (playingY)|
+|[v33.6.0](Changelog-v33#v3360-2023-09-07)|- Initial implementation (playingY)|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|- Initial implementation (playingX)|
 
 | [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth / playingHeight ->](dos-h0071-playingWidth) |

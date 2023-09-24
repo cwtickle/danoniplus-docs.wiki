@@ -104,8 +104,8 @@ g_presetObj.playingHeight = 570;
 
 |Version|Change details|
 |----|----|
-|[v33.7.0](Changelog-latest#v3370-2023-09-08)|- Added X, Y coordinate of game display area settings (g_presetObj.playingX, g_presetObj.playingY) and Width or height of game display area settings (g_presetObj.playingWidth, g_presetObj.playingHeight).|
-|[v33.4.0](Changelog-latest#v3340-2023-08-27)|- Added shortcut key area width extension setting (g_presetObj.scAreaWidth) and play screen display layout setting (g_presetObj.playingLayout).|
+|[v33.7.0](Changelog-v33#v3370-2023-09-08)|- Added X, Y coordinate of game display area settings (g_presetObj.playingX, g_presetObj.playingY) and Width or height of game display area settings (g_presetObj.playingWidth, g_presetObj.playingHeight).|
+|[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Added shortcut key area width extension setting (g_presetObj.scAreaWidth) and play screen display layout setting (g_presetObj.playingLayout).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　- g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　- g_presetStockForceDelList -> g_presetObj.stockForceDelList|
 |[v25.0.0](Changelog-v25#v2500-2022-01-04)|- Added settings to not keep data before fade-in (g_presetUnStockCategories, g_presetStockForceDelList).|
 |[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|- Automatic reversal control setting of lyrics in reverse (g_presetWordAutoReverse) is implemented.|

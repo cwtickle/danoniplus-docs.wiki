@@ -30,7 +30,7 @@ Specifies the width or height of the game display area of the play screen. Defau
 
 |Version|Change details|
 |----|----|
-|[v33.6.0](Changelog-latest#v3360-2023-09-07)|- Initial implementation (playingHeight)|
+|[v33.6.0](Changelog-v33#v3360-2023-09-07)|- Initial implementation (playingHeight)|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|- Initial implementation (playingWidth)|
 
 | [<- playingX / playingY](dos-h0070-playingX) | **playingWidth / playingHeight** | [customCreditWidth ->](dos-h0083-customCreditWidth) |

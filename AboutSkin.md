@@ -291,7 +291,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 |Version|Change details|
 |----|----|
-|[v33.2.0](./Changelog-latest#v3320-2023-08-20)|- Added overall screen border setting (`--back-border-x`).|
-|[v33.1.1](./Changelog-latest#v3311-2023-08-04)|- The gradient designation has been dropped in the notation of the judgment system.|
-|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|- Implemented custom property name settings|
+|[v33.2.0](./Changelog-v33#v3320-2023-08-20)|- Added overall screen border setting (`--back-border-x`).|
+|[v33.1.1](./Changelog-v33#v3311-2023-08-04)|- The gradient designation has been dropped in the notation of the judgment system.|
+|[v33.0.0](./Changelog-v33#v3300-2023-07-29)|- Implemented custom property name settings|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Initial implementation|

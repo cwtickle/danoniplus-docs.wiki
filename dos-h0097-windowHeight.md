@@ -25,6 +25,6 @@ Set the height of the screen window for this work in px. Default is 500px.
 
 |Version|Change details|
 |----|----|
-|[v33.6.0](Changelog-latest#v3360-2023-09-27)|- Initial implementation|
+|[v33.6.0](Changelog-v33#v3360-2023-09-27)|- Initial implementation|
 
 | [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [windowAlign ->](dos-h0091-windowAlign) |

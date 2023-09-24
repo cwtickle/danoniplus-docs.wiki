@@ -172,9 +172,9 @@
 
 |Version|Change details|
 |----|----|
-|[v33.5.0](Changelog-latest#v3350-2023-09-02)|- Implemented a function to display images for SNS posting.|
-|[v33.4.0](Changelog-latest#v3340-2023-08-27)|- Shortcut keys on the play screen are now displayed in the bottom right corner of the play screen when they are different from the normal keys.|
-|[v33.1.0](Changelog-latest#v3310-2023-08-03)|- Implemented a function to create the result as an image for SNS posting and copy it to the clipboard<br>(If clipboard copy is not supported, the image for SNS posting is displayed.)|
+|[v33.5.0](Changelog-v33#v3350-2023-09-02)|- Implemented a function to display images for SNS posting.|
+|[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Shortcut keys on the play screen are now displayed in the bottom right corner of the play screen when they are different from the normal keys.|
+|[v33.1.0](Changelog-v33#v3310-2023-08-03)|- Implemented a function to create the result as an image for SNS posting and copy it to the clipboard<br>(If clipboard copy is not supported, the image for SNS posting is displayed.)|
 |[v32.6.1](Changelog-v32#v3261-2023-07-08)|- Assigned shortcut keys with the addition of "Excessive".|
 |[v32.5.0](Changelog-v32#v3250-2023-06-24)|- Changed the order of the chart details display.|
 |[v31.0.0](Changelog-v31#v3100-2023-03-20)|- Assigned shortcut keys with the addition of "HitPosition".|

@@ -44,7 +44,7 @@ g_presetObj.resultValsView = [`exScore`, `extra`];
 
 |Version|Change details|
 |----|----|
-|[v33.3.0](Changelog-latest#v3330-2023-08-22)|- Added custom variable image display settings for results data|
+|[v33.3.0](Changelog-v33#v3330-2023-08-22)|- Added custom variable image display settings for results data|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetResultFormat -> g_presetObj.resultFormat<br>　- g_presetResultVals -> g_presetObj.resultVals|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|- Result data format settings (g_presetResultFormat, g_presetResultVals) are implemented.|
 

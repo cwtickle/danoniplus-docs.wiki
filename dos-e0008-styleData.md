@@ -317,6 +317,6 @@
 
 |Version|Change details|
 |----|----|
-|[v33.0.0](Changelog-latest#v3300-2023-07-29)|- Initial implementation|
+|[v33.0.0](Changelog-v33#v3300-2023-07-29)|- Initial implementation|
 
 | [< Background and style motion](./dos-e0004-animationData) | **CSS skin change** | [Arrow and freeze-arrow motion >](./dos-e0005-motionData) |
