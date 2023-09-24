@@ -5,7 +5,17 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v33 ([Changelog](./Changelog-latest))
+## ⭐ v34 ([Changelog](./Changelog-latest))
+- Added ability to set lyrics display, background, mask, and style data for each key name and key pattern.
+- Added the ability to cite other existing data for screen effect data, if it exists.
+
+### 💡 Feature Updates
+- [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
+
+### 📔 Documentation
+- 
+
+## ⭐ v33 ([Changelog](./Changelog-v33))
 - Implemented the ability to temporarily change CSS skins.
 - Gradient specifications have been extended to include more than just gradients.
 - Separate CSS classes for combo display, Fast, Slow, Estimated Adjustment, Excessive display, chart detail screen background, chart selector screen background.
