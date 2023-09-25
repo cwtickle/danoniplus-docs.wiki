@@ -109,6 +109,20 @@
 |7|styleresult2_data|Second chart of result (cleared, language **not** specified)|
 |8|styleresult_data|First chart of result (cleared, language **not** specified)|
 
+#### Additional information
+- Starting from ver34.0.0, it is possible to specify by key types and by key patterns.
+```
+|transKey9A=$$9B$9C|
+
+|style_data=...|         // Overall Common
+|style2_data=...|        // Common to the 2nd chart
+|styleEn2_data=...|      // Applicable to the 2nd chart, English mode only.
+|styleAEn2_data=...|     // Applies only to the 2nd chart, English mode, and another key mode (9B, 9C)
+|style<9C>En2_data=...|  // Applies only to the 2nd chart, English mode, and another key mode (9C)
+|style<9A>En2_data=...|  // Applies only to the 2nd chart, English mode, and not another key mode (9A)
+|style[2]En2_data=...|   // Applies only to the 2nd chart, English mode, and key pattern: 2
+```
+
 ### List of CSS custom properties and default values
 - Variables that are commented out are also available.
 - Initial values are commented out so that they can be overwritten by another set of values.
