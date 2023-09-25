@@ -78,6 +78,7 @@ The color change specifies an arrow number indicating the target. The specificat
 
 |Version|Change details|
 |----|----|
+|[v34.0.0](Changelog-latest#v3400-2023-09-24)|- Added the ability to combine individual color change settings while referencing data from other charts.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `color_data` name and `acolor_data` name of other chart.|
 |[v26.0.0](Changelog-v26#v2600-2022-01-30)|- Dummy arrows and freeze arrow color change (usage is the same as usual)|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|- Define arrow numbers 1000 and above (support for key numbers greater than 20)|

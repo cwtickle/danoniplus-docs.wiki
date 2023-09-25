@@ -317,6 +317,7 @@
 
 |Version|Change details|
 |----|----|
-|[v33.0.0](Changelog-v33#v3300-2023-07-29)|- Initial implementation|
+|[v34.0.0](./Changelog-latest#v3400-2023-09-24)|- Added the ability to combine individual scroll reversal settings while referencing data from other charts.|
+|[v33.0.0](./Changelog-v33#v3300-2023-07-29)|- Initial implementation|
 
 | [< Background and style motion](./dos-e0004-animationData) | **CSS skin change** | [Arrow and freeze-arrow motion >](./dos-e0005-motionData) |
