@@ -202,6 +202,20 @@ For motions other than the title motion, if not specified, e.g., for the result 
 |7|backresult2_data|Second chart of result (cleared, language **not** specified)|
 |8|backresult_data|First chart of result (cleared, language **not** specified)|
 
+#### Additional information
+- Starting from ver34.0.0, it is possible to specify by key types and by key patterns.
+```
+|transKey9A=$$9B$9C|
+
+|back_data=...|         // Overall Common
+|back2_data=...|        // Common to the 2nd chart
+|backEn2_data=...|      // Applicable to the 2nd chart, English mode only.
+|backAEn2_data=...|     // Applies only to the 2nd chart, English mode, and another key mode (9B, 9C)
+|back<9C>En2_data=...|  // Applies only to the 2nd chart, English mode, and another key mode (9C)
+|back<9A>En2_data=...|  // Applies only to the 2nd chart, English mode, and not another key mode (9A)
+|back[2]En2_data=...|   // Applies only to the 2nd chart, English mode, and key pattern: 2
+```
+
 ### Embedded variable specification
 - Variables can be embedded for the coordinates of the background and mask motion.
 Specify in the form `{variable}`. Mathematical expressions can be inserted as long as they are within `{variable}`.
