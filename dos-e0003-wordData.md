@@ -95,6 +95,21 @@ This control setting can be configured in [chart settings or danoni_setting.js](
   - When playback is started with Reverse: ON and Scroll: --- (not specified) on the SETTINGS screen
   - When all lyrics are displayed in a single-level display (because the letters may overlap when reversed in a two-level display)
 
+
+### Additional information 2
+- Starting from ver34.0.0, it is possible to specify by key types and by key patterns.
+```
+|transKey9A=$$9B$9C|
+
+|word_data=...|         // Overall Common
+|word2_data=...|        // Common to the 2nd chart
+|wordEn2_data=...|      // Applicable to the 2nd chart, English mode only.
+|wordAEn2_data=...|     // Applies only to the 2nd chart, English mode, and another key mode (9B, 9C)
+|word<9C>En2_data=...|  // Applies only to the 2nd chart, English mode, and another key mode (9C)
+|word<9A>En2_data=...|  // Applies only to the 2nd chart, English mode, and not another key mode (9A)
+|word[2]En2_data=...|   // Applies only to the 2nd chart, English mode, and key pattern: 2
+```
+
 ### Related pages
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
 - [wordAutoReverse](dos-h0069-wordAutoReverse) [:pencil:](dos-h0069-wordAutoReverse/_edit) Setting for conditional reversal of lyrics display at reverse
