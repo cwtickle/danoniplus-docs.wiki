@@ -44,6 +44,6 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
-- 
+- [Screen effects specification](./dos_effect)
 
 | **v34** | [**v33 ->**](./Changelog-v33)
