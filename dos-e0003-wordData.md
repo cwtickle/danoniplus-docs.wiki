@@ -35,6 +35,12 @@ If you use commas in your lyrics, please write `*comma*`.
 |2|Position|0|Position at which lyrics are to be displayed." 0", "2", ... (even numbers) are in the upper row, and "1", "3", ...(odd numbers) are in the lower row. (odd numbers) are in the lower row.|
 |3|Lyrics|Twinkle\*comma\* twinkle\*comma\* little star|Lyrics display. Tags such as text color are available. If you use commas in your lyrics, please write `*comma*`.|
 
+- Commas in the lyrics display section are not treated as delimiters unless there is an exception "comma + half-width space" and there is a single digit between commas during lyrics display since ver 34.1.0.
+```
+8945,0,They search my face in a silky voice, <br>but they*squo*re scared of me at the bottom of their heart.
+9097,0,It makes me annoyed tremendously...<br>Their behavior disgusts me !
+```
+
 #### 2. Fade in/out, change display position
 
 |No|Logical name|Example|Description|
@@ -115,6 +121,7 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 - [wordAutoReverse](dos-h0069-wordAutoReverse) [:pencil:](dos-h0069-wordAutoReverse/_edit) Setting for conditional reversal of lyrics display at reverse
 - [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) Setting to link the bottom lyric display position to the step zone position
 - [Background and mask motion (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
+- [Special characters in chart data](./SpecialCharacters)
 
 ### Changelog
 
