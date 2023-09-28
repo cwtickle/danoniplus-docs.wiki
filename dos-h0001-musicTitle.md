@@ -23,7 +23,7 @@ You can also specify the second and subsequent music names by separating them wi
 
 If there are special characters such as commas in the music title name or artist name, you need to replace them according to [Special characters in chart data](./SpecialCharacters).  
 Since ver34.1.0, only comma + half-width space is treated as a normal comma.
-If only the song title or artist name has a comma, as in the example below, "comma + half-width space" is fine, but if both include a comma, it is confusing and we recommend applying special characters (in this case `*comma*`).
+If only the music title name or artist name has a comma, as in the example below, "comma + half-width space" is fine, but if both include a comma, it is confusing and we recommend applying special characters (in this case `*comma*`).
 ```
 |musicTitle=Hello*comma* world,artistA| // Example of using special characters
 |musicTitle=Hello, world,artistA| // example of not using special characters with comma + half-width space.
