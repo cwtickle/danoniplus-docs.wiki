@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0034-titlelineheight)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0034-titlelineheight)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
 

@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0008-resultVals)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0008-resultVals)**
 
 [^ Return to Common setting file specification](dos_setting)
 

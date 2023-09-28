@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0009-adjustment)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0009-adjustment)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Play time control & music position adjustment](dos_header#-play-time-control--music-position-adjustment)
 

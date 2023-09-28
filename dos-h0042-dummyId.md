@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0042-dummyId)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0042-dummyId)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 

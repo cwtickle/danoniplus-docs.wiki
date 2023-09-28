@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0009-labelUpdate)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0009-labelUpdate)**
 
 [^ Return to Common setting file specification](dos_setting)
 

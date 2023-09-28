@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0004-frzArrow)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0004-frzArrow)**
 
 [^ Return to Common setting file specification](dos_setting)
 

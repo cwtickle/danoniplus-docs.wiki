@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0090-windowWidth)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0090-windowWidth)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 

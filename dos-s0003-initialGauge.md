@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0003-initialGauge)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0003-initialGauge)**
 
 [^ Return to Common setting file specification](dos_setting)
 

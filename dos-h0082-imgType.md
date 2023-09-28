@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0082-imgType)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0082-imgType)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Importing custom data](dos_header#-importing-custom-data)
 

@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0079-titleanimationclass)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0079-titleanimationclass)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
 

@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0026-customTitleArrowUse)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0026-customTitleArrowUse)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Use of default design](dos_header#-use-of-default-design)
 

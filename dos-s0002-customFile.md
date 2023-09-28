@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0002-customFile)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0002-customFile)**
 
 [^ Return to Common setting file specification](dos_setting)
 

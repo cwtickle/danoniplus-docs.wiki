@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0050-makerView)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0050-makerView)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 

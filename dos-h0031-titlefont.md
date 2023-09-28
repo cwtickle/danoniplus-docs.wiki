@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0031-titlefont)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0031-titlefont)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
 

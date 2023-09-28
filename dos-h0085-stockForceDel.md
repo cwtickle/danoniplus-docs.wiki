@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0085-stockForceDel)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0085-stockForceDel)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Play time control & music position adjustment](dos_header#-play-time-control--music-position-adjustment)
 

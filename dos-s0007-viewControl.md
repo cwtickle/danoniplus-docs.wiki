@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0007-viewControl)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-s0007-viewControl)**
 
 [^ Return to Common setting file specification](dos_setting)
 

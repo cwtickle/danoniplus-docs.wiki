@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0051-difSelectorUse)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0051-difSelectorUse)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 

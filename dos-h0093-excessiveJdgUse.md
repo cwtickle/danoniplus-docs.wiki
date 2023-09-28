@@ -1,5 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0093-excessiveJdgUse)** 
----
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0093-excessiveJdgUse)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Life gauge and judgment related settings](dos_header#life-gauge-and-judgment-related-settings)
 
