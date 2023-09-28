@@ -21,6 +21,15 @@ Describes music and artist information.
 Specify "music title", "artist name", and "artist's website URL" separated by commas. 
 You can also specify the second and subsequent music names by separating them with "$" or newline delimiter.
 
+If there are special characters such as commas in the music title name or artist name, you need to replace them according to [Special characters in chart data](./SpecialCharacters).  
+Since ver34.1.0, only comma + half-width space is treated as a normal comma.
+If only the song title or artist name has a comma, as in the example below, "comma + half-width space" is fine, but if both include a comma, it is confusing and we recommend applying special characters (in this case `*comma*`).
+```
+|musicTitle=Hello*comma* world,artistA| // Example of using special characters
+|musicTitle=Hello, world,artistA| // example of not using special characters with comma + half-width space.
+-> music title name: Hello, world / artist name: artistA
+````
+
 #### Language-specific settings (Since ver29.1.0)
 
 |Common Setting|Language (En)|Language (Ja)|
@@ -68,6 +77,7 @@ For the line break tags for the music titles in items 1 and 4, the tags differ d
 - [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) Title characters
 - [**titleSize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) Title character's font size
 - [**titleFont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) Font setting for title character
+- [Special characters in chart data](./SpecialCharacters)
 
 ### Changelog
 
