@@ -9,12 +9,14 @@
 - Added ability to set lyrics display, background, mask, and style data for each key name and key pattern.
 - Added the ability to cite other existing data for screen effect data, if it exists.
 - Support for conditional commas in the lyrics display and music title name and artist name display.
+- Supports key configuration notation for US keyboards.
 
 ### 💡 Feature Updates
-- [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
+- [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
 
 ### 📔 Documentation
 - [Screen effects specification](./dos_effect)
+- [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
 ## ⭐ v33 ([Changelog](./Changelog-v33))
 - Implemented the ability to temporarily change CSS skins.
