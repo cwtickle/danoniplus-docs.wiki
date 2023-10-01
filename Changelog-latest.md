@@ -53,5 +53,6 @@
 
 ## 📔 Documentation
 - [Screen effects specification](./dos_effect)
+- [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
 | **v34** | [**v33 ->**](./Changelog-v33)
