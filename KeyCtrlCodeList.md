@@ -3,7 +3,7 @@
 # Key code used in "KeyCtrl" attribute
 - [Key type's specification](./keys) used in **keyCtrlX** in the custom key definitions. Corresponding table of key codes (KeyCode), [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and corresponding keys on Japanese keyboards.
 
-|KeyCode|Code abbreviation|Code Name|Key Name(Ja)|
+|KeyCode|Code abbreviation|Code Name|Key Name(En)|
 |----|----|----|----|
 |0|-|-|(key invalidation)|
 |1|-|-|Unknown *Key Assignment Not Allowed|
@@ -103,19 +103,19 @@
 |134|FN|FN|`FN`|
 |144|NumLock|NumLock|`NumLock`|
 |145|ScrollLock|ScrollLock|`ScrollLock`|
-|186|Quote|Quote|`: *`|
-|187|;|Semicolon|`; +`|
+|186|Quote|Quote|`' "`|
+|187|;|Semicolon|`; :`|
 |188|Comma|Comma|`, <`|
-|189|Minus|Minus|`- =`|
+|189|Minus|Minus|`- _`|
 |190|Period|Period|`. >`|
 |191|Slash|Slash|`/ ?`|
-|192|BracketLeft<br>Ja-@|BracketLeft|`` @ ` ``|
-|219|BracketRight<br>Ja-[|BracketRight|`[ {`|
-|220|IntlYen|IntlYen|`\ \|`|
-|221|Backslash<br>Ja-]|Backslash|`] }`|
-|222|Equal<br>Ja-^|Equal|`^ ~`|
-|226|IntlRo|IntlRo|`\ _`|
-|229|-|(Backquote)|`IME` *Key Assignment Not Allowed|
+|192|BracketLeft<br>Ja-@|BracketLeft|`[ {`|
+|219|BracketRight<br>Ja-[|BracketRight|`] }`|
+|220|IntlYen|IntlYen|IntlYen|
+|221|Backslash<br>Ja-]|Backslash|`\ \|`|
+|222|Equal<br>Ja-^|Equal|`= +`|
+|226|IntlRo|IntlRo|IntlRo|
+|229|-|Backquote|`\ ~`|
 |240|-|(CapsLock)|`CapsLock` *Key Assignment Not Allowed|
 |256|ShiftRight|ShiftRight|`Shift`(Right)|
 |257|ControlRight|ControlRight|`Ctrl`(Right)|
@@ -128,6 +128,7 @@
 
 |Version|Change details|
 |----|----|
+|[v34.2.0](./Changelog-latest#v3420-2023-10-01)|- Changed the characters to be represented to match the US keyboard.|
 |[v32.0.0](./Changelog-v32#v3200-2023-05-07)|- Separated left and right key assignments for Shift, Ctrl, and Alt keys.<br>- Added aliases for keys with different correspondence from Japanese keyboard (Quote, BracketLeft, BracketRight, Backslash, Equal).|
 |[v31.4.0](./Changelog-v31#v3140-2023-04-08)|- "KeyboardEvent.code" values and abbreviation names can be used for key assignment settings.|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|- Migrate internal settings from "KeyBoardEvent.keyCode" to "KeyBoardEvent.code".<br>(Only conventional key codes can be specified at this point)|
