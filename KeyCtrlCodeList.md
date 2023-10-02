@@ -2,7 +2,7 @@
 
 # Key code used in "KeyCtrl" attribute
 - [Key type's specification](./keys) used in **keyCtrlX** in the custom key definitions. Corresponding table of key codes (KeyCode), [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and corresponding keys on Japanese keyboards.
-
+- The key code basically conforms to the value of `KeyboardEvent.keyCode`, with some extensions.
 
 |KeyCode|Code abbreviation|Code Name|Key Name(US)|Key Name(JIS)|
 |----|----|----|----|----|
