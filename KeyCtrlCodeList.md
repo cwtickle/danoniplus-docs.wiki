@@ -3,7 +3,7 @@
 # Key code used in "KeyCtrl" attribute
 - [Key type's specification](./keys) used in **keyCtrlX** in the custom key definitions. Corresponding table of key codes (KeyCode), [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and corresponding keys on US and JIS keyboards.
 - The key display on the key config screen changes with the language setting of the title (e.g. En -> US, Ja -> JIS).
-- The key code basically conforms to the value of `KeyboardEvent.keyCode`, with some extensions.
+- The key code basically conforms to the value of `KeyboardEvent.keyCode` (Windows, JIS) , with some extensions.
 
 |KeyCode|Code abbreviation|Code Name|Key Name(US)|Key Name(JIS)|
 |----|----|----|----|----|
