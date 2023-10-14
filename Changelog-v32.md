@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v32)** 
 
-[**<- v33**](./Changelog-latest) | **v32** | [**v31 ->**](./Changelog-v31)  
+[**<- v33**](./Changelog-v33) | **v32** | [**v31 ->**](./Changelog-v31)  
 (**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
@@ -189,4 +189,4 @@
 - [Custom key types template](./tips-0004-extrakeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
-[**<- v33**](./Changelog-latest) | **v32** | [**v31 ->**](./Changelog-v31)  
+[**<- v33**](./Changelog-v33) | **v32** | [**v31 ->**](./Changelog-v31)  
