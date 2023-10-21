@@ -7,7 +7,7 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v31
-- "HitPosition" setting is not working. ⇒ ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [fix](https://github.com/cwtickle/danoniplus/pull/1579) )
+- "HitPosition" setting is not working. -> ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
 - The URL of the music file reference displayed in the error message is different from the actual URL. -> ( [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1540) )
