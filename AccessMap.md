@@ -35,7 +35,7 @@
 ## Making Dancing☆Onigiri
 ### Learn how to make and publish
 - [How to make chart overview](./HowtoMake) / [Source hierarchy](./AboutSource)
-- [Flow of creating a chart using the editor (Japanese)](https://github.com/superkuppabros/danoni-editor/wiki/%E8%AD%9C%E9%9D%A2%E4%BD%9C%E6%88%90%E3%81%AE%E6%B5%81%E3%82%8C) / [Quick Guide to Editor Operations (Japanese)](https://github.com/superkuppabros/danoni-editor/wiki/%E6%93%8D%E4%BD%9C%E6%97%A9%E8%A6%8B%E8%A1%A8)
+- [Overview of creating charts (Using Editor)](https://github.com/superkuppabros/danoni-editor/wiki/Overview) / [Quick Guide to Operation](https://github.com/superkuppabros/danoni-editor/wiki/Quick-Guide-to-Operation)
 - [How to publish your work data on the Web](./HowToFileUpload)
 
 ### Learn about the playback delay of sound sources
