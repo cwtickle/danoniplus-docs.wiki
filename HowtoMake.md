@@ -84,7 +84,7 @@ Also, go to [Click Here!]-> [Play] and check that the specified music file is lo
 
 5. Open the "Dancing Onigiri Editor".
    - Please refer to the help in the editor for how to make. 
-[Example1 (Japanese)](https://github.com/superkuppabros/danoni-editor/wiki)
+[Example1](https://github.com/superkuppabros/danoni-editor/wiki)
 [Example2 (Japanese)](http://cw7.sakura.ne.jp/gift/editor/editorhelp.html)  
    - If you have made a Flash version, the procedure is exactly the same.  
    - "dos.txt" in the procedure corresponds to the above-mentioned chart data itself.  
