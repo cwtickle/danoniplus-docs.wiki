@@ -122,7 +122,7 @@
 |256|ShiftRight|ShiftRight|`Shift`(Right)|`Shift`(Right)|
 |257|ControlRight|ControlRight|`Ctrl`(Right)|`Ctrl`(Right)|
 |258|AltRight|AltRight|`Alt`(Right)|`Alt`(Right)|
-|260|-|-|`Shift`(Right)|`Shift`(Right)<br>(with `KeyboardEvent.key="Shift"`)|
+|260|-|-|`Shift`(Right)<br>(with KeyboardEvent.key="Shift")|`Shift`(Right)<br>(with KeyboardEvent.key="Shift")|
 
 ### Related pages
 - [Key type's specification](./keys)
