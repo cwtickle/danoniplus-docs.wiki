@@ -64,6 +64,8 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--settings-bc-gaugeTable|.settings_gaugeDivCover|border-image|Border color of gauge details (gradation possible)|
 |--settings-slice-gaugeTable|.settings_gaugeDivCover|border-image|Border usage range for gauge details (border-image-slice)|
 |--settings-border-gaugeTable-x|.settings_gaugeDivCover|border-image|Setting of gauge details other than frame color and border-image-slice|
+|--settings-maxArrowCnts-x|.settings_maxArrowCnts|color|Color of the maximum number of arrows by lane in the chart details screen (DifLevel)<br>(If not specified, colors of `--common-uwan` are applied.)|
+|--settings-minArrowCnts-x|.settings_minArrowCnts|color|Color of the minimum number of arrows by lane in the chart details screen (DifLevel)<br>(If not specified, colors of `--common-ii` are applied.)|
 
 ### KeyConfig
 ```
@@ -291,6 +293,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 |Version|Change details|
 |----|----|
+|[v34.5.1](./Changelog-latest#v3451-2023-11-05)|- Added colors (`--settings-maxArrowCnts-x`, `--settings-minArrowCnts-x`) for maximum and minimum number of arrows by lane in chart detail screen (DifLevel).|
 |[v33.2.0](./Changelog-v33#v3320-2023-08-20)|- Added overall screen border setting (`--back-border-x`).|
 |[v33.1.1](./Changelog-v33#v3311-2023-08-04)|- The gradient designation has been dropped in the notation of the judgment system.|
 |[v33.0.0](./Changelog-v33#v3300-2023-07-29)|- Implemented custom property name settings|
