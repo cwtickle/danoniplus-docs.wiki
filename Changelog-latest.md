@@ -120,5 +120,6 @@
 ## 📔 Documentation
 - [Screen effects specification](./dos_effect)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
+- [CSS skin specification](./AboutSkin)
 
 | **v34** | [**v33 ->**](./Changelog-v33)
