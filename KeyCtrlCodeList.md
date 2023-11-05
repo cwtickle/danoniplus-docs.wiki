@@ -122,7 +122,6 @@
 |256|ShiftRight|ShiftRight|`Shift`(Right)|`Shift`(Right)|
 |257|ControlRight|ControlRight|`Ctrl`(Right)|`Ctrl`(Right)|
 |258|AltRight|AltRight|`Alt`(Right)|`Alt`(Right)|
-|260|-|-|`Shift`(Right)<br>(with KeyboardEvent.key="Shift")|`Shift`(Right)<br>(with KeyboardEvent.key="Shift")|
 
 ### Related pages
 - [Key type's specification](./keys)
@@ -131,6 +130,7 @@
 
 |Version|Change details|
 |----|----|
+|[v34.5.1](./Changelog-latest#v3451-2023-11-05)|- Discontinue use of keycode: 260 (merge to keycode: 256).|
 |[v34.4.0](./Changelog-latest#v3440-2023-10-29)|- Support for change in interpretation of right shift for Chrome-based browsers (key code: 260 added).|
 |[v34.2.0](./Changelog-latest#v3420-2023-10-01)|- Changed the characters to be represented to match the US keyboard.|
 |[v32.0.0](./Changelog-v32#v3200-2023-05-07)|- Separated left and right key assignments for Shift, Ctrl, and Alt keys.<br>- Added aliases for keys with different correspondence from Japanese keyboard (Quote, BracketLeft, BracketRight, Backslash, Equal).|
