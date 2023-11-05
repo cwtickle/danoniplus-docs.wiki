@@ -10,9 +10,10 @@
 - Added the ability to cite other existing data for screen effect data, if it exists.
 - Support for conditional commas in the lyrics display and music title name and artist name display.
 - Supports key configuration notation for US keyboards.
+- Added indication of the maximum and minimum number of arrows per lane on the chart detail child screen. 
 
 ### 💡 Feature Updates
-- [v34.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0) / [v34.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0) / [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
+- [**v34.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.0) / [v34.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0) / [v34.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0) / [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
 
 ### 📔 Documentation
 - [Screen effects specification](./dos_effect)
