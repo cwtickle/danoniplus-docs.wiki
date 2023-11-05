@@ -18,6 +18,7 @@
 ### 📔 Documentation
 - [Screen effects specification](./dos_effect)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
+- [CSS skin specification](./AboutSkin)
 
 ## ⭐ v33 ([Changelog](./Changelog-v33))
 - Implemented the ability to temporarily change CSS skins.
