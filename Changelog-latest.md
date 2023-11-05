@@ -7,8 +7,9 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.4.2/danoni_main.js)|**v34.4.2**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.4.1/danoni_constants.js)|[v34.4.1](./Changelog-latest#v3441-2023-10-31)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.0/danoni_main.js)|**v34.5.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.0/danoni_constants.js)|**v34.5.0**|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.0/danoni_main.css)|**v34.5.0**|
 
 <details>
 <summary>Changed file list before v33</summary>
@@ -16,7 +17,6 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-v33#v3320-2023-08-20)|
 |/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-v33#v3300-2023-07-29)|
 
@@ -24,6 +24,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.5.0 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.5.0...master#files_bucket)
+- ⭐ Added indication of the maximum and minimum number of arrows per lane on the chart detail child screen. ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
+- 🛠️ Changed the display specification of the three push positions on the chart detail child screen. ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
+- 🛠️ The right side of the chart details screen has been changed to automatically expand to fit the width of the screen. ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
+- 🐞 **C)** Fixed an issue in which the "keyGroupOrder" settings were not applied correctly when the settings of other chart's "keyGroupOrder" settings were empty. ( PR [#1591](https://github.com/cwtickle/danoniplus/pull/1591) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.5.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.2...v34.5.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.5.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v34.5.0/css/danoni_main.css)
 
 ## v34.4.2 ([2023-11-03](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v34.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.4.2...master#files_bucket)
