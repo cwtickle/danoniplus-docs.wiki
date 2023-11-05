@@ -27,7 +27,7 @@
 
 ## v33.7.5 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.5/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.5/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.5...support/v33#files_bucket)
-- 🛠️ Improved problem with right shift key not working in some environments ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) )
+- 🛠️ Improved problem with right shift key not working in some environments. ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) )
 - 🐞 **C)** Fixed an issue in which the "keyGroupOrder" settings were not applied correctly when the settings of other chart's "keyGroupOrder" settings were empty. ( PR [#1591](https://github.com/cwtickle/danoniplus/pull/1591) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.5)
