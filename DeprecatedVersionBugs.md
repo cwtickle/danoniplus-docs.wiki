@@ -7,25 +7,30 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v31
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - "HitPosition" setting is not working. -> ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - The URL of the music file reference displayed in the error message is different from the actual URL. -> ( [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1540) )
 - Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - Key type change does not reflect adjustment or playbackRate. -> ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4) / [fix](https://github.com/cwtickle/danoniplus/pull/1534) )
 - When the end point of a freeze-arrow and the start point of the next freeze-arrow are close, if the former freeze-arrow is judged NG in the window, the latter freeze-arrows may not respond. -> ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
@@ -35,6 +40,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop. -> ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
@@ -46,9 +52,10 @@ In addition, there is a possibility that other problems other than those listed 
 - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged. -> ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v24
-- (Nothing)
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 
 ## v23
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - If the second element of "divX" in a definition of custom key types is not the maximum value of the following "posX" element, the step zone (bottom row) will be shifted after saving the key config. -> ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
@@ -58,6 +65,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Duplicate ID names may not be able to change the design from *the custom js* side. -> ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v22
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - If the second element of "divX" in a definition of custom key types is not the maximum value of the following "posX" element, the step zone (bottom row) will be shifted after saving the key config. -> ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
@@ -67,6 +75,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When passing through *9Bkeys* while moving key pattern with *9Akeys*, the color scheme of *9Akeys (Pattern: 1)* becomes wrong. -> ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) )
 
 ## v21
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - If the second element of "divX" in a definition of custom key types is not the maximum value of the following "posX" element, the step zone (bottom row) will be shifted after saving the key config. -> ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
@@ -74,6 +83,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Duplicate ID names may not be able to change the design from *the custom js* side. -> ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v20
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - If the second element of "divX" in a definition of custom key types is not the maximum value of the following "posX" element, the step zone (bottom row) will be shifted after saving the key config. -> ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
@@ -90,6 +100,7 @@ In addition, there is a possibility that other problems other than those listed 
 - If you start pressing *freeze-arrow* late, it will be judged *N.G.* even if you press all the way to the end, only if the next *freeze-arrow* exists immediately after the end. -> ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v19
+- Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - Scrolling flows in the opposite direction of what is expected when Flat is selected in another key mode of 11key and 11Lkey. -> ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - If the second element of "divX" in a definition of custom key types is not the maximum value of the following "posX" element, the step zone (bottom row) will be shifted after saving the key config. -> ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
