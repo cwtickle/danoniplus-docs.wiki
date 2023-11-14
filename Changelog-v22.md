@@ -15,9 +15,9 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
+|/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_main.css)|[v21.4.2](Changelog-v21#v2142-2021-04-07)|
-|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
+|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_default.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_light.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_skyblue.css)|[v21.4.2](Changelog-v21#v2142-2021-04-07)|
 
 </details>
@@ -40,7 +40,7 @@
 ## v22.5.5 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v22.5.5/total)](https://github.com/cwtickle/danoniplus/archive/v22.5.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.5/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.5...support/v22#files_bucket) 
 - 🛠️ Eliminated grace frames for retry keys during play. ( PR [#1137](https://github.com/cwtickle/danoniplus/pull/1137), Gitter [2021-10-14](https://gitter.im/danonicw/community?at=6167f968fb8ca0572bbf48d6) )
-- 🐞 Fixed an issue that the key pattern does not change to "Self" when the data save is enabled and when returning to the key configuration screen after playing when starting directly from the Display screen or key configuration screen. ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
+- 🐞 Fixed an issue that the key pattern does not change to "Self" when the data save is enabled and when returning to the key configuration screen after playing when starting directly from the Display screen or key configuration screen. ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.5)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.4...v22.5.5#files_bucket)
@@ -60,7 +60,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v22.5.3/total)](https://github.com/cwtickle/danoniplus/archive/v22.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.3/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.3...support/v22#files_bucket) 
 - 🛠️ Changed Reverse to R key and Scroll to Up/Down key for shortcut keys on the settings screen. ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120), [#1121](https://github.com/cwtickle/danoniplus/pull/1121) )
 - 🐞 Fixed an issue with the reverse shortcut key (R key) that caused it to move in the background even when extended scrolling was present. ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v19.5.0**](Changelog-v19#v1950-2021-02-09)
-- 🐞 Fixed an issue in which the left key of "Reverse" and some of the label buttons could not be pressed when Scroll was disabled. ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v10.2.1**](Changelog-v10#v1021-2019-11-20)
+- 🐞 Fixed an issue in which the left key of "Reverse" and some of the label buttons could not be pressed when Scroll was disabled. ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v10.2.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1021-2019-11-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.2...v22.5.3#files_bucket)
@@ -73,7 +73,7 @@
 - 🐞 Fixed an issue where the end position was shifted when the freeze arrow was pressed again. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
 - 🐞 Fixed an issue with overall misalignment when freeze arrow is released. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
 - 🐞 Fixed an issue where the end position would shift if the freeze arrow was started early when Motion was set to Boost or Brake. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
-- 🐞 Fixed an issue where if you started pressing freeze-arrow late, it would be judged *N.G.* even if you pressed all the way to the end, only if the next freeze-arrow existed immediately after the end. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
+- 🐞 Fixed an issue where if you started pressing freeze-arrow late, it would be judged *N.G.* even if you pressed all the way to the end, only if the next freeze-arrow existed immediately after the end. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: [**v5.12.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5121-2019-06-17)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.1...v22.5.2#files_bucket)
@@ -99,7 +99,7 @@
 - ⭐ Only for normal key types, the ability to change the summary of color groups is implemented. ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
 - ⭐ Added 17key shuffle group. ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
 - 🛠️ Added message description for temporary change of shuffle group number and initial color to the lower left corner of the screen ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084), [#1086](https://github.com/cwtickle/danoniplus/pull/1086) )
-- 🐞 Corrected shuffle group error in 17key (pattern 2) ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
+- 🐞 Corrected shuffle group error in 17key (pattern 2) ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 - 🐞 Fixed an issue where shuffle groups were sometimes initialized after changing a shuffle group and then quitting and resuming the shuffle group. ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v22.0.0**](Changelog-v22#v2200-2021-04-28)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.4.1)
