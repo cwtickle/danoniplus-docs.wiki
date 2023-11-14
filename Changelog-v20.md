@@ -15,10 +15,10 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](Changelog-v15#v1510-2020-05-21)|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v18.5.0/danoni_main.css)|[v18.5.0](Changelog-v18#v1850-2020-12-20)|
-|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](Changelog-v15#v1510-2020-05-21)|
-|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_default.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_light.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_skyblue.css)|[v14.1.0](Changelog-v14#v1410-2020-05-01)|
+|/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v18.5.0/danoni_main.css)|[v18.5.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20)|
+|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)|
+|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_default.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_light.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_skyblue.css)|[v14.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1410-2020-05-01)|
 
 </details>
 
@@ -30,7 +30,7 @@
 
 ## v20.5.4 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.4))]
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v20.5.4/total)](https://github.com/cwtickle/danoniplus/archive/v20.5.4.zip) 
-- 🐞 Corrected shuffle group error in 17key (pattern 2) ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
+- 🐞 Corrected shuffle group error in 17key (pattern 2) ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v20.5.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v20.5.3...v20.5.4#files_bucket)
@@ -40,7 +40,7 @@
 ## v20.5.3 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v20.5.3/total)](https://github.com/cwtickle/danoniplus/archive/v20.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.5.3/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.5.3...support/v20#files_bucket) 
 - 🐞 Fixed an issue where full combo performance was displayed earlier than expected when *S-Random* was applied to a chart containing empty arrow data.
- ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
+ ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v20.5.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v20.5.2...v20.5.3#files_bucket)
@@ -101,7 +101,7 @@
 - 🛠️ Apply g_lblNameObj to the To Settings button display on the KeyConfig screen. ( PR [#986](https://github.com/cwtickle/danoniplus/pull/986) )
 - 🛠️ Expanded formatting method for shortcut display area. ( PR [#987](https://github.com/cwtickle/danoniplus/pull/987) )
 - 🛠️ Changed to add crossOrigin attribute when generating img tags. ( PR [#988](https://github.com/cwtickle/danoniplus/pull/988) )
-- 🐞 Fixed an issue in the preloadFile function when a non-image file is specified. ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) ) <- :boom: [**v18.5.0**](Changelog-v18#v1850-2020-12-20) 
+- 🐞 Fixed an issue in the preloadFile function when a non-image file is specified. ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) ) <- :boom: [**v18.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v20.2.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v20.2.0...v20.2.1#files_bucket)
