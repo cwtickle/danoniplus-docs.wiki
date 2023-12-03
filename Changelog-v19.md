@@ -7,18 +7,18 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v19.5.17/danoni_main.js)|**v19.5.17**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v19.5.10/danoni_constants.js)|[v19.5.10](Changelog-v19#v19510-2021-09-24)|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v19.5.17/danoni_main.js)|**v19.5.17**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v19.5.10/danoni_constants.js)|[v19.5.10](Changelog-v19#v19510-2021-09-24)|
 
 <details>
 <summary>Changed file list before v18</summary>
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v18.5.0/danoni_main.css)|[v18.5.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20)|
-|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)|
-|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_default.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_light.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_skyblue.css)|[v14.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1410-2020-05-01)|
+|/js/lib|danoni_localbinary.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)|
+|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v18.5.0/danoni_main.css)|[v18.5.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20)|
+|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)|
+|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_default.css)<br>[📥](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_light.css)<br>[📥](https://github.com/cwtickle/danoniplus/releases/download/v14.1.0/danoni_skin_skyblue.css)|[v14.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1410-2020-05-01)|
 
 </details>
 
@@ -34,8 +34,8 @@
 - 🐞 **C)** Fixed an issue where non-alphanumeric characters could be included in ID name on the chart details screen. ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.17)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.16...v19.5.17#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.17.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.17.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.17/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.16...v19.5.17#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.17.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.17.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.17/js/danoni_main.js)
 / 🎣 [**v27.8.1**](./Changelog-v27#v2781-2022-08-01)
 
 ## v19.5.16 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.16))
@@ -43,8 +43,8 @@
 - 🐞 **B)** Fixed an issue that may not be able to start when a directory name contains single-byte spaces or double-byte characters. ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v19.5.15**](Changelog-v19#v19515-2022-04-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.16)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.15...v19.5.16#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.16.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.16.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.16/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.15...v19.5.16#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.16.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.16.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.16/js/danoni_main.js)
 / 🎣 [**v27.5.1**](./Changelog-v27#v2751-2022-05-22)
 
 ## v19.5.15 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.15))
@@ -52,8 +52,8 @@
 - 🐞 **C)** Fixed escaping of current path and chart file acquisition part. ( PR [#1277](https://github.com/cwtickle/danoniplus/pull/1277) ) <- :boom: [**v19.4.1**](Changelog-v19#v1941-2021-02-06)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.15)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.14...v19.5.15#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.15/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.14...v19.5.15#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.15/js/danoni_main.js)
 / 🎣 [**v27.3.1**](./Changelog-v27#v2731-2022-04-10)
 
 ## v19.5.14 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.14))
@@ -61,8 +61,8 @@
 - 🛠️ Changed directory structure for npm environment. ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.14)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.13...v19.5.14#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.14.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.14.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.14/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.13...v19.5.14#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.14.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.14.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.14/js/danoni_main.js)
 / 🎣 [**v26.1.2**](./Changelog-v26#v2612-2022-02-16)
 
 ## v19.5.13 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.13))
@@ -70,8 +70,8 @@
 - 🐞 **B)** Fixed an issue where *arrowMotionData* is not correctly reflected when reversing. ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v19.5.11**](Changelog-v19#v19511-2021-10-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.13)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.12...v19.5.13#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.13.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.13.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.13/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.12...v19.5.13#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.13.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.13.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.13/js/danoni_main.js)
 / 🎣 [**v24.0.1**](./Changelog-v24#v2401-2021-10-27)
 
 ## v19.5.12 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.12))
@@ -80,8 +80,8 @@
 - 🐞 Fixed an issue that the key pattern does not change to "Self" when the data save is enabled and when returning to the key configuration screen after playing when starting directly from the Display screen or key configuration screen.  ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.12)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.11...v19.5.12#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.12.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.12.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.12/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.11...v19.5.12#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.12.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.12.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.12/js/danoni_main.js)
 / 🎣 [**v23.5.0**](./Changelog-v23#v2350-2021-10-14)
 
 ## v19.5.11 ([2021-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.11))
@@ -89,8 +89,8 @@
 - 🐞 Fixed an issue where some arrows were not displayed when arrow data was not in ascending order. ( PR [#1134](https://github.com/cwtickle/danoniplus/pull/1134), Gitter [2021-10-03](https://gitter.im/danonicw/community?at=61595d062197144e84443743) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.11)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.10...v19.5.11#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.11.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.11.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.11/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.10...v19.5.11#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.11.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.11.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.11/js/danoni_main.js)
 / 🎣 [**v23.4.1**](./Changelog-v23#v2341-2021-10-04)
 
 ## v19.5.10 ([2021-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.10))
@@ -100,8 +100,8 @@
 - 🐞 Fixed an issue in which the left key of "Reverse" and some of the label buttons could not be pressed when Scroll was disabled. ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v10.2.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1021-2019-11-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.10)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.9...v19.5.10#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.10.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.10.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.10/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.10/js/lib/danoni_constants.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.9...v19.5.10#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.10.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.10.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.10/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.10/js/lib/danoni_constants.js)
 / 🎣 [**v23.3.1**](./Changelog-v23#v2331-2021-09-24)
 
 ## v19.5.9 ([2021-09-17](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.9))
@@ -113,8 +113,8 @@
 - 🐞 Fixed an issue where if you started pressing freeze-arrow late, it would be judged *N.G.* even if you pressed all the way to the end, only if the next freeze-arrow existed immediately after the end. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: [**v5.12.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5121-2019-06-17)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.9)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.8...v19.5.9#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.9/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.8...v19.5.9#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.9/js/danoni_main.js)
 / 🎣 [**v23.1.1**](./Changelog-v23#v2311-2021-09-17)
 
 ## v19.5.8 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.8))
@@ -122,8 +122,8 @@
 - 🐞 Corrected shuffle group error in 17key (pattern 2) ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.8)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.7...v19.5.8#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.8.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.8.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.8/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.8/js/lib/danoni_constants.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.7...v19.5.8#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.8.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.8.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.8/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.8/js/lib/danoni_constants.js)
 / 🎣 [**v22.4.1**](./Changelog-v22#v2241-2021-05-16)
 
 ## v19.5.7 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.7))
@@ -132,8 +132,8 @@
  ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.7)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.6...v19.5.7#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.7/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.6...v19.5.7#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.7/js/danoni_main.js)
 / 🎣 [**v21.4.2**](./Changelog-v21#v2142-2021-04-07)
 
 ## v19.5.6 ([2021-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.6))
@@ -141,8 +141,8 @@
 - 🛠️ Changed to decode Base64 encoded music data directly. ( PR [#1009](https://github.com/cwtickle/danoniplus/pull/1009) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.6)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.5...v19.5.6#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.6/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.5...v19.5.6#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.6/js/danoni_main.js)
 / 🎣 [**v20.5.1**](./Changelog-v20#v2051-2021-03-06)
 
 ## v19.5.5 ([2021-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.5))
@@ -152,8 +152,8 @@
 - 🐞 Fixed an issue in the preloadFile function when a non-image file is specified. ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) ) <- :boom: [**v18.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.5)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.4...v19.5.5#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.5/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.4...v19.5.5#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.5/js/danoni_main.js)
 / 🎣 [**v20.2.1**](./Changelog-v20#v2021-2021-02-20)
 
 ## v19.5.4 ([2021-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.4))
@@ -164,8 +164,8 @@
 - 🐞 Fixed an error that could occur if a shortcut key is used when there is no target. ( PR [#983](https://github.com/cwtickle/danoniplus/pull/983) ) <- :boom: [**v19.5.0**](Changelog-v19#v1950-2021-02-09)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.4)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.3...v19.5.4#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.4/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.4/js/lib/danoni_constants.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.3...v19.5.4#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.4/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.4/js/lib/danoni_constants.js)
 / 🎣 [**v20.2.0**](./Changelog-v20#v2020-2021-02-16)
 
 ## v19.5.3 ([2021-02-13](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.3))
@@ -173,8 +173,8 @@
 - 🛠️ Assign additional numeric keypad "+" and "-" to Adjustment setting shortcuts. ( PR [#973](https://github.com/cwtickle/danoniplus/pull/973) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.3)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.2...v19.5.3#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.3/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.3/js/lib/danoni_constants.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.2...v19.5.3#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.3/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.3/js/lib/danoni_constants.js)
 / 🎣 [**v20.1.2**](./Changelog-v20#v2020-2021-02-14)
 
 ----
@@ -186,8 +186,8 @@
 - 🐞 Fixed an issue with right-click extension in *createCss2Button* function. ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) ) <- :boom: [**v17.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1750-2020-10-17)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.2)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.0...v19.5.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.2/js/lib/danoni_constants.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.0...v19.5.2#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.2/js/lib/danoni_constants.js)
 
 ## v19.5.0 ([2021-02-09](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v19.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v19.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.0/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.0...support/v19#files_bucket) 
@@ -196,8 +196,8 @@
 - 🐞 Fixed an issue that prevented selection of a chart after pressing the data output button on the chart details screen. ( PR [#965](https://github.com/cwtickle/danoniplus/pull/965) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.4.1...v19.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/lib/danoni_constants.js)<br>❤️ apoi, aconite
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.4.1...v19.5.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/lib/danoni_constants.js)<br>❤️ apoi, aconite
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0001.png" alt="v19_0001" width="90%">
 
@@ -208,8 +208,8 @@
 - 🐞 Fixed a code error in the *changeStyle* function. ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) ) <- :boom: [**v17.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1710-2020-09-28)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.4.1)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.3.0...v19.4.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/lib/danoni_constants.js)<br>❤️ apoi, izkdic
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.3.0...v19.4.1#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/lib/danoni_constants.js)<br>❤️ apoi, izkdic
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0002.png" alt="v19_0002" width="80%">
 
@@ -225,8 +225,8 @@
 - 🛠️ Changed so that a message appears when "Data Output" is pressed to output chart information for each chart. ( PR [#946](https://github.com/cwtickle/danoniplus/pull/946) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.3.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.2.0...v19.3.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.3.0/js/lib/danoni_constants.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.2.0...v19.3.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.3.0/js/lib/danoni_constants.js)
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0004.png" alt="v19_0004" width="75%">
 
@@ -238,8 +238,8 @@
 - 🛠️ Unify the process of partial match search (regardless of case) for any of the listings. ( PR [#943](https://github.com/cwtickle/danoniplus/pull/943) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.2.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.1.0...v19.2.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.2.0/js/danoni_main.js)<br>❤️ izkdic
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.1.0...v19.2.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.2.0/js/danoni_main.js)<br>❤️ izkdic
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v19_0005.png" alt="v19_0005" width="60%">
 
@@ -248,8 +248,8 @@
 - ⭐ Add custom gauge list to *danoni_setting.js*. ( PR [#940](https://github.com/cwtickle/danoniplus/pull/940) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.1.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.0.0...v19.1.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.1.0/js/danoni_main.js)<br>❤️ MFV2 (@MFV2)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.0.0...v19.1.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.1.0/js/danoni_main.js)<br>❤️ MFV2 (@MFV2)
 
 ```javascript
 // Default custom gauge settings
@@ -268,8 +268,8 @@ const g_presetGaugeList = {
 - 🛠️ Refactoring the source code, and moved deprecated functions to *danoni_legacy_function.js*. ( PR [#926](https://github.com/cwtickle/danoniplus/pull/926), [#934](https://github.com/cwtickle/danoniplus/pull/934), [#938](https://github.com/cwtickle/danoniplus/pull/938) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.0.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.3...v19.0.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.0.0/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.3...v19.0.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.0.0/js/danoni_main.js)
 
 ```
 |gaugeHeavy=x,1,20,100|
