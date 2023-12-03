@@ -35,7 +35,7 @@
 
 ## v34.5.1 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v34.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.5.1...master#files_bucket)
-- 📥cation of the maximum and minimum number of arrows per lane on the chart detail child screen. ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
+- ⭐ Added indication of the maximum and minimum number of arrows per lane on the chart detail child screen. ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
 - 🛠️ Changed the display specification of the three push positions on the chart detail child screen. ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
 - 🛠️ The right side of the chart details screen has been changed to automatically expand to fit the width of the screen. ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
 - 🛠️ Refactor the source code regarding right shift key support. ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) )
@@ -46,7 +46,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v34.5.1/css/danoni_main.css)
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/3fbb8ec1-9be1-4f0b-8087-fa3740ee2131" width="60%">
-📥
+
 ## v34.4.2 ([2023-11-03](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v34.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.4.2...master#files_bucket)
 - 🛠️ Refector the source code. ( PR [#1587](https://github.com/cwtickle/danoniplus/pull/1587), [#1588](https://github.com/cwtickle/danoniplus/pull/1588) )
@@ -63,7 +63,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.4.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.0...v34.4.1#files_bucket)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.4.1/js/lib/danoni_constants.js)
-📥
+
 ## v34.4.0 ([2023-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.4.0...master#files_bucket)
 - 🛠️ Improved the problem that the right shift key does not work depending on the environment. ( PR [#1581](https://github.com/cwtickle/danoniplus/pull/1581), [#1583](https://github.com/cwtickle/danoniplus/pull/1583) )
@@ -89,7 +89,7 @@
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.0...v34.3.1#files_bucket)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.3.1/js/danoni_main.js)
 
-##📥023-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0))
+## v34.3.0 ([2023-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.3.0...master#files_bucket)
 - 🛠️ Changed the display position of shortcuts on the chart details screen. ( PR [#1571](https://github.com/cwtickle/danoniplus/pull/1571) )
 - 🛠️ Refactor the source code. ( PR [#1572](https://github.com/cwtickle/danoniplus/pull/1572), [#1573](https://github.com/cwtickle/danoniplus/pull/1573) )
@@ -115,7 +115,7 @@
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.0.0...v34.1.0#files_bucket)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.1.0/js/danoni_main.js)
 
-##📥023-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0))
+## v34.0.0 ([2023-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.0.0...master#files_bucket)
 - ⭐ Added ability to set lyrics display, background, mask, and style data for each key name and key pattern. ( PR [#1564](https://github.com/cwtickle/danoniplus/pull/1564) )
 - ⭐ Added the ability to cite other existing data for screen effect data, if it exists. ( PR [#1564](https://github.com/cwtickle/danoniplus/pull/1564) )
