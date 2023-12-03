@@ -31,7 +31,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.5.2)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.5.1...v34.5.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.2/js/danoni_main.js)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.2/js/danoni_main.js)
 
 ## v34.5.1 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v34.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.5.1...master#files_bucket)
@@ -43,7 +43,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.5.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.2...v34.5.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v34.5.1/css/danoni_main.css)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v34.5.1/css/danoni_main.css)
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/3fbb8ec1-9be1-4f0b-8087-fa3740ee2131" width="60%">
 📥
@@ -62,7 +62,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.4.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.0...v34.4.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.4.1/js/lib/danoni_constants.js)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.4.1/js/lib/danoni_constants.js)
 📥
 ## v34.4.0 ([2023-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.4.0...master#files_bucket)
@@ -87,7 +87,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.3.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.0...v34.3.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.3.1/js/danoni_main.js)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.3.1/js/danoni_main.js)
 
 ##📥023-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.3.0...master#files_bucket)
@@ -113,7 +113,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.1.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.0.0...v34.1.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.1.0/js/danoni_main.js)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.1.0/js/danoni_main.js)
 
 ##📥023-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.0.0...master#files_bucket)
@@ -123,7 +123,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.0.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.0...v34.0.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/lib/danoni_constants.js)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
 - [Screen effects specification](./dos_effect)
