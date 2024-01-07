@@ -27,7 +27,7 @@
 
 ## v34.6.0 ([2024-01-07](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.6.0...master#files_bucket)
-- ⭐ Added the ability to refer to other music file numbers and score numbers when the score number is fixed. ( PR [#1600](https://github.com/cwtickle/danoniplus/pull/1600) )
+- ⭐ Added the ability to refer to other music file numbers and chart numbers when the chart number is fixed. ( PR [#1600](https://github.com/cwtickle/danoniplus/pull/1600) )
 - ⭐ Added ability to output default result format. ( PR [#1598](https://github.com/cwtickle/danoniplus/pull/1598) )
 - 🛠️ Added display of currently selected chart number and total number of charts in chart list ( PR [#1597](https://github.com/cwtickle/danoniplus/pull/1597), [#1599](https://github.com/cwtickle/danoniplus/pull/1599) )
 
