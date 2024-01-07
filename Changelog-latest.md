@@ -1,14 +1,14 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)** 
 
 | **v34** | [**v33 ->**](./Changelog-v33)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.5.2/danoni_main.js)|**v34.5.2**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_constants.js)|[v34.5.1](./Changelog-latest#v3451-2023-11-05)|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.6.0/danoni_main.js)|**v34.6.0**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.6.0/danoni_constants.js)|**v34.6.0**|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)|[v34.5.1](./Changelog-latest#v3451-2023-11-05)|
 
 <details>
@@ -24,6 +24,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.6.0 ([2024-01-07](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.6.0...master#files_bucket)
+- ⭐ Added the ability to refer to other music file numbers and score numbers when the score number is fixed. ( PR [#1600](https://github.com/cwtickle/danoniplus/pull/1600) )
+- ⭐ Added ability to output default result format. ( PR [#1598](https://github.com/cwtickle/danoniplus/pull/1598) )
+- 🛠️ Added display of currently selected chart number and total number of charts in chart list ( PR [#1597](https://github.com/cwtickle/danoniplus/pull/1597), [#1599](https://github.com/cwtickle/danoniplus/pull/1599) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.6.0)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.5.2...v34.6.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.6.0/js/lib/danoni_constants.js)
 
 ## v34.5.2 ([2023-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.5.2/total)](https://github.com/cwtickle/danoniplus/archive/v34.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.5.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.5.2...master#files_bucket)
