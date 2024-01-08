@@ -136,8 +136,10 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
+- [Shortcuts](./Shortcut)
 - [Screen effects specification](./dos_effect)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 - [CSS skin specification](./AboutSkin)
+- Chart settings specification ( [dosNo](./dos-h0098-dosNo) )
 
 | **v34** | [**v33 ->**](./Changelog-v33)
