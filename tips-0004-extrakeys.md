@@ -88,7 +88,7 @@
 ## 9dkey
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/a8c6349b-47c9-4876-91c6-7970ebcf5246" width="70%">
 
-### 譜面データ本体
+### Chart data
 ```
 |minWidth9d=650|
 |keyCtrl9d=S,D,F,V,B,N,J,K,L|
