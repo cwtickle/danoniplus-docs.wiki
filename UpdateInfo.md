@@ -11,6 +11,8 @@
 - Support for conditional commas in the lyrics display and music title name and artist name display.
 - Supports key configuration notation for US keyboards.
 - Added indication of the maximum and minimum number of arrows per lane on the chart detail child screen. 
+- Added the ability to refer to other chart file numbers and chart numbers when the chart number is fixed.
+- Added ability to output default result format.
 
 ### 💡 Feature Updates
 - [**v34.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0) / [**v34.5.1**](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [v34.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0) / [v34.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0) / [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
