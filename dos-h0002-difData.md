@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
-| [<- musicTitle](dos-h0001-musicTitle) | **difData** | [musicUrl ->](dos-h0011-musicUrl) |
+| [<- musicTitle](dos-h0001-musicTitle) | **difData** | [dosNo ->](dos-h0098-dosNo) |
 
 ## difData
 - Chart information
@@ -61,4 +61,4 @@ The comma delimiters are as follows.
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|- Support for displaying the creator of each chart|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- initial implementation|
 
-| [<- musicTitle](dos-h0001-musicTitle) | **difData** | [musicUrl ->](dos-h0011-musicUrl) |
+| [<- musicTitle](dos-h0001-musicTitle) | **difData** | [dosNo ->](dos-h0098-dosNo) |
