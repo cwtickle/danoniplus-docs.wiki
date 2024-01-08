@@ -13,12 +13,14 @@
 - Added indication of the maximum and minimum number of arrows per lane on the chart detail child screen. 
 
 ### 💡 Feature Updates
-- [**v34.5.1**](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [v34.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0) / [v34.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0) / [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
+- [**v34.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0) / [**v34.5.1**](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [v34.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0) / [v34.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0) / [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
 
 ### 📔 Documentation
+- [Shortcuts](./Shortcut)
 - [Screen effects specification](./dos_effect)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 - [CSS skin specification](./AboutSkin)
+- Chart settings specification ( [dosNo](./dos-h0098-dosNo) )
 
 ## ⭐ v33 ([Changelog](./Changelog-v33))
 - Implemented the ability to temporarily change CSS skins.
