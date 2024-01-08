@@ -12,7 +12,6 @@
 ```javascript
 g_presetObj.keysData = `
 
-|keyExtraList=6,9v|
 |color6=0,1,0,1,0,2$2,0,1,0,1,0|
 |chara6=left,leftdia,down,rightdia,right,space$space,left,leftdia,down,rightdia,right|
 |div6=6$6|
@@ -51,6 +50,7 @@ g_presetObj.keysDataLib.push(customLibData);
 
 |Version|Change details|
 |----|----|
+|[v31.3.1](Changelog-v31#v3131-2023-04-05)|- Custom key list (keyExtraList) specification is no longer required in principle.|
 |[v30.6.0](Changelog-v30#v3060-2023-03-18)|- Added custom key definitions for libraries (g_presetKeysData).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetKeysData -> g_presetObj.keysData|
 |[v26.2.0](Changelog-v26#v2620-2022-02-20)|- Add common definition of custom key types (g_presetKeysData).|
