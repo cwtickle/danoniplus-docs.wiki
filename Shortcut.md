@@ -158,6 +158,7 @@
 |----|----|
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>C</kbd>|Copy the result to the clipboard (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
+|<kbd>Shift</kbd>+<kbd>C</kbd>|Copy the result (Default Format) to the clipboard|
 |<kbd>T</kbd>|Post the results to Twitter|
 |<kbd>G</kbd>|Post the results to Gitter (link only)|
 |<kbd>P</kbd>|Create the result as an image for SNS posting and copy it to the clipboard|
@@ -172,6 +173,7 @@
 
 |Version|Change details|
 |----|----|
+|[v34.6.0](Changelog-latest#v3460-2024-01-07)|- Added shortcut for copying default result data.|
 |[v33.5.0](Changelog-v33#v3350-2023-09-02)|- Implemented a function to display images for SNS posting.|
 |[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Shortcut keys on the play screen are now displayed in the bottom right corner of the play screen when they are different from the normal keys.|
 |[v33.1.0](Changelog-v33#v3310-2023-08-03)|- Implemented a function to create the result as an image for SNS posting and copy it to the clipboard<br>(If clipboard copy is not supported, the image for SNS posting is displayed.)|
