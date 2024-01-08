@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
-| [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
+| [<- dosNo](dos-h0098-dosNo) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
 
 ## musicUrl
 - Music file locations setting
@@ -62,4 +62,4 @@ The "$" or newline delimiter in "musicTitle" is linked to the "musicNo" number.
 |[v1.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.7.0)|- Changed so that base64-converted mp3 data (js files) can be specified|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
-| [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
+| [<- dosNo](dos-h0098-dosNo) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
