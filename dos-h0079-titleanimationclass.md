@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Title text effect (default design)](dos_header#-title-text-effect-default-design)
 
-| [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** || [autoSpread ->](dos-h0089-autoSpread) |
+| [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** | [titleArrowName ->](dos-h0099-titleArrowName) |
 
 ## titleAnimationClass (titleanimationclass)
 - Title character animation class setting
@@ -35,4 +35,4 @@ You can specify the class name of the second line separated by "$". If you speci
 |[v32.7.0](Changelog-v32#v3270-2023-07-17)|- Supports for camel notation designation.<br>- Support for language-specific settings.|
 |[v18.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0)|- Initial implementation|
 
-| [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** || [autoSpread ->](dos-h0089-autoSpread) |
+| [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** | [titleArrowName ->](dos-h0099-titleArrowName) |
