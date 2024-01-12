@@ -120,6 +120,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [**titleLineHeight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) Line spacing size for multiple lines of title text
 - [**titleAnimation**](dos-h0077-titleanimation)  (🌎)[:pencil:](dos-h0077-titleanimation/_edit) Title animation setting
 - [titleAnimationClass](dos-h0079-titleanimationclass)  (🌎)[:pencil:](dos-h0079-titleanimationclass/_edit) Title animation class setting
+- [titleArrowName](dos-h0099-titleArrowName) [:pencil:](dos-h0099-titleArrowName/_edit) Title background arrow's type
 
 ## 📋 Game window and credits
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
