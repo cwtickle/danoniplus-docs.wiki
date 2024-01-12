@@ -156,6 +156,6 @@
 - [Screen effects specification](./dos_effect)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 - [CSS skin specification](./AboutSkin)
-- Chart settings specification ( [dosNo](./dos-h0098-dosNo) )
+- Chart settings specification ( [dosNo](./dos-h0098-dosNo) / [titleArrowName](./dos-h0099-titleArrowName) )
 
 | **v34** | [**v33 ->**](./Changelog-v33)
