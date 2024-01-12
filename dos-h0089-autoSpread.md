@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
-| [<- titleAnimationClass](dos-h0079-titleanimationclass) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
+| [<- titleArrowName](dos-h0099-titleArrowName) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
 
 ## autoSpread
 - Automatic width expansion setting
@@ -33,4 +33,4 @@ Default is `true` (enabled).
 |----|----|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|- Initial implementation|
 
-| [<- titleAnimationClass](dos-h0079-titleanimationclass) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
+| [<- titleArrowName](dos-h0099-titleArrowName) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
