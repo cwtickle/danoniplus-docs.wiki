@@ -79,7 +79,7 @@ function loadBinary() {
         g_imgObj.ball = `data:image/svg+xml,${encodeURIComponent('/*insert svg body code (for single note)*/')}`;
         g_imgObj.ballShadow = `data:image/svg+xml,${encodeURIComponent('/*insert svg body code (for single note shadow)*/')}`;
         g_imgObj.ballStep = `data:image/svg+xml,${encodeURIComponent('/*insert svg body code (for step zone)*/')}`;
-        g_imgObj.ballStepHit = `data:image/svg+xml,${encodeURIComponent('/*insert svg body code (object for step hit)*/')}`; }
+        g_imgObj.ballStepHit = `data:image/svg+xml,${encodeURIComponent('/*insert svg body code (object for step hit)*/')}`;
     }
 }
 ```
