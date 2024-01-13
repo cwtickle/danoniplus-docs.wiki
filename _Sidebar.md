@@ -39,7 +39,7 @@
 * [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
 * [Pseudo-frame processing specification](AboutFrameProcessing) [:pencil:](AboutFrameProcessing/_edit)  
 * [Colored object specifications](AboutColorObject) [:pencil:](AboutColorObject/_edit)
-* [Local storage specifications](LocalStorage) [:pencil:](LocalStorage/_edit)
+* [Local storage specification](LocalStorage) [:pencil:](LocalStorage/_edit)
 * [Audio Specification](Audio) [:pencil:](Audio/_edit)  
 * [Velocity change &amp; Motions](SpeedChange) [:pencil:](SpeedChange/_edit)  
 * [Judgment specification](AboutJudgment) [:pencil:](AboutJudgment/_edit) 
