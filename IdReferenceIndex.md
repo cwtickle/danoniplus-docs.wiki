@@ -1,6 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/IdReferenceIndex)** 
 
 # ID Reference
+- Base Version: [**v34.7.0**](./Changelog-latest#3470-2024-01-12)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -176,9 +177,11 @@
   - difList - Selector for chart selection (right side)
     - dif*N* 
   - difCover - Selector for chart selection (left side)
+    - difFilter
+      - keyFilter*N*
+    - lblDifCnt
     - difRandom
     - keyFilter
-    - keyFilter*N*
   - btnDifU
   - btnDifD
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
