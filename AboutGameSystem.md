@@ -128,6 +128,10 @@
 
 ### Adjustment (Timing Adjustment)
 - If you feel a gap in timing, you can correct the gap by changing the value.
+It can be adjusted in 0.5 frame (1/120 second) increments.
+You can also check the amount of deviation by checking the "Estimated Adj" item on the results screen after playing.  
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/716c16ee-a436-4aac-91ff-b70451dc7cee" width="80%">
+
 
 ### Fadein
 - Play the music from the middle. High score is not saved if you start from the middle.
