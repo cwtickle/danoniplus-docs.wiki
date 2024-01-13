@@ -109,7 +109,7 @@ In this case, you can use it by setting the path of the target image directly to
 #### Example of custom image specification in customJs
 ```javascript
 function addImages(){
-	g_imgObj.arrowSpecial = `. /img/classic/arrow.png`; // specify target image directly
+	g_imgObj.arrowSpecial = `./img/classic/arrow.png`; // specify target image directly
 }
 g_customJsObj.preTitle.push(addImages); // insert location customJs preTitle (before loading)
 ```
