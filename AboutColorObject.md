@@ -39,7 +39,7 @@ It is acceptable to use some of the image files directly under the [img] folder.
 ```
 
 ### Case: Common setting file (danoni_setting.js)
-````javascript
+```javascript
 g_presetObj.imageSets = [``, `classic,png`];
 ```
 
