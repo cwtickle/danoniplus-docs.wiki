@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/LocalStorage)** 
 
-# LocalStorage
+# Local storage specification
 - This is the data storage specification for local storage used by Dancing☆Onigiri (CW Edition).
 Data is stored by domain and is not shared across domains.
 
@@ -81,9 +81,9 @@ Data is stored by domain and is not shared across domains.
 |[v28.1.0](./Changelog-v28#v2810-2022-10-02)|- Added ability to save sets of arrow and freeze-arrow colors to local storage by key types|
 |[v24.0.0](./Changelog-v24#v2400-2021-10-24)|- Add locale setting|
 |[v18.3.0](../Ja/Changelog-v18#v1830-2020-11-18)|- Automatic saving of ColorType to local storage by work is implemented.|
-|[v18.1.0](../Ja/Changelog-v18#v1810-2020-11-02)|- Automatic saving of Display settings, Appearance, and Opacity to local storage by work is implemented.|
-|[v8.7.0](../Ja/Changelog-v8#v870-2019-10-03)|- Changed to remove "scoreId" from local storage key by work|
-|[v6.6.0](../Ja/Changelog-v6#v660-2019-07-08)|- Reverse and key config save functions for special keys (keys specified in keyExtraList) are implemented.|
-|[v4.6.0](../Ja/Changelog-v4#v460-2019-05-03)|- Reverse and automatic saving of key configurations to local storage by key types is implemented.|
-|[v4.3.0](../Ja/Changelog-v4#v430-2019-04-30)|- Automatic saving of score and judgment information at the time of high score to local storage by work is implemented.|
-|[v4.1.0](../Ja/Changelog-v4#v410-2019-04-29)|- Implemented a function to automatically save Adjustment, Volume to local storage by work (first time implemented).|
+|[v18.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1810-2020-11-02)|- Automatic saving of Display settings, Appearance, and Opacity to local storage by work is implemented.|
+|[v8.7.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v870-2019-10-03)|- Changed to remove "scoreId" from local storage key by work|
+|[v6.6.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v660-2019-07-08)|- Reverse and key config save functions for special keys (keys specified in keyExtraList) are implemented.|
+|[v4.6.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)|- Reverse and automatic saving of key configurations to local storage by key types is implemented.|
+|[v4.3.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v430-2019-04-30)|- Automatic saving of score and judgment information at the time of high score to local storage by work is implemented.|
+|[v4.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v410-2019-04-29)|- Implemented a function to automatically save Adjustment, Volume to local storage by work (first time implemented).|
