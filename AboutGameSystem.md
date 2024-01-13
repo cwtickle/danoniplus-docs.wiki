@@ -218,7 +218,8 @@ Positive values change the position to the front side, and negative values chang
 ### ImgType (Noteskins settings)
 - You can change the skin of arrows, Onigiris, and other notes. Depending on the site, you may not be able to set them.
 
-<img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/ef5fead6-bf6b-4204-a1cf-8f422c98ef99" width="45%">
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/5f364b81-ac23-43e9-a451-4a392d1b189d" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
 
 ### ShuffleGr. / ColorGr. / ShapeGr.
 - Some key types can be used to change the shuffle, color and shape group patterns. These changes affect the Shuffle setting and color change, respectively.
