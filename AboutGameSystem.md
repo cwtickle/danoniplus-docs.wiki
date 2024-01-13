@@ -155,7 +155,8 @@ Red represents "overall acceleration in a given frame" and yellow represents "in
 A "*" indicates that there are three or more simultaneous presses.
 - From "CopyData", you can copy the difficulty status of all charts to the clipboard.
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c4480db9-fc84-49d7-a3b9-944fe283b488" width="45%">
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/04b15153-c17f-42e5-afff-94b9a5e5b747" width="45%">
+
 
 ## Display Settings
 <img src="https://user-images.githubusercontent.com/44026291/226270273-379250a7-c325-4cb9-9fc4-4f992a824025.png" width="70%">
