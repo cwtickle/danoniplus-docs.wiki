@@ -6,7 +6,7 @@ Please refer to the pages of [ID List](idReferenceIndex) for more information ab
 
 The functions for skins are intended for use when font size, color change, etc. cannot be controlled by CSS, but can be used in the same way as custom js.  
 
-Some changes have been made to the definition of custom functions since ver25.3.0. See also [AboutCustomFunction](AboutCustomFunction).  
+Some changes have been made to the definition of custom functions since ver25.3.0. See also [Defining Custom Functions](AboutCustomFunction).  
 The following diagram assumes that the following settings have been made. The skin Js names are for convenience only. The actual skin Js name should be in the format "danoni_skin_(skin name).js".
 
 ### Example of specifying a function on the custom Js side
