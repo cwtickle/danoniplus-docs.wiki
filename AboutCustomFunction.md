@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutCustomFunction)**
 
-# Defining Custom Functions
+# Custom functions specification
 ## How to add a custom function (optional)
 ```javascript
 function anotherCustomFunction() {
