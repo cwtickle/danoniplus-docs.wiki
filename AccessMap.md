@@ -68,5 +68,7 @@
 ### Create your own custom key type
 - [Key type's specification](keys) / [Custom key types template](tips-0004-extrakeys) / [Colored object specifications](AboutColorObject)
 - [Key types change](./dos-e0006-keychData) / [Example of implementation of a key types change work](./tips-0009-key-types-change)
+
+### Create tricks that cannot be done in the normal setup (for advanced users, concept only)
 - [Local storage specification](LocalStorage) / [Velocity change &amp; Motions](SpeedChange)
 - [ID Reference](IdReferenceIndex)
