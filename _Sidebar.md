@@ -41,7 +41,7 @@
 * [Colored object specifications](AboutColorObject) [:pencil:](AboutColorObject/_edit)
 * [Local storage specification](LocalStorage) [:pencil:](LocalStorage/_edit)
 * [Interrupt processing by custom js (skin js)](AboutCustomJs) [:pencil:](AboutCustomJs/_edit)  
-* [Defining Custom Functions](AboutCustomFunction) [:pencil:](AboutCustomFunction/_edit)  
+* [Custom functions specification](AboutCustomFunction) [:pencil:](AboutCustomFunction/_edit)  
 * [Audio Specification](Audio) [:pencil:](Audio/_edit)  
 * [Velocity change &amp; Motions](SpeedChange) [:pencil:](SpeedChange/_edit)  
 * [Judgment specification](AboutJudgment) [:pencil:](AboutJudgment/_edit) 
