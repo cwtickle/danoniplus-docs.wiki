@@ -60,7 +60,7 @@ Introduced in ver25.3.0, existing functions are also defined here.
 Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Property name|Description|Conventional function|
-|----|----|----|----|
+|----|----|----|
 |title|Title screen (initial)|skinTitleInit|
 |option|Setup screen (initial)|skinOptionInit|
 |settingsDisplay|Display screen (initial)|skinSettingsDisplayInit|
