@@ -74,3 +74,6 @@
 - [Pseudo-frame processing specification](./AboutFrameProcessing) / [Judgment specification](./AboutJudgment)
 - [Local storage specification](LocalStorage) / [Velocity change &amp; Motions](SpeedChange)
 - [ID Reference](IdReferenceIndex)
+
+### Learn how to deal with warnings
+- [Runtime Error List](./ErrorList)
