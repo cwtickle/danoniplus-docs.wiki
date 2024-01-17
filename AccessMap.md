@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AccessMap)** 
 
+| [< Top page](./home) || **Access Map by Usage** | [About game system >](./AboutGameSystem) |
+
 # Access Map by Usage
 
 ## Playing Dancing☆Onigiri
@@ -77,3 +79,5 @@
 
 ### Learn how to deal with warnings
 - [Runtime Error List](./ErrorList)
+
+| [< Top page](./home) || **Access Map by Usage** | [About game system >](./AboutGameSystem) |
