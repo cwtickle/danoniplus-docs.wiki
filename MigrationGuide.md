@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/MigrationGuide)** 
 
+| [< How to upgrade](./HowToUpdate) | **Migration Guide** | [Update Info >](./UpdateInfo) |
+
 # Migration Guide
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
@@ -471,3 +473,5 @@ ID names remain the same, so individual settings can be made.
 #### 🛠 Corrections
 - Old variables are no longer available after v20. 
 If you are using them on the custom side, please replace the variables.
+
+| [< How to upgrade](./HowToUpdate) | **Migration Guide** | [Update Info >](./UpdateInfo) |
