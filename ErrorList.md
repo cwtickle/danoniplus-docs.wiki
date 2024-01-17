@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/ErrorList)** 
 
+| [< Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList) | **Runtime Error List** || [ID Reference >](./IdReferenceIndex) |
+
 # Runtime Error List
 - The following is a list of errors and warnings that appear when creating and launching "Dancing☆Onigiri (CW Edition)" and how to deal with them.
 
@@ -65,3 +67,6 @@ Please check if there is any error in the specification of **displayChainOFF**. 
 #### E_0104: New key: {0} [keyCtrl] is not set.<br>|keyCtrl{0}=75,79,76,80,187,32/0|
 - Displayed when there is no keyCtrl{0} in the custom key type setting, which is the initial value of the key configuration.  
 *{0} contains the name of the custom key type.
+
+
+| [< Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList) | **Runtime Error List** || [ID Reference >](./IdReferenceIndex) |
