@@ -1,3 +1,5 @@
+|| **Top page** || [Access Map by Usage >](./AccessMap) |
+
 # Dancing☆Onigiri (CW Edition)  
 -> Japanese Version is [**HERE**](https://github.com/cwtickle/danoniplus/wiki).
 
@@ -46,3 +48,5 @@ In previous years, there have been events featuring the works. For details, plea
 - [Dancing☆Onigiri Works List](https://cw7.sakura.ne.jp/lst/)  
 - [Dancing☆Onigiri difficulty level chart for.js](http://dodl4.g3.xrea.com/) 
 - [Key types database for *Taken*](https://apoi108.sakura.ne.jp/danoni/ta/)
+
+|| **Top page** || [Access Map by Usage >](./AccessMap) |
