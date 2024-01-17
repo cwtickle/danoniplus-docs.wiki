@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutSource)** 
 
+| [< How to publish your work data on the Web](./HowToFileUpload) | **Source hierarchy** | [Participation Guidelines for Online Events (Festivals) >](./HowToJoinEvents) |
+
 # Source hierarchy
 This is an overview of the files used in the "Dancing Onigiri (CW Edition)" source.
 Please see below for information on setting up a chart.
@@ -43,3 +45,5 @@ Please see below for information on setting up a chart.
 |skin|danoni_skin_background.js||Skin extended template for background|
 |skin|danoni_skin_blank.css||Second skin template|
 |skin|danoni_skin_blank.js||Second skin extended template|
+
+| [< How to publish your work data on the Web](./HowToFileUpload) | **Source hierarchy** | [Participation Guidelines for Online Events (Festivals) >](./HowToJoinEvents) |
