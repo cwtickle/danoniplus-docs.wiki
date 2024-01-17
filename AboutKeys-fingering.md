@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutKeys-fingering)** 
 
+| [< Shortcuts](./Shortcut) | **AboutKeyTypes** | [How to set up and play on a local server >](./HowToLocalPlay) |
+
 [<- Home](./) || [Fingering](AboutKeys-fingering) | [Balance](AboutKeys-balance) | [Finger-moving](AboutKeys-finger-movement) | [Scratch](AboutKeys-scratch) | [Original](AboutKeys-customKeys)
 
 # Key Types (Fingering)
@@ -101,3 +103,5 @@ It is characterized by its ability to be played widely vertically and horizontal
 |[Original](AboutKeys-customKeys)|(Various Keys)|
 |excepting *Dancing Onigiri*|[Punching◇Panels](https://github.com/cwtickle/punching-panels) / Kirizma|
 
+
+| [< Shortcuts](./Shortcut) | **AboutKeyTypes** | [How to set up and play on a local server >](./HowToLocalPlay) |
