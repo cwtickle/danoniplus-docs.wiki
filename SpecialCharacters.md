@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/SpecialCharacters)** 
 
+| [< Query parameter specification for work URL](./QueryParameter) | **Special characters in chart data** | [Key type's specification >](./keys) |
+
 # Special characters in chart data
 - Since chart data uses `|` and `&`,`,` as delimiters, they cannot be used as they are.
 - In this case, special strings can be used instead.
@@ -47,3 +49,5 @@ There is no need to replace `&`.
 |[v14.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.1)|- Add back quotation (\`) and single quotation (') characters to the target|
 |[v14.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.4.0)|- Add comma (\,), dollar ($) characters to target|
 |[v14.3.4](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4)|- Initial implementation|
+
+| [< Query parameter specification for work URL](./QueryParameter) | **Special characters in chart data** | [Key type's specification >](./keys) |
