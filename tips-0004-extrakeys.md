@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0004-extrakeys)** 
 
+| [< Judgment specification](./AboutJudgment) || **Custom key types template** | [Overwrite key pattern of regular key types >](./tips-0006-keypattern-update) |
+
 # Custom key types template
 - See also [key type's specifications](./keys) for definition of custom key types.
 - For more information on how to define the Dancing Onigiri Editor (CW Edition compatible), please see [this page](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81).
@@ -419,3 +421,5 @@ map=11110121212133331111
 - [Overwrite key pattern of regular key types](./tips-0006-keypattern-update)
 - [Common setting file specification](./dos_setting) &gt; [Definition of custom key types](./dos-s0010-customKeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
+
+| [< Judgment specification](./AboutJudgment) || **Custom key types template** | [Overwrite key pattern of regular key types >](./tips-0006-keypattern-update) |
