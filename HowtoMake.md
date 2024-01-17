@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)** 
 
+| [< How to set up and play on a local server](./HowToLocalPlay) || **How to make chart overview** | [How to publish your work data on the Web >](./HowToFileUpload) |
+
 # How to make chart overview
 
 ## Preparation
@@ -203,3 +205,5 @@ In that case, it is possible by adding the following settings.
 <!--// chart number fixed flag (If value is set to "true", the chart number is the same as the first chart number even if the chart number changes) //-->
 <input type="hidden" name="externalDosLock" id="externalDosLock" value="true">
 ```
+
+| [< How to set up and play on a local server](./HowToLocalPlay) || **How to make chart overview** | [How to publish your work data on the Web >](./HowToFileUpload) |
