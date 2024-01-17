@@ -1,6 +1,8 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutColorObject)** 
 
-# Colored object specifications
+| [< Custom functions specification](./AboutCustomFunction) | **Colored objects specification** | [Local storage specification >](./LocalStorage) |
+
+# Colored objects specification
 - Colored objects are the basic images used in the Dancing☆Onigiri (CW Edition) display.
 Colored objects are the basic group of images used in the Dancing☆Onigiri (CW Edition) display. Normally, these are colored for display.  
 
@@ -131,3 +133,5 @@ g_customJsObj.preTitle.push(addImages); // insert location customJs preTitle (be
 |----|----|
 |[v23.0.0](./Changelog-v23#v2300-2021-09-04)|- Changed so that multiple default image sets (ImgType) can be specified.|
 |[v22.5.1](./Changelog-v22#v2251-2021-06-13)|- Initial implementation|
+
+| [< Custom functions specification](./AboutCustomFunction) | **Colored objects specification** | [Local storage specification >](./LocalStorage) |
