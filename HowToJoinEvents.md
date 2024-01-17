@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowToJoinEvents)** 
 
+| [< Source hierarchy](./AboutSource) | **Participation Guidelines for Online Events (Festivals)** || [How to upgrade >](./HowToUpdate) |
+
 # Participation Guidelines for Online Events (Festivals)
 - Each year, there is an online event with a collection of works called the Festival.
 - The following is a summary of what you may need to know in order to participate as a creator.
@@ -95,3 +97,5 @@ Chart written by:
 URL:
 Comment:
 ```
+
+| [< Source hierarchy](./AboutSource) | **Participation Guidelines for Online Events (Festivals)** || [How to upgrade >](./HowToUpdate) |
