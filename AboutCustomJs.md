@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutCustomJs)**
 
+| [< Pseudo-frame processing specification](./AboutFrameProcessing) | **Interrupt processing by custom js (skin js)** | [Custom functions specification >](./AboutCustomFunction) |
+
 # Interrupt processing by custom js (skin js)
 In the Dancing☆Onigiri(CW Edition) source, you can change the information of objects in the screen without directly modifying `danoni_main.js` by interrupting the process with a custom js file or skin js file.    
 Please refer to the pages of [ID List](idReferenceIndex) for more information about accessible objects.  
@@ -57,3 +59,5 @@ However, buttons that move to other screens cannot be accessed.
 ## Related pages
 - [**customJs**](dos-h0019-customjs) Specify custom js file
 - [**skinType**](dos-h0054-skinType) Skin setting
+
+| [< Pseudo-frame processing specification](./AboutFrameProcessing) | **Interrupt processing by custom js (skin js)** | [Custom functions specification >](./AboutCustomFunction) |
