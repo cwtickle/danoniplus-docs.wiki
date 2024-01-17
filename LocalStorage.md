@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/LocalStorage)** 
 
+| [< Colored objects specification](./AboutColorObject) | **Local storage specification** | [Audio Specification >](./Audio) |
+
 # Local storage specification
 - This is the data storage specification for local storage used by Dancing☆Onigiri (CW Edition).
 Data is stored by domain and is not shared across domains.
@@ -87,3 +89,5 @@ Data is stored by domain and is not shared across domains.
 |[v4.6.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)|- Reverse and automatic saving of key configurations to local storage by key types is implemented.|
 |[v4.3.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v430-2019-04-30)|- Automatic saving of score and judgment information at the time of high score to local storage by work is implemented.|
 |[v4.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v410-2019-04-29)|- Implemented a function to automatically save Adjustment, Volume to local storage by work (first time implemented).|
+
+| [< Colored objects specification](./AboutColorObject) | **Local storage specification** | [Audio Specification >](./Audio) |
