@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/UpdateInfo)** 
 
+| [< Migration Guide](./MigrationGuide) | **Update Info** | [Defect information for unsupported versions >](./DeprecatedVersionBugs) |
+
 # Update Info
 - This section focuses on new features.
 - Please use Changelog (links by version below) for the latest information.
@@ -380,3 +382,5 @@
 - [Common setting file specification](./dos_setting)
 - [Color gradation specification](./dos-c0001-gradation)
 - [Objects reference](./ObjectReferenceIndex) ( [g_lblNameObj](./obj-v0015-g_lblNameObj) / [g_msgObj](./obj-v0016-g_msgObj) / [g_shortcutObj](./obj-v0017-g_shortcutObj) / [commonKeyDown](./fnc-c0007-commonKeyDown) )
+
+| [< Migration Guide](./MigrationGuide) | **Update Info** | [Defect information for unsupported versions >](./DeprecatedVersionBugs) |
