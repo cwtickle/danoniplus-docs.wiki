@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-c0001-gradation)** 
 
+| [< Screen effects specification](./dos_effect) | **Gradation specification** | [Common setting file specification >](./dos_setting) |
+
 [^ Return to Chart settings specification](dos_header)  
 [^ Return to Screen effects specification](dos_effect)  
 
@@ -71,3 +73,5 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 |[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|- Changed so that transparency can be specified when specifying a color name.|
 |[v14.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0)|- Supports color name specification|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|- Initial implementation|
+
+| [< Screen effects specification](./dos_effect) | **Gradation specification** | [Common setting file specification >](./dos_setting) |
