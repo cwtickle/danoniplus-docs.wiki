@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutJudgment)** 
 
+| [< Velocity change &amp; Motions](./SpeedChange) | **Judgment specification** || [Custom key types template >](./tips-0004-extrakeys) |
+
 # Judgment specification
 - Judgment in Dancing Onigiri "CW Edition" is made in units of pseudo-frames.
 - For more information on pseudo-frames, please refer to [Pseudo-frame processing specification](AboutFrameProcessing).
@@ -79,3 +81,5 @@ However, if the timing of the press is within ±2 frames of the previous arrow o
 |[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|- Fixed an issue in which the judgment of the normal arrow took precedence over the freeze arrow when a normal arrow and a freeze arrow existed in the same lane with a short interval between them.|
 |[v5.12.1](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.1)|- Added exceptionally transferring judgment from the previous freeze arrow if the later freeze arrow reaches the step zone before the judgment of the previous Freeze Arrow is completed.|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implemantaion|
+
+| [< Velocity change &amp; Motions](./SpeedChange) | **Judgment specification** || [Custom key types template >](./tips-0004-extrakeys) |
