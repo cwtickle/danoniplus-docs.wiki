@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowToFileUpload)** 
 
+| [< How to make chart overview](./HowtoMake) | **How to publish your work data on the Web** | [Source hierarchy >](./AboutSource) |
+
 # How to publish your work data on the Web
 - *Dancing Onigiri* "CW Edition" is a game that can be played without a network connection. You can play them even if you are not connected to the network. However, if you want other people to play, you need to publish the file on the web.
 
@@ -50,4 +52,6 @@ No special settings are required.
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/upload6.png" width="80%">
 
+
+| [< How to make chart overview](./HowtoMake) | **How to publish your work data on the Web** | [Source hierarchy >](./AboutSource) |
 
