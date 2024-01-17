@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos_score)** 
 
+| [< Chart settings specification](./dos_header) | **Chart body specification** | [Screen effects specification >](./dos_effect) |
+
 # Chart body specification
 - Chart data consists of three parts: chart settings, chart body, and screen effect data (footer).
 
@@ -307,3 +309,5 @@
 |20|Bottom-24|sup_data|sfrzUp_data|&lt;|0|4 (2)|
 |21|Bottom-25|srightdia_data|sfrzRdia_data|L|1|4 (2)|
 |22|Bottom-26|sright_data|sfrzRight_data|&gt;|0|4 (2)|
+
+| [< Chart settings specification](./dos_header) | **Chart body specification** | [Screen effects specification >](./dos_effect) |
