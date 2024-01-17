@@ -30,6 +30,7 @@
 * [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 * [Common setting file specification](dos_setting) [:pencil:](dos_setting/_edit)
 * [CSS skin specification](AboutSkin) [:pencil:](AboutSkin/_edit)
+* [Query parameter specification for work URL](QueryParameter) [:pencil:](QueryParameter/_edit)
 * [Special characters specification](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
 * [Key type's specification](keys) [:pencil:](keys/_edit)  
 * [Key code used in "KeyCtrl" attribute](KeyCtrlCodeList) [:pencil:](KeyCtrlCodeList/_edit)  
@@ -37,8 +38,9 @@
 
 ## Specification (for developers)
 * [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
+* [Object hierarchy](DOM) [:pencil:](DOM/_edit)  
 * [Pseudo-frame processing specification](AboutFrameProcessing) [:pencil:](AboutFrameProcessing/_edit)  
-* [Colored object specifications](AboutColorObject) [:pencil:](AboutColorObject/_edit)
+* [Colored objects specification](AboutColorObject) [:pencil:](AboutColorObject/_edit)
 * [Local storage specification](LocalStorage) [:pencil:](LocalStorage/_edit)
 * [Interrupt processing by custom js (skin js)](AboutCustomJs) [:pencil:](AboutCustomJs/_edit)  
 * [Custom functions specification](AboutCustomFunction) [:pencil:](AboutCustomFunction/_edit)  
