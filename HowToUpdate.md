@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowToUpdate)** 
 
+| [< Participation Guidelines for Online Events (Festivals)](./HowToJoinEvents) || **How to upgrade** | [Migration Guide >](./MigrationGuide) |
+
 # How to upgrade
 - Dancing Onigiri "CW Edition" can basically be upgraded by replacing updated files.
 - However, if you have added or modified scripts using [custom.js](AboutCustomJs) (not chart data), simply replacing them may not work. 
@@ -60,3 +62,5 @@ npm update danoniplus@26.1.2
 |↕️|**Diffs**|Displays source code comparison results between the target version and the previous version.|
 |📥|**Download**|Download the full package of the target version.|
 |🎣|**Related Releases**|Describe related versions with similar changes.|
+
+| [< Participation Guidelines for Online Events (Festivals)](./HowToJoinEvents) || **How to upgrade** | [Migration Guide >](./MigrationGuide) |
