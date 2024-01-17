@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Shortcut)** 
 
+| [< About game system](./AboutGameSystem) | **Shortcuts** | [AboutKeyTypes >](./AboutKeys-fingering) |
+
 # Shortcuts
 
 ## GameTitle
@@ -193,3 +195,5 @@
 |[v20.2.0](Changelog-v20#v2020-2021-02-16)|- Some shortcut keys changed to fit MacOS/iPad.|
 |[v20.1.2](Changelog-v20#v2012-2021-02-14)|- Assign numeric keypad to "Adjustment" shortcut keys.|
 |[v19.5.0](Changelog-v19#v1950-2021-02-09)|- Expanded shortcut keys.|
+
+| [< About game system](./AboutGameSystem) | **Shortcuts** | [AboutKeyTypes >](./AboutKeys-fingering) |
