@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/security/policy)** 
 
+| [< Defect information for unsupported versions](./DeprecatedVersionBugs) | **Security Policy (Changelog)** || [Chart settings specification >](./dos_header) |
+
 # Security Policy
 
 ## Supported Versions
@@ -63,3 +65,5 @@ Support for v32 are scheduled to end at the start of v35 release.
 ## Reporting a Vulnerability
 - See [Changelog](Changelog-latest) for details of the fixes.
 - Please note that there may be remaining bugs in the version that has been finished updating.  
+
+| [< Defect information for unsupported versions](./DeprecatedVersionBugs) | **Security Policy (Changelog)** || [Chart settings specification >](./dos_header) |
