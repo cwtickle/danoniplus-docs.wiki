@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus-docs/wiki/SpeedChange)** 
 
+| [< Audio Specification](./Audio) | **Velocity change &amp; Motions** | [Judgment specification >](./AboutJudgment) |
+
 # Velocity change &amp; Motions
 - There are three main types of arrow velocity changes in Dancing☆Onigiri (CW Edition).
 
@@ -34,3 +36,5 @@ Internally, `g_workObj.motionOnFrames` manages the amount of movement per frame.
 |[v28.4.0](./Changelog-v28#v2840-2022-10-20)|- Changed the formula for orbit addition in Motion option from Settings.<br>- Added "Hi-Boost" setting to Motion option from Settings.|
 |[v23.1.1](./Changelog-v23#v2311-2021-09-17)|- Changed the formula for orbit addition in "Boost" of Motion option from Settings.|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.0)|- initial implementation|
+
+| [< Audio Specification](./Audio) | **Velocity change &amp; Motions** | [Judgment specification >](./AboutJudgment) |
