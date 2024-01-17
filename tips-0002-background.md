@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0002-background)** 
 
+| [< Overwrite key pattern of regular key types](./tips-0006-keypattern-update) | **How to display background** | [Example of implementation of a key types change work >](./tips-0009-key-types-change) |
+
 # How to display background
 
 ## Usage
