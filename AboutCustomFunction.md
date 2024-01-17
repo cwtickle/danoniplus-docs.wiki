@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutCustomFunction)**
 
+| [< Interrupt processing by custom js (skin js)](./AboutCustomJs) | **Custom functions specification** | [Colored objects specification >](./AboutColorObject) |
+
 # Custom functions specification
 ## How to add a custom function (optional)
 ```javascript
