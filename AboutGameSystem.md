@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)** 
 
+| [< Access Map by Usage](./AccessMap) | **About game system** | [Shortcuts >](./Shortcut) |
+
 # About Game System
 - See also [the shortcuts page](Shortcut).
 - For more information on the key types, including multiple keys, see the [About key types](./AboutKeys-fingering) page.
@@ -321,3 +323,5 @@ Positive values change the position to the front side, and negative values chang
    Result--Back-->GameTitle;
    Result--CopyResult-->Result;
 ```
+
+| [< Access Map by Usage](./AccessMap) | **About game system** | [Shortcuts >](./Shortcut) |
