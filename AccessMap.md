@@ -73,7 +73,7 @@
 
 ### Create tricks that cannot be done in the normal setup (for advanced users, concept only)
 - [Interrupt processing by custom js (skin js)](./AboutCustomJs) / [Custom functions specification](./AboutCustomFunction)
-- [Pseudo-frame processing specification](./AboutFrameProcessing) / [Judgment specification](./AboutJudgment)
+- [Object hierarchy](./DOM) / [Pseudo-frame processing specification](./AboutFrameProcessing) / [Judgment specification](./AboutJudgment)
 - [Local storage specification](LocalStorage) / [Velocity change &amp; Motions](SpeedChange)
 - [ID Reference](IdReferenceIndex)
 
