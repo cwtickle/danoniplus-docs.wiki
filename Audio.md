@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Audio)** 
 
+| [< Local storage specification](./LocalStorage) | **Audio Specification** | [Velocity change &amp; Motions >](./SpeedChange) |
+
 # Audio Specification
 - Sound playback in *Dancing Onigiri* "CW Edition" uses Web Audio API as much as possible to minimize sound playback delay. 
 However, there are cases where the Web Audio API specification does not allow for this. HTML Audio elements are used in some cases.
@@ -32,3 +34,5 @@ However, there are cases where the Web Audio API specification does not allow fo
 
 ## Differences in how to start playing on iOS
 - In the case of iOS, it is not possible to automatically play a music without user operation. For this reason, a start confirmation button is added just before the start only for iOS.
+
+| [< Local storage specification](./LocalStorage) | **Audio Specification** | [Velocity change &amp; Motions >](./SpeedChange) |
