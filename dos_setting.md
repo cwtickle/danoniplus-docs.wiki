@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos_setting)** 
 
+| [< Gradation specification](./dos-c0001-gradation) | **Common setting file specification** | [CSS skin specification >](./AboutSkin) |
+
 # Common setting file specification
 - Common settings for works can be configured in `danoni_setting.js`.
 - It is possible to separate common settings for each group. For details, please refer to the chart Header: [settingType](dos-h0056-settingType).
@@ -28,3 +30,5 @@
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|- Integrate variable names used in the common configuration file into g_presetObj.|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Change common configuration files, implement split settings.（-> [settingType](dos-h0056-settingType)）|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|- Initially implemented|
+
+| [< Gradation specification](./dos-c0001-gradation) | **Common setting file specification** | [CSS skin specification >](./AboutSkin) |
