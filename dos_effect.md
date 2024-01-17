@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos_effect)** 
 
+| [< Chart body specification](./dos_score) | **Screen effects specification** | [Gradation specification >](./dos-c0001-gradation) |
+
 # Screen effects specification
 
 The chart data has the ability to give various effects in the screen, such as speed change, color change, etc.  
@@ -13,3 +15,5 @@ Compatible with ParaFla version specifications.
 - [Arrow and freeze-arrow motion (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
 - [Key types change (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit) 
 - [Scroll reversal (scrollch_data)](dos-e0007-scrollchData) [:pencil:](dos-e0007-scrollchData/_edit) 
+
+| [< Chart body specification](./dos_score) | **Screen effects specification** | [Gradation specification >](./dos-c0001-gradation) |
