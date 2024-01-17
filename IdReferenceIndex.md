@@ -1,5 +1,9 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/IdReferenceIndex)** 
 
+| [< Runtime Error List](./ErrorList) || **ID Reference** | [Object hierarchy >](./DOM) |
+
+- For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
+
 # ID Reference
 - Base Version: [**v34.7.0**](./Changelog-latest#v3470-2024-01-12)
 
@@ -434,3 +438,5 @@
 - btnCopyImage - Result image copy button
 - maskResultSprite - Mask motion (main)
   - maskResultSprite*N*
+
+| [< Runtime Error List](./ErrorList) || **ID Reference** | [Object hierarchy >](./DOM) |
