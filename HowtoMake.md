@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)** 
 
-| [< How to set up and play on a local server](./HowToLocalPlay) || **How to make chart overview** | [How to publish your work data on the Web >](./HowToFileUpload) |
+| [< How to set up and play on a local server](./HowToLocalPlay) || **How to make chart overview** | [How to use "Dancing☆Onigiri Preview" >](./HowToUsePreview) |
 
 # How to make chart overview
 
@@ -206,4 +206,4 @@ In that case, it is possible by adding the following settings.
 <input type="hidden" name="externalDosLock" id="externalDosLock" value="true">
 ```
 
-| [< How to set up and play on a local server](./HowToLocalPlay) || **How to make chart overview** | [How to publish your work data on the Web >](./HowToFileUpload) |
+| [< How to set up and play on a local server](./HowToLocalPlay) || **How to make chart overview** | [How to use "Dancing☆Onigiri Preview" >](./HowToUsePreview) |
