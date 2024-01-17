@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/keys)** 
 
+| [< Special characters in chart data](./SpecialCharacters) | **Key type's specification** | [Key code used in "KeyCtrl" attribute >](./KeyCtrlCodeList) |
+
 # Key type's specification
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keys1.png" width="400">
 
@@ -322,3 +324,5 @@ Since ver 30.5.0, it is also possible to specify the same as other custom defini
 |[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|- Added a setting (transKeyX_Y) for a mode that can be played as a separate key|
 |[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|- Added mirror and random settings (shuffleX_Y)|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initially implemented|
+
+| [< Special characters in chart data](./SpecialCharacters) | **Key type's specification** | [Key code used in "KeyCtrl" attribute >](./KeyCtrlCodeList) |
