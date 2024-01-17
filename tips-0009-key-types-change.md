@@ -146,3 +146,5 @@ The arrow object is itself rotated, so it is moved with `translateX` and then ro
 - [Background and mask motion (back_data, mask_data)](./dos-e0004-animationData)
 - [Key types change (keych_data)](./dos-e0006-keychData)
 - [keyGroupOrder](./dos-h0092-keyGroupOrder) (◇) - Setting of partial key type groups that can be configured in Key Config
+
+| [< How to display background](./tips-0002-background) | **Example of implementation of a key types change work** || [Top page >](./) |
