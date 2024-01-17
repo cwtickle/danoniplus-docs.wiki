@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutSkin)** 
 
+| [< Common setting file specification](./dos_setting) | **CSS skin specification** | [Query parameter specification for work URL >](./QueryParameter) |
+
 # CSS skin specification  
 - The following is a list of items that can be set in "danoni_skin_XXX.css" (where XXX is the skin name) in the "skin" folder.
 - The configured skins will be stored in [Common setting file specification](./dos_setting) and the chart settings: [skinType](./dos-h0054-skinType).
@@ -298,3 +300,5 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |[v33.1.1](./Changelog-v33#v3311-2023-08-04)|- The gradient designation has been dropped in the notation of the judgment system.|
 |[v33.0.0](./Changelog-v33#v3300-2023-07-29)|- Implemented custom property name settings|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Initial implementation|
+
+| [< Common setting file specification](./dos_setting) | **CSS skin specification** | [Query parameter specification for work URL >](./QueryParameter) |
