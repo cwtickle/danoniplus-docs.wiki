@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0006-keypattern-update)** 
 
+| [< Custom key types template](./tips-0004-extrakeys) | **Overwrite key pattern of regular key types** | [How to display background >](./tips-0002-background) |
+
 # Overwrite key pattern of regular key types
 ## Caution
 - Overwriting regular key types settings may cause unexpected problems depending on the setting method.
@@ -63,3 +65,5 @@ g_presetObj.keysData = `
 ## Related pages
 - [Key type's specification](keys)
 - [Custom key types template](tips-0004-extrakeys)
+
+| [< Custom key types template](./tips-0004-extrakeys) | **Overwrite key pattern of regular key types** | [How to display background >](./tips-0002-background) |
