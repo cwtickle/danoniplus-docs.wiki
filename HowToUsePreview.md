@@ -18,7 +18,8 @@
 - If you specify "difData" as the chart settings, you do not need to fill in the "Keymode(difData)" field.
 
 ### 2-2. Upload a chart file (optional)
-- If you already have a music file (external text), upload it from the chart File field.
+- If you already have a music file (external text), upload it from the chart File field.  
+* However, the "[musicUrl](./dos-h0011-musicUrl)" setting should be removed from the file.
 
 ### 3. Uploading a music file
 - Upload a music file from the Music File field. Files up to 16 MB can be uploaded.
