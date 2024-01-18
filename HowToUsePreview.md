@@ -54,8 +54,7 @@ You can check the release details from the "Release" link next to the selected v
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/e6264809-2b1a-4998-a1aa-1306cbf5f255" width="45%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ada4a52-6870-4481-8215-708d580c718c" width="45%">
 
 ### Preview Site Constraints
-- External chart file format (`function externalDosInit() { ... }`) is not supported. Please paste chart data directly.
-- Backquotes (`` ` ``) are automatically removed from the score data to prevent illegal reading. Use `*bkquo*` instead.
+- If you paste the chart directly, backquotes (`` ` ``) are automatically removed from the chart data to prevent illegal reading. Use `*bkquo*` instead.
 - As a rule, data saving is not possible. If you load a different chart data from the previous one, the saved data of the previous chart may prevent the startup.  
 Some settings, such as Adjustment, can be changed from "Additional Settings", so please use those settings.  
 If you want to change other settings, you can avoid this problem by writing the settings directly in the custom JS.
