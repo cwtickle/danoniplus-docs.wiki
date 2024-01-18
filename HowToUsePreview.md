@@ -42,7 +42,7 @@ However, the data is deleted every day at 6:00 (GMT+9), so basically it cannot b
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/69c5f7cb-ecf7-4842-90fe-9b5b06c93fff" width="70%">
 
-## Version verification method
+## Verify operation with a specific version
 - Basically, it is the same as the above method for creating a chart.
 - After pasting the chart data, select the version you want to verify, and it will run with the target version.  
 You can check the release details from the "Release" link next to the selected version. (Japanese only).
