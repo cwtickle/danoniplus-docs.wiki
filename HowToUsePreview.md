@@ -6,16 +6,19 @@
 - You can create and debug your chart from [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
 - If you want to publish your work, please refer to [How to publish your work data on the web](./HowToFileUpload).
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/5a41afe5-7cd0-437f-a233-301adeb2d458" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/09d9ac77-9380-47f3-95a2-e2e463c7fe5e" width="70%">
 
 ## How to create a chart from the preview site
 ### 1. Create chart data from the editor
 - Go to the editor page from the link "[Dancing☆Onigiri Editor (CW Edition compatible)](https://superkuppabros.github.io/danoni-editor/)" on the top of the page and create your chart data. Please refer to the link for how to create the data.
 
-### 2. Paste chart data and settings into text area
+### 2-1. Paste chart data and settings into text area
 - Paste the text data output from the editor into the text area.
 - If you put [chart settings](./dos_header), you can make detailed settings, but at least put the keymode you want to create in the "Keymode(difData)" field.
 - If you specify "difData" as the chart settings, you do not need to fill in the "Keymode(difData)" field.
+
+### 2-2. Upload a chart file (optional)
+- If you already have a music file (external text), upload it from the chart File field.
 
 ### 3. Uploading a music file
 - Upload a music file from the Music File field. Files up to 16 MB can be uploaded.
