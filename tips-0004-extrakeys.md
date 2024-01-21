@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0004-extrakeys)** 
 
-| [< Judgment specification](./AboutJudgment) || **Custom key types template** | [Overwrite key pattern of regular key types >](./tips-0006-keypattern-update) |
+| [< Judgment specification](./AboutJudgment) || **Custom key types template** | [How to create a custom key type >](./tips-0015-make-custom-key-types) |
 
 # Custom key types template
 - See also [key type's specifications](./keys) for definition of custom key types.
@@ -422,4 +422,4 @@ map=11110121212133331111
 - [Common setting file specification](./dos_setting) &gt; [Definition of custom key types](./dos-s0010-customKeys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 
-| [< Judgment specification](./AboutJudgment) || **Custom key types template** | [Overwrite key pattern of regular key types >](./tips-0006-keypattern-update) |
+| [< Judgment specification](./AboutJudgment) || **Custom key types template** | [How to create a custom key type >](./tips-0015-make-custom-key-types) |
