@@ -15,18 +15,15 @@
 - Add to an regular key pattern using `|appendX=true|` (where X is the key type), which has been used since v27.6.0.
 - Since v30.5.0, it is possible to specify a reference (`12_(0)`) to the added key pattern definition.
 ```
-|keyExtraList=12|
 |minWidth12=675|
 |append12=true|
+|keyCtrl12=F1,F2,F3,F4,F5,F6,F7,F8,F9,F10,F11,F12$Q,W,E,R,T,Y,U,I,O,P,Ja-@,Ja-[|
 |chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_(0)|
 |color12=1,0,1,0,3,3,3,3,0,1,0,1$12_(0)|
-|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_(0)|
-|div12=12$12|
 |stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_(0)|
-|keyCtrl12=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
+|blank12=50$12_(0)|
 |shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_(0)|
-|blank12=50$50|
-|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_(0)|
+|scroll12=Cross::1,1,1,1,-,-,-,-,1,1,1,1/Split::1,1,1,1,1,1,-,-,-,-,-,-$12_(0)|
 |transKey12=12i$12i|
 ```
 
@@ -44,8 +41,6 @@ g_keyObj.keyTransPattern['12'] = `12X`; // If the key type in difData is 12key, 
 The 12key work will read the key settings as a 12Xkey work, but will remain 12key on the display because of the |keyName12X=12|.
 ```javascript
 g_presetObj.keysData = `
-
-|keyExtraList=12X| <- In this case, only 12X is defined, but if there are others, continue with a comma delimiter.
 
 |keyName12X=12|
 |minWidth12X=675|
