@@ -17,7 +17,7 @@ pos<b>11</b>_<b>0</b>
 |----|----|----|
 |keyNameX|Key type's Name|Name of the key type. If unspecified, it will be X.|
 |minWidthX|Minimum width|The minimum width in pixels that the corresponding key will reserve. Default is 600px.|
-|keyCtrlX_Y|Key configuration|Specify the key code corresponding to each step. It is represented as a multidimensional array. Multiple keys can be assigned to the same step.|
+|keyCtrlX_Y|Key configuration|Specify the [key code or key name](./KeyCtrlCodeList) corresponding to each step. It is represented as a multidimensional array. Multiple keys can be assigned to the same step.|
 |charaX_Y|Read variable prefix|Represents a string that precedes _data, such as left_data, down_data, etc.|
 |colorX_Y|Arrow color assignment|Assign the color code described in "setColor" in the chart data. Normally, 0 to 4 are available, and the color corresponding to the number in the "setColor" array is assigned as the initial color.|
 |stepRtnX_Y|Angle/AA Type|Indicates how many degrees the rotated arrow should be placed with respect to the left-facing arrow. Or, specify the target ASCII art (AA). There are six types of AA that can be specified: "onigiri", "giko", "iyo", "c", "morara", and "monar".|
