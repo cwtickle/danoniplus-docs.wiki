@@ -50,6 +50,7 @@
 
 ## Tips
 * [Custom key types template](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit) 
+* [How to create a custom key type](tips-0015-make-custom-key-types) [:pencil:](tips-0015-make-custom-key-types/_edit) 
 * [Overwrite key pattern of regular key types](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit) 
 * [How to display background](tips-0002-background) [:pencil:](tips-0002-background/_edit) 
 * [Example of implementation of a key types change work](tips-0009-key-types-change) [:pencil:](tips-0009-key-types-change/_edit)
