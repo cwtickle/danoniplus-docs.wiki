@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0015-make-custom-key-types)**
 
+| [< Custom key types template](./tips-0004-extrakeys) | **How to create a custom key type** | [Overwrite key pattern of regular key types >](./tips-0006-keypattern-update) |
+
 # How to create a custom key type
 
 ## Usage
@@ -109,3 +111,5 @@ For the rest of the detailed settings, please refer to the related items.
 - [Key type's Specification](./keys)
 - [Key code used in "KeyCtrl" attribute](./KeyCtrlCodeList)
 - [Common setting file specification](./dos_setting) &gt; [Definition of custom key types](./dos-s0010-customKeys)
+
+| [< Custom key types template](./tips-0004-extrakeys) | **How to create a custom key type** | [Overwrite key pattern of regular key types >](./tips-0006-keypattern-update) |
