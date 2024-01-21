@@ -266,6 +266,7 @@ The key pattern description for regular key types can be omitted by specifying |
 
 ## Related Pages
 - [Key code used in "KeyCtrl" attribute](KeyCtrlCodeList)
+- [How to create a custom key type](./tips-0015-make-custom-key-types)
 - [Custom key types template](tips-0004-extrakeys)
 - [Overwrite key pattern of regular key types](tips-0006-keypattern-update)
 - [Example of implementation of a key types change work](tips-0009-key-types-change)
