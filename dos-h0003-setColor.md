@@ -44,7 +44,7 @@ If not specified, the value of "setColor" is used as before.
 ### Reference: About colors assigned by "setColor"
 - Assigned colors can be checked on the key configuration screen.
 
-![dos-h0003-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0003-01.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c1488d28-7afd-4438-b9ec-2ae19dd97603" width="60%">
 
 ### Related pages
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) Zero padding for initial arrow color and freeze-arrow color
