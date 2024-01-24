@@ -169,7 +169,7 @@
 
 ### Related pages
 - [Object List](./ObjectReferenceIndex) &gt; [g_shortcutObj](obj-v0017-g_shortcutObj)
-- [Chart settings specification](./dos_header) &gt; ( [scArea](./dos-h0096-scArea)
+- [Chart settings specification](./dos_header) &gt; [scArea](./dos-h0096-scArea)
 
 ### Changelog
 
