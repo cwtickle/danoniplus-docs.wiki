@@ -168,8 +168,8 @@
 |<kbd>Backspace</kbd>|Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
 ### Related pages
-- Object List &gt; [g_shortcutObj](obj-v0017-g_shortcutObj)
-- Chart settings specification ( [scArea](./dos-h0096-scArea) )
+- [Object List](./ObjectReferenceIndex) &gt; [g_shortcutObj](obj-v0017-g_shortcutObj)
+- [Chart settings specification](./dos_header) &gt; ( [scArea](./dos-h0096-scArea)
 
 ### Changelog
 
