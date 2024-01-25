@@ -284,7 +284,7 @@ Positive values change the position to the front side, and negative values chang
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/32game-main2.png" width="70%">
 
 ## Result
-- When the game is over, the screen shifts to the result screen. The final judgment, rank, high score diffs, fast and slow values are displayed on the screen. You can post to Twitter by pressing the "Tweet" button.
+- When the game is over, the screen shifts to the result screen. The final judgment, rank, high score diffs, fast and slow values are displayed on the screen. You can post to X(Twitter) by pressing the "Tweet" button.
 
 <img src="https://user-images.githubusercontent.com/44026291/203458139-72b652e4-bc2d-4e19-8e23-e8bc98f727d3.png" width="70%">
 
