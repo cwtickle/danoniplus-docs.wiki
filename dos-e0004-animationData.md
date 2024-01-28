@@ -240,7 +240,7 @@ Specify in the form `{variable}`. Mathematical expressions can be inserted as lo
 
 |Version|Change details|
 |----|----|
-|[v34.0.0](Changelog-latest#v3400-2023-09-24)|- Added the ability to combine individual background and mask motion settings while referencing data from other charts.<br>- Implemented background and mask motion settings by key types and key patterns.|
+|[v34.0.0](Changelog-v34#v3400-2023-09-24)|- Added the ability to combine individual background and mask motion settings while referencing data from other charts.<br>- Implemented background and mask motion settings by key types and key patterns.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added the ability to specify the data name of another background or mask motion to refer to the settings of that data name.|
 |[v30.2.0](Changelog-v30#v3020-2023-02-17)|- Support for background and mask motion by scroll setting.|
 |[v30.1.1](Changelog-v30#v3011-2023-02-14)|- Implemented colored objects in background and mask motion<br>- Supports variable embedding for coordinates of background and mask motion<br>- Implemented "Animation-Fill-Mode" for background and mask motion|

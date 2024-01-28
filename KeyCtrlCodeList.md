@@ -132,9 +132,9 @@
 
 |Version|Change details|
 |----|----|
-|[v34.5.1](./Changelog-latest#v3451-2023-11-05)|- Discontinue use of keycode: 260 (merge to keycode: 256).|
-|[v34.4.0](./Changelog-latest#v3440-2023-10-29)|- Support for change in interpretation of right shift for Chrome-based browsers (key code: 260 added).|
-|[v34.2.0](./Changelog-latest#v3420-2023-10-01)|- Changed the characters to be represented to match the US keyboard.|
+|[v34.5.1](./Changelog-v34#v3451-2023-11-05)|- Discontinue use of keycode: 260 (merge to keycode: 256).|
+|[v34.4.0](./Changelog-v34#v3440-2023-10-29)|- Support for change in interpretation of right shift for Chrome-based browsers (key code: 260 added).|
+|[v34.2.0](./Changelog-v34#v3420-2023-10-01)|- Changed the characters to be represented to match the US keyboard.|
 |[v32.0.0](./Changelog-v32#v3200-2023-05-07)|- Separated left and right key assignments for Shift, Ctrl, and Alt keys.<br>- Added aliases for keys with different correspondence from Japanese keyboard (Quote, BracketLeft, BracketRight, Backslash, Equal).|
 |[v31.4.0](./Changelog-v31#v3140-2023-04-08)|- "KeyboardEvent.code" values and abbreviation names can be used for key assignment settings.|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|- Migrate internal settings from "KeyBoardEvent.keyCode" to "KeyBoardEvent.code".<br>(Only conventional key codes can be specified at this point)|

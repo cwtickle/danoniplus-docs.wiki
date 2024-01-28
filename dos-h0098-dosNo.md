@@ -44,6 +44,6 @@ The chart number can be omitted, in which case a sequential number of the same c
 
 |Version|Change details|
 |----|----|
-|[v34.6.0](./Changelog-latest#v3460-2024-01-07)|- Initial implementation|
+|[v34.6.0](./Changelog-v34#v3460-2024-01-07)|- Initial implementation|
 
 | [<- difData](./dos-h0002-difData) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |

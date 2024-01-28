@@ -127,8 +127,8 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 
 |Version|Change details|
 |----|----|
-|[v34.1.0](Changelog-latest#v3410-2023-09-27)|- Changed so that only lyrics displayed with the combination of comma + half-width space can use a normal comma instead of a comma as a separator.|
-|[v34.0.0](Changelog-latest#v3400-2023-09-24)|- Added the ability to combine individual lyrics display settings while referencing data from other charts.<br>- Implemented lyrics display settings by key types and key patterns.|
+|[v34.1.0](Changelog-v34#v3410-2023-09-27)|- Changed so that only lyrics displayed with the combination of comma + half-width space can use a normal comma instead of a comma as a separator.|
+|[v34.0.0](Changelog-v34#v3400-2023-09-24)|- Added the ability to combine individual lyrics display settings while referencing data from other charts.<br>- Implemented lyrics display settings by key types and key patterns.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `word_data` name of other chart.|
 |[v30.2.0](Changelog-v30#v3020-2023-02-17)|- Support for lyrics display by scroll setting|
 |[v30.0.1](Changelog-v30#v3001-2023-02-11)|- Supports for description of lyrics display for another key modes|

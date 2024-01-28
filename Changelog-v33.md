@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v33)** 
 
-[**<- v34**](./Changelog-latest) | **v33** | [**v32 ->**](./Changelog-v32)  
+[**<- v34**](./Changelog-v34) | **v33** | [**v32 ->**](./Changelog-v32)  
 (**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 
 ## 🔃 Files changed (v33)
@@ -8,9 +8,9 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.7.6/danoni_main.js)|**v33.7.6**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.6.0/danoni_constants.js)|[v33.6.0](./Changelog-latest#v3360-2023-09-07)|
-|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-latest#v3320-2023-08-20)|
-|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.6.0/danoni_constants.js)|[v33.6.0](./Changelog-v34#v3360-2023-09-07)|
+|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-v34#v3320-2023-08-20)|
+|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-v34#v3300-2023-07-29)|
 
 <details>
 <summary>Changed file list before v32</summary>
@@ -32,7 +32,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.6)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.5...v33.7.6#files_bucket)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.6/js/danoni_main.js)
-/ 🎣 [**v34.7.1**](./Changelog-latest#v3471-2024-01-28)
+/ 🎣 [**v34.7.1**](./Changelog-v34#v3471-2024-01-28)
 
 ## v33.7.5 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.5/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.5/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.5...support/v33#files_bucket)
@@ -42,7 +42,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.5)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.3...v33.7.5#files_bucket)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.5/js/danoni_main.js)
-/ 🎣 [**v34.5.1**](./Changelog-latest#v3451-2023-11-05)
+/ 🎣 [**v34.5.1**](./Changelog-v34#v3451-2023-11-05)
 
 ## v33.7.3 ([2023-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.3/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.3/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.3...support/v33#files_bucket)
@@ -51,7 +51,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.3)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.2...v33.7.3#files_bucket)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.3/js/danoni_main.js)
-/ 🎣 [**v34.4.0**](./Changelog-latest#v3440-2023-10-29)
+/ 🎣 [**v34.4.0**](./Changelog-v34#v3440-2023-10-29)
 
 ## v33.7.2 ([2023-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.2/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.2/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.2...support/v33#files_bucket)
@@ -60,7 +60,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.2)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.1...v33.7.2#files_bucket)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.2/js/danoni_main.js)
-/ 🎣 [**v34.3.2**](./Changelog-latest#v3432-2023-10-21)
+/ 🎣 [**v34.3.2**](./Changelog-v34#v3432-2023-10-21)
 
 ## v33.7.1 ([2023-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.1/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.1...support/v33#files_bucket)
@@ -69,14 +69,14 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.0...v33.7.1#files_bucket)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.1/js/danoni_main.js)
-/ 🎣 [**v34.3.0**](./Changelog-latest#v3430-2023-10-13)
+/ 🎣 [**v34.3.0**](./Changelog-v34#v3430-2023-10-13)
 
 ---
 
 ## v33.7.0 ([2023-09-08](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.0/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.0...support/v33#files_bucket)
 - ⭐ Added setting for screen position adjustment in common setting file. ( PR [#1559](https://github.com/cwtickle/danoniplus/pull/1559) )
-- 🐞 **B)** Fixed an issue with *preblankframe* being calculated incorrectly when empty lanes exist. ( PR [#1558](https://github.com/cwtickle/danoniplus/pull/1558) ) <- :boom: [**v33.5.0**](./Changelog-latest#v3350-2023-09-02)
+- 🐞 **B)** Fixed an issue with *preblankframe* being calculated incorrectly when empty lanes exist. ( PR [#1558](https://github.com/cwtickle/danoniplus/pull/1558) ) <- :boom: [**v33.5.0**](./Changelog-v34#v3350-2023-09-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.6.0...v33.7.0#files_bucket)
@@ -96,7 +96,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.5.1/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.5.1...support/v33#files_bucket)
 - ⭐ Changed the separator character from `;` to `;;` in gradient notation when specifying outside of a gradient. ( PR [#1554](https://github.com/cwtickle/danoniplus/pull/1554) )
 - 🐞 **C)** Fixed an issue in which color name + transparency could not be specified due to inconsistencies in gradient notation specifications. ( PR [#1554](https://github.com/cwtickle/danoniplus/pull/1554) ) 
-<- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
+<- :boom: [**v33.0.0**](./Changelog-v34#v3300-2023-07-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.5.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.5.0...v33.5.1#files_bucket)
@@ -113,7 +113,7 @@
 
 ## v33.4.1 ([2023-08-28](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.4.1/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.4.1...support/v33#files_bucket)
-- 🐞 **B)** Fixed an issue where the display position of the background and mask may shift when the shortcut key area is enabled. ( PR [#1548](https://github.com/cwtickle/danoniplus/pull/1548) ) <- :boom: [**v33.4.0**](./Changelog-latest#v3340-2023-08-27)
+- 🐞 **B)** Fixed an issue where the display position of the background and mask may shift when the shortcut key area is enabled. ( PR [#1548](https://github.com/cwtickle/danoniplus/pull/1548) ) <- :boom: [**v33.4.0**](./Changelog-v34#v3340-2023-08-27)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.4.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.4.0...v33.4.1#files_bucket)
@@ -156,7 +156,7 @@
 
 ## v33.1.3 ([2023-08-15](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.3/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.3/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.3...support/v33#files_bucket)
-- 🐞 **C)** Fixed an issue where escaping characters in the text for copying the result image were not being returned. ( PR [#1532](https://github.com/cwtickle/danoniplus/pull/1532) ) <- :boom: [**v33.1.0**](./Changelog-latest#v3310-2023-08-03)
+- 🐞 **C)** Fixed an issue where escaping characters in the text for copying the result image were not being returned. ( PR [#1532](https://github.com/cwtickle/danoniplus/pull/1532) ) <- :boom: [**v33.1.0**](./Changelog-v34#v3310-2023-08-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.3)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.1.2...v33.1.3#files_bucket)
@@ -173,7 +173,7 @@
 ## v33.1.1 ([2023-08-04](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.1/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.1...support/v33#files_bucket)
 - 🛠️ The gradient specification was dropped in the display area around the judgment. ( PR [#1526](https://github.com/cwtickle/danoniplus/pull/1526) )
-- 🐞 **B)** Corrected frame calculation errors in background motion, mask motion and CSS skin changes. ( PR [#1527](https://github.com/cwtickle/danoniplus/pull/1527) ) <- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
+- 🐞 **B)** Corrected frame calculation errors in background motion, mask motion and CSS skin changes. ( PR [#1527](https://github.com/cwtickle/danoniplus/pull/1527) ) <- :boom: [**v33.0.0**](./Changelog-v34#v3300-2023-07-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.1.0...v33.1.1#files_bucket)
@@ -182,7 +182,7 @@
 ## v33.1.0 ([2023-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.0/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.0...support/v33#files_bucket)
 - ⭐ Implemented image copy function for SNS posting on the results screen. ( PR [#1521](https://github.com/cwtickle/danoniplus/pull/1521), [#1524](https://github.com/cwtickle/danoniplus/pull/1524) )
-- 🐞 **B)** Fixed an issue that prevented Firefox from starting when loading CSS files outside the domain. ( PR [#1522](https://github.com/cwtickle/danoniplus/pull/1522) ) <- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
+- 🐞 **B)** Fixed an issue that prevented Firefox from starting when loading CSS files outside the domain. ( PR [#1522](https://github.com/cwtickle/danoniplus/pull/1522) ) <- :boom: [**v33.0.0**](./Changelog-v34#v3300-2023-07-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.0.0...v33.1.0#files_bucket)
@@ -210,4 +210,4 @@
 - Chart settings specification ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) / [scArea](./dos-h0096-scArea) / [playingX / playingY](./dos-h0070-playingX) / [playingWidth / playingHeight](./dos-h0071-playingWidth) / [windowHeight](./dos-h0097-windowHeight) )
 - [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) / [Custom file settings](./dos-s0002-customFile) / [Play screen control](./dos-s0007-viewControl) /  [Results data](./dos-s0008-resultVals) )
 
-[**<- v34**](./Changelog-latest) | **v33** | [**v32 ->**](./Changelog-v32) 
+[**<- v34**](./Changelog-v34) | **v33** | [**v32 ->**](./Changelog-v32) 

@@ -28,6 +28,6 @@
 
 |Version|Change details|
 |----|----|
-|[v34.7.0](Changelog-latest#v3470-2024-01-12)|- Initial implementation|
+|[v34.7.0](Changelog-v34#v3470-2024-01-12)|- Initial implementation|
 
 | [<- titleAnimationClass](dos-h0079-titleanimationclass) | **titleArrowName** || [autoSpread ->](dos-h0089-autoSpread) |

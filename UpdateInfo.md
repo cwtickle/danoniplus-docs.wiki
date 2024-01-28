@@ -7,7 +7,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v34 ([Changelog](./Changelog-latest))
+## ⭐ v34 ([Changelog](./Changelog-v34))
 - Added ability to set lyrics display, background, mask, and style data for each key name and key pattern.
 - Added the ability to cite other existing data for screen effect data, if it exists.
 - Support for conditional commas in the lyrics display and music title name and artist name display.
