@@ -28,9 +28,9 @@
 
 ## v35.0.0 ([2024-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.0.0...master#files_bucket)
-- ⭐ ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更 ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
-- ⭐ Appearance設定で可視範囲を明記するよう変更 ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
-- ⭐ ウィンドウサイズ（高さ）を外部パラメータから変更できる機能を追加 ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
+- ⭐ Changed specifications to change reference speed according to window size (height) and step zone position. ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
+- ⭐ Changed Appearance settings to specify visible range. ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
+- ⭐ Added ability to change window size (height) from external parameters. ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.0.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.1...v35.0.0#files_bucket)
