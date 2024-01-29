@@ -6,7 +6,7 @@
 
 ## heightVariable
 - Variable screen window height setting
-- **Common settings -> [g_presetObj.heightVariable](dos-s0001-makerInfo#高さ可変設定-g_presetobjheightvariable)**
+- **Common settings -> [g_presetObj.heightVariable](dos-s0001-makerInfo)**
 
 ### Usage
 ```
