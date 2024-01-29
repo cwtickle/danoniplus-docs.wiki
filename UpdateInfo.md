@@ -18,6 +18,7 @@
 ### 📔 Documentation
 - [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
 - Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) )
+- [Query parameter specification for work URL](./QueryParameter)
 
 ## ⭐ v34 ([Changelog](./Changelog-v34))
 - Added ability to set lyrics display, background, mask, and style data for each key name and key pattern.
