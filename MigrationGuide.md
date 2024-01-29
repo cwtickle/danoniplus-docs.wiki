@@ -6,6 +6,23 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v34 -> v35
+See the "Files Changed" section of the "Changelog".
+
+### 1. Change due to introduction of height change parameter `h`
+- Starting from ver35.0.0, a parameter `h` has been implemented to dynamically change the window height.
+- This is disabled by default, but if you wish to enable it, please keep in mind the coordinates specified in the background and mask.
+
+#### 🛠 Corrections
+- In Background and Mask Motion, if you are setting up a background or mask that matches the position of the step zone (bottom), you need to make the coordinate specification variable.
+- In the background and mask motion, the variable `{}` can be used to specify the coordinates, so we will use that functionality. Adjust the position so that `g_headerObj.playingY + g_headerObj.playingHeight` is at the bottom of the screen size.
+- This setting is handled when the height change parameter `h` is enabled. If it is disabled, no action is required.
+```
+|back_data=
+400,2,Flow test,,100,{g_headerObj.playingY + g_headerObj.playingHeight - 50},36,0,0,fromBig,100,forwards
+|
+```
+
 ## ⭐ v33 -> v34
 See the "Files Changed" section of the "Changelog".
 
