@@ -1,4 +1,4 @@
-**English | [Japanese](../Ja/QueryParameter)** 
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/QueryParameter)** 
 
 | [< CSS skin specification](./AboutSkin) | **Query parameter specification for work URL** | [Special characters in chart data >](./SpecialCharacters) |
 
