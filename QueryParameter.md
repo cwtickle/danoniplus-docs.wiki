@@ -29,6 +29,11 @@ If "chart" is specified as the chart file name, the first score is created as "c
 ## scoreNo
 - Specifies the number (0 or higher) of the chart to be initially displayed when accessed for the first time. Specify the number of the first chart: 0, the second chart: 1, the third chart: 2, ..., and so on.
 
+## h (height)
+- Changes the height of the screen window on first access.
+It can be specified between 400px and 1000px in px units.
+The "[heightVariable](./dos-h0100-heightVariable)" in the chart settings or "[g_presetObj.heightVariable](./dos-s0001-makerInfo)" in the common settings file must be enabled.
+
 ### Related pages
 - [How to make chart overview &gt; Reference: Other settings](./HowtoMake#reference-other-settings)
 
@@ -36,6 +41,7 @@ If "chart" is specified as the chart file name, the first score is created as "c
 
 |Version|Change details|
 |----|----|
+|[v35.0.0](./Changelog-latest#v3500-2024-01-28)|- Added "h" (height) setting.|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1520-2020-06-13)|- Added "dos", "dosDivide", "dosLock" setting.|
 |[v7.3.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v730-2019-07-20)|- Initial implementation (scoreNo)|
 
