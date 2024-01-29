@@ -12,7 +12,7 @@
 
 |Category|Settings|
 |----|----|
-|[Maker credits and basic settings](dos-s0001-makerInfo) [:pencil:](dos-s0001-makerInfo/_edit)|**tuning** (Charts maker)<br>**tuningUrl** (Charts maker's URI)<br>**autoSpread** (Automatic width expansion setting)<br>**autoMinWidth** (Minimum width setting)<br>**autoMinHeight** (Minimum height setting)<br>**windowAlign** (window position)|
+|[Maker credits and basic settings](dos-s0001-makerInfo) [:pencil:](dos-s0001-makerInfo/_edit)|**tuning** (Charts maker)<br>**tuningUrl** (Charts maker's URI)<br>**autoSpread** (Automatic width expansion setting)<br>**autoMinWidth** (Minimum width setting)<br>**autoMinHeight** (Minimum height setting)<br>**heightVariable** (Variable screen window height setting)<br>**windowAlign** (window position)|
 |[Custom file settings](dos-s0002-customFile) [:pencil:](dos-s0002-customFile/_edit)|**skinType** (Default skin)<br>**bgCanvasUse** (Setting whether to use Canvas data as background for default skin)<br>**customJs** (Default custom JS files)<br>**customCss** (Default custom CSS files)<br>**syncBackPath** (Setting the base directory for image paths used in background and mask motion)|
 |[Gauge settings](dos-s0003-initialGauge) [:pencil:](dos-s0003-initialGauge/_edit)|**gauge** (Default Gauge Settings)<br>**gaugeCustom** (Default non-default gauge values)<br>**gaugeList** (Custom gauge list)<br>**excessiveJdgUse** (Default setting of excessive miss judgment)|
 |[Freeze arrow setting](dos-s0004-frzArrow) [:pencil:](dos-s0004-frzArrow/_edit)|**frzColors** (Availability of freeze arrow default color set)<br>**frzScopeFromAC** (Setting the range of freeze-arrow colors to follow in response to arrow color change)<br>**frzStartjdgUse** (Freeze-arrow starting point determination setting)|
