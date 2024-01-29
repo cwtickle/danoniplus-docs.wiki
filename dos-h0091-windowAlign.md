@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
-| [<- windowHeight](dos-h0097-windowHeight) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
+| [<- heightVariable](dos-h0100-heightVariable) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
 
 ## windowAlign
 - Screen window position
@@ -33,4 +33,4 @@ The default is `center`.
 |----|----|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Initial implementation|
 
-| [<- windowHeight](dos-h0097-windowHeight) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
+| [<- heightVariable](dos-h0100-heightVariable) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
