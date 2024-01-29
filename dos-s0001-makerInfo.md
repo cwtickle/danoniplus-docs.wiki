@@ -46,6 +46,15 @@ g_presetObj.autoMinWidth = 600;
 g_presetObj.autoMinHeight = 500;
 ```
 
+### g_presetObj.heightVariable - Variable screen window height setting
+-> Priority chart settings if specified : [heightVariable](dos-h0100-heightVariable)
+- Sets whether the height of the screen window for this work can be controlled with the parameter `h`. The default is `false` (no control).   
+The control range of parameter `h` is from 400px to 1000px.
+If less than 500px is specified, the height will be 500px and the size of the play screen will be reduced to the specified value.
+```javascript
+g_presetObj.heightVariable = true;
+```
+
 ### g_presetObj.windowAlign - Window position
 -> Priority chart settings if specified : [windowAlign](dos-h0091-windowAlign)
 - Select the window position of the work section from `left`, `center`, or `right`. 
@@ -58,6 +67,7 @@ g_presetObj.windowAlign = `left`;
 
 |Version|Change details|
 |----|----|
+|[v35.0.0](Changelog-latest#v3500-2024-01-29)|- Added variable screen window height setting (g_presetObj.heightVariable)|
 |[v33.7.0](Changelog-v33#v3370-2023-09-08)|- Added minimum height setting (g_presetObj.autoMinHeight)|
 |[v29.2.0](Changelog-v29#v2920-2022-11-09)|- Added language-specific settings for chart maker name (g_presetObj.tuning)|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Added automatic width expansion setting (g_presetObj.autoSpread), minimum width setting (g_presetObj.autoMinWidth), window position (g_presetObj.windowAlign)|
