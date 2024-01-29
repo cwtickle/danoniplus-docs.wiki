@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Game window and credits](dos_header#-credit-related-common-settings)
 
-| [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [windowAlign ->](dos-h0091-windowAlign) |
+| [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [heightVariable ->](dos-h0100-heightVariable) |
 
 ## windowHeight
 - Screen window height
@@ -26,4 +26,4 @@ Set the height of the screen window for this work in px. Default is 500px.
 |----|----|
 |[v33.6.0](Changelog-v33#v3360-2023-09-27)|- Initial implementation|
 
-| [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [windowAlign ->](dos-h0091-windowAlign) |
+| [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [heightVariable ->](dos-h0100-heightVariable) |
