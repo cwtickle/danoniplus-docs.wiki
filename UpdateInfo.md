@@ -7,6 +7,18 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v35 ([Changelog](./Changelog-latest))
+- Changed specifications to change reference speed according to window size (height) and step zone position.
+- Changed Appearance settings to specify visible range.
+- Added ability to change window size (height) from external parameters.
+
+### 💡 Feature Updates
+- [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+
+### 📔 Documentation
+- [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
+- Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) )
+
 ## ⭐ v34 ([Changelog](./Changelog-v34))
 - Added ability to set lyrics display, background, mask, and style data for each key name and key pattern.
 - Added the ability to cite other existing data for screen effect data, if it exists.
