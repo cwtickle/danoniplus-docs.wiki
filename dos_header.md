@@ -128,6 +128,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0089-autoSpread/_edit) Automatic width expansion setting
 - [**windowWidth**](dos-h0090-windowWidth) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0090-windowWidth/_edit) Screen window width
 - [windowHeight](dos-h0097-windowHeight) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0097-windowHeight/_edit) Screen window height
+- [heightVariable](dos-h0100-heightVariable) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0100-heightVariable/_edit) Variable screen window height setting
 - [**windowAlign**](dos-h0091-windowAlign) ([🔧](dos-s0001-makerInfo)) [:pencil:](dos-h0091-windowAlign/_edit) Screen window position
 - [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo), 🌎) [:pencil:](dos-h0017-tuning/_edit) Maker Credits
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) Display setting of maker's name by chart 
