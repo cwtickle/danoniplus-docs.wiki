@@ -25,6 +25,9 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## [Warning] Defect information for unsupported versions
+- See [Defect information for unsupported versions#v32](./DeprecatedVersionBugs#v32).
+
 ## v32.7.7 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.7.7/total)](https://github.com/cwtickle/danoniplus/archive/v32.7.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.7.7/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.7.7...support/v32#files_bucket)
 - 🛠️ Improved problem with right shift key not working in some environments. ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
