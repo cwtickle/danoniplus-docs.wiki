@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v34.7.0**](./Changelog-v34#v3470-2024-01-12)
+- Base Version: [**v35.0.0**](./Changelog-latest#v3500-2024-01-28)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -188,6 +188,7 @@
     - keyFilter
   - btnDifU
   - btnDifD
+- lblBaseSpd
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
   - scBack
 - btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
