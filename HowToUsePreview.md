@@ -6,7 +6,7 @@
 - You can create and debug your chart from [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
 - If you want to publish your work, please refer to [How to publish your work data on the web](./HowToFileUpload).
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/09d9ac77-9380-47f3-95a2-e2e463c7fe5e" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/2e7741b6-3a2d-4127-9d31-c1c5d4f26cb8" width="70%">
 
 ## How to create a chart from the preview site
 ### 1. Create chart data from the editor
@@ -45,6 +45,19 @@ However, the data is deleted every day at 6:00 (GMT+9), so basically it cannot b
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6758c9af-3646-4297-82d4-c984d0a299e6" width="70%">
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/69c5f7cb-ecf7-4842-90fe-9b5b06c93fff" width="70%">
+
+### 8. Download as file (optional)
+- You can create and download an html file from the created chart data.  
+You can download the html file containing the chart data from "Download As File".
+- The uploaded file will work if you place it on the "tmp" folder as shown below.
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/843a6677-2371-42b8-ab46-fb91b9c04291" width="50%">
+
+- The files used here such as "danoni_main.js" and "danoni_main.css" are from "cwtickle.github.io". Please note that these files are automatically updated with each version, so if you are using custom Js, etc., please be careful. Also, the file cannot be used in a non-networkable environment, in which case, please download the complete source separately.
+- In that case, please download the complete source file separately.
+```html
+<script src="https://cwtickle.github.io/danoniplus/js/danoni_main.js" charset="UTF-8"></script>
+```
 
 ## Verify operation with a specific version
 - Basically, it is the same as the above method for creating a chart.
