@@ -34,7 +34,7 @@
 - 🐞 **C)** Fixed an issue where non-alphanumeric characters could be included in ID name on the chart details screen. ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.10)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.9...v25.5.10#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.9...v25.5.10#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.10)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.10.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.10.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.10/js/danoni_main.js)
 / 🎣 [**v27.8.1**](./Changelog-v27#v2781-2022-08-01)
 
@@ -43,7 +43,7 @@
 - 🐞 **B)** Fixed an issue that may not be able to start when a directory name contains single-byte spaces or double-byte characters. ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v25.5.7**](Changelog-v25#v2557-2022-04-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.9)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.8...v25.5.9#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.8...v25.5.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.9)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.9/js/danoni_main.js)
 / 🎣 [**v27.5.1**](./Changelog-v27#v2751-2022-05-22)
 
@@ -52,7 +52,7 @@
 - 🛠️ Support for another pattern of 11ikey assist settings. ( PR [#1282](https://github.com/cwtickle/danoniplus/pull/1282) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.8)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.7...v25.5.8#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.7...v25.5.8#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.8)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.8.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.8.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.8/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.5.8/js/lib/danoni_constants.js) 
 / 🎣 [**v27.4.0**](./Changelog-v27#v2740-2022-04-16)
 
@@ -61,7 +61,7 @@
 - 🐞 **C)** Fixed escaping of current path and chart file acquisition part. ( PR [#1277](https://github.com/cwtickle/danoniplus/pull/1277) ) <- :boom: [**v19.4.1**](Changelog-v19#v1941-2021-02-06)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.7)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.6...v25.5.7#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.6...v25.5.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.7)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.7/js/danoni_main.js)
 / 🎣 [**v27.3.1**](./Changelog-v27#v2731-2022-04-10)
 
@@ -70,7 +70,7 @@
 - 🐞**C)** Fixed an issue that various names cannot be overwritten when *g_lblRenames* is not defined. ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.6)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.5...v25.5.6#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.5...v25.5.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.6)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.6/js/danoni_main.js)
 / 🎣 [**v26.2.0**](./Changelog-v26#v2620-2022-02-20)
 
@@ -79,7 +79,7 @@
 - 🛠️ Changed directory structure for npm environment. ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.5)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.4...v25.5.5#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.4...v25.5.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.5)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.5/js/danoni_main.js)
 / 🎣 [**v26.1.2**](./Changelog-v26#v2612-2022-02-16)
 
@@ -88,7 +88,7 @@
 - 🐞**C)** Fixed an issue where the main screen skin extension was not working. ( PR [#1220](https://github.com/cwtickle/danoniplus/pull/1220) ) <- :boom: [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.4)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.3...v25.5.4#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.3...v25.5.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.4)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.4/js/danoni_main.js)
 / 🎣 [**v26.1.0**](./Changelog-v26#v2610-2022-02-05)
 
@@ -97,7 +97,7 @@
 - 🐞**B)** Fixed an issue that Ascii Art color does not change when the whole color changes and freeze hit. ( PR [#1218](https://github.com/cwtickle/danoniplus/pull/1218) ) <- :boom: [**v25.1.0**](Changelog-v25#v2510-2022-01-07)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.3)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.2...v25.5.3#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.2...v25.5.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.3/js/danoni_main.js)
 / 🎣 [**v26.0.0**](./Changelog-v26#v2600-2022-01-30)
 
@@ -109,7 +109,7 @@
 - 🐞**C)** Fixed an issue where the "No Record" text in the result screen overlapped with the estimated adjustment. ( PR [#1216](https://github.com/cwtickle/danoniplus/pull/1216), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f4147fd41a5853f9728967) ) <- :boom: [**v25.5.1**](Changelog-v25#v2551-2022-01-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.1...v25.5.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.1...v25.5.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.2/js/danoni_main.js)<br>❤️ すずめ (@suzme), izkdic
 
 ## v25.5.1 ([2022-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1))
@@ -119,7 +119,7 @@
 - 🛠️ Fixed double definitions and errors in definition comments. ( PR [#1209](https://github.com/cwtickle/danoniplus/pull/1209) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.4.1...v25.5.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.4.1...v25.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.5.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.5.1/js/lib/danoni_constants.js)<br>❤️ izkdic, ぷろろーぐ (@prlg25), aconite
 
 
@@ -128,7 +128,7 @@
 - 🐞**A)** Fixed an issue where clipboard copy would fail in http environment. ( PR [#1207](https://github.com/cwtickle/danoniplus/pull/1207) ) <- 💥 [**v25.4.0**](Changelog-v25#v2540-2022-01-22)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.4.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.4.0...v25.4.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.4.0...v25.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.4.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.4.1/js/danoni_main.js)
 
 ## v25.4.0 ([2022-01-22](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0))
@@ -139,7 +139,7 @@
 - 🛠️ Shared some slider processing. ( PR [#1205](https://github.com/cwtickle/danoniplus/pull/1205) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.4.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.3...v25.4.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.3...v25.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.4.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.4.0/js/lib/danoni_constants.js) 
 
 ## v25.3.3 ([2022-01-19](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.3))
@@ -147,7 +147,7 @@
 - 🐞**B)** Fixed an issue where the background might not be displayed correctly when *skinType* is set to *Default*. ( PR [#1201](https://github.com/cwtickle/danoniplus/pull/1201) ) <- 💥 [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.3)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.2...v25.3.3#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.2...v25.3.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.3.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.3.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.3.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.3.3/js/danoni_main.js)
 
 ## v25.3.2 ([2022-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.2))
@@ -156,7 +156,7 @@
 - 🐞**B)** Fixed an initialization error in *g_scoreObj.baseFrame*. ( Issue [#1196](https://github.com/cwtickle/danoniplus/pull/1196), PR [#1197](https://github.com/cwtickle/danoniplus/pull/1197) ) <- 💥 [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.0...v25.3.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.0...v25.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.3.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.3.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.3.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.3.2/js/danoni_main.js)
 
 ## v25.3.0 ([2022-01-16](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0))
@@ -169,7 +169,7 @@
 <img src="https://user-images.githubusercontent.com/44026291/149642999-a7ff5c38-ad49-4faa-89b6-f19809701885.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/149643087-4d7f6966-2166-4eb0-9eff-97de9f615ec5.png" width="45%">
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.2.0...v25.3.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.2.0...v25.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.3.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.3.0/js/lib/danoni_constants.js)<br>❤️ izkdic
 
 ## v25.2.0 ([2022-01-15](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0))
@@ -180,7 +180,7 @@
 <img src="https://user-images.githubusercontent.com/44026291/149605159-65555f25-0138-4868-911c-518db43a5709.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/149605174-9f804029-48a9-4b07-8eff-436b6e411e19.png" width="45%">
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.2.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.1.0...v25.2.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.1.0...v25.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.2.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.2.0/js/lib/danoni_constants.js) 
 
 
@@ -190,7 +190,7 @@
 - ⭐ Changed so that color change is reflected even when individual color change and overall color change are mixed during fade-in. ( Issue [#1186](https://github.com/cwtickle/danoniplus/pull/1186), PR [#1187](https://github.com/cwtickle/danoniplus/pull/1187) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.1.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.0.0...v25.1.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.0.0...v25.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.1.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.1.0/js/lib/danoni_constants.js)<br>❤️ ぷろろーぐ (@prlg25)
 
 ## v25.0.0 ([2022-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0))
@@ -198,7 +198,7 @@
 - ⭐ Changed to retain the lyrics, background, and mask motion when fading in. ( PR [#1184](https://github.com/cwtickle/danoniplus/pull/1184) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.0.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.0...v25.0.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.0...v25.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v25.0.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.0.0/js/lib/danoni_constants.js)<br>❤️ MFV2 (@MFV2)
 
 ## 📔 Documentation
