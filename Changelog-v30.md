@@ -33,7 +33,7 @@
 - 🐞 **C)** Fixed an issue with "customCreditWidth" in chart settings. ( PR [#1496](https://github.com/cwtickle/danoniplus/pull/1496) ) <- :boom: [**v23.4.0**](./Changelog-v23#v2340-2021-10-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.3)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.2...v30.6.3#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.2...v30.6.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.6.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.3/js/danoni_main.js)
 / 🎣 [**v32.3.0**](./Changelog-v32#v3230-2023-06-02)
 
@@ -43,7 +43,7 @@
 - 🐞 **C)** Fixed an issue that sometimes stopped at the key configuration screen when selecting the chart list. ( PR [#1470](https://github.com/cwtickle/danoniplus/pull/1470) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.1...v30.6.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.1...v30.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.6.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.2/js/danoni_main.js)
 / 🎣 [**v31.6.0**](./Changelog-v31#v3160-2023-04-26)
 
@@ -52,7 +52,7 @@
 - 🐞 **C)** Fixed an issue in the chart list where the screen would stop when moving to the key configuration screen if the chart selected using the up or down keys had the different key types.  ( PR [#1446](https://github.com/cwtickle/danoniplus/pull/1446) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v30.6.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v30.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.6.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.1/js/danoni_main.js)
 / 🎣 [**v31.0.1**](./Changelog-v31#v3101-2023-03-22)
 
@@ -65,7 +65,7 @@
 - 🛠️ Removed key sequence check when clicking directly on an assigned key in the key config screen. ( PR [#1435](https://github.com/cwtickle/danoniplus/pull/1435) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.5.0...v30.6.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.5.0...v30.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.6.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.0/js/danoni_main.js)
 
 ## v30.5.0 ([2023-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0))
@@ -76,7 +76,7 @@
 - 🛠️ Automate the process so that at least two keys can be assigned per key. ( PR [#1429](https://github.com/cwtickle/danoniplus/pull/1429) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.5.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.4.0...v30.5.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.4.0...v30.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.5.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.5.0/js/lib/danoni_constants.js)
 
 ## v30.4.0 ([2023-03-10](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0))
@@ -86,7 +86,7 @@
 - ⭐ Added scroll extension settings for 12 and 23 keys. ( PR [#1424](https://github.com/cwtickle/danoniplus/pull/1424), [#1426](https://github.com/cwtickle/danoniplus/pull/1426) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.4.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.3.1...v30.4.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.3.1...v30.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.4.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.4.0/js/lib/danoni_constants.js)
 
 ## v30.3.1 ([2023-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.1))
@@ -95,7 +95,7 @@
 - 🐞 **B)** Fixed an issue with "14ikey" step zone not in expected position. ( PR [#1421](https://github.com/cwtickle/danoniplus/pull/1421) ) <- :boom: [**v30.2.2**](./Changelog-v30#v3022-2023-02-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.3.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.3.0...v30.3.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.3.0...v30.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.3.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.3.1/js/lib/danoni_constants.js)
 
 ## v30.3.0 ([2023-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0))
@@ -104,7 +104,7 @@
 - 🛠️ Changed code to allow some abbreviations for another key modes of basic key types. ( PR [#1418](https://github.com/cwtickle/danoniplus/pull/1418) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.3.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.3...v30.3.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.3...v30.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.3.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.3.0/js/lib/danoni_constants.js)
 
 ## v30.2.3 ([2023-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3))
@@ -114,7 +114,7 @@
 - 🐞 **C)** Fixed an issue in which "shuffleX" custom key types was undefined and the program stopped with an error. ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.3)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.2...v30.2.3#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.2...v30.2.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.2.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.3/js/danoni_main.js)
 
 ## v30.2.2 ([2023-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.2))
@@ -124,7 +124,7 @@
 - 🐞 **C)** Fixed an issue with key types change data (keych_data) not being available when key types group is not specified. ( PR [#1411](https://github.com/cwtickle/danoniplus/pull/1411) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.1...v30.2.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.1...v30.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.2.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.2/js/danoni_main.js)
 
 ## v30.2.1 ([2023-02-18](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.1))
@@ -132,7 +132,7 @@
 - 🐞 **C)** Fixed an issue in which the initial scroll position was not reflected correctly when using the fade-in and scroll reversal functions at the same time. ( PR [#1408](https://github.com/cwtickle/danoniplus/pull/1408) ) <- :boom: [**v30.2.0**](./Changelog-v30#v3020-2023-02-17)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.0...v30.2.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.0...v30.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.2.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.1/js/danoni_main.js)
 
 ## v30.2.0 ([2023-02-17](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0))
@@ -143,7 +143,7 @@
 - 🛠️ Support for newline delimiters for key types changes (keych_data). ( PR [#1406](https://github.com/cwtickle/danoniplus/pull/1406) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.2...v30.2.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.2...v30.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.2.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.2.0/js/lib/danoni_constants.js)
 
 ## v30.1.2 ([2023-02-15](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.2))
@@ -151,7 +151,7 @@
 - 🐞 **C)** Fixed an issue where word, back and mask data for another key mode was not applied when Scroll was not "Default" ( PR [#1403](https://github.com/cwtickle/danoniplus/pull/1403) ) <- :boom: [**v30.0.1**](Changelog-v30#v3001-2023-02-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.1.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.1...v30.1.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.1...v30.1.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.1.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.1.2/js/danoni_main.js)
 
 ## v30.1.1 ([2023-02-14](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1))
@@ -161,7 +161,7 @@
 - ⭐ Implemented "Animation-Fill-Mode" for background and mask motion. ( PR [#1399](https://github.com/cwtickle/danoniplus/pull/1399) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.1.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.0.1...v30.1.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.0.1...v30.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.1.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.1.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.1.1/js/lib/danoni_constants.js)
 
 ## v30.0.1 ([2023-02-11](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1))
@@ -174,7 +174,7 @@
 <img src="https://user-images.githubusercontent.com/44026291/217821439-4dc8a7c1-459e-4fd9-9593-d139c183b994.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/217821591-9ea4b9ca-9dff-4c02-a52d-b77469fb49b7.png" width="50%">
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.0.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v30.0.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v30.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.0.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.0.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.0.1/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
