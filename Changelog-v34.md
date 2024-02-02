@@ -30,7 +30,7 @@
 - 🐞 **C)** Fixed an issue with transparency not being applied when the color code was set to 0x beginning with the background arrow on the title screen. ( PR [#1609](https://github.com/cwtickle/danoniplus/pull/1609) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.0...v34.7.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.0...v34.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.1/js/danoni_main.js)
 
 ## v34.7.0 ([2024-01-12](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.0))
@@ -38,7 +38,7 @@
 - ⭐ Changed default title arrow to allow free rotation and type. ( PR [#1605](https://github.com/cwtickle/danoniplus/pull/1605), [#1606](https://github.com/cwtickle/danoniplus/pull/1606) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.6.1...v34.7.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.6.1...v34.7.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.7.0/js/lib/danoni_constants.js)
 
 ## v34.6.1 ([2024-01-08](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.1))
@@ -46,7 +46,7 @@
 - 🛠️ Adjustment of screen position for chart list and filters by key types. ( PR [#1602](https://github.com/cwtickle/danoniplus/pull/1602), [#1603](https://github.com/cwtickle/danoniplus/pull/1603) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.6.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.6.0...v34.6.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.6.0...v34.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.6.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.6.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.6.1/js/lib/danoni_constants.js)
 
 ## v34.6.0 ([2024-01-07](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0))
@@ -56,7 +56,7 @@
 - 🛠️ Added display of currently selected chart number and total number of charts in chart list ( PR [#1597](https://github.com/cwtickle/danoniplus/pull/1597), [#1599](https://github.com/cwtickle/danoniplus/pull/1599) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.6.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.5.2...v34.6.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.5.2...v34.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.6.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.6.0/js/lib/danoni_constants.js)
 
 ## v34.5.2 ([2023-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.2))
@@ -64,7 +64,7 @@
 - 🐞 **B)** Fixed an issue that prevented play from starting when a blank space was specified for "startFrame". ( PR [#1595](https://github.com/cwtickle/danoniplus/pull/1595) ) <- :boom: [**v34.3.0**](./Changelog-v34#v3430-2023-10-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.5.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.5.1...v34.5.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.5.1...v34.5.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.5.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.2/js/danoni_main.js)
 
 ## v34.5.1 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1))
@@ -76,7 +76,7 @@
 - 🐞 **C)** Fixed an issue in which the "keyGroupOrder" settings were not applied correctly when the settings of other chart's "keyGroupOrder" settings were empty. ( PR [#1591](https://github.com/cwtickle/danoniplus/pull/1591) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.5.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.2...v34.5.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.2...v34.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.5.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v34.5.1/css/danoni_main.css)
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/3fbb8ec1-9be1-4f0b-8087-fa3740ee2131" width="60%">
@@ -87,7 +87,7 @@
 - 🐞 **C)** Fixed an issue with the right shift key being held down on all screens except the play screen. ( PR [#1588](https://github.com/cwtickle/danoniplus/pull/1588) ) <- :boom: [**v34.4.0**](./Changelog-v34#v3440-2023-10-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.4.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.1...v34.4.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.1...v34.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.4.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.4.2/js/danoni_main.js)
 
 ## v34.4.1 ([2023-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.1))
@@ -95,7 +95,7 @@
 - 🐞 **C)** Fixed an issue where the R-Shift and Unknown keys were not distinguishable. ( PR [#1585](https://github.com/cwtickle/danoniplus/pull/1585) ) <- :boom: [**v34.4.0**](./Changelog-v34#v3440-2023-10-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.4.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.0...v34.4.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.0...v34.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.4.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.4.1/js/lib/danoni_constants.js)
 
 ## v34.4.0 ([2023-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0))
@@ -104,7 +104,7 @@
 - 🐞 **C)** Fixed an issue with color change not being applied to some lanes. ( PR [#1582](https://github.com/cwtickle/danoniplus/pull/1582) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.4.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.2...v34.4.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.2...v34.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.4.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.4.0/js/lib/danoni_constants.js)<br>❤️ ショウタ
 
 ## v34.3.2 ([2023-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2))
@@ -112,7 +112,7 @@
 - 🐞 **B)** Fixed an issue with "HitPosition" setting not working. ( PR [#1579](https://github.com/cwtickle/danoniplus/pull/1579) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.3.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.1...v34.3.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.1...v34.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.3.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.3.2/js/danoni_main.js)<br>❤️ ★ぞろり★
 
 ## v34.3.1 ([2023-10-15](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.1))
@@ -120,7 +120,7 @@
 - 🐞 **B)** Fixed startup failure when startFrame is not specified. ( PR [#1577](https://github.com/cwtickle/danoniplus/pull/1577) ) <- :boom: [**v34.3.0**](./Changelog-v34#v3430-2023-10-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.3.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.0...v34.3.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.0...v34.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.3.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.3.1/js/danoni_main.js)
 
 ## v34.3.0 ([2023-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0))
@@ -130,7 +130,7 @@
 - 🐞 **B)** Fixed an issue with quota specified in "difData" not being applied. ( PR [#1575](https://github.com/cwtickle/danoniplus/pull/1575), Issue [#1574](https://github.com/cwtickle/danoniplus/pull/1574) ) <- :boom: [**v32.6.0**](./Changelog-v32#v3260-2023-06-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.3.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.2.0...v34.3.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.2.0...v34.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.3.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.3.0/js/danoni_main.js)<br>❤️ ぷろろーぐ (@prlg25)
 
 ## v34.2.0 ([2023-10-01](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0))
@@ -138,7 +138,7 @@
 - ⭐ Supports key configuration notation for US keyboards. ( PR [#1569](https://github.com/cwtickle/danoniplus/pull/1569) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.2.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.1.0...v34.2.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.1.0...v34.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.2.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.2.0/js/lib/danoni_constants.js)
 
 ## v34.1.0 ([2023-09-27](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0))
@@ -146,7 +146,7 @@
 - ⭐ Support for conditional commas in the lyrics display and music title name and artist name display. ( PR [#1566](https://github.com/cwtickle/danoniplus/pull/1566), [#1567](https://github.com/cwtickle/danoniplus/pull/1567) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.1.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.0.0...v34.1.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.0.0...v34.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.1.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.1.0/js/danoni_main.js)
 
 ## v34.0.0 ([2023-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0))
@@ -156,7 +156,7 @@
 - 🛠️ Refactor the source code. ( PR [#1562](https://github.com/cwtickle/danoniplus/pull/1562) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.0.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.0...v34.0.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.0...v34.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.0.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
