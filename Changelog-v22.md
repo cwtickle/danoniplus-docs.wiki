@@ -33,7 +33,7 @@
 - 🐞 Fixed an issue in which *arrowMotionData* was not reflected correctly when reversed. ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v22.5.4**](Changelog-v22#v2254-2021-10-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.6)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.5...v22.5.6#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.5...v22.5.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.5.6)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.5.6/js/danoni_main.js)
 / 🎣 [**v24.0.1**](./Changelog-v24#v2401-2021-10-27)
 
@@ -43,7 +43,7 @@
 - 🐞 Fixed an issue that the key pattern does not change to "Self" when the data save is enabled and when returning to the key configuration screen after playing when starting directly from the Display screen or key configuration screen. ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.5)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.4...v22.5.5#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.4...v22.5.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.5.5)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.5.5/js/danoni_main.js)
 / 🎣 [**v23.5.0**](./Changelog-v23#v2350-2021-10-14)
 
@@ -52,7 +52,7 @@
 - 🐞 Fixed an issue where some arrows were not displayed when arrow data was not in ascending order. ( PR [#1134](https://github.com/cwtickle/danoniplus/pull/1134), Gitter [2021-10-03](https://gitter.im/danonicw/community?at=61595d062197144e84443743) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.4)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.3...v22.5.4#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.3...v22.5.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.5.4)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.5.4/js/danoni_main.js)
 / 🎣 [**v23.4.1**](./Changelog-v23#v2341-2021-10-04)
 
@@ -63,7 +63,7 @@
 - 🐞 Fixed an issue in which the left key of "Reverse" and some of the label buttons could not be pressed when Scroll was disabled. ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v10.2.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1021-2019-11-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.3)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.2...v22.5.3#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.2...v22.5.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.5.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.5.3/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v22.5.3/js/lib/danoni_constants.js)
 / 🎣 [**v23.3.1**](./Changelog-v23#v2331-2021-09-24)
 
@@ -76,7 +76,7 @@
 - 🐞 Fixed an issue where if you started pressing freeze-arrow late, it would be judged *N.G.* even if you pressed all the way to the end, only if the next freeze-arrow existed immediately after the end. ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: [**v5.12.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5121-2019-06-17)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.1...v22.5.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.1...v22.5.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.5.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.5.2/js/danoni_main.js)
 / 🎣 [**v23.1.1**](./Changelog-v23#v2311-2021-09-17)
 
@@ -91,7 +91,7 @@
 - 🛠️ Image directory organization, svg file output source file included ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.4.1...v22.5.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.4.1...v22.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.5.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v22.5.1/js/lib/danoni_constants.js)<br>❤️ apoi, しょーでん
 
 ## v22.4.1 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1))
@@ -103,7 +103,7 @@
 - 🐞 Fixed an issue where shuffle groups were sometimes initialized after changing a shuffle group and then quitting and resuming the shuffle group. ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v22.0.0**](Changelog-v22#v2200-2021-04-28)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.4.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.3.2...v22.4.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.3.2...v22.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.4.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v22.4.1/js/lib/danoni_constants.js)<br>❤️ SKB (@superkuppabros)
 
 
@@ -114,7 +114,7 @@
 - 🛠️ Refactor the source code for key configuration settings and cursor handling. ( PR [#1076](https://github.com/cwtickle/danoniplus/pull/1076), [#1077](https://github.com/cwtickle/danoniplus/pull/1077) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.3.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.2.0...v22.3.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.2.0...v22.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.3.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.3.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.3.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.3.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v22.3.2/js/lib/danoni_constants.js)
 
 ## v22.2.0 ([2021-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0))
@@ -128,7 +128,7 @@
 - 🛠️ Updated on-mouse messages. ( PR [#1072](https://github.com/cwtickle/danoniplus/pull/1072) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.2.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.1.0...v22.2.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.1.0...v22.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.2.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v22.2.0/js/lib/danoni_constants.js)
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v22_0005.png" alt="v22_0005" width="75%">
@@ -140,7 +140,7 @@
 - 🛠️ Unified notation of "Random+" and "S-Random+" when there are multiple shuffle groups ( PR [#1064](https://github.com/cwtickle/danoniplus/pull/1064) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.1.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.0.0...v22.1.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.0.0...v22.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.1.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v22.1.0/js/lib/danoni_constants.js)
 
 ## v22.0.0 ([2021-04-28](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0))
@@ -153,7 +153,7 @@
 - 🛠️ Move deprecated functions to danoni_legacy_function.js ( PR [#1062](https://github.com/cwtickle/danoniplus/pull/1062) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.0.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v21.5.0...v22.0.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v21.5.0...v22.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v22.0.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v22.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v22.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v22.0.0/js/lib/danoni_constants.js)<br>❤️ apoi, SKB (@superkuppabros)
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v22_0001.png" alt="v22_0001" width="55%"><img src="https://github.com/cwtickle/danoniplus/wiki/wiki/changelog/v22_0002.png" alt="v22_0002" width="45%">
