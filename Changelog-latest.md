@@ -48,7 +48,8 @@
 
 ## 📔 Documentation
 - [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
-- Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) )
+- Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
+- [Key type's specification](./keys)
 - [Query parameter specification for work URL](./QueryParameter)
 
 | **v35** | [**v34 ->**](./Changelog-v34)  
