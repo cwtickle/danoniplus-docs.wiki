@@ -30,6 +30,7 @@ pos<b>11</b>_<b>0</b>
 |scrollDirX_Y|Scroll Extension Direction Setting|Direction setting for each arrow. 1" flows from bottom to top, "-1" flows from top to bottom.|
 |assistPosX_Y|Set keys to assist|Assist setting for each arrow. "1" is for auto play, "0" is not for auto play.|
 |keyGroupX_Y|Designation of partial key types assignment destination|Specifies how partial key types (key labels) are assigned to each arrow. Default is all 0 (same group).|
+|keyGroupOrderX_Y|Display order control for partial key groups|Specifies how the key groups defined in keyGroupX are displayed on the key config side. Default is to show all.|
 |transKeyX_Y|Set another key mode|If the specified key pattern is for a different key, specify the name of that key. If it is the same key, it is not specified. If specified, the key specified here will be displayed as additional information on the results screen. Also, high scores and key configurations are not saved while playing in alternate key mode.|
 |keyRetryX_Y|Retry key|Specify the key code of the key on which retries can be performed in the playing shortcut. Default is 8 (BackSpace).|
 |keyTitleBackX_Y|Title-back key|Specify the key code of the key on which the title back can be performed in the playing shortcut. Default is 46 (Delete).|
@@ -98,8 +99,8 @@ List of key types to add. Since ver 31.3.1, if there is a key assignment setting
 - This is not normally used for custom key types.  
 - See also "About setting pattern appending for regular key types" below.
 
-### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX
-- Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, and shuffleX_Y.
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX
+- Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, and keyGroupOrderX.
 - If there are multiple key patterns, separate them with "$". 
 - In the case of keyCtrl, the alternate key designations are separated by a slash (/).  
 - In the case of "keyGroup", use a slash (/) to separate partial key types if you want them to belong to more than one subkey type.
@@ -275,6 +276,7 @@ The key pattern description for regular key types can be omitted by specifying |
 
 |Version|Change details|
 |----|----|
+|[v35.1.0](Changelog-latest#v3510-2024-02-03)|- Added partial key display order control (keyGroupOrderX).|
 |[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Wrap position setting (divX) and display position setting (posX) are now supported in relative position notation at the bottom.|
 |[v32.0.0](Changelog-v32#v3200-2023-05-07)|- Extended code abbreviation names that can be defined in key assignment settings (keyCtrlX).<br>- Corresponds to partial abbreviation in the same pattern.<br>- Support for reverse abbreviation (using `-` instead of `-1`) in extended scroll settings (scrollX)<br>- Supports the abbreviations blankX, scaleX, keyRetryX, keyTitleBackX, and transKeyX.|
 |[v31.4.0](Changelog-v31#v3140-2023-04-08)|- Supported [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviation for key assignment setting (keyCtrlX).|
