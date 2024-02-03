@@ -100,7 +100,7 @@ List of key types to add. Since ver 31.3.1, if there is a key assignment setting
 - See also "About setting pattern appending for regular key types" below.
 
 ### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX
-- Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, and keyGroupOrderX.
+- Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y and keyGroupOrderX_Y.
 - If there are multiple key patterns, separate them with "$". 
 - In the case of keyCtrl, the alternate key designations are separated by a slash (/).  
 - In the case of "keyGroup", use a slash (/) to separate partial key types if you want them to belong to more than one subkey type.
