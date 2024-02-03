@@ -11,13 +11,15 @@
 - Changed specifications to change reference speed according to window size (height) and step zone position.
 - Changed Appearance settings to specify visible range.
 - Added ability to change window size (height) from external parameters.
+- Add "keyGroupOrder" as one item in custom key type's definition.
 
 ### 💡 Feature Updates
-- [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
-- Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) )
+- Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
+- [Key type's specification](./keys)
 - [Query parameter specification for work URL](./QueryParameter)
 
 ## ⭐ v34 ([Changelog](./Changelog-v34))
