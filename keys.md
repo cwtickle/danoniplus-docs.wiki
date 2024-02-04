@@ -108,6 +108,7 @@ List of key types to add. Since ver 31.3.1, if there is a key assignment setting
 
 ```
 |keyGroupTr=5,5,5,5,5,7i,7i,7i,7i,7i,7i,7i,11,11,11,11,11L,11L,11L,11L,11W,11W,11W,11W,12,12,12,12,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,12,12,12,12,12,12,12,12|
+|keyGroupOrderTr=5,7i,11,11L,11W,12|
 ```
 
 #### Specify multiple patterns for colorX, shuffleX and stepRtnX
