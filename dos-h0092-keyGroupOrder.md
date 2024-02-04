@@ -44,6 +44,7 @@ If the chart does not have a key change, it is assigned to key group "0" uniform
 ### Related pages
 - [Key types' specification](./keys)
 - [Key types change (keych_data)](./dos-e0006-keychData)
+- [Example of implementation of a key types change work](./tips-0009-key-types-change)
 
 ### Changelog
 
