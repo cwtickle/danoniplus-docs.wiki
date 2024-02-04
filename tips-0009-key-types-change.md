@@ -65,7 +65,7 @@ In this example, they are `9` and `16`.
 - However, the newly added key groups: 7, 11LL, and 11F are only duplicates on the key config, so we will remove them from the key config list. Use **keyGroupOrder** on the chart side for this setting.
 - Since ver35.1.0, **keyGroupOrderX** can be used on the custom key definition side, which is more convenient.
 ```
-|keyGroupOrderTr=11,11L,9C| // 11key, 11Lkey, 9Ckey(11key, upper part of 11Lkey + rice ball) mode only
+|keyGroupOrder11D=11,11L,9C| // 11key, 11Lkey, 9Ckey(11key, upper part of 11Lkey + rice ball) mode only
 ```
 
 ## Add animation data
