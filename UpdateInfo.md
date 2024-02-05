@@ -17,6 +17,7 @@
 - [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
+- [ID Reference](./IdReferenceIndex)
 - [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
 - Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - [Key type's specification](./keys)
