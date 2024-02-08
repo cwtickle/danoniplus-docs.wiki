@@ -266,6 +266,103 @@ The key pattern description for regular key types can be omitted by specifying |
 - For abbreviation specification, specify like `12_0`, `12_1` when copying from an existing pattern, and specify with parentheses like `12_(0)`, `12_(1)` when copying from an added pattern.
 - See [Overwrite key pattern of regular key types](./tips-0006-keypattern-update) for details.
 
+### Other abbreviation designations (ver 35.2.0 or later)
+#### posX
+- Automatically generates a string counting up from start to end with the notation `(start number)...(end number)`.
+Decimals can be used for the starting number.
+You can also use `(start number)... (+added number)` will automatically generate a string that counts up from the start to the end plus the added number.
+```
+|pos9j=0...4,6...9| <-> |pos9j=0,1,2,3,4,6,7,8,9| 
+
+|pos20=0...3,5...+3,10...+11$|
+<->
+|pos20=0...3,5...8,10...21$|
+<->
+|pos20=0,1,2,3,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21$|
+<->
+|pos20=0,1,2,3,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21$0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19|
+```
+
+#### colorX, shuffleX, stepRtnX
+- You can repeat the target character with the notation `(target)@:(number of repetitions)`.
+You can also repeat target 1-3 with `(target1!target2!target3)@:(number of repetitions)`.
+
+```
+|color20=4@:4,3@:4,4@:4,8_2_0$20_0|
+-> |color20=4,4,4,4,3,3,3,3,4,4,4,4,8_2_0$20_0|
+-> |color20=4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0$20_0|
+-> |color20=4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0$4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0|
+
+|stepRtnXX=onigiri@3|
+-> |stepRtnXX=onigiri,onigiri,onigiri|
+
+|stepRtnXX=0!-90!90!180@:3|
+-> |stepRtnXX=0,-90,90,180,0,-90,90,180,0,-90,90,180|
+```
+
+#### Partial Key types Definitions
+- In addition to the normal key definitions, there are partial key definitions for custom key definitions.  
+This allows for a concise description.
+
+```javascript
+g_keyObj = {
+
+    // Frequent score data name pattern
+    // Convert to chara4A, chara4A_a, chara4A_b, ...
+    ptchara4A: [`left`, `down`, `up`, `right`],
+    ptchara3S: [`left`, `leftdia`, `down`],
+    ptchara3J: [`up`, `rightdia`, `right`],
+    ptchara7: [`left`, `leftdia`, `down`, `space`, `up`, `rightdia`, `right`],
+
+    // Definition of frequent partial Shape Group
+    stepRtn4A: [0, -90, 90, 180],
+    stepRtn3S: [0, -45, -90],
+    stepRtn3J: [90, 135, 180],
+    stepRtn3Z: [`giko`, `onigiri`, `iyo`],
+
+    // Definition of frequent partial key configurations
+    keyCtrl4A: [[`Left`], [`Down`], [`Up`], [`Right`]],
+    keyCtrl4S: [[`S`], [`D`], [`E`, `R`], [`F`]],
+    keyCtrl4J: [[`J`], [`K`], [`I`, `O`], [`L`]],
+    keyCtrl4W: [[`W`], [`E`], [`D3`, `D4`], [`R`]],
+    keyCtrl4U: [[`U`], [`I`], [`D8`, `D9`], [`O`]],
+    keyCtrl3S: [[`S`], [`D`], [`F`]],
+    keyCtrl3J: [[`J`], [`K`], [`L`]],
+    keyCtrl3W: [[`W`], [`E`], [`R`]],
+    keyCtrl3Z: [[`Z`], [`X`], [`C`]],
+};
+```
+- Example
+```
+|keyCtrl9A=4S,Space,4J|     // Same as S, D, E/R, F, Space, J, K, I/O, L
+|chara9A=4A,space,4A_s|     // Same as left, down, up, right, space, sleft, sdown, sup, sright
+|stepRtn9A=4A,onigiri,4A|   // Same as 0, -90, 90, 180, onigiri, 0, -90, 90, 180
+
+|keyCtrl18=
+4W,Space,4A,3S,3Z,3J
+4W,Space,4A,3S,V,B,N,3J
+4W,Space,4U,3S,3Z,3J
+4W,Space,4U,3S,V,B,N,3J
+|
+|chara18=4A_s,space,4A_a,3S,gor,oni,iyo,3J$18_0$18_0$18_0|
+|stepRtn18=9A_0,3S,3Z,3J$18_0$18_0$18_0|
+
+->
+|keyCtrl18=
+W,E,D3/D4,R,Space,Left,Down,Up,Right,S,D,F,Z,X,C,J,K,L
+W,E,D3/D4,R,Space,Left,Down,Up,Right,S,D,F,V,B,N,J,K,L
+W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,Z,X,C,J,K,L
+W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
+|chara18=sleft,sdown,sup,sright,space,aleft,adown,aup,aright,left,leftdia,down,gor,oni,iyo,up,rightdia,right$18_0$18_0$18_0|
+|stepRtn18=9A_0,0,-45,-90,giko,onigiri,iyo,90,135,180$18_0$18_0$18_0|
+```
+
+- `sleft, sleftdia, sdown, sspace, sup, srightdia, sright`
+-> `|charaX=7_s|`
+- `tleft, tleftdia, tdown, tup, trightdia, tright`
+-> `|charaX=3S_t,3J_t|`
+
+
 ## Related Pages
 - [Key code used in "KeyCtrl" attribute](KeyCtrlCodeList)
 - [Custom key types template](tips-0004-extrakeys)
@@ -277,6 +374,7 @@ The key pattern description for regular key types can be omitted by specifying |
 
 |Version|Change details|
 |----|----|
+|[v35.2.0](Changelog-latest#v3520-2024-02-08)|- Added partial key types definitions<br>- Added abbreviation specifications for posX, colorX, shuffleX, stepRtnX.|
 |[v35.1.0](Changelog-latest#v3510-2024-02-03)|- Added partial key display order control (keyGroupOrderX).|
 |[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Wrap position setting (divX) and display position setting (posX) are now supported in relative position notation at the bottom.|
 |[v32.0.0](Changelog-v32#v3200-2023-05-07)|- Extended code abbreviation names that can be defined in key assignment settings (keyCtrlX).<br>- Corresponds to partial abbreviation in the same pattern.<br>- Support for reverse abbreviation (using `-` instead of `-1`) in extended scroll settings (scrollX)<br>- Supports the abbreviations blankX, scaleX, keyRetryX, keyTitleBackX, and transKeyX.|
