@@ -16,7 +16,7 @@
 - Added custom key types abbreviation specification pattern.
 
 ### 💡 Feature Updates
-- [**v35.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.0) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [ID Reference](./IdReferenceIndex)
