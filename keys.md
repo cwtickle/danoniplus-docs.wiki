@@ -266,7 +266,7 @@ The key pattern description for regular key types can be omitted by specifying |
 - For abbreviation specification, specify like `12_0`, `12_1` when copying from an existing pattern, and specify with parentheses like `12_(0)`, `12_(1)` when copying from an added pattern.
 - See [Overwrite key pattern of regular key types](./tips-0006-keypattern-update) for details.
 
-### Other abbreviation designations (ver 35.2.0 or later)
+### Other abbreviation designations (ver 35.2.1 or later)
 #### posX
 - Automatically generates a string counting up from start to end with the notation `(start number)...(end number)`.
 Decimals can be used for the starting number.
@@ -374,7 +374,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|Change details|
 |----|----|
-|[v35.2.0](Changelog-latest#v3520-2024-02-08)|- Added partial key types definitions<br>- Added abbreviation specifications for posX, colorX, shuffleX, stepRtnX.|
+|[v35.2.1](Changelog-latest#v3521-2024-02-08)|- Added partial key types definitions<br>- Added abbreviation specifications for posX, colorX, shuffleX, stepRtnX.|
 |[v35.1.0](Changelog-latest#v3510-2024-02-03)|- Added partial key display order control (keyGroupOrderX).|
 |[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Wrap position setting (divX) and display position setting (posX) are now supported in relative position notation at the bottom.|
 |[v32.0.0](Changelog-v32#v3200-2023-05-07)|- Extended code abbreviation names that can be defined in key assignment settings (keyCtrlX).<br>- Corresponds to partial abbreviation in the same pattern.<br>- Support for reverse abbreviation (using `-` instead of `-1`) in extended scroll settings (scrollX)<br>- Supports the abbreviations blankX, scaleX, keyRetryX, keyTitleBackX, and transKeyX.|
