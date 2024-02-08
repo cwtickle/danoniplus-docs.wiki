@@ -12,9 +12,11 @@
 - Changed Appearance settings to specify visible range.
 - Added ability to change window size (height) from external parameters.
 - Add "keyGroupOrder" as one item in custom key type's definition.
+- Standard implementation of some partial key types definitions for custom key types.
+- Added custom key types abbreviation specification pattern.
 
 ### 💡 Feature Updates
-- [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [**v35.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.0) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [ID Reference](./IdReferenceIndex)
