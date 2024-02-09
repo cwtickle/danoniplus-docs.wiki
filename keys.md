@@ -362,6 +362,15 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 - `tleft, tleftdia, tdown, tup, trightdia, tright`
 -> `|charaX=3S_t,3J_t|`
 
+### About illegal characters in custom key types definition
+- There are some settings that cannot be defined due to the implementation of abbreviated specifications.
+Please do not use these names as they will have different meanings.
+
+#### charaX, stepRtnX
+- 4A, 3S, 3J, 7, 4A_x, 3S_x, 3J_x, 7_x  
+\* _x represents _a, _b, ... _z
+- (Number of keys)_(Pattern number)  
+\* Example: 5_0, 5_1, 7_0, 7i_0, ..., 23_0
 
 ## Related Pages
 - [Key code used in "KeyCtrl" attribute](KeyCtrlCodeList)
