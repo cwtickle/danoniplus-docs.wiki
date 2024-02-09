@@ -1,4 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0009-key-types-change)** 
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0009-key-types-change-v34)** 
 
 | [< How to display background](./tips-0002-background) | **Example of implementation of a key types change work** || [Top page >](./) |
 
