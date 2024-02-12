@@ -1,5 +1,8 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v27)** 
 
+[^ Back to All Version List (Security Policy)](./SecurityPolicy)  
+[^ Back to Update Info](./UpdateInfo#-v27-changelog)
+
 [**<- v28**](Changelog-v28) | **v27** | [**v26 ->**](Changelog-v26)  
 (**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av27)** )
 

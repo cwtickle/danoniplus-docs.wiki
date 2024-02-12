@@ -1,5 +1,8 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v33)** 
 
+[^ Back to All Version List (Security Policy)](./SecurityPolicy)  
+[^ Back to Update Info](./UpdateInfo#-v33-changelog)
+
 [**<- v34**](./Changelog-v34) | **v33** | [**v32 ->**](./Changelog-v32)  
 (**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 

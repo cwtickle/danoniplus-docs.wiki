@@ -1,5 +1,8 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-v23)** 
 
+[^ Back to All Version List (Security Policy)](./SecurityPolicy)  
+[^ Back to Update Info](./UpdateInfo#-v23-changelog)
+
 [**<- v24**](Changelog-v24) | **v23** | [**v22 ->**](Changelog-v22)  
 (**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av23)** )
 
