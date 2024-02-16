@@ -30,7 +30,7 @@
 
 ## v35.3.0 ([2024-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.3.0...master#files_bucket)
-- ⭐ Supports combinations of abbreviation designations in custom key definitions. ( PR [#1618](https://github.com/cwtickle/danoniplus/pull/1618) )
+- ⭐ Supports combinations of abbreviation designations in custom key type's definitions. ( PR [#1618](https://github.com/cwtickle/danoniplus/pull/1618) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.3.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.2.1...v35.3.0#files_bucket)
