@@ -267,7 +267,7 @@ The key pattern description for regular key types can be omitted by specifying |
 - See [Overwrite key pattern of regular key types](./tips-0006-keypattern-update) for details.
 
 ### Other abbreviation designations (ver 35.2.1 or later)
-#### posX
+#### `(start number)...(end number)`
 - Automatically generates a string counting up from start to end with the notation `(start number)...(end number)`.
 Decimals can be used for the starting number.
 You can also use `(start number)... (+added number)` will automatically generate a string that counts up from the start to the end plus the added number.
@@ -283,7 +283,7 @@ You can also use `(start number)... (+added number)` will automatically generate
 |pos20=0,1,2,3,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21$0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19|
 ```
 
-#### colorX, shuffleX, stepRtnX
+#### `(target)@:(number of repetitions)`
 - You can repeat the target character with the notation `(target)@:(number of repetitions)`.
 You can also repeat target 1-3 with `(target1!target2!target3)@:(number of repetitions)`.
 
@@ -383,6 +383,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
+|[v35.3.0](Changelog-latest#v3530-2024-02-16)|- Extended abbreviation specification of posX, colorX, shuffleX, stepRtnX to other settings.|
 |[v35.2.1](Changelog-latest#v3521-2024-02-08)|- Added partial key types definitions<br>- Added abbreviation specifications for posX, colorX, shuffleX, stepRtnX.|
 |[v35.1.0](Changelog-latest#v3510-2024-02-03)|- Added partial key display order control (keyGroupOrderX).|
 |[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Wrap position setting (divX) and display position setting (posX) are now supported in relative position notation at the bottom.|
