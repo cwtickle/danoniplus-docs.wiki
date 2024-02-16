@@ -14,9 +14,10 @@
 - Add "keyGroupOrder" as one item in custom key type's definition.
 - Standard implementation of some partial key types definitions for custom key types.
 - Added custom key types abbreviation specification pattern.
+- Supports combinations of abbreviation designations in custom key type's definitions.
 
 ### 💡 Feature Updates
-- [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [**v35.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0) / [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [ID Reference](./IdReferenceIndex)
