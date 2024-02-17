@@ -42,8 +42,8 @@
 -> |pos7n=0,1,2,4,5,6,7$|
 </pre>
 
-## 2. cite another pattern
-### 2-1. `(key number)_(pattern number-1)`
+## 2. Cite another pattern
+### 2-1. `(key type's number)_(pattern number-1)`
 #### Custom-defined variables
 - **All except keyNameX, minWidthX, appendX**.
 
@@ -93,7 +93,7 @@
   ----> Same as |scroll12=Cross::1,1,1,1,-,-,-,-,1,1,1,1/Split::1,1,1,1,1,1,-,-,-,-,-,-$Cross::1,1,1,1,-,-,-,-,1,1,1,1/Split::1,1,1,1,1,1,-,-,-,-,-,-|
 </pre>
 
-### 2-2.`(key-number)_(pattern-number-1)_(group-number-1)`
+### 2-2.`(key type's number)_(pattern number-1)_(group number-1)`
 #### Custom-defined variables
 - colorX, shuffleX, stepRtnX
 
