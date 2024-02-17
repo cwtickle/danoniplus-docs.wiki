@@ -13,22 +13,22 @@
 
 |Configuration name|Description|Default value|
 |----|----|----|
-|keyNameX|key type's name|X|
+|keyNameX|Key type's name|X|
 |minWidthX|Minimum width of target key type|600(px)|
-|charaX|prefix of chart variable|1a,2a,3a, ... |
-|colorX|arrow color group|0,0,0,... (all in the same group)|
-|stepRtnX|angle/AA type|0,0,0,... (all in the same direction)|
-|posX|step zone position|0,1,2,... |
-|divX| fold position|last number of **posX**+1,last number of **posX**+1|
-|blankX|step zone spacing(X coordinate)|55(px)|
-|scaleX|scale the arrow drawing area|1(1x)|
-|shuffleX|shuffle group|0,0,0,... (all in the same group)|
-|scrollX|extended scroll setting|(no extended scroll setting)|
-|assistX|assist key settings|(no additional assist settings)|
+|charaX|Prefix of chart variable|1a,2a,3a, ... |
+|colorX|Arrow color group|0,0,0,... (all in the same group)|
+|stepRtnX|Angle/AA type|0,0,0,... (all in the same direction)|
+|posX|Step zone position|0,1,2,... |
+|divX|Fold position|last number of **posX**+1,last number of **posX**+1|
+|blankX|Step zone spacing(X coordinate)|55(px)|
+|scaleX|Scale the arrow drawing area|1(1x)|
+|shuffleX|Shuffle group|0,0,0,... (all in the same group)|
+|scrollX|Extended scroll setting|(no extended scroll setting)|
+|assistX|Assist key settings|(no additional assist settings)|
 |keyGroupX|Specify where to assign partial key types|0,0,0,... (all in the same group)|
-|keyGroupOrderX|control display order of subkey groups|(display all groups)|
+|keyGroupOrderX|Control display order of subkey groups|(display all groups)|
 |transKeyX|Set another key mode|(no another key mode)
-|keyRetryX|retryKey|BackSpace|
+|keyRetryX|RetryKey|BackSpace|
 |keyTitleBackX|Back to title key|Delete|
 
 ### 1-1. Partially unspecified
