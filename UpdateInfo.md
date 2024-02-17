@@ -25,6 +25,7 @@
 - Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - [Key type's specification](./keys)
 - [Query parameter specification for work URL](./QueryParameter)
+- [Abbreviated notation for custom key type's definitions](./tips-0016-custom-key-abbreviation)
 
 ## ⭐ v34 ([Changelog](./Changelog-v34))
 - Added ability to set lyrics display, background, mask, and style data for each key name and key pattern.
