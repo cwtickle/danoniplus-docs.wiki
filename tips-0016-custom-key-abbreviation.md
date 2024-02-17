@@ -108,6 +108,33 @@
 #### Custom-defined variables
 - keyCtrlX, charaX, stepRtnX
 
+#### Substitution Patterns
+
+|Configuration name|Abbreviated name|Actual deployment name|
+|----|----|----|
+|charaX|4A|left,down,up,right|
+|charaX|4A_x|xleft,xdown,xup,xright　※x: a~z|
+|charaX|3S|left,leftdia,down|
+|charaX|3S_x|xleft,xleftdia,xdown　※x: a~z|
+|charaX|3J|up,rightdia,right|
+|charaX|3J_x|xup,xrightdia,xright　※x: a~z|
+|charaX|7|left,leftdia,down,space,up,rightdia,right|
+|charaX|7_x|xleft,xleftdia,xdown,xspace,xup,xrightdia,xright　※x: a~z|
+|stepRtnX|4A|0,-90,90,180|
+|stepRtnX|3S|0,-45,-90|
+|stepRtnX|3J|90,135,180|
+|stepRtnX|3Z|giko,onigiri,iyo|
+|keyCtrlX|4A|Left,Down,Up,Right|
+|keyCtrlX|4S|S,D,E/R,F|
+|keyCtrlX|4J|J,K,I/O,L|
+|keyCtrlX|4W|W,E,Digit3/Digit4,R|
+|keyCtrlX|4U|U,I,Digit8/Digit9,O|
+|keyCtrlX|4W|W,E,Digit3/Digit4,R|
+|keyCtrlX|3S|S,D,F|
+|keyCtrlX|3J|J,K,L|
+|keyCtrlX|3W|W,E,R|
+|keyCtrlX|3Z|Z,X,C|
+
 #### Usage 1
 - Only charaX can be prefixed with `(partial key type's name)_(prefix)`.
 <pre>
