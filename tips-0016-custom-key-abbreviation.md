@@ -190,11 +190,11 @@
 -> |pos20=0...</b>+3</b>,5...<b>+3<b>,10...<b>+3</b>,b0...<b>+11</b>|
 </pre>
 
-## 5. `(Target)@:(Number of repetitions)`
+## 5. `(Target)@:(Number of iterations)`
 - Can be used to repeat the same specification separated by commas.
 Cannot be used for repetition across key patterns (separated by $).
 
-### 5-1. `(Target)@:(Number of repetitions)`
+### 5-1. `(Target)@:(Number of iterations)`
 #### Custom-defined variables
 - keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX
 
