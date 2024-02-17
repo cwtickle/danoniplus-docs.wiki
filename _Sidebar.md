@@ -54,6 +54,7 @@
 * [Overwrite key pattern of regular key types](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit) 
 * [How to display background](tips-0002-background) [:pencil:](tips-0002-background/_edit) 
 * [Example of implementation of a key types change work](tips-0009-key-types-change) [:pencil:](tips-0009-key-types-change/_edit)
+* [Abbreviated notation for custom key type's definitions](tips-0016-custom-key-abbreviation) [:pencil:](tips-0016-custom-key-abbreviation/_edit)
 
 ## Repository Local Rules
 * [Security Policy](SecurityPolicy) [:pencil:](SecurityPolicy/_edit) 
