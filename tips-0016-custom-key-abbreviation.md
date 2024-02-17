@@ -104,7 +104,7 @@
 -> |stepRtn10=<b>9A_0_0</b>,onigiri|
 </pre>
 
-### 2-3. `(partial key name)_(prefix)`
+### 2-3. `(partial key type's name)_(prefix)`
 #### Custom-defined variables
 - keyCtrlX, charaX, stepRtnX
 
