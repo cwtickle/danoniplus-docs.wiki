@@ -213,7 +213,7 @@ Cannot be used for repetition across key patterns (separated by $).
 |
 </pre>
 
-### 5-2. `(Target 1!Target 2!...!Target N)@:(Number of iterations)`
+### 5-2. `(1st target!2nd target!...!nth target)@:(Number of iterations)`
 #### Custom-defined variables
 - keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX
 
