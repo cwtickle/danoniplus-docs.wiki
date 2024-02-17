@@ -198,4 +198,8 @@ Cannot be used for repetition across key patterns (separated by $).
 -> |stepRtnXX=<b>0!-90!90!180@:3</b>|
 </pre>
 
+## Related pages
+- [Key type's specification](./keys)
+- [How to create a custom key type](./tips-0015-make-custom-key-types)
+
 | [< Example of implementation of a key types change work](./tips-0009-key-types-change) | **Abbreviated notation for custom key type's definitions** || [Top page >](./) |
