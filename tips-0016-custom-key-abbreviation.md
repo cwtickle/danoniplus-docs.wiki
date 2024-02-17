@@ -155,7 +155,7 @@
 -> |stepRtn18=<b>4A</b>,onigiri,<b>4A</b>,<b>3S</b>,<b>3Z</b>,<b>3J</b>|
 </pre>
 
-## 3. Omission of `-1` to `-`
+## 3. Omission of `-1`
 #### Custom-defined variables
 - scrollX
 
