@@ -42,7 +42,7 @@
 -> |pos7n=0,1,2,4,5,6,7$|
 </pre>
 
-## 2. Cite another pattern
+## 2. Diversion of another pattern
 ### 2-1. `(key type's number)_(pattern number-1)`
 #### Custom-defined variables
 - **All except keyNameX, minWidthX, appendX**.
