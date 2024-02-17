@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0009-key-types-change)** 
 
-| [< How to display background](./tips-0002-background) | **Example of implementation of a key types change work** || [Top page >](./) |
+| [< How to display background](./tips-0002-background) | **Example of implementation of a key types change work** | [Abbreviated notation for custom key type's definitions >](./tips-0016-custom-key-abbreviation) |
 
 # Example of implementation of a key types change work
 - Since ver 30, key types change works can be created without using "customJs".
@@ -149,4 +149,4 @@ The arrow object is itself rotated, so it is moved with `translateX` and then ro
 - [Key types change (keych_data)](./dos-e0006-keychData)
 - [keyGroupOrder](./dos-h0092-keyGroupOrder) (◇) - Setting of partial key type groups that can be configured in Key Config
 
-| [< How to display background](./tips-0002-background) | **Example of implementation of a key types change work** || [Top page >](./) |
+| [< How to display background](./tips-0002-background) | **Example of implementation of a key types change work** | [Abbreviated notation for custom key type's definitions >](./tips-0016-custom-key-abbreviation) |
