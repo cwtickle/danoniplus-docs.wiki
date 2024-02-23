@@ -91,23 +91,36 @@
 |<kbd>Tab</kbd>|Go to display setting screen|
 
 ## Display Settings
-<img src="https://user-images.githubusercontent.com/44026291/226278720-e0a28ebb-40d2-4e24-94b5-87f017da2ff1.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c78695b5-c646-4aee-b1b0-8b5d9c404be6" width="70%">
 
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|Display - StepZone|
+|<kbd>Shift</kbd>+<kbd>1</kbd> or <kbd>Num1</kbd>|Display - StepZone (For Extended Settings)|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|Display - Judgment|
+|<kbd>Shift</kbd>+<kbd>2</kbd> or <kbd>Num2</kbd>|Display - Judgment (For Extended Settings)|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|Display - FastSlow|
+|<kbd>Shift</kbd>+<kbd>3</kbd> or <kbd>Num3</kbd>|Display - FastSlow (For Extended Settings)|
 |<kbd>4</kbd> or <kbd>Num4</kbd>|Display - LifeGauge|
+|<kbd>Shift</kbd>+<kbd>4</kbd> or <kbd>Num4</kbd>|Display - LifeGauge (For Extended Settings)|
 |<kbd>5</kbd> or <kbd>Num5</kbd>|Display - Score|
+|<kbd>Shift</kbd>+<kbd>5</kbd> or <kbd>Num5</kbd>|Display - Score (For Extended Settings)|
 |<kbd>6</kbd> or <kbd>Num6</kbd>|Display - MusicInfo|
+|<kbd>Shift</kbd>+<kbd>6</kbd> or <kbd>Num6</kbd>|Display - MusicInfo (For Extended Settings)|
 |<kbd>7</kbd> or <kbd>Num7</kbd>|Display - FilterLine|
-|<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Speed|
+|<kbd>Shift</kbd>+<kbd>7</kbd> or <kbd>Num7</kbd>|Display - FilterLine (For Extended Settings)|
+|<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Velocity|
+|<kbd>Shift</kbd>+<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Velocity (For Extended Settings)|
 |<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Color|
+|<kbd>Shift</kbd>+<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Color (For Extended Settings)|
 |<kbd>0</kbd> or <kbd>Num0</kbd>|Display - Lyrics|
+|<kbd>Shift</kbd>+<kbd>0</kbd> or <kbd>Num0</kbd>|Display - Lyrics (For Extended Settings)|
 |<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Background|
+|<kbd>Shift</kbd>+<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Background (For Extended Settings)|
 |<kbd>-</kbd> or <kbd>Num-</kbd>|Display - ArrowEffect|
+|<kbd>Shift</kbd>+<kbd>-</kbd> or <kbd>Num-</kbd>|Display - ArrowEffect (For Extended Settings)|
 |<kbd>/</kbd> or <kbd>Num/</kbd>|Display - Special|
+|<kbd>Shift</kbd>+<kbd>/</kbd> or <kbd>Num/</kbd>|Display - Special (For Extended Settings)|
 |<kbd>A</kbd>|Appearance (Next item)|
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (Previous item)|
 |<kbd>O</kbd>|Opacity (Next item)|
@@ -175,6 +188,7 @@
 
 |Version|Change details|
 |----|----|
+|[v35.4.0](Changelog-latest#v3540-2024-02-23)|- Added shortcut to expand Display settings.|
 |[v34.6.0](Changelog-v34#v3460-2024-01-07)|- Added shortcut for copying default result data.|
 |[v33.5.0](Changelog-v33#v3350-2023-09-02)|- Implemented a function to display images for SNS posting.|
 |[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Shortcut keys on the play screen are now displayed in the bottom right corner of the play screen when they are different from the normal keys.|
