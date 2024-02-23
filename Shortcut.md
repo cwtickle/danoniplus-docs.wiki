@@ -96,31 +96,31 @@
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|Display - StepZone|
-|<kbd>Shift</kbd>+<kbd>1</kbd> or <kbd>Num1</kbd>|Display - StepZone (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>1</kbd> or <kbd>Num1</kbd>)|Display - StepZone (For Extended Settings)|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|Display - Judgment|
-|<kbd>Shift</kbd>+<kbd>2</kbd> or <kbd>Num2</kbd>|Display - Judgment (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>2</kbd> or <kbd>Num2</kbd>)|Display - Judgment (For Extended Settings)|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|Display - FastSlow|
-|<kbd>Shift</kbd>+<kbd>3</kbd> or <kbd>Num3</kbd>|Display - FastSlow (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>3</kbd> or <kbd>Num3</kbd>)|Display - FastSlow (For Extended Settings)|
 |<kbd>4</kbd> or <kbd>Num4</kbd>|Display - LifeGauge|
-|<kbd>Shift</kbd>+<kbd>4</kbd> or <kbd>Num4</kbd>|Display - LifeGauge (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>4</kbd> or <kbd>Num4</kbd>)|Display - LifeGauge (For Extended Settings)|
 |<kbd>5</kbd> or <kbd>Num5</kbd>|Display - Score|
-|<kbd>Shift</kbd>+<kbd>5</kbd> or <kbd>Num5</kbd>|Display - Score (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>5</kbd> or <kbd>Num5</kbd>)|Display - Score (For Extended Settings)|
 |<kbd>6</kbd> or <kbd>Num6</kbd>|Display - MusicInfo|
-|<kbd>Shift</kbd>+<kbd>6</kbd> or <kbd>Num6</kbd>|Display - MusicInfo (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>)|Display - MusicInfo (For Extended Settings)|
 |<kbd>7</kbd> or <kbd>Num7</kbd>|Display - FilterLine|
-|<kbd>Shift</kbd>+<kbd>7</kbd> or <kbd>Num7</kbd>|Display - FilterLine (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>)|Display - FilterLine (For Extended Settings)|
 |<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Velocity|
-|<kbd>Shift</kbd>+<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Velocity (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>)|Display - Velocity (For Extended Settings)|
 |<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Color|
-|<kbd>Shift</kbd>+<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Color (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>)|Display - Color (For Extended Settings)|
 |<kbd>0</kbd> or <kbd>Num0</kbd>|Display - Lyrics|
-|<kbd>Shift</kbd>+<kbd>0</kbd> or <kbd>Num0</kbd>|Display - Lyrics (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>)|Display - Lyrics (For Extended Settings)|
 |<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Background|
-|<kbd>Shift</kbd>+<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Background (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>)|Display - Background (For Extended Settings)|
 |<kbd>-</kbd> or <kbd>Num-</kbd>|Display - ArrowEffect|
-|<kbd>Shift</kbd>+<kbd>-</kbd> or <kbd>Num-</kbd>|Display - ArrowEffect (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>-</kbd> or <kbd>Num-</kbd>)|Display - ArrowEffect (For Extended Settings)|
 |<kbd>/</kbd> or <kbd>Num/</kbd>|Display - Special|
-|<kbd>Shift</kbd>+<kbd>/</kbd> or <kbd>Num/</kbd>|Display - Special (For Extended Settings)|
+|<kbd>Shift</kbd>+(<kbd>/</kbd> or <kbd>Num/</kbd>)|Display - Special (For Extended Settings)|
 |<kbd>A</kbd>|Appearance (Next item)|
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (Previous item)|
 |<kbd>O</kbd>|Opacity (Next item)|
