@@ -32,6 +32,7 @@ pos<b>11</b>_<b>0</b>
 |keyGroupX_Y|Designation of partial key types assignment destination|Specifies how partial key types (key labels) are assigned to each arrow. Default is all 0 (same group).|
 |keyGroupOrderX_Y|Display order control for partial key groups|Specifies how the key groups defined in keyGroupX are displayed on the key config side. Default is to show all.|
 |transKeyX_Y|Set another key mode|If the specified key pattern is for a different key, specify the name of that key. If it is the same key, it is not specified. If specified, the key specified here will be displayed as additional information on the results screen. Also, high scores and key configurations are not saved while playing in alternate key mode.|
+|flatModeX_Y|Flat mode|If true, the step zone is always flattened. Default is false (no flattening).|
 |keyRetryX_Y|Retry key|Specify the key code of the key on which retries can be performed in the playing shortcut. Default is 8 (BackSpace).|
 |keyTitleBackX_Y|Title-back key|Specify the key code of the key on which the title back can be performed in the playing shortcut. Default is 46 (Delete).|
 
@@ -99,8 +100,8 @@ List of key types to add. Since ver 31.3.1, if there is a key assignment setting
 - This is not normally used for custom key types.  
 - See also "About setting pattern appending for regular key types" below.
 
-### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX
-- Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y and keyGroupOrderX_Y.
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX, flatModeX
+- Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, keyGroupOrderX_Y and flatModeX_Y.
 - If there are multiple key patterns, separate them with "$". 
 - In the case of keyCtrl, the alternate key designations are separated by a slash (/).  
 - In the case of "keyGroup", use a slash (/) to separate partial key types if you want them to belong to more than one subkey type.
@@ -383,7 +384,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
-|[v35.4.0](Changelog-latest#v3540-2024-02-23)|- Changed some abbreviation extension setting specifications for charaX.|
+|[v35.4.0](Changelog-latest#v3540-2024-02-23)|- Added setting (flatModeX) to force flattening of step zones.<br>- Changed some abbreviation extension setting specifications for charaX.|
 |[v35.3.0](Changelog-latest#v3530-2024-02-16)|- Extended abbreviation specification of posX, colorX, shuffleX, stepRtnX to other settings.|
 |[v35.2.1](Changelog-latest#v3521-2024-02-08)|- Added partial key types definitions<br>- Added abbreviation specifications for posX, colorX, shuffleX, stepRtnX.|
 |[v35.1.0](Changelog-latest#v3510-2024-02-03)|- Added partial key display order control (keyGroupOrderX).|
