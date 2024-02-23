@@ -83,6 +83,8 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
+- [ID Reference](./IdReferenceIndex)
+- [Shortcuts](./Shortcut)
 - [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
 - Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - [Key type's specification](./keys)
