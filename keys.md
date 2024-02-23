@@ -266,7 +266,7 @@ The key pattern description for regular key types can be omitted by specifying |
 - For abbreviation specification, specify like `12_0`, `12_1` when copying from an existing pattern, and specify with parentheses like `12_(0)`, `12_(1)` when copying from an added pattern.
 - See [Overwrite key pattern of regular key types](./tips-0006-keypattern-update) for details.
 
-### Other abbreviation designations (ver 35.2.1 or later)
+### Other abbreviation designations (ver 35.4.0 or later)
 #### `(start number)...(end number)`
 - Automatically generates a string counting up from start to end with the notation `(start number)...(end number)`.
 Decimals can be used for the starting number.
@@ -335,7 +335,7 @@ g_keyObj = {
 - Example
 ```
 |keyCtrl9A=4S,Space,4J|     // Same as S, D, E/R, F, Space, J, K, I/O, L
-|chara9A=4A,space,4A_s|     // Same as left, down, up, right, space, sleft, sdown, sup, sright
+|chara9A=4A,space,s>4A|     // Same as left, down, up, right, space, sleft, sdown, sup, sright
 |stepRtn9A=4A,onigiri,4A|   // Same as 0, -90, 90, 180, onigiri, 0, -90, 90, 180
 
 |keyCtrl18=
@@ -358,9 +358,9 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 ```
 
 - `sleft, sleftdia, sdown, sspace, sup, srightdia, sright`
--> `|charaX=7_s|`
+-> `|charaX=s>7_0|`
 - `tleft, tleftdia, tdown, tup, trightdia, tright`
--> `|charaX=3S_t,3J_t|`
+-> `|charaX=t>3S,t>3J|`
 
 ### About illegal characters in custom key types definition
 - There are some settings that cannot be defined due to the implementation of abbreviated specifications.
@@ -383,6 +383,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
+|[v35.4.0](Changelog-latest#v3540-2024-02-23)|- Changed some abbreviation extension setting specifications for charaX.|
 |[v35.3.0](Changelog-latest#v3530-2024-02-16)|- Extended abbreviation specification of posX, colorX, shuffleX, stepRtnX to other settings.|
 |[v35.2.1](Changelog-latest#v3521-2024-02-08)|- Added partial key types definitions<br>- Added abbreviation specifications for posX, colorX, shuffleX, stepRtnX.|
 |[v35.1.0](Changelog-latest#v3510-2024-02-03)|- Added partial key display order control (keyGroupOrderX).|
