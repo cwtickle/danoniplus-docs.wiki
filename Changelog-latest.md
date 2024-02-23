@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v35-changelog)
 
 | **v35** | [**v34 ->**](./Changelog-v34)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
 
 ## 🔃 Files changed (v35)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.3.0/danoni_main.js)|**v35.3.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.2.1/danoni_constants.js)|[v35.2.1](./Changelog-latest#v3521-2024-02-08)|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.1/danoni_main.js)|**v35.4.1**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.1/danoni_constants.js)|**v35.4.1**|
 
 <details>
 <summary>Changed file list before v34</summary>
@@ -27,6 +27,21 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v35.4.1 ([2024-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.1...master#files_bucket)
+- ⭐ Added setting to force flatten step zone to custom key type's definition. ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620) )
+- ⭐ Added "FlatBar" setting to "StepZone" in Display Options. ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620), [#1623](https://github.com/cwtickle/danoniplus/pull/1623) )
+- ⭐ Changed so that if there are step zones on both the top and bottom, a "Flat" line appears on both. ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620) )
+- ⭐ Changed so that the step zone is automatically flattened if the extended scroll name ends in "Flat". ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620) )
+- ⭐ Changed specification of abbreviation in **charaX** of custom key type's definition. ( PR [#1621](https://github.com/cwtickle/danoniplus/pull/1621) )
+- 🛠️ Display options have been expanded to allow more than three choices. ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620) )
+- 🛠️ Changed "Speed" to "Velocity" in display options. ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.4.1)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.3.0...v35.4.1#files_bucket)
+/ ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.4.1)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.4.1/js/lib/danoni_constants.js)
 
 ## v35.3.0 ([2024-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.3.0...master#files_bucket)
