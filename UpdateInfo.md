@@ -15,12 +15,17 @@
 - Standard implementation of some partial key types definitions for custom key types.
 - Added custom key types abbreviation specification pattern.
 - Supports combinations of abbreviation designations in custom key type's definitions.
+- Added setting to force flatten step zone to custom key type's definition.
+- Added "FlatBar" setting to "StepZone" in Display Options.
+- Changed so that if there are step zones on both the top and bottom, a "Flat" line appears on both.
+- Changed so that the step zone is automatically flattened if the extended scroll name ends in "Flat".
 
 ### 💡 Feature Updates
-- [**v35.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0) / [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [**v35.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0) / [**v35.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0) / [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [ID Reference](./IdReferenceIndex)
+- [Shortcuts](./Shortcut)
 - [Common setting file specification](./dos_setting) ( [Maker credits and basic settings](./dos-s0001-makerInfo) )
 - Chart settings specification ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - [Key type's specification](./keys)
