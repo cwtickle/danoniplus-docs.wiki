@@ -179,7 +179,7 @@ A "*" indicates that there are three or more simultaneous presses.
 |Score|Display the current number of judgments|
 |MusicInfo|Display the music credits and current time|
 |FilterLine|Filter border display when using "Hidden+" or "Sudden+"|
-|Speed|Enable mid-shift and individual acceleration|
+|Velocity|Enable mid-shift and individual acceleration|
 |Color|Enable color change|
 |Lyrics|Enable lyrics display|
 |Background|Enable background and mask motion|
