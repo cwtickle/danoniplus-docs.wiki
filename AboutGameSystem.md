@@ -194,9 +194,9 @@ A "*" indicates that there are three or more simultaneous presses.
 |Visible|Everything is visible.|
 |Hidden|Visible up to the first 50%, then disappears.|
 |Sudden|Not visible until first 40%, then visible.|
-|Hidden+|Same as "Hidden", but the visibility of "Hidden" can be adjusted during play.<br>The initial value can be set between 10% and 100%. The "Lock" button disables adjustment of the visible range.|
-|Sudden+|Same as "Sudden", but the visibility of "Sudden" can be adjusted during play.<br>The initial value can be set between 0% and 90%. The "Lock" button disables adjustment of the visible range.|
-|Hid&Sud+|The combination of "Hidden+" and "Sudden+" is displayed.The initial value can be set between 0% and 50%. The "Lock" button disables adjustment of the visible range.|
+|Hidden+|Same as "Hidden", but the visibility of "Hidden" can be adjusted during play. The initial value can be set between 10% and 100%. The "Lock" button disables adjustment of the visible range.|
+|Sudden+|Same as "Sudden", but the visibility of "Sudden" can be adjusted during play. The initial value can be set between 0% and 90%. The "Lock" button disables adjustment of the visible range.|
+|Hid&Sud+|The combination of "Hidden+" and "Sudden+" is displayed. The initial value can be set between 0% and 50%. The "Lock" button disables adjustment of the visible range.|
 
 <img src="https://user-images.githubusercontent.com/44026291/193053461-47c77dc3-4509-4a6e-923f-1f8e1a440b16.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193053721-93c59089-daf0-47ed-9192-3c0ab0b21ff0.png" width="45%">
 
