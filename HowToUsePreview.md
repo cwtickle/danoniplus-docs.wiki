@@ -72,7 +72,7 @@ You can check the release details from the "Release" link next to the selected v
 - As a rule, data saving is not possible. If you load a different chart data from the previous one, the saved data of the previous chart may prevent the startup.  
 Some settings, such as Adjustment, can be changed from "Additional Settings", so please use those settings.  
 If you want to change other settings, you can avoid this problem by writing the settings directly in the custom JS.
-- File upload is not available if you set before ver19.4.0. This is due to the assumption that the site is for verification purposes.
+- If you are using ver19.3.0 or earlier, you will not be able to upload custom CSS or chart files due to lack of functionality.
 - Since versions of ver0 often do not work in the usual way, we have inserted the initial settings in advance on the preview site.
 
 | [< How to make chart overview](./HowtoMake) | **How to use "Dancing☆Onigiri Preview"** | [How to publish your work data on the Web >](./HowToFileUpload) |
