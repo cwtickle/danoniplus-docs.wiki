@@ -6,7 +6,9 @@
 - You can create and debug your chart from [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
 - If you want to publish your work, please refer to [How to publish your work data on the web](./HowToFileUpload).
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/2e7741b6-3a2d-4127-9d31-c1c5d4f26cb8" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/4e382f99-e692-4521-a547-6d396dd64846" width="70%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/a6df82db-bbdb-49c3-bf76-96350974dc7f" width="70%">
 
 ## How to create a chart from the preview site
 ### 1. Create chart data from the editor
@@ -40,11 +42,6 @@ There is no need to press "Send" as it will be loaded when you select the versio
 - Select and paste the chart in the text area to rewrite the text. After this, press "Send" to load the data.
 - Uploaded data will be kept as long as you do not close the screen.  
 However, the data is deleted every day at 6:00 (GMT+9), so basically it cannot be used across days.
-
-### Screen image after loading data
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6758c9af-3646-4297-82d4-c984d0a299e6" width="70%">
-
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/69c5f7cb-ecf7-4842-90fe-9b5b06c93fff" width="70%">
 
 ### 8. Download as file (optional)
 - You can create and download an html file from the created chart data.  
