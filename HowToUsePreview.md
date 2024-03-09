@@ -77,7 +77,7 @@ If you want to change other settings, you can avoid this problem by writing the 
 
 |Update Date|Update Details|
 |----|----|
-|2024-03-09|🛠️ Extended allowed sound file extensions to mp3, ogg, oga, mp4, m4a, aac, flac, js(base64).<br>🛠️ Extended music file limit from 16MB to 64MB.|
+|2024-03-09|🛠️ Extended allowed sound file extensions to mp3, ogg, oga, mp4, m4a, aac, flac, js(base64).<br>🛠️ Extended music file limit from 16MB to 64MB.<br>🛠️ Improved to retain width setting internally in v27.1.0 and later versions.|
 |2024-03-08|⭐ Support for reading "Fauna One", "Merriweather", "Montserrat", "Noto Sans JP", and "Raleway" from [Google Fonts](https://fonts.google.com/).<br>⭐ Changed to be able to save local storage by keymode.<br>🛠️ Changed to erase local storage data by work on each screen reload.<br>🛠️ Changed process so that the latest version is automatically launched from the first access.<br>🛠️ Improved processing to allow editing of text in the chart input area.|
 |2024-03-06|⭐ Support for uploading sound files and custom JS files and specifying initial options (v19.3.0 or earlier).<br>🐞 Fixed an issue that prevents uploading if the sound file name contains "&".|
 |2024-03-02|🛠️ Changed to allow adding a version for testing (x.y.z-a1 format).|
