@@ -57,6 +57,28 @@ You can download the html file containing the chart data from "Download As File"
 <script src="https://cwtickle.github.io/danoniplus/js/danoni_main.js" charset="UTF-8"></script>
 ```
 
+## HTML template specification (embedded chart data format)
+- The HTML template that can be downloaded in 8. above can be replaced.
+- With a few modifications to the HTML files currently in use, HTML can be created from the preview site.
+
+### Example
+- If you put `<<DOS_DATA>>` in the chart description, the part will be replaced with the chart data.
+```html
+<input type="hidden" name="dos" id="dos" value='
+
+<<DOS_DATA>>
+
+'>
+```
+
+### Replacement string
+
+|String|Content to replace|
+|----|----|
+|<<DOS_DATA>>|chart data|
+|<<MUSIC_TITLE>>|Music Name|
+|<<ARTIST_NAME>>|Music provider name|
+
 ## Verify operation with a specific version
 - Basically, it is the same as the above method for creating a chart.
 - After pasting the chart data, select the version you want to verify, and it will run with the target version.  
