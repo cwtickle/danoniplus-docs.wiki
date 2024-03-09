@@ -24,7 +24,8 @@
 - However, the "[musicUrl](./dos-h0011-musicUrl)" setting should be removed from the file.
 
 ### 3. Uploading a music file
-- Upload a music file from the Music File field. Files up to 16 MB can be uploaded.
+- Upload a music file from the Music File field. Files up to 64 MB can be uploaded.  
+Supports mp3, ogg, oga, mp4, m4a, aac, flac, js(base64) files.
 
 ### 4. Upload custom JS/CSS files and common configuration files (optional)
 - If you wish to use your own site-specific settings, you can upload them from the Custom JS file and Custom CSS file fields.
