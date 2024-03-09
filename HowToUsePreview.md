@@ -35,7 +35,7 @@ Supports mp3, ogg, oga, mp4, m4a, aac, flac, js(base64) files.
 - The preview site does not allow local storage of Adjustment, ColorType, or other data.  
 Instead, you can use the settings here to configure the necessary settings in advance. These settings can be changed later.
 
-### 6. Select the target version (first time only)
+### 6. Select the target version (optional)
 - Selecting the version reflected on your site will launch Dancing☆Onigiri in the preview site.
 There is no need to press "Send" as it will be loaded when you select the version.
 
