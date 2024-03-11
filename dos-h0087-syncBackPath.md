@@ -29,7 +29,7 @@ If you want to specify the path to your own work, you can use the current design
 |Image path|Actual image path<br>(syncBackPath=false)|Actual image path<br>(syncBackPath=true)|
 |----|----|----|
 |image001.png|/danoniplus/works/sub/image001.png|/danoniplus/js/image001.png|
-|../img/image002.png|/danoniplus/works/img/image002.png|/danoniplus/img/image001.png|
+|../img/image002.png|/danoniplus/works/img/image002.png|/danoniplus/img/image002.png|
 |(..)image003.png|/danoniplus/works/sub/(..)image003.png|/danoniplus/works/sub/image003.png|
 
 ### Related pages
