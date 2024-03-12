@@ -36,7 +36,8 @@ Instead, you can use the settings here to configure the necessary settings in ad
 - [Common settings file (danoni_setting.js)](./dos_setting) can also be uploaded in the custom JS file.
 
 ### 6. image file upload (optional)
-- If you want to try out image files used for background/mask motion, etc., you can upload them from the Image Files section. Uploading multiple files is supported.
+- If you want to try out image files used for background/mask motion, etc., you can upload them from the Image Files section. Uploading multiple files is supported.  
+Supports png, jpg, jpeg, gif, svg, webp files.
 - On the chart side (background/mask motion), you do not need to be aware of paths. You can directly specify the file name.
 <pre>
 |backtitle_data=
