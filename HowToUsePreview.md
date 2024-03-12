@@ -6,9 +6,9 @@
 - You can create and debug your chart from [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
 - If you want to publish your work, please refer to [How to publish your work data on the web](./HowToFileUpload).
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/4e382f99-e692-4521-a547-6d396dd64846" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/043a165f-77b6-4525-b367-4d06711c5271" width="75%">
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/a6df82db-bbdb-49c3-bf76-96350974dc7f" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/7ba39abe-3485-4b2a-9051-7f642d65fa4f" width="75%">
 
 ## How to create a chart from the preview site
 ### 1. Create chart data from the editor
@@ -56,6 +56,11 @@ You can download the html file containing the chart data from "Download As File"
 ```html
 <script src="https://cwtickle.github.io/danoniplus/js/danoni_main.js" charset="UTF-8"></script>
 ```
+
+### Screen image after loading
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/1667a3c0-c12d-42c7-8629-bd7d4afb3bfc" width="75%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/fb2d8de1-e14c-43ac-9e36-b620fc66b8d6" width="75%">
 
 ## HTML template specification (embedded chart data format)
 - The HTML template that can be downloaded in 8. above can be replaced.
