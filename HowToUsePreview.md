@@ -27,24 +27,36 @@
 - Upload a music file from the Music File field. Files up to 64 MB can be uploaded.  
 Supports mp3, ogg, oga, mp4, m4a, aac, flac, js(base64) files.
 
-### 4. Upload custom JS/CSS files and common configuration files (optional)
-- If you wish to use your own site-specific settings, you can upload them from the Custom JS file and Custom CSS file fields.
-- [Common settings file (danoni_setting.js)](./dos_setting) can also be uploaded in the custom JS file.
-
-### 5. Additional settings (optional)
+### 4. Additional settings (optional)
 - The preview site does not allow local storage of Adjustment, ColorType, or other data.  
 Instead, you can use the settings here to configure the necessary settings in advance. These settings can be changed later.
 
-### 6. Select the target version (optional)
+### 5. Upload custom JS/CSS files and common configuration files (optional)
+- If you wish to use your own site-specific settings, you can upload them from the Custom JS file and Custom CSS file fields.
+- [Common settings file (danoni_setting.js)](./dos_setting) can also be uploaded in the custom JS file.
+
+### 6. image file upload (optional)
+- If you want to try out image files used for background/mask motion, etc., you can upload them from the Image Files section. Uploading multiple files is supported.
+- On the chart side (background/mask motion), you do not need to be aware of paths. You can directly specify the file name.
+<pre>
+|backtitle_data=
+200,0,<b>c.png</b>,,20,20,200,200,0.5,leftToRightFade,120
+200,1,<b>iyo.png</b>,,220,220,200,200,1,spinY,120
+300,0
+320,1,<b>iyo.png</b>,,220,220,200,200,0,leftToRightFade,120
+|
+</pre>
+
+### 7. Select the target version (optional)
 - Selecting the version reflected on your site will launch Dancing☆Onigiri in the preview site.
 There is no need to press "Send" as it will be loaded when you select the version.
 
-### 7. If you want to replace the chart (after the second time)
+### 8. If you want to replace the chart (after the second time)
 - Select and paste the chart in the text area to rewrite the text. After this, press "Send" to load the data.
 - Uploaded data will be kept as long as you do not close the screen.  
 However, the data is deleted every day at 6:00 (GMT+9), so basically it cannot be used across days.
 
-### 8. Download as file (optional)
+### 9. Download as file (optional)
 - You can create and download an html file from the created chart data.  
 You can download the html file containing the chart data from "Download As File".
 - The uploaded file will work if you place it on the "tmp" folder as shown below.
@@ -63,7 +75,7 @@ You can download the html file containing the chart data from "Download As File"
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/fb2d8de1-e14c-43ac-9e36-b620fc66b8d6" width="75%">
 
 ## HTML template specification (embedded chart data format)
-- The HTML template that can be downloaded in 8. above can be replaced.
+- The HTML template that can be downloaded in 9. above can be replaced.
 - With a few modifications to the HTML files currently in use, HTML can be created from the preview site.
 
 ### Example
@@ -104,6 +116,7 @@ If you want to change other settings, you can avoid this problem by writing the 
 
 |Update Date|Update Details|
 |----|----|
+|2024-03-12|⭐ Added support for uploading groups of image files (v19.4.1 or later only)<br>🛠️ Added Cancel button to address problem with canceling uploaded files in Firefox.<br>🛠️ Added Reset button for uploaded files.<br>🐞 Fixed an issue with wrong path for the second and later file names when downloading files.|
 |2024-03-09|⭐ Support for uploading HTML template files (latest version only).<br>🛠️ Extended allowed sound file extensions to mp3, ogg, oga, mp4, m4a, aac, flac, js(base64).<br>🛠️ Extended music file limit from 16MB to 64MB.<br>🛠️ Improved to retain width setting internally in v27.1.0 and later versions.|
 |2024-03-08|⭐ Support for reading "Fauna One", "Merriweather", "Montserrat", "Noto Sans JP", and "Raleway" from [Google Fonts](https://fonts.google.com/).<br>⭐ Changed to be able to save local storage by keymode.<br>🛠️ Changed to erase local storage data by work on each screen reload.<br>🛠️ Changed process so that the latest version is automatically launched from the first access.<br>🛠️ Improved processing to allow editing of text in the chart input area.|
 |2024-03-06|⭐ Support for uploading sound files and custom JS files and specifying initial options (v19.3.0 or earlier).<br>🐞 Fixed an issue that prevents uploading if the sound file name contains "&".|
