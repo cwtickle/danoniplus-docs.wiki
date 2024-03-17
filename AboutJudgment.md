@@ -75,7 +75,11 @@ However, if the timing of the press is within ±2 frames of the previous arrow o
 
 |Version|Change details|
 |----|----|
+|[v35.4.3](Changelog-latest#v3543-2024-03-17)|- Fixed an issue in judging when the end point of a freeze arrow and the beginning point of the next freeze arrow are close to each other.|
+|[v33.1.2](Changelog-v33#v3312-2023-08-14)|- Fixed an issue in judging when the end point of a freeze arrow and the beginning point of the next freeze arrow are close to each other.|
 |[v32.5.0](Changelog-v32#v3250-2023-06-24)|- Implemented excessive miss judgment.|
+|[v29.3.3](Changelog-v29#v2933-2022-12-30)|- Fixed an issue where the starting point judgment of Freeze Arrow was sometimes double judged when the starting point judgment was valid and a late *:( Bad* was issued.|
+|[v29.3.2](Changelog-v29#v2932-2022-12-21)|- Fixed an issue in which the arrow-side judgment was double-counted when the starting point judgment of Freeze Arrow was enabled and NG was issued for the starting point judgment.|
 |[v29.0.1](Changelog-v29#v2901-2022-11-05)|- Changed to count Fast and Slow for the starting point of Freeze Arrow, regardless of the starting point determination.<br>- Extended the judgment range of the starting point of the freeze arrow to the front of the frame.|
 |[v28.5.0](Changelog-v28#v2850-2022-10-29)|- Added an exceptional process to transfer judgment from the previous arrow if the later arrow reaches the step zone before the judgment of the previous arrow is completed.|
 |[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|- Fixed an issue in which the judgment of the normal arrow took precedence over the freeze arrow when a normal arrow and a freeze arrow existed in the same lane with a short interval between them.|
