@@ -30,7 +30,7 @@
 
 ## v34.7.3 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.3/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.3/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.3...support/v34#files_bucket)
-- 🐞 **C)** Fixed an issue with one previous Freeze Arrow decision condition. ( PR [#1627](https://github.com/cwtickle/danoniplus/pull/1627), [#1628](https://github.com/cwtickle/danoniplus/pull/1628) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
+- 🐞 **C)** Fixed an issue where the next freeze arrow would not respond to a key press when the end and start points of the freeze arrow were close to each other. ( PR [#1627](https://github.com/cwtickle/danoniplus/pull/1627), [#1628](https://github.com/cwtickle/danoniplus/pull/1628) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.3)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.2...v34.7.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.3)
