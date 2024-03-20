@@ -13,9 +13,9 @@
 |syncBackPath=true|
 ```
 ### Overview
-Specify whether the image path specified in the background/mask motion should be the current directory specification as specified in customJs and skinType. 
-If specified, the current directory will always be based on "/danoniplus/js/". If the image folder is in a fixed location such as "/danoniplus/img/", there is no need to review the image paths specified for background and mask motion if the path to danoni_main.js is set correctly even if the folder on the work side is moved.
-If you want to specify the path to your own work, you can use the current designation `(..) ` can be used.
+- Specify whether the image path specified in the background/mask motion should be the current directory specification as specified in customJs and skinType. 
+- If specified, the current directory will always be based on "/danoniplus/js/". If the image folder is in a fixed location such as "/danoniplus/img/", there is no need to review the image paths specified for background and mask motion if the path to danoni_main.js is set correctly even if the folder on the work side is moved.
+- If you want to specify the path to your own work, you can use the current designation `(..) ` can be used.
 
 |Value|Default|Description|
 |----|----|----|
