@@ -114,9 +114,7 @@ You can check the release details from the "Release" link next to the selected v
 
 ### Preview Site Constraints
 - If you paste the chart directly, backquotes (`` ` ``) are automatically removed from the chart data to prevent illegal reading. Use `*bkquo*` instead.
-- As a rule, data saving is not possible. If you load a different chart data from the previous one, the saved data of the previous chart may prevent the startup.  
-Some settings, such as Adjustment, can be changed from "Additional Settings", so please use those settings.  
-If you want to change other settings, you can avoid this problem by writing the settings directly in the custom JS.
+- Data saving by work is disabled only for custom key type's settings by work.
 - If you are using ver19.3.0 or earlier, you will not be able to upload custom CSS or chart files due to lack of functionality.
 - Since versions of ver0 often do not work in the usual way, we have inserted the initial settings in advance on the preview site.
 
