@@ -113,6 +113,7 @@ If you want to change other settings, you can avoid this problem by writing the 
 
 |Update Date|Update Details|
 |----|----|
+|2024-03-23|⭐ Support for creating Kirizma, Punching◇Panels (v31.3.1 or later only)|
 |2024-03-20|🛠️ Responsive support, PHP8 support, partially revised layout|
 |2024-03-13|⭐ Support for saving settings except custom key type's definitions for local storage data by work.|
 |2024-03-12|⭐ Added support for uploading groups of image files (v19.4.1 or later only)<br>🛠️ Added Cancel button to address problem with canceling uploaded files in Firefox.<br>🛠️ Added Reset button for uploaded files.<br>🐞 Fixed an issue with wrong path for the second and later file names when downloading files.|
