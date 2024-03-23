@@ -6,9 +6,11 @@
 - You can create and debug your chart from [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
 - If you want to publish your work, please refer to [How to publish your work data on the web](./HowToFileUpload).
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/043a165f-77b6-4525-b367-4d06711c5271" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/e0845266-44cc-4219-ad0a-1f25d5d36554" width="75%">
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/7ba39abe-3485-4b2a-9051-7f642d65fa4f" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d23fe7a1-7c16-4d76-bc5e-9acbd9ec5a3e" width="75%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ff0b042b-0a0c-4a83-b479-568c162e9389" width="75%">
 
 ## How to create a chart from the preview site
 ### 1. Create chart data from the editor
@@ -27,33 +29,16 @@
 - Upload a music file from the Music File field. Files up to 64 MB can be uploaded.  
 Supports mp3, ogg, oga, mp4, m4a, aac, flac, js(base64) files.
 
-### 4. Upload custom JS/CSS files and common configuration files (optional)
-- If you wish to use your own site-specific settings, you can upload them from the Custom JS file and Custom CSS file fields.
-- [Common settings file (danoni_setting.js)](./dos_setting) can also be uploaded in the custom JS file.
-
-### 5. image file upload (optional)
-- If you want to try out image files used for background/mask motion, etc., you can upload them from the Image Files section. Uploading multiple files is supported.  
-Supports png, jpg, jpeg, gif, svg, webp files.
-- On the chart side (background/mask motion), you do not need to be aware of paths. You can directly specify the file name.
-<pre>
-|backtitle_data=
-200,0,<b>c.png</b>,,20,20,200,200,0.5,leftToRightFade,120
-200,1,<b>iyo.png</b>,,220,220,200,200,1,spinY,120
-300,0
-320,1,<b>iyo.png</b>,,220,220,200,200,0,leftToRightFade,120
-|
-</pre>
-
-### 6. Select the target version (optional)
+### 4. Select the target version (optional)
 - Selecting the version reflected on your site will launch Dancing☆Onigiri in the preview site.
 There is no need to press "Send" as it will be loaded when you select the version.
 
-### 7. If you want to replace the chart (after the second time)
+### 5. If you want to replace the chart (after the second time)
 - Select and paste the chart in the text area to rewrite the text. After this, press "Send" to load the data.
 - Uploaded data will be kept as long as you do not close the screen.  
 However, the data is deleted every day at 6:00 (GMT+9), so basically it cannot be used across days.
 
-### 8. Download as file (optional)
+### 6. Download as file (optional)
 - You can create and download an html file from the created chart data.  
 You can download the html file containing the chart data from "Download As File".
 - The uploaded file will work if you place it on the "tmp" folder as shown below.
@@ -67,12 +52,12 @@ You can download the html file containing the chart data from "Download As File"
 ```
 
 ### Screen image after loading
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/1667a3c0-c12d-42c7-8629-bd7d4afb3bfc" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6178c27a-feca-4a29-bca7-c8e2e5fe3f8b" width="75%">
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/fb2d8de1-e14c-43ac-9e36-b620fc66b8d6" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b7ef6fc4-f444-4c04-998f-287b7e39ab08" width="75%">
 
 ## HTML template specification (embedded chart data format)
-- The HTML template that can be downloaded in 8. above can be replaced.
+- The HTML template that can be downloaded in 6. above can be replaced.
 - With a few modifications to the HTML files currently in use, HTML can be created from the preview site.
 
 ### Example
@@ -92,6 +77,32 @@ You can download the html file containing the chart data from "Download As File"
 |<<DOS_DATA>>|chart data|
 |<<MUSIC_TITLE>>|Music Name|
 |<<ARTIST_NAME>>|Music provider name|
+
+## Advanced Settings
+- The following settings are provided to reproduce site-specific settings as much as possible.
+- This will affect the operation of the unit. Note that it may not work in some cases.
+
+### 1. Upload custom JS/CSS files and common configuration files (optional)
+- If you wish to use your own site-specific settings, you can upload them from the Custom JS file and Custom CSS file fields.
+- [Common settings file (danoni_setting.js)](./dos_setting) can also be uploaded in the custom JS file.
+
+### 2. image file upload (optional)
+- If you want to try out image files used for background/mask motion, etc., you can upload them from the Image Files section. Uploading multiple files is supported.  
+Supports png, jpg, jpeg, gif, svg, webp files.
+- On the chart side (background/mask motion), you do not need to be aware of paths. You can directly specify the file name.
+<pre>
+|backtitle_data=
+200,0,<b>c.png</b>,,20,20,200,200,0.5,leftToRightFade,120
+200,1,<b>iyo.png</b>,,220,220,200,200,1,spinY,120
+300,0
+320,1,<b>iyo.png</b>,,220,220,200,200,0,leftToRightFade,120
+|
+</pre>
+
+### 3. Preload Values / Preload JS Files
+- If you are doing any processing before danoni_main.js, this setting may help.
+- In "Preload Values", you can define the individual hidden elements used in each page of the site, separated by commas.
+- Specify files to be loaded before danoni_main.js in "Preload JS Files".
 
 ## Verify operation with a specific version
 - Basically, it is the same as the above method for creating a chart.
@@ -113,7 +124,7 @@ If you want to change other settings, you can avoid this problem by writing the 
 
 |Update Date|Update Details|
 |----|----|
-|2024-03-23|⭐ Support for creating Kirizma, Punching◇Panels (v31.3.1 or later only)|
+|2024-03-23|⭐ Support for creating Kirizma, Punching◇Panels (v31.3.1 or later only)<br>⭐ Added Preload Values / Preload JS Files setting (v19.4.1 or later only)|
 |2024-03-20|🛠️ Responsive support, PHP8 support, partially revised layout|
 |2024-03-13|⭐ Support for saving settings except custom key type's definitions for local storage data by work.|
 |2024-03-12|⭐ Added support for uploading groups of image files (v19.4.1 or later only)<br>🛠️ Added Cancel button to address problem with canceling uploaded files in Firefox.<br>🛠️ Added Reset button for uploaded files.<br>🐞 Fixed an issue with wrong path for the second and later file names when downloading files.|
