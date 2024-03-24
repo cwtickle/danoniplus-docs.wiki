@@ -122,7 +122,7 @@ You can check the release details from the "Release" link next to the selected v
 
 |Update Date|Update Details|
 |----|----|
-|2024-03-24|⭐ Supports automatic escaping of back quotes and single quotes.|
+|2024-03-24|⭐ Supports automatic escaping of back quotes and single quotes.<br>⭐ [Custom key type's definitions listed on this page](./tips-0004-extrakeys) embedded in preview site.|
 |2024-03-23|⭐ Support for creating Kirizma, Punching◇Panels (v31.3.1 or later only)<br>⭐ Added Preload Values / Preload JS Files setting (v19.4.1 or later only)|
 |2024-03-20|🛠️ Responsive support, PHP8 support, partially revised layout|
 |2024-03-13|⭐ Support for saving settings except custom key type's definitions for local storage data by work.|
