@@ -113,7 +113,7 @@ You can check the release details from the "Release" link next to the selected v
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/e6264809-2b1a-4998-a1aa-1306cbf5f255" width="45%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ada4a52-6870-4481-8215-708d580c718c" width="45%">
 
 ### Preview Site Constraints
-- If you paste the chart directly, backquotes (`` ` ``) are automatically replaced by *bkquo*.
+- If you paste the chart directly, backquotes (`` ` ``) are automatically replaced by `*bkquo*`.
 - Data saving by work is disabled only for custom key type's settings by work.
 - If you are using ver19.3.0 or earlier, you will not be able to upload custom CSS or chart files due to lack of functionality.
 - Since versions of ver0 often do not work in the usual way, we have inserted the initial settings in advance on the preview site.
