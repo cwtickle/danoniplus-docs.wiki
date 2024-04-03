@@ -9,14 +9,17 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v32
+- When an object is off-screen in the key config screen, pressing a key does not move it to a visible screen position. -> ( [v35.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1634) )
 - When the end point of a freeze arrow is close to the start point, the next freeze arrow may not respond to a key press. -> ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 
 ## v31
+- When an object is off-screen in the key config screen, pressing a key does not move it to a visible screen position. -> ( [v35.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1634) )
 - When the end point of a freeze arrow is close to the start point, the next freeze arrow may not respond to a key press. -> ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 - Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - "HitPosition" setting is not working. -> ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
+- When an object is off-screen in the key config screen, pressing a key does not move it to a visible screen position. -> ( [v35.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1634) )
 - When the end point of a freeze arrow is close to the start point, the next freeze arrow may not respond to a key press. -> ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 - Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - The URL of the music file reference displayed in the error message is different from the actual URL. -> ( [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1540) )
