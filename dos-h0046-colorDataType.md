@@ -18,8 +18,8 @@ Default is unspecified (empty). Enable past versions with `v6`.
 
 |Value|default|Description|
 |----|----|----|
-|(Unspecified)|*|Current configuration|
-|v6||Enable compatibility settings for previous versions|
+|(Unspecified)|*|Timing of individual color change on freeze arrow hit when step zone is reached.|
+|v6||Make the timing of individual color changes when Freeze Arrow hits the same as during normal Freeze Arrow (compatible with past versions).|
 
 ### Related pages
 - [Color change (acolor_data, color_data)](dos-e0002-colorData) [:pencil:](dos-e0002-colorData/_edit) 
