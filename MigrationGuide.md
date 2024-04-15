@@ -6,6 +6,18 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v35 -> v36
+See the "Files Changed" section of the "Changelog".
+
+### 1. Partial change of old specification due to introduction of new color change specification
+- Starting from ver. 36.0.0, the color change description specification has been updated.
+- The old description method can still be used, but for compatibility purposes, the color change for freeze-arrows (when hit) has been changed so that the entire color change is applied uniformly.
+
+#### 🛠 Corrections
+- While this is basically what was intended, there may be cases where the intended movement is not achieved as a result of the change to the overall color change. If this is the case, please consider modifying the timing or replacing it with the new specification.
+- The new specification (ncolor_data) and the old specification (acolor_data, color_data) can be used together.
+As for the color change in freeze-arrow (at the time of hit), it is possible to avoid the automatic whole color change by changing only the incompatible part to the new specification (ncolor_data).
+
 ## ⭐ v34 -> v35
 See the "Files Changed" section of the "Changelog".
 
