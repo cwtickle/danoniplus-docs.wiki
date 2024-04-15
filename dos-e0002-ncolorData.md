@@ -85,7 +85,7 @@ Example: `Arrow/ArrowShadow`, `Arrow/Frz`.
 
 |Arrow number (conventional)|Logical name|Changed designation method|
 |----|----|----|
-|0～19 or<br>1000～|Arrows (individual)|0～　※1000以降の記述は非対応|
+|0～19 or<br>1000～|Arrows (individual)|0～ \* Descriptions after 1000 are not supported.|
 |20～24|Arrow groups 1-5|g0, g1, g2, g3, g4|
 |30,32,34,36,38|Freeze Arrow Group 1-5 (Normal/Arrow)|g0, g1, g2, g3, g4 + `:Normal`|
 |31,33,35,37,39|Freeze Arrow Group 1-5 (Normal/Bar)|g0, g1, g2, g3, g4 + `:NormalBar`|
