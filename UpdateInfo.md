@@ -7,7 +7,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v35 ([Changelog](./Changelog-latest))
+## ⭐ v35 ([Changelog](./Changelog-v35))
 - Changed specifications to change reference speed according to window size (height) and step zone position.
 - Changed Appearance settings to specify visible range.
 - Added ability to change window size (height) from external parameters.

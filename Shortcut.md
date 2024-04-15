@@ -188,7 +188,7 @@
 
 |Version|Change details|
 |----|----|
-|[v35.4.0](Changelog-latest#v3540-2024-02-23)|- Added shortcut to expand Display settings.|
+|[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added shortcut to expand Display settings.|
 |[v34.6.0](Changelog-v34#v3460-2024-01-07)|- Added shortcut for copying default result data.|
 |[v33.5.0](Changelog-v33#v3350-2023-09-02)|- Implemented a function to display images for SNS posting.|
 |[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Shortcut keys on the play screen are now displayed in the bottom right corner of the play screen when they are different from the normal keys.|

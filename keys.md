@@ -384,10 +384,10 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
-|[v35.4.0](Changelog-latest#v3540-2024-02-23)|- Added setting (flatModeX) to force flattening of step zones.<br>- Changed some abbreviation extension setting specifications for charaX.|
-|[v35.3.0](Changelog-latest#v3530-2024-02-16)|- Extended abbreviation specification of posX, colorX, shuffleX, stepRtnX to other settings.|
-|[v35.2.1](Changelog-latest#v3521-2024-02-08)|- Added partial key types definitions<br>- Added abbreviation specifications for posX, colorX, shuffleX, stepRtnX.|
-|[v35.1.0](Changelog-latest#v3510-2024-02-03)|- Added partial key display order control (keyGroupOrderX).|
+|[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added setting (flatModeX) to force flattening of step zones.<br>- Changed some abbreviation extension setting specifications for charaX.|
+|[v35.3.0](Changelog-v35#v3530-2024-02-16)|- Extended abbreviation specification of posX, colorX, shuffleX, stepRtnX to other settings.|
+|[v35.2.1](Changelog-v35#v3521-2024-02-08)|- Added partial key types definitions<br>- Added abbreviation specifications for posX, colorX, shuffleX, stepRtnX.|
+|[v35.1.0](Changelog-v35#v3510-2024-02-03)|- Added partial key display order control (keyGroupOrderX).|
 |[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Wrap position setting (divX) and display position setting (posX) are now supported in relative position notation at the bottom.|
 |[v32.0.0](Changelog-v32#v3200-2023-05-07)|- Extended code abbreviation names that can be defined in key assignment settings (keyCtrlX).<br>- Corresponds to partial abbreviation in the same pattern.<br>- Support for reverse abbreviation (using `-` instead of `-1`) in extended scroll settings (scrollX)<br>- Supports the abbreviations blankX, scaleX, keyRetryX, keyTitleBackX, and transKeyX.|
 |[v31.4.0](Changelog-v31#v3140-2023-04-08)|- Supported [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviation for key assignment setting (keyCtrlX).|

@@ -75,7 +75,7 @@ However, if the timing of the press is within ±2 frames of the previous arrow o
 
 |Version|Change details|
 |----|----|
-|[v35.4.3](Changelog-latest#v3543-2024-03-17)|- Fixed an issue in judging when the end point of a freeze arrow and the beginning point of the next freeze arrow are close to each other.|
+|[v35.4.3](Changelog-v35#v3543-2024-03-17)|- Fixed an issue in judging when the end point of a freeze arrow and the beginning point of the next freeze arrow are close to each other.|
 |[v33.1.2](Changelog-v33#v3312-2023-08-14)|- Fixed an issue in judging when the end point of a freeze arrow and the beginning point of the next freeze arrow are close to each other.|
 |[v32.5.0](Changelog-v32#v3250-2023-06-24)|- Implemented excessive miss judgment.|
 |[v29.3.3](Changelog-v29#v2933-2022-12-30)|- Fixed an issue where the starting point judgment of Freeze Arrow was sometimes double judged when the starting point judgment was valid and a late *:( Bad* was issued.|

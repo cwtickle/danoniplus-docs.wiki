@@ -41,7 +41,7 @@ The "[heightVariable](./dos-h0100-heightVariable)" in the chart settings or "[g_
 
 |Version|Change details|
 |----|----|
-|[v35.0.0](./Changelog-latest#v3500-2024-01-28)|- Added "h" (height) setting.|
+|[v35.0.0](./Changelog-v35#v3500-2024-01-28)|- Added "h" (height) setting.|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1520-2020-06-13)|- Added "dos", "dosDivide", "dosLock" setting.|
 |[v7.3.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v730-2019-07-20)|- Initial implementation (scoreNo)|
 
