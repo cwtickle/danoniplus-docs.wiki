@@ -11,7 +11,7 @@
 
 <img src="https://user-images.githubusercontent.com/44026291/216042700-40f2361d-615f-4e10-8585-66396267d384.png" width="40%">
 
-### 使い方
+### Usage
 ```
 |ncolor_data=
 200,0...7          ,#ffff99
@@ -56,7 +56,7 @@ One set per line. The existing "color_data" and "acolor_data" are integrated to 
 |g0～g4|Group 1～5|Set the arrow or freeze-arrow group specified by "setColor" from 1 to 5.|
 |all|All objects|Same as when all g0 to g4 are specified.|
 
-### color change target
+### Color change target
 - Only `Arrow` can be omitted when specified singly. (`1/3/5:Arrow` and `1/3/5` have the same meaning)
 - As with arrow numbers, if you want to specify multiple patterns at the same time, separate them with a slash.  
 Example: `Arrow/ArrowShadow`, `Arrow/Frz`.
