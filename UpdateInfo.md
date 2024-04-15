@@ -7,6 +7,17 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v36 ([Changelog](./Changelog-latest))
+- New description format for color change implemented.
+- Supports changes in the fill area of arrows and freeze-arrows in color change (new specification).
+- Supports for individual lane color change of Freeze Arrow in color change (new specification).
+
+### 💡 Feature Updates
+- [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+
+### 📔 Documentation
+- [Color change](./dos-e0002-ncolor_data)
+
 ## ⭐ v35 ([Changelog](./Changelog-v35))
 - Changed specifications to change reference speed according to window size (height) and step zone position.
 - Changed Appearance settings to specify visible range.
