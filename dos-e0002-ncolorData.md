@@ -15,13 +15,13 @@
 ```
 |ncolor_data=
 200,0...7          ,#ffff99
-// Changed to "#ffff99" for arrows 1-7 that appear after frame 200.
+200,-              ,// Changed to "#ffff99" for arrows 1-7 that appear after frame 200.
 300,0...7:frzNormal,#ff9999:#ffff99@radial-gradient
-// Changed the arrow frame and band of the freeze arrow (normal) that appears after 300 frames to a gradation from #ff9999 to #ffff99.
+300,-              ,// Changed the arrow frame and band of the freeze arrow (normal) that appears after 300 frames to a gradation from #ff9999 to #ffff99.
 400,3    :frzShadow,#333333
-// Changed the arrow fill of the freeze arrow that appears after 400 frames to "#333333".
+400,-              ,// Changed the arrow fill of the freeze arrow that appears after 400 frames to "#333333".
 500,1/3/5/7        ,#99ffff,all
-// Arrows 1, 3, 5, and 7 changed simultaneously to "#99ffff" at 500 frame timing (overall color change).
+500,-              ,// Arrows 1, 3, 5, and 7 changed simultaneously to "#99ffff" at 500 frame timing (overall color change).
 |
 
 |ncolor2_data=ncolor_data|  // // The second chart is a copy of the data of the first chart
