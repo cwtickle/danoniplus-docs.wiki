@@ -45,7 +45,7 @@
 
 ### Learn how to add effects, lyrics, and backgrounds to your work
 - [Screen effects specification](dos_effect)
-    - [Speed change](./dos-e0001-speedData) / [Color change](./dos-e0002-colorData) / [Lyrics display](./dos-e0003-wordData)
+    - [Speed change](./dos-e0001-speedData) / [Color change](./dos-e0002-ncolorData) / [Lyrics display](./dos-e0003-wordData)
     - [Background and mask motion](./dos-e0004-animationData) / [Arrow and freeze-arrow motion](./dos-e0005-motionData)
 
 ### Learn about prohibited characters

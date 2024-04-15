@@ -37,7 +37,7 @@ If it is determined to be for light colors, the default value changes to `#11111
 - [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) Initial color setting of arrows (frames) for each color group
 - [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) Initial color settings for freeze-arrows for each color group
 - [backBright](dos-h0081-backBright) [:pencil:](dos-h0081-backBright/_edit) Lightness/darkness status of background
-- [Color change (acolor_data, color_data)](dos-e0002-colorData) [:pencil:](dos-e0002-colorData/_edit) 
+- [Color change (ncolor_data)](dos-e0002-ncolorData) [:pencil:](dos-e0002-ncolorData/_edit) 
 - [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 
 ### Changelog

@@ -2,7 +2,7 @@
 
 [^ Return to Screen effects specification](dos_effect)
 
-| [< Color change](dos-e0002-colorData) | **Lyrics display** | [Background and mask motion >](dos-e0004-animationData) |
+| [< Color change](dos-e0002-ncolorData) | **Lyrics display** | [Background and mask motion >](dos-e0004-animationData) |
 
 ## Lyrics display (word_data)
 ### Overview
@@ -147,4 +147,4 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 |[v1.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.9.0)|- Supports left-align, center-align, and right-align settings.<br>Expanded lyrics display types from 2 to 4.|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
-| [< Color change](dos-e0002-colorData) | **Lyrics display** | [Background and mask motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |
+| [< Color change](dos-e0002-ncolorData) | **Lyrics display** | [Background and mask motion >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |
