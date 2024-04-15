@@ -8,6 +8,9 @@ We will include the information so that you can deal with the situation even in 
 - When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
+## v33
+- (Nothing)
+
 ## v32
 - When an object is off-screen in the key config screen, pressing a key does not move it to a visible screen position. -> ( [v35.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1634) )
 - When the end point of a freeze arrow is close to the start point, the next freeze arrow may not respond to a key press. -> ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1627) )
