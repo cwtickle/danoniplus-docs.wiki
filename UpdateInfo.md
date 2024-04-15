@@ -16,7 +16,7 @@
 - [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
-- [Color change](./dos-e0002-ncolor_data)
+- [Color change](./dos-e0002-ncolorData)
 
 ## ⭐ v35 ([Changelog](./Changelog-v35))
 - Changed specifications to change reference speed according to window size (height) and step zone position.
