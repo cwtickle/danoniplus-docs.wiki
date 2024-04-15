@@ -127,6 +127,7 @@ This control setting can be configured in [chart settings or danoni_setting.js](
 
 |Version|Change details|
 |----|----|
+|[v36.0.0](./Changelog-latest#v3600-2024-04-15)|- Changed to automatically remove tabs, and half-width spaces before and after commas.|
 |[v34.1.0](Changelog-v34#v3410-2023-09-27)|- Changed so that only lyrics displayed with the combination of comma + half-width space can use a normal comma instead of a comma as a separator.|
 |[v34.0.0](Changelog-v34#v3400-2023-09-24)|- Added the ability to combine individual lyrics display settings while referencing data from other charts.<br>- Implemented lyrics display settings by key types and key patterns.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `word_data` name of other chart.|
