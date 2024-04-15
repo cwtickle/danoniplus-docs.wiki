@@ -28,6 +28,9 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## [Warning] Defect information for unsupported versions
+- See [Defect information for unsupported versions#v33](./DeprecatedVersionBugs#v33).
+
 ## v33.7.8 ([2024-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.8))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.8/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.8.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.8/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.8...support/v33#files_bucket)
 - 🐞 **C)** Fixed an issue with key presses not moving to visible screen position when object is off screen in key config screen. ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
