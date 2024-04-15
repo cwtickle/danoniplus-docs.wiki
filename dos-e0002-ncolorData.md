@@ -81,7 +81,8 @@ Example: `Arrow/ArrowShadow`, `Arrow/Frz`.
 - If "all" or "ALL" is entered, it is treated as an overall color change. If not specified, individual color change (applied from the time the arrow appears) will be applied.
 
 ### How to migrate from the existing description
-- The addition of **all** at the time of hit is described for the case of transition from the existing description, and is not necessary when used as the original individual color change.
+- Regarding the addition of "all" on hit, this is a case of transitioning from an existing one.
+It is not necessary if it is to be used as the original individual color change.
 
 |Arrow number (conventional)|Logical name|Changed designation method|
 |----|----|----|
