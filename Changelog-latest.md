@@ -32,7 +32,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.0.0...master#files_bucket)
 - ⭐ New description format for color change implemented. ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638), Issue [#1637](https://github.com/cwtickle/danoniplus/pull/1637) )
 - ⭐ Supports changes in the fill area of arrows and freeze-arrows in color change (new specification). ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638) )
-- ⭐ Supports for individual lane color change of Freeze Arrow in color change (new specification) ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638) )
+- ⭐ Supports for individual lane color change of Freeze Arrow in color change (new specification). ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638) )
 - 🛠️ Changed to automatically remove tabs and spaces before and after the color change (new specification), lyrics display, and background and mask motions. ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.0.0)
