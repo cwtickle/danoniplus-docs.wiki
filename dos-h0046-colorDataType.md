@@ -5,7 +5,8 @@
 | [<- gaugeX](dos-h0022-gaugeX) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
 
 ## colorDataType
-- Color change past compatibility setting
+- Color change past compatibility setting  
+\* This setting is not available since v36.1.0.
 
 ### Usage
 ```
