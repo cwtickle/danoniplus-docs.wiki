@@ -28,6 +28,7 @@ Default is unspecified (empty). Enable past versions with `v6`.
 
 |Version|Change details|
 |----|----|
+|[v36.1.0](./Changelog-latest#v3610-2024-04-18)|- Function discontinued|
 |[v7.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0)|- Initial implementation|
 
 | [<- gaugeX](dos-h0022-gaugeX) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
