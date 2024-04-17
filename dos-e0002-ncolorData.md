@@ -81,8 +81,6 @@ Example: `Arrow/ArrowShadow`, `Arrow/Frz`.
 - If "all" or "ALL" is entered, it is treated as an overall color change. If not specified, individual color change (applied from the time the arrow appears) will be applied.
 
 ### How to migrate from the existing description
-- Regarding the addition of "all" on hit, this is a case of transitioning from an existing one.
-It is not necessary if it is to be used as the original individual color change.
 
 |Arrow number (conventional)|Logical name|Changed designation method|
 |----|----|----|
@@ -90,12 +88,12 @@ It is not necessary if it is to be used as the original individual color change.
 |20～24|Arrow groups 1-5|g0, g1, g2, g3, g4|
 |30,32,34,36,38|Freeze Arrow Group 1-5 (Normal/Arrow)|g0, g1, g2, g3, g4 + `:Normal`|
 |31,33,35,37,39|Freeze Arrow Group 1-5 (Normal/Bar)|g0, g1, g2, g3, g4 + `:NormalBar`|
-|40,42,44,46,48|Freeze Arrow Group 1-5 (Hit/Arrow)|g0, g1, g2, g3, g4 + `:Hit`<br>\* Added **all** (overall color change) to the 4th element|
+|40,42,44,46,48|Freeze Arrow Group 1-5 (Hit/Arrow)|g0, g1, g2, g3, g4 + `:Hit`|
 |41,43,45,47,49|Freeze Arrow Group 1-5 (Hit/Bar)|g0, g1, g2, g3, g4 + `:HitBar`|
 |50～54|Freeze Arrow Group 1-5 (Normal/Arrow and Bar)|g0, g1, g2, g3, g4 + `:FrzNormal`|
-|55～59|Freeze Arrow Group 1-5 (Hit/Arrow and Bar)|g0, g1, g2, g3, g4 + `:FrzHit`<br>\* Added **all** (overall color change) to the 4th element|
+|55～59|Freeze Arrow Group 1-5 (Hit/Arrow and Bar)|g0, g1, g2, g3, g4 + `:FrzHit`|
 |60|All Freeze Arrow (Normal/Arrow and Bar)|`all:FrzNormal`|
-|61|All Freeze Arrow (Hit/Arrow and Bar)|`all:FrzHit`<br>\* Added **all** (overall color change) to the 4th element|
+|61|All Freeze Arrow (Hit/Arrow and Bar)|`all:FrzHit`|
 
 ### Related pages
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
