@@ -13,7 +13,7 @@
 - Supports for individual lane color change of Freeze Arrow in color change (new specification).
 
 ### 💡 Feature Updates
-- [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+- [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
 - [Color change](./dos-e0002-ncolorData)
