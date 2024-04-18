@@ -9,14 +9,20 @@
 ## ⭐ v35 -> v36
 See the "Files Changed" section of the "Changelog".
 
-### 1. Partial change of old specification due to introduction of new color change specification
-- Starting from ver. 36.0.0, the color change description specification has been updated.
-- The old description method can still be used, but for compatibility purposes, the color change for freeze-arrows (when hit) has been changed so that the entire color change is applied uniformly.
+### 1. Introduction of new color change specification (ncolor_data)
+- Starting from ver36.0.0, the description specification of color change has been renewed.
+- The existing color change (acolor_data, color_data) can still be used, but the new function is implemented only for ncolor_data.
 
-#### 🛠 Corrections
-- While this is basically what was intended, there may be cases where the intended movement is not achieved as a result of the change to the overall color change. If this is the case, please consider modifying the timing or replacing it with the new specification.
+#### 🛠 Corrections (optional)
 - The new specification (ncolor_data) and the old specification (acolor_data, color_data) can be used together.
-As for the color change in freeze-arrow (at the time of hit), it is possible to avoid the automatic whole color change by changing only the incompatible part to the new specification (ncolor_data).
+- When replacing [color_change (ncolor_data)](./dos-e0002-ncolorData) page as a reference for replacement.
+
+### 2. Chart setting: elimination of colorDataType (ver 36.1.0 or later)
+- Due to operational problems, colorDataType in the chart settings has been eliminated.  
+If you use it, you may need to change the number of frames for individual color changes on freeze-arrow hits.
+
+#### 🛠 Corrections (optional)
+- |colorDataType=v6| is not available, please revise the number of frames specified for individual color change on freeze arrow hit as necessary.
 
 ## ⭐ v34 -> v35
 See the "Files Changed" section of the "Changelog".
