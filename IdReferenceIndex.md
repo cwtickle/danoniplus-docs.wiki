@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
+- Base Version: [**v36.2.0**](./Changelog-latest#v3620-2024-05-01)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -178,6 +178,46 @@
       - dataArrowInfo2
       - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj)]
         - scDifInfo
+    - detailHighScore - highscore view drawing area
+      - lblHighScore
+      - dataHighScore
+      - lblHIi
+      - lblHIiS
+      - lblHShakin
+      - lblHShakinS
+      - lblHMatari
+      - lblHMatariS
+      - lblHShobon
+      - lblHShobonS
+      - lblHUwan
+      - lblHUwanS
+      - lblHKita
+      - lblHKitaS
+      - lblHIknai
+      - lblHIknaiS
+      - lblHMaxCombo
+      - lblHMaxComboS
+      - lblHFmaxCombo
+      - lblHFmaxComboS
+      - lblHScore
+      - lblHScoreS
+      - lblHFast
+      - lblHFastS
+      - lblHSlow
+      - lblHSlowS
+      - lblHAdj
+      - lblHAdjS
+      - lblHExcessive
+      - lblHExcessiveS
+      - lblHRank
+      - lblHDateTime
+      - lblHMarks
+      - lblHClearLamps
+      - lblHShuffle
+      - lblHAssist
+      - lblHAnother
+      - lnkResetHighScore - Reset button [[lbl.s_resetResult](./obj-v0015-g_lblNameObj)]
+      - lnkHighScore - CopyResult button [[lbl.s_result](./obj-v0015-g_lblNameObj)]
   - difList - Selector for chart selection (right side)
     - dif*N* 
   - difCover - Selector for chart selection (left side)
