@@ -60,6 +60,9 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v36.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [ID Reference](./IdReferenceIndex)
 - [Color change](./dos-e0002-ncolorData)
+- [Local storage specification](./LocalStorage)
 
 | **v36** | [**v35 ->**](./Changelog-v35)   
