@@ -163,6 +163,13 @@ A "*" indicates that there are three or more simultaneous presses.
 
 <img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/04b15153-c17f-42e5-afff-94b9a5e5b747" width="45%">
 
+#### Highscore view
+- Displays details of the high score.
+- The high score by shuffle (Mirror/X-Mirror only), assist (other than AutoPlay:OFF/ALL), and another key mode can be toggled by setting "Shuffle" and "AutoPlay" or by switching key configuration patterns.
+- "CopyResult" copies the high score result to the clipboard.
+- "Reset" clears the currently displayed high score.
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/708c1cad-63f1-46d9-a1e6-ffb6ebc6a75e" width="50%">
 
 ## Display Settings
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/baf1e9ad-dea6-4fb8-a4d6-87616606b74b" width="70%">
