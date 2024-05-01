@@ -17,6 +17,8 @@
 - [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
+- [About game system](./AboutGameSystem)
+- [ID Reference](./IdReferenceIndex)
 - [Color change](./dos-e0002-ncolorData)
 - [Local storage specification](./LocalStorage)
 
