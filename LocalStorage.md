@@ -56,6 +56,19 @@ Data is stored by domain and is not shared across domains.
 |maxCombo|200|Max combos of Arrows in the high score|
 |fmaxCombo|50|Max combos of Freeze Arrows in the high score|
 |score|947000|High score|
+|rankMark|AAA|Rank in the high score|
+|rankColor|#ff6666|Rank color in the high score|
+|fast|30|Number of fast judgments in the high score|
+|slow|22|Number of slow judgments in the high score|
+|adj|0.7|Estimated adjustment timing in the high score|
+|excessive|`---`|Number of excessive judgments in the high score|
+|dateTime|2024/5/1 14:30:00|High score update date and time|
+|playStyle|3.5x, Brake|Configuration options in the high score (for CopyResult)|
+|fullCombo|true|Full combo lamp|
+|perfect||Prefect lamp|
+|allPerfect||All Perfect lamp|
+|clearLamps|Normal, Hard|Clear lamps list|
+|(Custom variables)||Custom variable values at high score (variables set in g_presetObj.resultVals)<br>* Only variables specified in `resultValsView` can be displayed on screen|
 
 ## Localstorage by key types (excluding key types specified in "keyExtraList" defined on chart side)
 - Key: danonicw-Nk (N is the number of keys)
@@ -77,6 +90,7 @@ Data is stored by domain and is not shared across domains.
 
 |Version|Change details|
 |----|----|
+|[v36.2.0](./Changelog-latest#v3620-2024-05-01)|- Added Fast/Slow, rank, etc. information to highscores.|
 |[v31.5.0](./Changelog-v31#v3150-2023-04-16)|- Added a key type and Mirror enable/disable setting for another key mode to the highscores management keys.|
 |[v31.0.0](./Changelog-v31#v3100-2023-03-20)|- Automatic saving of HitPosition to local storage by work is implemented.|
 |[v28.2.1](./Changelog-v28#v2821-2022-10-05)|- Stop saving Display settings from local storage by work.|
