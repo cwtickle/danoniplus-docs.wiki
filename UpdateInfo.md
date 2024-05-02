@@ -18,6 +18,7 @@
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - [Color change](./dos-e0002-ncolorData)
 - [Local storage specification](./LocalStorage)
