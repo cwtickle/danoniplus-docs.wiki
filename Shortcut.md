@@ -55,8 +55,10 @@
 |<kbd>1</kbd> or <kbd>Num1</kbd>|View chart density graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|View difficulty calculated value|
-|<kbd>Q</kbd>|Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> screen non-display)|
+|<kbd>4</kbd> or <kbd>Num4</kbd>|View highscore|
+|<kbd>Q</kbd>|Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> screen non-display)|
 |<kbd>P</kbd>|Output charts detail data|
+|<kbd>C</kbd>|Copy the highscore result to the clipboard|
 |<kbd>Z</kbd>|Switch with or without save|
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|Go to the key config screen|
@@ -84,8 +86,10 @@
 |<kbd>1</kbd> or <kbd>Num1</kbd>|View chart density graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|View difficulty calculated value|
-|<kbd>Q</kbd>|Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> screen non-display)|
+|<kbd>4</kbd> or <kbd>Num4</kbd>|View highscore|
+|<kbd>Q</kbd>|Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> screen non-display)|
 |<kbd>P</kbd>|Output charts detail data|
+|<kbd>C</kbd>|Copy the highscore result to the clipboard|
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|Go to the key config screen|
 |<kbd>Tab</kbd>|Go to display setting screen|
@@ -188,6 +192,7 @@
 
 |Version|Change details|
 |----|----|
+|[v36.2.0](Changelog-latest#v3620-2024-05-01)|- Added shortcut to display high score and copy high score to clipboard.|
 |[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added shortcut to expand Display settings.|
 |[v34.6.0](Changelog-v34#v3460-2024-01-07)|- Added shortcut for copying default result data.|
 |[v33.5.0](Changelog-v33#v3350-2023-09-02)|- Implemented a function to display images for SNS posting.|
