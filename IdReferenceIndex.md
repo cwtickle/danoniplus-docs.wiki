@@ -182,8 +182,6 @@
       - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj)]
         - scDifInfo
     - detailHighScore - highscore view drawing area
-      - lblHighScore
-      - dataHighScore
       - lblHIi
       - lblHIiS
       - lblHShakin
