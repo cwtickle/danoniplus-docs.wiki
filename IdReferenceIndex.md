@@ -36,7 +36,7 @@
 ## Setup screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/0a1ba4d0-a729-4630-90d3-53e2e5c308df" width="100%">  
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/3ce1cb51-b823-4fe6-adde-6a4447415fe5" width="100%">
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/46fbddd2-a3a0-4be6-964e-94705102afab" width="60%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/df9a60ff-c38d-407d-885f-3a04ca071b67" width="65%">
 
 - divBack
 - lblTitle
@@ -144,6 +144,8 @@
       - scDensityG
     - lnkToolDifG - Button to toggle chart level display
       - scToolDifG
+    - lnkHighScoreG - Button to toggle highscore display
+      - scHighScoreG
     - detailSpeed - graph area for speed variation
       - graphSpeed
       - lblspeedS [[lbl.s_speed](obj-v0015-g_lblNameObj)]
