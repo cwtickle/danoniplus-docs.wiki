@@ -141,29 +141,29 @@ You can also check the amount of deviation by checking the "Estimated Adj" item 
 ### Volume
 - Set the in-game volume.
 
-### Chart Details
+## Chart Details
 - Displays detailed chart information.
 
-#### Chart density graph
+### Chart density graph
 - Displays how much variation there is in density when the chart is divided by time.
 The higher the bar in this bar graph, the higher the density of the notes.
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/a0c757b0-8a49-46fc-aeed-bbdc9c2017f7" width="45%">
 
-#### Velocity change graph
+### Velocity change graph
 - Displays the trend of speed change over time.  
 Red represents "overall acceleration in a given frame" and yellow represents "individual arrow acceleration".
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/a16421c8-74d7-4b59-a782-a039fb4ffafc" width="45%">
 
-#### Difficulty level
+### Difficulty level
 - The difficulty (level) of the chart is indicated by a number from the chart information. 
 A "*" indicates that there are three or more simultaneous presses.
 - From "CopyData", you can copy the difficulty status of all charts to the clipboard.
 
 <img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/04b15153-c17f-42e5-afff-94b9a5e5b747" width="45%">
 
-#### Highscore view
+### Highscore view
 - Displays details of the high score.
 - The high score by shuffle (Mirror/X-Mirror only), assist (other than AutoPlay:OFF/ALL), and another key mode can be toggled by setting "Shuffle" and "AutoPlay" or by switching key configuration patterns.
 - "CopyResult" copies the high score result to the clipboard.
