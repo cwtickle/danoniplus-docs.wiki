@@ -12,9 +12,11 @@
 - Supports changes in the fill area of arrows and freeze-arrows in color change (new specification).
 - Supports for individual lane color change of Freeze Arrow in color change (new specification).
 - High score display is implemented on the chart details screen.
+- Expanded the number of color groups from 5 to 10, and implemented the ability to reset colors set in the color picker.
+- Number of shuffle groups that can be temporarily changed changed from 10 to 20.
 
 ### 💡 Feature Updates
-- [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+- [**v36.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0) / [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
