@@ -93,5 +93,6 @@
 - [ID Reference](./IdReferenceIndex)
 - [Color change](./dos-e0002-ncolorData)
 - [Local storage specification](./LocalStorage)
+- Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) )
 
 | **v36** | [**v35 ->**](./Changelog-v35)   
