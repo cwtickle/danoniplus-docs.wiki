@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v36.2.0**](./Changelog-latest#v3620-2024-05-01)
+- Base Version: [**v36.3.1**](./Changelog-latest#v3631-2024-05-09)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -350,9 +350,11 @@
 - lnkStepRtnGroupL
 - lnkStepRtnGroupR
 - colorPickSprite
+  - lnkColorR
+  - lnkColorCopy
   - lblPickArrow
   - lblPickFrz
-  - lnkColorCopy
+  - lnkColorReset
   - pickarrow*N*
   - pickarrowShadow*N*
   - pickfrz*N*
