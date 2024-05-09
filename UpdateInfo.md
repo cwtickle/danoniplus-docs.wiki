@@ -24,6 +24,7 @@
 - [ID Reference](./IdReferenceIndex)
 - [Color change](./dos-e0002-ncolorData)
 - [Local storage specification](./LocalStorage)
+- Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) )
 
 ## ⭐ v35 ([Changelog](./Changelog-v35))
 - Changed specifications to change reference speed according to window size (height) and step zone position.
