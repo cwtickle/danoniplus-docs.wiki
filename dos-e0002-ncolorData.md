@@ -53,8 +53,8 @@ One set per line. The existing "color_data" and "acolor_data" are integrated to 
 |Arrow Number|Logical name|Description|
 |----|----|----|
 |0-|Arrows (individual)|Specifies how many arrows or freeze-arrows are in the step zone when arranged in left-to-right and top-to-bottom order. Starts at 0. Used to apply arrows individually. Pattern 0 for each key is the standard. Other patterns are automatically selected in the source.|
-|g0～g4|Group 1～5|Set the arrow or freeze-arrow group specified by "setColor" from 1 to 5.|
-|all|All objects|Same as when all g0 to g4 are specified.|
+|g0～g9|Group 1～10|Set the arrow or freeze-arrow group specified by "setColor" from 1 to 10.|
+|all|All objects|Same as when all g0 to g9 are specified.|
 
 ### Color change target
 - Only `Arrow` can be omitted when specified singly. (`1/3/5:Arrow` and `1/3/5` have the same meaning)
