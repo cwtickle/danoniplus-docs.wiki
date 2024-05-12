@@ -298,7 +298,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 |Version|Change details|
 |----|----|
-|[v36.4.0](./Changelog-latest#v3640-2024-05-12)|- Add keyconfig ColorGr./ShuffleGr./StepRtnGr. colors. (`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x``--keyconfig-stepRtnGr-x`)|
+|[v36.4.0](./Changelog-latest#v3640-2024-05-12)|- Add keyconfig ColorGr./ShuffleGr./StepRtnGr. colors. (`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x`, `--keyconfig-stepRtnGr-x`)|
 |[v34.5.1](./Changelog-v34#v3451-2023-11-05)|- Added colors (`--settings-maxArrowCnts-x`, `--settings-minArrowCnts-x`) for maximum and minimum number of arrows by lane in chart detail screen (DifLevel).|
 |[v33.2.0](./Changelog-v33#v3320-2023-08-20)|- Added overall screen border setting (`--back-border-x`).|
 |[v33.1.1](./Changelog-v33#v3311-2023-08-04)|- The gradient designation has been dropped in the notation of the judgment system.|
