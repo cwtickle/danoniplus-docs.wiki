@@ -16,7 +16,7 @@
 - Number of shuffle groups that can be temporarily changed changed from 10 to 20.
 
 ### 💡 Feature Updates
-- [**v36.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0) / [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+- [v36.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0) / [**v36.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0) / [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
