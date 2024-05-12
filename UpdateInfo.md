@@ -23,6 +23,7 @@
 - [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - [Color change](./dos-e0002-ncolorData)
+- [CSS skin specification](./AboutSkin)
 - [Local storage specification](./LocalStorage)
 - Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) )
 
