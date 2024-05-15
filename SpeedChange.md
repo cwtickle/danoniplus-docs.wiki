@@ -7,8 +7,8 @@
 
 |No|Name|Usage|Overview|
 |----|----|----|----|
-|1|Overall gear shift|[speed_data](dos-e0001-speedData)|Change the velocity of the arrow and freeze arrow on the screen.|
-|2|Individual acceleration|[boost_data](dos-e0001-speedData)|Change the speed from the arrow and freeze arrow that is judged after the specified frame. The speed of arrows before that time remains the same.|
+|1|Overall gear shift|[speed_data](dos-e0001-speedData)|Change the velocity of the arrow and freeze arrow on the screen. Setting the speed to zero will cause it to stop, and setting it to a negative value will cause it to run in reverse.|
+|2|Individual acceleration|[boost_data](dos-e0001-speedData)|Change the speed from the arrow and freeze arrow that is judged after the specified frame. The speed of arrows before that time remains the same. It is also known as overtaking acceleration, since an arrow coming from behind may overtake the arrow in front.|
 |3|Motion option<br>(Boost/Hi-Boost/Brake)|Motion<br>from Settings|The entire trajectory of the arrow and freeze arrow is subjected to a motion of acceleration and deceleration.|
 
 ## Formula to move in 1 frame
@@ -35,6 +35,7 @@ Internally, `g_workObj.motionOnFrames` manages the amount of movement per frame.
 |----|----|
 |[v28.4.0](./Changelog-v28#v2840-2022-10-20)|- Changed the formula for orbit addition in Motion option from Settings.<br>- Added "Hi-Boost" setting to Motion option from Settings.|
 |[v23.1.1](./Changelog-v23#v2311-2021-09-17)|- Changed the formula for orbit addition in "Boost" of Motion option from Settings.|
+|[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Eliminate distinction between “speed_data” and “speed_change".|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.0)|- initial implementation|
 
 | [< Audio Specification](./Audio) | **Velocity change &amp; Motions** | [Judgment specification >](./AboutJudgment) |
