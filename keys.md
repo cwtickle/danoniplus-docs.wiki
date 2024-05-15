@@ -12,6 +12,7 @@ pos<b>11</b>_<b>0</b>
 </pre>
 
 - Multiple patterns can be associated with the same key type. Each pattern can be set individually, as if each were an independent key type.
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ee66d83-1783-4a55-972d-f1ee5b79d875" width="70%">
 
 |Settings|Meaning|Details|
 |----|----|----|
