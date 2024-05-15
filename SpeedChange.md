@@ -11,6 +11,9 @@
 |2|Individual acceleration|[boost_data](dos-e0001-speedData)|Change the speed from the arrow and freeze arrow that is judged after the specified frame. The speed of arrows before that time remains the same. It is also known as overtaking acceleration, since an arrow coming from behind may overtake the arrow in front.|
 |3|Motion option<br>(Boost/Hi-Boost/Brake)|Motion<br>from Settings|The entire trajectory of the arrow and freeze arrow is subjected to a motion of acceleration and deceleration.|
 
+- The overall speed change and individual acceleration status can be checked on the velocity change graph.
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/a0d1f09a-cc7a-41ab-a17a-7ee3fc0f6fd6" width="50%">
+
 ## Formula to move in 1 frame
 - ((initial speed from Settings) x (1: Overall gear shift) x (2: Individual acceleration) + (3: Motion from Settings (size)) x (3: Motion from Settings (direction))
 
