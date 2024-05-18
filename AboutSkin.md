@@ -256,6 +256,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--button-bg-sns|.button_Tweet|background||
 |--button-colorHover-sns-x|.button_Tweet:hover|color|for hover|
 |--button-bgHover-sns|.button_Tweet:hover|background|for hover|
+|--button-bgHover-discord|.button_Discord:hover|background|for hover (Discord link only)|
 
 ### Button (for ON/OFF switch button)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6f6b6135-b863-4ba4-89bd-3024bdcae8fa" width="50%">
@@ -298,7 +299,8 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 |Version|Change details|
 |----|----|
-|[v36.4.0](./Changelog-latest#v3640-2024-05-12)|- Add keyconfig ColorGr./ShuffleGr./StepRtnGr. colors. (`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x`, `--keyconfig-stepRtnGr-x`)|
+|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|- Added color (`--button-bgHover-discord`) when hovering Discord links.|
+|[v36.4.0](./Changelog-latest#v3640-2024-05-12)|- Added keyconfig ColorGr./ShuffleGr./StepRtnGr. colors. (`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x`, `--keyconfig-stepRtnGr-x`)|
 |[v34.5.1](./Changelog-v34#v3451-2023-11-05)|- Added colors (`--settings-maxArrowCnts-x`, `--settings-minArrowCnts-x`) for maximum and minimum number of arrows by lane in chart detail screen (DifLevel).|
 |[v33.2.0](./Changelog-v33#v3320-2023-08-20)|- Added overall screen border setting (`--back-border-x`).|
 |[v33.1.1](./Changelog-v33#v3311-2023-08-04)|- The gradient designation has been dropped in the notation of the judgment system.|
