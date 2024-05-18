@@ -178,8 +178,8 @@
 |<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>C</kbd>|Copy the result to the clipboard (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
 |<kbd>Shift</kbd>+<kbd>C</kbd>|Copy the result (Default Format) to the clipboard|
-|<kbd>T</kbd>|Post the results to Twitter|
-|<kbd>G</kbd>|Post the results to Gitter (link only)|
+|<kbd>X</kbd>|Post the results to X (Twitter)|
+|<kbd>D</kbd>|Post the results to Discord server (link only)|
 |<kbd>P</kbd>|Create the result as an image for SNS posting and copy it to the clipboard|
 |<kbd>Shift</kbd>+<kbd>P</kbd>|Display images for SNS posting (can be copied)|
 |<kbd>Backspace</kbd>|Play again (<kbd>Delete</kbd> in MacOS, iPad)|
@@ -192,6 +192,7 @@
 
 |Version|Change details|
 |----|----|
+|[v36.4.1](Changelog-latest#v3641-2024-05-18)|- Changed shortcut key for Twitter post from "T" to "X".<br>- Changed Gitter link to Discord link.<br>- Changed shortcut key for Discord link from "G" to "D".|
 |[v36.2.0](Changelog-latest#v3620-2024-05-01)|- Added shortcut to display high score and copy high score to clipboard.|
 |[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added shortcut to expand Display settings.|
 |[v34.6.0](Changelog-v34#v3460-2024-01-07)|- Added shortcut for copying default result data.|
