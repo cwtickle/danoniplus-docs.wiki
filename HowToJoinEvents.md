@@ -49,7 +49,7 @@ Comment　
 - Please refer to [How to publish your work data on the web](./HowToFileUpload).
 
 #### Notes.
-- <u><b>DO NOT</b> post the uploaded URL</u> to social networking sites such as Twitter or Discord.
+- <u><b>DO NOT</b> post the uploaded URL</u> to social networking sites such as X (Twitter) or Discord.
 
 ### 7. Work submission
 - Follow the submission requirements of the event and submit your work prior to the submission deadline.
