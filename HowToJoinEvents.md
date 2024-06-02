@@ -53,7 +53,7 @@ Comment　
 
 ### 7. Work submission
 - Follow the submission requirements of the event and submit your work prior to the submission deadline.
-- The template to be used at the Multi-Key Festival will be used as a reference for the description.  
+- The template to be used at the V-Keys Festival will be used as a reference for the description.  
 (This may not always be the case, so please check the event page)
 
 ```
