@@ -90,6 +90,8 @@
 |Random+|Rearrange the sequences randomly for each lane regardless of the group.|
 |S-Random|Arrange the sequences randomly for each group by arrows.|
 |S-Random+|Arrange the sequences randomly regardless of the groups and arrows individually.|
+|Scatter|Rearrange the sequences by groups and arrows individually so that arrows and freeze arrows are scattered.|
+|Scatter+|Rearrange the sequences so that the arrows/freeze arrows are scattered on the arrows individually, regardless of the group.|
 
 ### AutoPlay
 - Set whether some or all key types are assisted or not. High score is not saved during full auto play.
