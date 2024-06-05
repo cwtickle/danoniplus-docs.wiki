@@ -14,9 +14,10 @@
 - High score display is implemented on the chart details screen.
 - Expanded the number of color groups from 5 to 10, and implemented the ability to reset colors set in the color picker.
 - Number of shuffle groups that can be temporarily changed changed from 10 to 20.
+- Added S-Random setting (Scatter/Scatter+) with scatter arrows and freeze arrows to shuffle settings.
 
 ### 💡 Feature Updates
-- [v36.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0) / [**v36.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0) / [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+- [**v36.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.5.0) / [v36.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0) / [**v36.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0) / [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
