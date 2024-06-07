@@ -171,7 +171,7 @@
 
 ## Result
 - Only the results screen is activated after a 2-second wait time.  
-<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/f42897d8-e5f9-4cca-aebf-6938c00393c4" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/678de674-9276-419f-8323-7ec1168cf749" width="70%">
 
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
