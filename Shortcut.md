@@ -139,7 +139,7 @@
 |<kbd>Tab</kbd>|Go to display setting screen|
 
 ## KeyConfig
-<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/5ca98f40-2872-4276-aa27-83d1a3110d88" width="70%">
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/87c50b21-b018-4b30-9c7d-554ca71c3468" width="70%">
 
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
