@@ -11,7 +11,7 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.2/danoni_main.js)|**v35.5.2**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.1/danoni_constants.js)|**v35.5.1**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.1/danoni_constants.js)|[v35.5.1](./Changelog-v35#v3551-2024-05-18)|
 
 <details>
 <summary>Changed file list before v34</summary>
