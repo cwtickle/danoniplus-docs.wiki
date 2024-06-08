@@ -13,7 +13,7 @@
 - Supports for individual lane color change of Freeze Arrow in color change (new specification).
 - High score display is implemented on the chart details screen.
 - Expanded the number of color groups from 5 to 10, and implemented the ability to reset colors set in the color picker.
-- Number of shuffle groups that can be temporarily changed changed from 10 to 20.
+- Changed the number of shuffle groups that can be temporarily changed from 10 (fixed) to automatically determined for each keytype.
 - Added S-Random setting (Scatter/Scatter+) with scatter arrows and freeze arrows to shuffle settings.
 
 ### 💡 Feature Updates
