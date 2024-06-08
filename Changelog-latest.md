@@ -30,7 +30,7 @@
 
 ## v36.6.0 ([2024-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.0...master#files_bucket)
-- ⭐ Changed the maximum number of shuffle groups to be changed for each keytypes. ( PR [#1672](https://github.com/cwtickle/danoniplus/pull/1672) )
+- ⭐ Changed the maximum number of shuffle groups to be changed for each keytype. ( PR [#1672](https://github.com/cwtickle/danoniplus/pull/1672) )
 - 🛠️ Changed Mirror or X-Mirror high score storage conditions and added related messages. ( PR [#1672](https://github.com/cwtickle/danoniplus/pull/1672) )
 - 🛠️ Changed the notation of the chart name when a different shuffle group is specified when using shuffle setting. ( PR [#1672](https://github.com/cwtickle/danoniplus/pull/1672) )
 - 🛠️ Change of URL for X post. ( PR [#1671](https://github.com/cwtickle/danoniplus/pull/1671) )
