@@ -52,7 +52,7 @@ By not including the canvas element, the background div element (divBack) will b
 </div>
 ```
 
-### 3. how to display background using chart data (back_data)
+### 3. How to display background using chart data (back_data)
 - This method is used when you want to display the background only on the main screen.  
 In this example, we create a new "background" folder and place a background image named "back123.png" in it.
 ```
