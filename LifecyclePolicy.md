@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/LifecyclePolicy)** 
 
+| [< Versioning Policy](./VersioningPolicy) | **Lifecycle Policy** || [Top page >](./) |
+
 # Lifecycle Policy
 - The life cycle of each version in Dancing☆Onigiri (CW Edition) is as follows.    
 In principle, we plan to fix bugs until the major version is raised three times.
@@ -21,3 +23,5 @@ In principle, we plan to fix bugs until the major version is raised three times.
 
 ## Notes
 - This information may be revised without notice depending on the frequency of future updates.
+
+| [< Versioning Policy](./VersioningPolicy) | **Lifecycle Policy** || [Top page >](./) |
