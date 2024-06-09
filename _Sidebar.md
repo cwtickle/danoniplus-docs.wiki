@@ -21,6 +21,7 @@
 * [Migration Guide](MigrationGuide) [:pencil:](MigrationGuide/_edit)
 * [Update Info](UpdateInfo) [:pencil:](UpdateInfo/_edit)
 * [Defect information for unsupported versions](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
+* [Security Policy](SecurityPolicy) [:pencil:](SecurityPolicy/_edit) 
 * [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
 
 ## Specification (for creators)
@@ -57,6 +58,8 @@
 * [Abbreviated notation for custom key type's definitions](tips-0016-custom-key-abbreviation) [:pencil:](tips-0016-custom-key-abbreviation/_edit)
 
 ## Repository Local Rules
-* [Security Policy](SecurityPolicy) [:pencil:](SecurityPolicy/_edit) 
+* [Branches Policy](BranchesPolicy) [:pencil:](BranchesPolicy/_edit) 
+* [Versioning Policy](VersioningPolicy) [:pencil:](VersioningPolicy/_edit) 
+* [Lifecycle Policy](LifecyclePolicy) [:pencil:](LifecyclePolicy/_edit) 
 
 ## Others
