@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0016-custom-key-abbreviation)** 
 
-| [< Example of implementation of a key types change work](./tips-0009-key-types-change) | **Abbreviated notation for custom key type's definitions** || [Top page >](./) |
+| [< Example of implementation of a key types change work](./tips-0009-key-types-change) | **Abbreviated notation for custom key type's definitions** || [Branches Policy >](./BranchesPolicy) |
 
 # Abbreviated notation for custom key type's definitions
 - Custom key type's definitions will reflect correctly if defined correctly, but there is an abbreviated notation to avoid writing the same definition over and over again.
@@ -244,4 +244,4 @@ Cannot be used for repetition across key patterns (separated by $).
 - [Key type's specification](./keys)
 - [How to create a custom key type](./tips-0015-make-custom-key-types)
 
-| [< Example of implementation of a key types change work](./tips-0009-key-types-change) | **Abbreviated notation for custom key type's definitions** || [Top page >](./) |
+| [< Example of implementation of a key types change work](./tips-0009-key-types-change) | **Abbreviated notation for custom key type's definitions** || [Branches Policy >](./BranchesPolicy) |
