@@ -41,6 +41,7 @@ This setting is for chart settings only and cannot be used in danoni_setting.js.
 - [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) Availability of another key mode
 - [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) Custom Gauge Settings
 - [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) Gauge Setting Details
+- [excessiveJdgUse](dos-h0093-excessiveJdgUse) [:pencil:](dos-h0093-excessiveJdgUse/_edit) Excessive miss judgment setting
 - [Common settings](dos_setting) &gt; [Option Enable](dos-s0006-settingUse)
 
 ### Changelog
