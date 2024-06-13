@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-0011-original-reverse)** 
 
+| [< Example of implementation of a key types change work](./tips-0009-key-types-change) | **Set your own Reverse with custom key types** | [Abbreviated notation for custom key type's definitions >](./tips-0016-custom-key-abbreviation) |
+
 # Set your own Reverse with custom key types
 - Normally, the Reverse setting reverses the default scroll direction, but some custom key types may not want to do so.
 
@@ -22,3 +24,5 @@
 ## Related pages
 - [Key types' specification](./keys)
 - [Custom key types template](./tips-0004-extrakeys)
+
+| [< Example of implementation of a key types change work](./tips-0009-key-types-change) | **Set your own Reverse with custom key types** | [Abbreviated notation for custom key type's definitions >](./tips-0016-custom-key-abbreviation) |
