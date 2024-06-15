@@ -6,7 +6,7 @@
 | **v37** | [**v36 ->**](./Changelog-v35)  
 (**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
-## 🔃 Files changed (v36)
+## 🔃 Files changed (v37)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
@@ -14,7 +14,7 @@
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.0.0/danoni_constants.js)|**v37.0.0**|
 
 <details>
-<summary>Changed file list before v35</summary>
+<summary>Changed file list before v36</summary>
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
