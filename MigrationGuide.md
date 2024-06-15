@@ -15,8 +15,6 @@ See the "Files Changed" section of the "Changelog".
 
 #### 🛠 Corrections (optional)
 - If possible, consider migrating to a new function.
-  - [Successor function added in v10](./UpdateInfo-v10) / 
-[Successor functions added in v17](./MigrationGuide)
 - If you want to continue to use functions for past compatibility, please migrate only the functions you use to Custom JS.
 
 ## ⭐ v35 -> v36
