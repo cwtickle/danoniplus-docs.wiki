@@ -192,8 +192,8 @@
 
 |Version|Change details|
 |----|----|
-|[v36.4.1](Changelog-latest#v3641-2024-05-18)|- Changed shortcut key for Twitter post from "T" to "X".<br>- Changed Gitter link to Discord link.<br>- Changed shortcut key for Discord link from "G" to "D".|
-|[v36.2.0](Changelog-latest#v3620-2024-05-01)|- Added shortcut to display high score and copy high score to clipboard.|
+|[v36.4.1](Changelog-v36#v3641-2024-05-18)|- Changed shortcut key for Twitter post from "T" to "X".<br>- Changed Gitter link to Discord link.<br>- Changed shortcut key for Discord link from "G" to "D".|
+|[v36.2.0](Changelog-v36#v3620-2024-05-01)|- Added shortcut to display high score and copy high score to clipboard.|
 |[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added shortcut to expand Display settings.|
 |[v34.6.0](Changelog-v34#v3460-2024-01-07)|- Added shortcut for copying default result data.|
 |[v33.5.0](Changelog-v33#v3350-2023-09-02)|- Implemented a function to display images for SNS posting.|

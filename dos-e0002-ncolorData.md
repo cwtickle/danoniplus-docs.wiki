@@ -104,7 +104,7 @@ Example: `Arrow/ArrowShadow`, `Arrow/Frz`.
 
 |Version|Change details|
 |----|----|
-|[v36.3.1](./Changelog-latest#v3631-2024-05-09)|- Expanded arrow number "all" to accommodate groups 1-50.|
-|[v36.0.0](./Changelog-latest#v3600-2024-04-15)|- Initial implementation (ncolor_data)|
+|[v36.3.1](./Changelog-v36#v3631-2024-05-09)|- Expanded arrow number "all" to accommodate groups 1-50.|
+|[v36.0.0](./Changelog-v36#v3600-2024-04-15)|- Initial implementation (ncolor_data)|
 
 | [< Speed change](dos-e0001-speedData) | **Color change** | [Lyrics display >](dos-e0003-wordData) |

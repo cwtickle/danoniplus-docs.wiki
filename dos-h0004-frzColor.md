@@ -57,7 +57,7 @@ If not specified, the value of "frzColor" is used as before.
 
 |Version|Change details|
 |----|----|
-|[v36.3.0](./Changelog-latest#v3630-2024-05-08)|- Extended to specify up to 10 sets.|
+|[v36.3.0](./Changelog-v36#v3630-2024-05-08)|- Extended to specify up to 10 sets.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `frzColor` name of other chart.|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|- Supports individual settings for the second and subsequent charts (when splitting chart files and variable chart numbering)|

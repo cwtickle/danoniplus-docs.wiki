@@ -7,7 +7,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v36 ([Changelog](./Changelog-latest))
+## ⭐ v36 ([Changelog](./Changelog-v36))
 - New description format for color change implemented.
 - Supports changes in the fill area of arrows and freeze-arrows in color change (new specification).
 - Supports for individual lane color change of Freeze Arrow in color change (new specification).

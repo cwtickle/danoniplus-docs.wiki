@@ -90,7 +90,7 @@ Data is stored by domain and is not shared across domains.
 
 |Version|Change details|
 |----|----|
-|[v36.2.0](./Changelog-latest#v3620-2024-05-01)|- Added Fast/Slow, rank, etc. information to highscores.|
+|[v36.2.0](./Changelog-v36#v3620-2024-05-01)|- Added Fast/Slow, rank, etc. information to highscores.|
 |[v31.5.0](./Changelog-v31#v3150-2023-04-16)|- Added a key type and Mirror enable/disable setting for another key mode to the highscores management keys.|
 |[v31.0.0](./Changelog-v31#v3100-2023-03-20)|- Automatic saving of HitPosition to local storage by work is implemented.|
 |[v28.2.1](./Changelog-v28#v2821-2022-10-05)|- Stop saving Display settings from local storage by work.|
