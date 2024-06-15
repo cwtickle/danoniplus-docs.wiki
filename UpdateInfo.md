@@ -7,6 +7,15 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v37 ([Changelog](./Changelog-v37))
+- Implemented the ability to have multiple key types coexist at the same time with key types change (keych_data).
+
+### 💡 Feature Updates
+- [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
+
+### 📔 Documentation
+- [Key types change (keych_data)](./dos-e0006-keychData)
+
 ## ⭐ v36 ([Changelog](./Changelog-v36))
 - New description format for color change implemented.
 - Supports changes in the fill area of arrows and freeze-arrows in color change (new specification).
