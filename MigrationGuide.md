@@ -13,7 +13,7 @@ See the "Files Changed" section of the "Changelog".
 - Starting from ver37.0.0, `danoni_legacy_function.js`, a set of functions for past compatibility, has been removed.
 - Since these functions are for v16 or earlier (most of them are v9 or earlier), they do not affect you if you started using them after v16 or later.
 
-#### 🛠 Corrections (optional)
+#### 🛠 Corrections
 - If possible, consider migrating to a new function.
 - If you want to continue to use functions for past compatibility, please migrate only the functions you use to Custom JS.
 
@@ -24,7 +24,7 @@ See the "Files Changed" section of the "Changelog".
 - Starting from ver36.0.0, the description specification of color change has been renewed.
 - The existing color change (acolor_data, color_data) can still be used, but the new function is implemented only for ncolor_data.
 
-#### 🛠 Corrections (optional)
+#### 🛠 Corrections
 - The new specification (ncolor_data) and the old specification (acolor_data, color_data) can be used together.
 - When replacing [color_change (ncolor_data)](./dos-e0002-ncolorData) page as a reference for replacement.
 
@@ -32,7 +32,7 @@ See the "Files Changed" section of the "Changelog".
 - Due to operational problems, colorDataType in the chart settings has been eliminated.  
 If you use it, you may need to change the number of frames for individual color changes on freeze-arrow hits.
 
-#### 🛠 Corrections (optional)
+#### 🛠 Corrections
 - |colorDataType=v6| is not available, please revise the number of frames specified for individual color change on freeze arrow hit as necessary.
 
 ## ⭐ v34 -> v35
