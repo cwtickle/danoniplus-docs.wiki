@@ -32,7 +32,8 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v37.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.1.0...master#files_bucket)
 - ⭐ Assign a shortcut key to the Lock button in Appearance settings. ( PR [#1684](https://github.com/cwtickle/danoniplus/pull/1684) )
 - ⭐ Changed to indicate the minimum/maximum change in the velocity change graph. ( PR [#1684](https://github.com/cwtickle/danoniplus/pull/1685) )
-- 🛠️ Adjusted the position of the music selection window and the display width of the velocity change graph. ( PR [#1685](https://github.com/cwtickle/danoniplus/pull/1685) )
+- 🛠️ Adjusted the position of the chart 
+ selection window and the display width of the velocity change graph. ( PR [#1685](https://github.com/cwtickle/danoniplus/pull/1685) )
 - 🐞 **C)** Fixed an issue where the average velocity change (AvgO, AvgB) display sometimes appeared higher than expected. ( PR [#1685](https://github.com/cwtickle/danoniplus/pull/1685) ) <- :boom: [**v32.2.0**](./Changelog-v32#v3220-2023-05-21)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.1.0)
