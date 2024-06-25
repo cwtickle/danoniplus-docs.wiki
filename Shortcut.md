@@ -127,6 +127,7 @@
 |<kbd>Shift</kbd>+(<kbd>/</kbd> or <kbd>Num/</kbd>)|Display - Special (For Extended Settings)|
 |<kbd>A</kbd>|Appearance (Next item)|
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (Previous item)|
+|<kbd>L</kbd>|Lock button for Appearance (Hidden+/Sudden+/Hid&Sud+)|
 |<kbd>O</kbd>|Opacity (Next item)|
 |<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (Previous item)|
 |<kbd>B</kbd>|HitPosition (Next item, every 1px)|
@@ -192,6 +193,7 @@
 
 |Version|Change details|
 |----|----|
+|[v37.1.0](Changelog-latest#v3710-2024-06-25)|- Added shortcut keys for the Lock button in Appearance.|
 |[v36.4.1](Changelog-v36#v3641-2024-05-18)|- Changed shortcut key for Twitter post from "T" to "X".<br>- Changed Gitter link to Discord link.<br>- Changed shortcut key for Discord link from "G" to "D".|
 |[v36.2.0](Changelog-v36#v3620-2024-05-01)|- Added shortcut to display high score and copy high score to clipboard.|
 |[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added shortcut to expand Display settings.|
