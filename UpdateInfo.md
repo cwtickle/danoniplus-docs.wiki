@@ -9,11 +9,14 @@
 
 ## ⭐ v37 ([Changelog](./Changelog-v37))
 - Implemented the ability to have multiple key types coexist at the same time with key types change (keych_data).
+- Assign a shortcut key to the Lock button in Appearance settings. 
+- Changed to indicate the minimum/maximum change in the velocity change graph.
 
 ### 💡 Feature Updates
-- [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
+- [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
 
 ### 📔 Documentation
+- [Shortcuts](./Shortcut)
 - [Key types change (keych_data)](./dos-e0006-keychData)
 
 ## ⭐ v36 ([Changelog](./Changelog-v36))
