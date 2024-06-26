@@ -12,7 +12,7 @@
 |3|Motion option<br>(Boost/Hi-Boost/Brake)|Motion<br>from Settings|The entire trajectory of the arrow and freeze arrow is subjected to a motion of acceleration and deceleration.|
 
 - The overall speed change and individual acceleration status can be checked on the velocity change graph.
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/a0d1f09a-cc7a-41ab-a17a-7ee3fc0f6fd6" width="50%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/dd43764c-c240-4a79-924c-9f370987d41f" width="50%">
 
 ## Formula to move in 1 frame
 - ((initial speed from Settings) x (1: Overall gear shift) x (2: Individual acceleration) + (3: Motion from Settings (size)) x (3: Motion from Settings (direction))
