@@ -1,4 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus-docs/wiki/SpeedChange)** 
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/SpeedChange)** 
 
 | [< Audio Specification](./Audio) | **Velocity change &amp; Motions** | [Judgment specification >](./AboutJudgment) |
 
