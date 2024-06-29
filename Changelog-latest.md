@@ -79,6 +79,7 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/91fc2d75-9317-411d-92ac-361873d2a58d" width="60%">
 
 ## 📔 Documentation
+- [Shortcuts](./Shortcut)
 - [Key types change (keych_data)](./dos-e0006-keychData)
 
 | **v37** | [**v36 ->**](./Changelog-v36)   
