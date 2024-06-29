@@ -39,6 +39,8 @@
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.1.0...v37.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.2.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v37.2.0/js/lib/danoni_constants.js)
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ff2b480f-c68e-4861-b8f5-1c3a52b7985f" width="50%">
+
 ## v37.1.0 ([2024-06-25](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v37.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.1.0...master#files_bucket)
 - ⭐ Assign a shortcut key to the Lock button in Appearance settings. ( PR [#1684](https://github.com/cwtickle/danoniplus/pull/1684) )
@@ -50,6 +52,8 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.1.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.0.1...v37.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.1.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v37.1.0/js/lib/danoni_constants.js)<br>❤️ apoi, MFV2 ( @MFV2 )
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/4201ea71-ae66-48e1-ac94-dd1a5dd1a4bf" width="50%">
 
 ## v37.0.1 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v37.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.0.1...master#files_bucket)
