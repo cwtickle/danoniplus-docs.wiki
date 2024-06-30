@@ -4,14 +4,15 @@
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
 | **v37** | [**v36 ->**](./Changelog-v36)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.0/danoni_main.js)|**v37.2.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.0/danoni_constants.js)|**v37.2.0**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.js)|**v37.2.1**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.0/danoni_constants.js)|[v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0)|
+|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)|**v37.2.1**|
 
 <details>
 <summary>Changed file list before v36</summary>
@@ -19,7 +20,6 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js/lib|danoni_localbinary.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
-|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_main.css)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
 |/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
 
@@ -27,6 +27,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v37.2.1 ([2024-06-30](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v37.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.2.1...master#files_bucket)
+- 🛠️ Restore vendor prefix compatibility settings for mask, background-clip. ( PR [#1689](https://github.com/cwtickle/danoniplus/pull/1689) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.2.1)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.2.0...v37.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.2.1)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.2.1/js/danoni_main.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v37.2.1/css/danoni_main.css)
 
 ## v37.2.0 ([2024-06-29](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v37.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.2.0...master#files_bucket)
