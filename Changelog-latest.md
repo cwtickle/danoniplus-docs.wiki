@@ -97,5 +97,6 @@
 ## 📔 Documentation
 - [Shortcuts](./Shortcut)
 - [Key types change (keych_data)](./dos-e0006-keychData)
+- [Velocity change & Motions](./SpeedChange)
 
 | **v37** | [**v36 ->**](./Changelog-v36)   
