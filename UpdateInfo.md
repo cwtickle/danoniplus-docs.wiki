@@ -12,6 +12,7 @@
 - Assign a shortcut key to the Lock button in Appearance settings. 
 - Changed to indicate the minimum/maximum change in the velocity change graph.
 - Changed Adjustment setting width to expand and contract according to the playbackRate value.
+- Arrows and freeze arrows can now be generated separately even when the generation timing is the same but the Y coordinate is different.
 
 ### 💡 Feature Updates
 - [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
@@ -19,6 +20,7 @@
 ### 📔 Documentation
 - [Shortcuts](./Shortcut)
 - [Key types change (keych_data)](./dos-e0006-keychData)
+- [Velocity change & Motions](./SpeedChange)
 
 ## ⭐ v36 ([Changelog](./Changelog-v36))
 - New description format for color change implemented.
