@@ -14,7 +14,7 @@
 - Changed Adjustment setting width to expand and contract according to the playbackRate value.
 
 ### 💡 Feature Updates
-- [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
+- [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
 
 ### 📔 Documentation
 - [Shortcuts](./Shortcut)
