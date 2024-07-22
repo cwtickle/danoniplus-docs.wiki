@@ -17,6 +17,46 @@ See the "Files Changed" section of the "Changelog".
 - If possible, consider migrating to a new function.
 - If you want to continue to use functions for past compatibility, please migrate only the functions you use to Custom JS.
 
+### 2. Elimination of unused constants
+- Starting from ver37.0.0, a group of constants that have been unused since v31.3.0 have been removed.
+- The new constants are `g_limitObj` and `g_graphColorObj`.
+
+#### 🛠 Corrections
+- If necessary, migrate from constants to object variables.
+- Alternatively, you can redefine the original constants on the customjs side (this is easier for the time being).
+
+|Old constants|New object variables|
+|----|----|
+|C_BTN_HEIGHT|g_limitObj.btnHeight|
+|C_LBL_BTNSIZE|g_limitObj.btnSiz|
+|C_LNK_HEIGHT|g_limitObj.lnkHeight|
+|C_LBL_LNKSIZE|g_limitObj.lnkSiz|
+|C_LEN_SETLBL_LEFT|g_limitObj.setLblLeft|
+|C_LEN_SETLBL_WIDTH|g_limitObj.setLblWidth|
+|C_LEN_SETLBL_HEIGHT|g_limitObj.setLblHeight|
+|C_SIZ_SETLBL|g_limitObj.setLblSiz|
+|C_LEN_SETMINI_WIDTH|g_limitObj.setMiniWidth|
+|C_SIZ_SETMINI|g_limitObj.setMiniSiz|
+|C_LEN_DIFSELECTOR_WIDTH|g_limitObj.difSelectorWidth|
+|C_SIZ_DIFSELECTOR|g_limitObj.difSelectorSiz|
+|C_LEN_DIFCOVER_WIDTH|g_limitObj.difCoverWidth|
+|C_LEN_JDGCHARA_WIDTH|g_limitObj.jdgCharaWidth|
+|C_LEN_JDGCHARA_HEIGHT|g_limitObj.jdgCharaHeight|
+|C_SIZ_JDGCHARA|g_limitObj.jdgCharaSiz|
+|C_LEN_JDGCNTS_WIDTH|g_limitObj.jdgCntsWidth|
+|C_LEN_JDGCNTS_HEIGHT|g_limitObj.jdgCntsHeight|
+|C_SIZ_JDGCNTS|g_limitObj.jdgCntsSiz|
+|C_LEN_GRAPH_WIDTH|g_limitObj.graphWidth|
+|C_LEN_GRAPH_HEIGHT|g_limitObj.graphHeight|
+|C_LBL_TITLESIZE|g_limitObj.titleSiz|
+|C_SIZ_MAIN|g_limitObj.mainSiz|
+|C_SIZ_MUSIC_TITLE|g_limitObj.musicTitleSiz|
+|C_CLR_SPEEDGRAPH_SPEED|g_graphColorObj.speed|
+|C_CLR_SPEEDGRAPH_BOOST|g_graphColorObj.boost|
+|C_CLR_DENSITY_MAX|g_graphColorObj.max|
+|C_CLR_DENSITY_DEFAULT|g_graphColorObj.default|
+|C_LEN_DENSITY_DIVISION|g_limitObj.densityDivision|
+
 ## ⭐ v35 -> v36
 See the "Files Changed" section of the "Changelog".
 
