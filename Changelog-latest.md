@@ -123,6 +123,7 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/91fc2d75-9317-411d-92ac-361873d2a58d" width="60%">
 
 ## 📔 Documentation
+- [About game system](./AboutGameSystem)
 - [Shortcuts](./Shortcut)
 - [Key types change (keych_data)](./dos-e0006-keychData)
 - [Velocity change & Motions](./SpeedChange)
