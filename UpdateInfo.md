@@ -20,6 +20,7 @@
 - [v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0) / [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
 
 ### 📔 Documentation
+- [About game system](./AboutGameSystem)
 - [Shortcuts](./Shortcut)
 - [Key types change (keych_data)](./dos-e0006-keychData)
 - [Velocity change & Motions](./SpeedChange)
