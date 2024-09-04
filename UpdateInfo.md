@@ -7,7 +7,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v37 ([Changelog](./Changelog-v37))
+## ⭐ v37 ([Changelog](./Changelog-latest))
 - Implemented the ability to have multiple key types coexist at the same time with key types change (keych_data).
 - Assign a shortcut key to the Lock button in Appearance settings. 
 - Changed to indicate the minimum/maximum change in the velocity change graph.
