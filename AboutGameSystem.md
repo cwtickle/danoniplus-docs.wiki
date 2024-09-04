@@ -247,7 +247,7 @@ Positive values change the position to the front side, and negative values chang
 
 #### Availability of shuffle, color and shape group change functions by key types
 
-|Parameter|11, 11L, 15A, 15Bkey|9Akey|9Bkey|11ikey|17key|Others|
+|Parameter|11, 11L, 15A, 15Bkey|9Akey|9B, 13key|11ikey|17key|Others|
 |----|----|----|----|----|----|----|
 |ShuffleGr.|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:||
 |ColorGr.||:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||
