@@ -16,6 +16,7 @@ Please refer to the chart settings: [settingUse](dos-h0035-settingUse) and [disp
 g_presetObj.settingUse = {
 	motion: `true`,
 	scroll: `true`,
+	reverse: `true`,
 	shuffle: `true`,
 	autoPlay: `true`,
 	gauge: `true`,
@@ -42,6 +43,7 @@ g_presetObj.settingUse = {
 
 |Version|Change details|
 |----|----|
+|[v37.5.0](Changelog-latest#v3750-2024-09-04)|- Added reverse setting for option activation settings (g_presetObj.settingUse).|
 |[v32.5.0](Changelog-v32#v3250-2023-06-24)|- Added Excessive miss judgment setting for option activation settings (g_presetObj.settingUse).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetSettingUse -> g_presetObj.settingUse|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Default OFF and enable/disable settings are implemented for the Display option of the option enable setting (g_presetSettingUse).|
