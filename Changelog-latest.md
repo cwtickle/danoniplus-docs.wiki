@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
 | **v37** | [**v36 ->**](./Changelog-v36)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.5.0/danoni_main.js)|**v37.5.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.5.0/danoni_constants.js)|**v37.5.0**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.6.0/danoni_main.js)|**v37.6.0**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.5.0/danoni_constants.js)|[v37.5.0](./Changelog-latest#v3750-2024-09-04)|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)|[v37.2.1](./Changelog-latest#v3721-2024-06-30)|
 
 <details>
@@ -27,6 +27,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v37.6.0 ([2024-09-11](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v37.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.6.0...master#files_bucket)
+- ⭐ Added setting to change unit name for custom key types. ( PR [#1702](https://github.com/cwtickle/danoniplus/pull/1702) )
+- ⭐ Escape character support for "keyNameX". ( PR [#1702](https://github.com/cwtickle/danoniplus/pull/1702) )
+- 🛠️ Changed key filter names in the chart selection list so that key names and key unit names take "keyNameX" into account. ( PR [#1702](https://github.com/cwtickle/danoniplus/pull/1702) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.6.0)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.5.0...v37.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.6.0)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.6.0/js/danoni_main.js)
 
 ## v37.5.0 ([2024-09-04](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v37.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.5.0...master#files_bucket)
