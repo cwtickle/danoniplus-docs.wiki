@@ -15,14 +15,16 @@
 - Arrows and freeze arrows can now be generated separately even when the generation timing is the same but the Y coordinate is different.
 - Added color groups to 9Akey and 13key.
 - Implemented the ability to limit reverse settings.
+- Added setting to change unit name for custom key types.
 
 ### 💡 Feature Updates
-- [v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0) / [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
+- [v37.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.0) / [v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0) / [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
 
 ### 📔 Documentation
 - [About game system](./AboutGameSystem)
 - [Shortcuts](./Shortcut)
 - [Key types change (keych_data)](./dos-e0006-keychData)
+- [Key type's specification](./keys)
 - [Velocity change & Motions](./SpeedChange)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
 
