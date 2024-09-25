@@ -11,6 +11,7 @@ In addition, there is a possibility that other problems other than those listed 
 ## v33
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - String replacement process does not work correctly if `$&` character is included in the string replacement process. -> ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
+- The legend of the average velocity change (AvgO, AvgB) sometimes appears higher than expected. ⇒ ( [v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1685) )
 - Auto-reverse of lyrics display does not work when reverse. -> ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
 - Fill color of start arrow disappears when dummy freeze arrow is hit. -> ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 - When changing the "HitPosition" in Hudden+/Sudden+, the bar for filtering and the position where it is actually hidden are not aligned. -> ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
@@ -18,6 +19,7 @@ In addition, there is a possibility that other problems other than those listed 
 ## v32
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - String replacement process does not work correctly if `$&` character is included in the string replacement process. -> ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
+- The legend of the average velocity change (AvgO, AvgB) sometimes appears higher than expected. ⇒ ( [v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1685) )
 - Auto-reverse of lyrics display does not work when reverse. -> ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
 - Fill color of start arrow disappears when dummy freeze arrow is hit. -> ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 - When changing the "HitPosition" in Hudden+/Sudden+, the bar for filtering and the position where it is actually hidden are not aligned. -> ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
