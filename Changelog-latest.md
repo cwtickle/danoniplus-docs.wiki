@@ -37,7 +37,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.8.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v37.8.0/js/lib/danoni_constants.js)
 
 ## v37.7.1 ([2024-10-28](https://github.com/cwtickle/danoniplus/releases/tag/v37.7.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v37.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.7.0/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.7.1...support/v37#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v37.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.7.1/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.7.1...support/v37#files_bucket)
 - 🐞 Fixed an issue in which the color change target was not reflected correctly when the arrow type was omitted in the color change (ncolor_data). ( PR [#1714](https://github.com/cwtickle/danoniplus/pull/1714) ) <- :boom: [**v37.4.0**](./Changelog-latest#v3740-2024-08-14)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.7.1)
