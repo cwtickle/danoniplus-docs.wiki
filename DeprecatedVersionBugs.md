@@ -8,6 +8,9 @@ We will include the information so that you can deal with the situation even in 
 - When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
+## v35
+- (Nothing)
+
 ## v33
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - String replacement process does not work correctly if `$&` character is included in the string replacement process. -> ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
@@ -47,6 +50,9 @@ In addition, there is a possibility that other problems other than those listed 
 - Error if undefined search target to exclude while using wordStockForceDel, backStockForceDel or maskStockForceDel. -> ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - Key type change does not reflect adjustment or playbackRate. -> ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4) / [Fix](https://github.com/cwtickle/danoniplus/pull/1534) )
 - When the end point of a freeze-arrow and the start point of the next freeze-arrow are close, if the former freeze-arrow is judged NG in the window, the latter freeze-arrows may not respond. -> ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
+
+## v29
+- (Nothing)
 
 ## v28
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
