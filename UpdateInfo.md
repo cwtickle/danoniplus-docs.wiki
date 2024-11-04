@@ -8,6 +8,14 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v38 ([Changelog](./Changelog-latest))
+
+- Changed so that formulas can be used in the gauge setting section.
+
+### 💡 Feature Updates
+
+- [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
+
 ## ⭐ v37 ([Changelog](./Changelog-v37))
 
 - Implemented the ability to have multiple key types coexist at the same time with key types change (keych_data).
