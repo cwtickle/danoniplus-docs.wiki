@@ -6,11 +6,14 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v37 -> v38
+See the "Files Changed" section of the "Changelog".
+
 ## ⭐ v36 -> v37
 See the "Files Changed" section of the "Changelog".
 
-### 1. abolition of `danoni_legacy_function.js
-- Starting from ver37.0.0, `danoni_legacy_function.js`, a set of functions for past compatibility, has been removed.
+### 1. Abolish `danoni_legacy_function.js` and introduce `legacy_functions.js`
+- Starting from ver37.0.0, `danoni_legacy_function.js`, a set of functions for past compatibility, has been discontinued and `legacy_functions.js` has been introduced instead.
 - Since these functions are for v16 or earlier (most of them are v9 or earlier), they do not affect you if you started using them after v16 or later.
 
 #### 🛠 Corrections
