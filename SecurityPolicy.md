@@ -8,8 +8,8 @@
 
 - The modified versions are below.
 - Basically, the latest versions of the same major version are supported.
-- from v1 to v28, and from v30 to v33 are **no longer updated**.  
-Support for v29 and v35 are scheduled to end at the start of v38 release. 
+- from v1 to v33, and v35 are **no longer updated**.  
+Support for v36 are scheduled to end at the start of v39 release. 
 - The current status of updatability by version follows the [LifecyclePolicy](LifecyclePolicy).
 - An overview of each version is available at [Changelog](Changelog-latest).
 
