@@ -9,6 +9,29 @@
 ## ⭐ v37 -> v38
 See the "Files Changed" section of the "Changelog".
 
+### 1. separation from `resetColorAndGauge` function to `resetColorSetting` and `resetGaugeSetting` function
+- Starting from ver38.0.0, in order to be able to use mathematical expressions in gauge setting, we have changed not to have them calculated until the setGauge function is called.
+- Because of this, the `resetColorAndGauge` function has been abolished and separated into two functions, `resetColorSetting` and `resetGaugeSetting`.
+- The actual usage is as follows.
+```js
+for (let j = 0; j < g_headerObj.keyLabels.length; j++) {
+
+	// If chart file is split, load chart to get chart details
+	if (g_stateObj.dosDivideFlg) {
+		await loadChartFile(j);
+		resetColorSetting(j);
+	}
+	getScoreDetailData(j); }
+}
+const loopCount = g_stateObj.dosDivideFlg ? g_headerObj.keyLabels.length : 1;
+for (let j = 0; j < loopCount; j++) {
+	resetGaugeSetting(j);
+}
+```
+
+#### 🛠 Corrections
+- If you are using custom JS for the `resetColorAndGauge` function, please rewrite it with reference to the above.
+
 ## ⭐ v36 -> v37
 See the "Files Changed" section of the "Changelog".
 
