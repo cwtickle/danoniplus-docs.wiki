@@ -21,7 +21,7 @@ for (let j = 0; j < g_headerObj.keyLabels.length; j++) {
 		await loadChartFile(j);
 		resetColorSetting(j);
 	}
-	getScoreDetailData(j); }
+	getScoreDetailData(j);
 }
 const loopCount = g_stateObj.dosDivideFlg ? g_headerObj.keyLabels.length : 1;
 for (let j = 0; j < loopCount; j++) {
