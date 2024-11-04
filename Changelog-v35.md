@@ -29,7 +29,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## [Warning] Defect information for unsupported versions
-- See [Defect information for unsupported versions#v33](./DeprecatedVersionBugs#v35).
+- See [Defect information for unsupported versions#v35](./DeprecatedVersionBugs#v35).
 
 ## v35.5.7 ([2024-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.7))
 
