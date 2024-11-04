@@ -34,7 +34,7 @@
 
 - ⭐ Changed so that formulas can be used in the gauge setting section. ( PR [#1717](https://github.com/cwtickle/danoniplus/pull/1717), [#1720](https://github.com/cwtickle/danoniplus/pull/1720) )
 - 🛠️ Added one-byte spaces before and after hashtags. ( PR [#1718](https://github.com/cwtickle/danoniplus/pull/1718) )
-- 🐞 Fixed an issue with fade-ins passing the clear lamp lighting requirement even when the number of arrows is insufficient. ( PR [#1719](https://github.com/cwtickle/danoniplus/pull/1719) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+- 🐞 **C)** Fixed an issue with fade-ins passing the clear lamp lighting requirement even when the number of arrows is insufficient. ( PR [#1719](https://github.com/cwtickle/danoniplus/pull/1719) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.0..v38.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.0)
