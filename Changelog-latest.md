@@ -42,4 +42,6 @@
 
 ## 📔 Documentation
 
+- Chart settings specification ( [gaugeX](./dos-h0022-gaugeX) )
+
 | **v38** | [**v37 ->**](./Changelog-v37)
