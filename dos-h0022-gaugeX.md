@@ -73,6 +73,18 @@ If it is not defined there either, the following values are applied.
 |Heavy|-|2|50|50%|
 |NoRecovery|-|0|50|100%|
 
+### How to specify using formulas, special variables
+- From ver38, you can write mathematical expressions in the form of `{mathematical expression}`.
+- Also, the following variables can be used only for gauge settings (difData, gaugeX, g_presetObj.gauge, g_presetObj.gaugeCustom).  
+As for the number of arrows and freeze arrows, the values will change according to the set chart.
+
+|Variable name|Summary|
+|----|----|
+|`arrow[]`|Total number of arrows for the set chart|
+|`frz[]`|total number of freeze arrows in set chart|
+|`all[]`|total arrows + total freeze arrows for set chart|
+|`maxlife[]`|Life gauge limit (chart settings: "maxLifeVal" value)|
+
 ### Related pages
 - [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information 
 - [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) Custom Gauge Settings
@@ -84,6 +96,7 @@ If it is not defined there either, the following values are applied.
 
 |Version|Change details|
 |----|----|
+|[v38.0.0](Changelog-latest#v3800-2024-11-04)|- Support for writing mathematical expressions and special variables.|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v21.1.0](Changelog-v27#v2710-2022-03-25)|- Supports split formatting from the second chart onward|
 |[v19.0.0](Changelog-v19#v1900-2021-01-17)|- Added a setting that completes with the setting of the first chart when the second and later charts are not specified.|
