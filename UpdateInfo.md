@@ -16,6 +16,10 @@
 
 - [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
 
+### 📔 Documentation
+
+- Chart settings specification ( [gaugeX](./dos-h0022-gaugeX) )
+
 ## ⭐ v37 ([Changelog](./Changelog-v37))
 
 - Implemented the ability to have multiple key types coexist at the same time with key types change (keych_data).
