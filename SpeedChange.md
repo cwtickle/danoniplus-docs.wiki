@@ -36,7 +36,7 @@ Internally, `g_workObj.motionOnFrames` manages the amount of movement per frame.
 - When Motion "Hi-Boost" is set, the speed range to be added changes **in proportion** to the speed set by the Speed option.
 
 <img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/2ad1f346-efff-4230-92ce-9f23d4d60b7d" width="80%">
-
+<img src="https://github.com/user-attachments/assets/26e23b79-dc32-42fb-851f-619672af444b" width="80%">
 
 ## Changelog
 
