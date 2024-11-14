@@ -13,7 +13,7 @@
 
 |Configuration name|Description|Default value|
 |----|----|----|
-|keyNameX|Key type's name|X|
+|keyNameX|Key type's name and unit name|X,key|
 |minWidthX|Minimum width of target key type|600(px)|
 |charaX|Prefix of chart variable|1a,2a,3a, ... |
 |colorX|Arrow color group|0,0,0,... (all in the same group)|
@@ -27,9 +27,11 @@
 |assistX|Assist key settings|(no additional assist settings)|
 |keyGroupX|Specify where to assign partial key types|0,0,0,... (all in the same group)|
 |keyGroupOrderX|Control display order of subkey groups|(display all groups)|
-|transKeyX|Set another key mode|(no another key mode)
+|transKeyX|Set another key mode|(no another key mode)|
+|flatModeX|Configuration to always Flatten the step zone|false (not flattened)|
 |keyRetryX|RetryKey|BackSpace|
 |keyTitleBackX|Back to title key|Delete|
+|appendX|Pattern append setting for existing key types|false (not to be appended)|
 
 ### 1-1. Partially unspecified
 #### Custom-defined variables
