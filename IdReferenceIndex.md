@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v36.3.1**](./Changelog-v36#v3631-2024-05-09)
+- Base Version: [**v38.0.3**](./Changelog-latest#v3803-2024-11-11)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -35,7 +35,7 @@
 
 ## Setup screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/0a1ba4d0-a729-4630-90d3-53e2e5c308df" width="100%">  
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/3ce1cb51-b823-4fe6-adde-6a4447415fe5" width="100%">
+<img src="https://github.com/user-attachments/assets/fee34b35-3e89-4e1c-94a7-7b39128a9c9b" width="100%">  
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/df9a60ff-c38d-407d-885f-3a04ca071b67" width="65%">
 
 - divBack
