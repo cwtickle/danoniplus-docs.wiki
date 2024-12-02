@@ -36,6 +36,8 @@
 |Boost|Initially initial speed, faster as it gets closer to the step zone.|
 |Hi-Boost|Basically the same as Boost, but the termination speed is proportional to the initial speed.|
 |Brake|Initially fast, and becomes initial speed as it gets closer to the step zone.|
+|Compress|Initial speed at first, gradually slowing down as it approaches the step zone.|
+|Fountain|The arrow/freeze arrow appears from the opposite side of the flow and moves toward the step zone, folding back in the center of the screen.|
 
 ### Reverse (Arrow flow direction)
 - Set the flow direction of the sequences.
