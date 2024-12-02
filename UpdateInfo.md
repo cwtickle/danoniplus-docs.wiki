@@ -11,13 +11,16 @@
 ## ⭐ v38 ([Changelog](./Changelog-latest))
 
 - Changed so that formulas can be used in the gauge setting section.
+- Added Compress, Fountain to Motion options.
+- Changed to refer to a file as a relative path of the work URL without specifying the current path only when referring to it remotely.
 
 ### 💡 Feature Updates
 
-- [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
+- [**v38.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0) / [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
 
 ### 📔 Documentation
 
+- [About game system](./AboutGameSystem)
 - Chart settings specification ( [gaugeX](./dos-h0022-gaugeX) )
 
 ## ⭐ v37 ([Changelog](./Changelog-v37))
