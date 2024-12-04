@@ -21,6 +21,7 @@
 ### 📔 Documentation
 
 - [About game system](./AboutGameSystem)
+- [Base directory specification](./AboutBaseDirectory)
 - Chart settings specification ( [gaugeX](./dos-h0022-gaugeX) )
 
 ## ⭐ v37 ([Changelog](./Changelog-v37))
