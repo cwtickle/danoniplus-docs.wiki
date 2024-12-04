@@ -31,6 +31,7 @@
 * [Gradation specification](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 * [Common setting file specification](dos_setting) [:pencil:](dos_setting/_edit)
 * [CSS skin specification](AboutSkin) [:pencil:](AboutSkin/_edit)
+* [Base directory specification](AboutBaseDirectory) [:pencil:](AboutBaseDirectory/_edit)
 * [Query parameter specification for work URL](QueryParameter) [:pencil:](QueryParameter/_edit)
 * [Special characters specification](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
 * [Key type's specification](keys) [:pencil:](keys/_edit)  
