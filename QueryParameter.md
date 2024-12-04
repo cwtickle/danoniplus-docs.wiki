@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/QueryParameter)** 
 
-| [< CSS skin specification](./AboutSkin) | **Query parameter specification for work URL** | [Special characters in chart data >](./SpecialCharacters) |
+| [< Base directory specification](./AboutBaseDirectory) | **Query parameter specification for work URL** | [Special characters in chart data >](./SpecialCharacters) |
 
 # Query parameter specification for work URL
 - This is the query parameter specification to be given after the URL.
@@ -45,4 +45,4 @@ The "[heightVariable](./dos-h0100-heightVariable)" in the chart settings or "[g_
 |[v15.2.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1520-2020-06-13)|- Added "dos", "dosDivide", "dosLock" setting.|
 |[v7.3.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v730-2019-07-20)|- Initial implementation (scoreNo)|
 
-| [< CSS skin specification](./AboutSkin) | **Query parameter specification for work URL** | [Special characters in chart data >](./SpecialCharacters) |
+| [< Base directory specification](./AboutBaseDirectory) | **Query parameter specification for work URL** | [Special characters in chart data >](./SpecialCharacters) |
