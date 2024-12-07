@@ -19,11 +19,11 @@ Support for v36 are scheduled to end at the start of v39 release.
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
-| v38     | :heavy_check_mark: |[v38.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.1)          |[:memo:](./Changelog-latest)|2024-11-04|(At Release v41)|
-| v37     | :heavy_check_mark: |[v37.8.3](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.3)          |[:memo:](./Changelog-v37)|2024-06-15|(At Release v40)|
-| v36     | :warning: |[v36.6.7](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.7)          |[:memo:](./Changelog-v36)|2024-04-15|(At Release v39)|
+| v38     | :heavy_check_mark: |[v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2)          |[:memo:](./Changelog-latest)|2024-11-04|(At Release v41)|
+| v37     | :heavy_check_mark: |[v37.8.4](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.4)          |[:memo:](./Changelog-v37)|2024-06-15|(At Release v40)|
+| v36     | :warning: |[v36.6.8](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.8)          |[:memo:](./Changelog-v36)|2024-04-15|(At Release v39)|
 | v35     | :x: |[v35.5.7 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.7)          |[:memo:](./Changelog-v35)|2024-01-28|2024-11-04|
-| v34 :anchor:    | :heavy_check_mark: |[v34.7.12](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.12)          |[:memo:](./Changelog-v34)|2023-09-24|(At Release v43)|
+| v34 :anchor:    | :heavy_check_mark: |[v34.7.13](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.13)          |[:memo:](./Changelog-v34)|2023-09-24|(At Release v43)|
 
 <details>
 <summary>End of support version</summary>
