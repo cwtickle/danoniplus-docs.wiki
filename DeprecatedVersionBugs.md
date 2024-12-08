@@ -9,9 +9,10 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v35
-- (Nothing)
+- There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v33
+- There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - String replacement process does not work correctly if `$&` character is included in the string replacement process. -> ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - The legend of the average velocity change (AvgO, AvgB) sometimes appears higher than expected. -> ( [v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1685) )
@@ -20,6 +21,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When changing the "HitPosition" in Hudden+/Sudden+, the bar for filtering and the position where it is actually hidden are not aligned. -> ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
 
 ## v32
+- There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - String replacement process does not work correctly if `$&` character is included in the string replacement process. -> ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - The legend of the average velocity change (AvgO, AvgB) sometimes appears higher than expected. -> ( [v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1685) )
@@ -30,6 +32,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When the end point of a freeze arrow is close to the start point, the next freeze arrow may not respond to a key press. -> ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 
 ## v31
+- There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - String replacement process does not work correctly if `$&` character is included in the string replacement process. -> ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Auto-reverse of lyrics display does not work when reverse. -> ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
@@ -40,6 +43,7 @@ In addition, there is a possibility that other problems other than those listed 
 - "HitPosition" setting is not working. -> ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
+- There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - String replacement process does not work correctly if `$&` character is included in the string replacement process. -> ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Auto-reverse of lyrics display does not work when reverse. -> ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
@@ -52,9 +56,10 @@ In addition, there is a possibility that other problems other than those listed 
 - When the end point of a freeze-arrow and the start point of the next freeze-arrow are close, if the former freeze-arrow is judged NG in the window, the latter freeze-arrows may not respond. -> ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v29
-- (Nothing)
+- There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v28
+- There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - Even if ImgType specifies an extension, it will be overwritten if it is set to force a change to another extension. -> ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [ Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - String replacement process does not work correctly if `$&` character is included in the string replacement process. -> ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
