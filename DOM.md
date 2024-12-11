@@ -1,4 +1,4 @@
-**English | [Japanese](../Ja/DOM)** 
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/DOM/)** 
 
 | [< ID Reference](./IdReferenceIndex) | **Object hierarchy** | [Pseudo-frame processing specification >](./AboutFrameProcessing) |
 
