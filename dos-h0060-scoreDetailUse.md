@@ -24,6 +24,7 @@ Select from "Density", "Velocity", or "DifLevel" and separate multiple items wit
 |Density||Display chart density graph|
 |Velocity||Display velocity change graph|
 |DifLevel||Display density level information|
+|HighScore||Display high score data|
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/d2cd2d6b-a031-4590-bbb3-d055ddefa8b9" width="60%">
 
@@ -34,6 +35,7 @@ Select from "Density", "Velocity", or "DifLevel" and separate multiple items wit
 
 |Version|Change details|
 |----|----|
+|[v36.2.0](./Changelog-v36#v3620-2024-05-01)|- HighScore display (HighScore) added.|
 |[v32.7.0](./Changelog-v32#v3270-2023-07-17)|- Supports for "chartDetailUse" spcification (usage is the same as "scoreDetailUse").|
 |[v32.5.0](./Changelog-v32#v3250-2023-06-24)|- Added velocity change graph and chart information setting names (Velocity, DifLevel)|
 |[v32.2.0](./Changelog-v32#v3220-2023-05-21)|- Added settings to show/hide chart details by child screens|
