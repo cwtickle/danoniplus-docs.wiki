@@ -36,6 +36,7 @@
 - [Common setting file specification](dos_setting)
 - [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify custom js file
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) Skin setting
+- [Base directory specification](AboutBaseDirectory)
 
 ### Changelog
 
