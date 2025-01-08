@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v38.0.3**](./Changelog-latest#v3803-2024-11-11)
+- Base Version: [**v38.3.0**](./Changelog-latest#v3830-2025-01-08)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -328,6 +328,8 @@
   - keycon*N*_*P*
   - cursor
 - scMsg - Shortcut key description area
+- scTitleBack - Shortcut key change button on title back
+- scRetry - Shortcut key change button for retry
 - kcMsg - Description area for Another key mode
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj)]
 - lnkColorType
