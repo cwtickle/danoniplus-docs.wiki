@@ -14,10 +14,11 @@
 - Added Compress, Fountain to Motion options.
 - Changed to refer to a file as a relative path of the work URL without specifying the current path only when referring to it remotely.
 - Revised some shuffling methods for Scatter options.
+- Support for changing shortcuts during play.
 
 ### 💡 Feature Updates
 
-- [v38.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v38.2.0) / [**v38.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0) / [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
+- [**v38.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.0) / [v38.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v38.2.0) / [**v38.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0) / [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
 
 ### 📔 Documentation
 
