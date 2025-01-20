@@ -51,6 +51,7 @@
 * [Judgment specification](AboutJudgment) [:pencil:](AboutJudgment/_edit) 
 
 ## Tips
+* [Tips Index](Tips-index) [:pencil:](Tips-index/_edit) 
 * [Custom key types template](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit) 
 * [How to create a custom key type](tips-0015-make-custom-key-types) [:pencil:](tips-0015-make-custom-key-types/_edit) 
 * [Overwrite key pattern of regular key types](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit) 
