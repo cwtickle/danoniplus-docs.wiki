@@ -4,7 +4,6 @@
 
 # Place work pages in an arbitrary directory
 
-# Place work pages in any location
 - Starting from v19.4.1, you can place artwork pages in any folder.
 - Also, as of v27.1.0, it is no longer necessary to specify links in css files.
 - You can also launch it in other folders by modifying the relative path part of the `<script>` tag in the `<head>` tag.
