@@ -33,7 +33,7 @@
 ## What to prepare
 
 - You will be writing JavaScript, so it is recommended to have a text editor that supports JavaScript.
-- Visual Studio Code](https://code.visualstudio.com/) is recommended.
+- [Visual Studio Code](https://code.visualstudio.com/) is recommended.
 - [Object structure/buttons](./DOM) / [ID List](./IdReferenceIndex) : This page describes the relationships between existing objects.
 
 ## Basic usage
