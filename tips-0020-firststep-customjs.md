@@ -13,8 +13,8 @@
 
 ### Examples of Use
 
-- [Kirizma](https://cw7.sakura.ne.jp/danoni/2022/0282K_noapusa.html) ( [GitHubリポジトリ](https://github.com/cwtickle/kirizma-cw) )
-- [Punching◇Panels](https://cw7.sakura.ne.jp/danoni/2022/0341P_ChanceTime.html) ( [GitHubリポジトリ](https://github.com/cwtickle/punching-panels) )
+- [Kirizma](https://cw7.sakura.ne.jp/danoni/2022/0282K_noapusa.html) ( [GitHub Repository](https://github.com/cwtickle/kirizma-cw) )
+- [Punching◇Panels](https://cw7.sakura.ne.jp/danoni/2022/0341P_ChanceTime.html) ( [GitHub Repository](https://github.com/cwtickle/punching-panels) )
 - [Example of changing button placement and hiding](https://cw7.sakura.ne.jp/danoni/2020/0001_Positive3rdShort_ev.html)
 - [Score drum roll (lower right of play screen)](https://cw7.sakura.ne.jp/danoni/2013/0237_Cllema.html)
 
