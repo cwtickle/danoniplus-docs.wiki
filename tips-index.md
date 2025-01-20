@@ -1,4 +1,4 @@
-**English | [Japanese](../Ja/tips-index)** 
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/tips-index)** 
 
 | [< Judgment specification](./AboutJudgment) || **Tips Index** || [Branches Policy >](./BranchesPolicy) |
 
