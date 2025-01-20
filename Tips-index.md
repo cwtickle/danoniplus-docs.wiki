@@ -17,7 +17,7 @@
 
 ## Web Uploading
 
-- Place work pages in an arbitrary directory
+- [Place work pages in an arbitrary directory](./tips-0007-works-folder) [:pencil:](./tips-0007-works-folder/_edit)
 
 ## Related custom-JS
 
