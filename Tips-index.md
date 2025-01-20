@@ -25,7 +25,7 @@
 
 - [Get started the custom-JS](./tips-0020-firststep-customjs) [:pencil:](./tips-0020-firststep-customjs/_edit)
 - [Object hierarchy and insertion of labels and buttons](./tips-0021-object-layer) [:pencil:](./tips-0021-object-layer/_edit)
-- Convenience Variable Groups
+- [Convenience Variable Groups](./tips-0022-variables) [:pencil:](./tips-0022-variables/_edit)
 - Extend and override button processing
 - Copy of button processing
 - Add or remove event listeners
