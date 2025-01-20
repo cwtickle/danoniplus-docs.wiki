@@ -12,7 +12,7 @@
 - [How to create a custom key type](./tips-0015-make-custom-key-types) [:pencil:](./tips-0015-make-custom-key-types/_edit)
 - [Overwrite key pattern of regular key types](./tips-0006-keypattern-update) [:pencil:](./tips-0006-keypattern-update/_edit)
 - [Example of implementation of a key types change work](./tips-0009-key-types-change) [:pencil:](./tips-0009-key-types-change/_edit)
-- Set your own Reverse with custom key types
+- [Set your own Reverse with custom key types](./tips-0011-original-reverse) [:pencil:](./tips-0011-original-reverse/_edit)
 - [Abbreviated notation for custom key type's definitions](./tips-0016-custom-key-abbreviation) [:pencil:](./tips-0016-custom-key-abbreviation/_edit)
 
 ## Web Uploading
