@@ -21,7 +21,7 @@
 
 ## Related custom-JS
 
--> See also [Interrupt processing by custom-JS (skin-JS)](./AboutCustomJs) and [AboutCustomFunction](./AboutCustomFunction).
+-> See also [Interrupt processing by custom-JS (skin-JS)](./AboutCustomJs) and [Custom functions specification](./AboutCustomFunction).
 
 - [Get started the custom-JS](./tips-0020-firststep-customjs) [:pencil:](./tips-0020-firststep-customjs/_edit)
 - [Object hierarchy and insertion of labels and buttons](./tips-0021-object-layer) [:pencil:](./tips-0021-object-layer/_edit)
