@@ -21,6 +21,8 @@
 
 ## Related custom-JS
 
+-> See also [Interrupt processing by custom-JS (skin-JS)](./AboutCustomJs) and [AboutCustomFunction](./AboutCustomFunction).
+
 - Get started the custom-JS
 - Object hierarchy and insertion of labels and buttons
 - Convenience Variable Groups
