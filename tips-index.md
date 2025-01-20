@@ -8,12 +8,12 @@
 
 ## Related custom key types
 
-- [Custom key types template](./tips-0004-extrakeys)
-- [How to create a custom key type](./tips-0015-make-custom-key-types)
-- [Overwrite key pattern of regular key types](./tips-0006-keypattern-update)
-- [Example of implementation of a key types change work](./tips-0009-key-types-change)
+- [Custom key types template](./tips-0004-extrakeys) [:pencil:](./tips-0004-extrakeys/_edit)
+- [How to create a custom key type](./tips-0015-make-custom-key-types) [:pencil:](./tips-0015-make-custom-key-types/_edit)
+- [Overwrite key pattern of regular key types](./tips-0006-keypattern-update) [:pencil:](./tips-0006-keypattern-update/_edit)
+- [Example of implementation of a key types change work](./tips-0009-key-types-change) [:pencil:](./tips-0009-key-types-change/_edit)
 - Set your own Reverse with custom key types
-- [Abbreviated notation for custom key type's definitions](./tips-0016-custom-key-abbreviation)
+- [Abbreviated notation for custom key type's definitions](./tips-0016-custom-key-abbreviation) [:pencil:](./tips-0016-custom-key-abbreviation/_edit)
 
 ## Web Uploading
 
@@ -31,7 +31,7 @@
 ## Play Screen Customization
 
 - Creation of a skip button on the title screen
-- [How to display background](./tips-0002-background)
+- [How to display background](./tips-0002-background) [:pencil:](./tips-0002-background/_edit)
 - How to adjust screen position
 - Temporarily hide step zones or entire arrows
 - How to create Score Drum Roles
