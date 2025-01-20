@@ -24,8 +24,8 @@
 
 ## Notes on adding labels
 
-- For an overview of the hierarchy of each screen, see [Object Configuration/Buttons](. /DOM) for an overview of the hierarchy of each screen.
-- All screens have "canvas-frame" and "divRoot" objects, but when you switch screens, all objects under "divRoot" will disappear (divRoot itself will disappear). (The divRoot itself does not disappear.)
+- For an overview of the hierarchy of each screen, see [Object hierarchy](./DOM) for an overview of the hierarchy of each screen.
+- All screens have "canvas-frame" and "divRoot" objects, but when you switch screens, all objects under "divRoot" will disappear (divRoot itself will disappear). 
 - If you want to display them permanently, use "canvas-frame", but be careful because labels added to "canvas-frame" will always be displayed in the foreground, as shown in the figure above.
 
 ### How to resolve the case where the label covers the entire screen
