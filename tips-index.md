@@ -21,7 +21,7 @@
 
 ## Related custom-JS
 
-- Get started the custom js
+- Get started the custom-JS
 - Object hierarchy and insertion of labels and buttons
 - Convenience Variable Groups
 - Extend and override button processing
