@@ -17,7 +17,7 @@
 |----|----|
 |Default|Default. No rotation or other settings are made.|
 |Stairs /<br>R-Stairs|Step zones/arrows are displayed in a staircase-like pattern.|
-|Slope /<br>R-Slope|Step zone arrows are shown steeper than Stairs / R-Stairs.<br>/* Can be specified only when heightVariable is enabled.|
+|Slope /<br>R-Slope|Step zone arrows are shown steeper than Stairs / R-Stairs.<br>\* Can be specified only when heightVariable is enabled.|
 |Distorted /<br>R-Distorted|Step zones and arrows are shown distorted.|
 |SideScroll /<br>R-SideScroll|The arrows scroll horizontally.<br>* Can be specified only when heightVariable is enabled.|
 
@@ -31,7 +31,7 @@
 |----|----|
 |Default|Default|
 |Halfway|Step zones are aligned in the center and the display area is halved.<br>\* For keys with up/down scrolling, the step zone is forced to change to Flat.|
-|Mismatched /<br>R-Mismatched|The scrolling direction flows in different directions up and down.<br>*The "Hidden+" and "Sudden+" filter lines in Appearance will be shifted.|
+|Mismatched /<br>R-Mismatched|The scrolling direction flows in different directions up and down.<br>\*The "Hidden+" and "Sudden+" filter lines in Appearance will be shifted.|
 
 <img src="https://github.com/user-attachments/assets/6dd10f0d-d797-4549-89ad-7230e5b3cb3e" width="45%"><img src="https://github.com/user-attachments/assets/2acbb2a6-c22d-40fd-863c-78ef4ffc7d06" width="45%">
 
