@@ -2,6 +2,9 @@
 
 # About Game System (Expansion settings)
 
+- For a description of key features, see [About Game System](./AboutGameSystem) for key features.
+- This page describes the "Ex-Settings" available from v39.
+
 ## Expansion settings
 
 <img src="https://github.com/user-attachments/assets/e400e4e7-9208-4bd0-84f4-27d22be2d54d" width="70%">
