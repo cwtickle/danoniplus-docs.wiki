@@ -1,0 +1,131 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem-ex)** 
+
+# About Game System (Expansion settings)
+
+## Expansion settings
+
+<img src="https://github.com/user-attachments/assets/e400e4e7-9208-4bd0-84f4-27d22be2d54d" width="70%">
+
+### PlayWindow
+
+- This setting rotates the entire step zone and arrow position.
+
+|Paramater|Description|
+|----|----|
+|Default|Default. No rotation or other settings are made.|
+|Stairs /<br>R-Stairs|Step zones/arrows are displayed in a staircase-like pattern.|
+|Slope /<br>R-Slope|Step zone arrows are shown steeper than Stairs / R-Stairs.<br>/* Can be specified only when heightVariable is enabled.|
+|Distorted /<br>R-Distorted|Step zones and arrows are shown distorted.|
+|SideScroll /<br>R-SideScroll|The arrows scroll horizontally.<br>* Can be specified only when heightVariable is enabled.|
+
+<img src="https://github.com/user-attachments/assets/48fd0ede-b0ca-493a-9c4c-9ce6e4d511e5" width="45%"><img src="https://github.com/user-attachments/assets/af340c0b-aa2b-4aee-adce-4e6ff8b62419" width="45%">
+
+### StepArea
+
+- Change the position of the step zone.
+
+|Paramater|Description|
+|----|----|
+|Default|Default|
+|Halfway|Step zones are aligned in the center and the display area is halved.<br>\* For keys with up/down scrolling, the step zone is forced to change to Flat.|
+|Mismatched /<br>R-Mismatched|The scrolling direction flows in different directions up and down.<br>*The "Hidden+" and "Sudden+" filter lines in Appearance will be shifted.|
+
+<img src="https://github.com/user-attachments/assets/6dd10f0d-d797-4549-89ad-7230e5b3cb3e" width="45%"><img src="https://github.com/user-attachments/assets/2acbb2a6-c22d-40fd-863c-78ef4ffc7d06" width="45%">
+
+### FrzReturn
+
+- Whenever the Freeze Arrow is reached or the arrow's recovery judgment reaches a multiple of 100, it rotates 360 degrees on either the X/Y/Z axis.
+
+|Paramater|Description|
+|----|----|
+|OFF|Default|
+|X-Axis|X-axis rotation is performed when the condition is met.|
+|Y-Axis|Y-axis rotation is performed when the condition is met.|
+|Z-Axis|Z-axis rotation is performed when the condition is met.|
+|Random|Randomly rotates to one of the X/Y/Z axes when the condition is met.|
+|XY-Axis|X-Y axis rotation when conditions are met.|
+|XZ-Axis|X-Z axis rotation when conditions are met.|
+|XY-Axis|Y-Z axis rotation when conditions are met.|
+|Random+|Randomly rotates to one of the X/Y/Z/X-Y/X-Z/Y-Z axes when the condition is met.|
+
+<img src="https://github.com/user-attachments/assets/5651a637-c88f-40af-a4a4-b6c43b579b86" width="45%"><img src="https://github.com/user-attachments/assets/53a6dc09-b643-48e8-aa69-b735ce417b10" width="45%">
+
+### Shaking
+
+- This setting shakes the step zones, arrows, and the entire screen.
+
+|Paramater|Description|
+|----|----|
+|OFF|Default|
+|Horizontal|Swing the step zones and arrows left and right.|
+|Vertical|Swing the step zones and arrows up and down.|
+|Drunk|The entire screen is randomly shaken up, down, left and right.|
+
+<img src="https://github.com/user-attachments/assets/356b4eb6-41ba-43e9-a176-8c729c2c67cc" width="45%">
+
+### Effect
+
+- Applies effects to arrows and freeze arrow.  
+\* If Arrow and FreezeArrow motion is set, it will be set back to OFF even if it is set.  
+\* If this setting is enabled, the ArrowEffect setting in Display is forced to change to ON.
+
+|Paramater|Description|
+|----|----|
+|OFF|Default|
+|Dizzy|The arrow and the arrow portion of the freeze arrow rotate on the Z-axis.|
+|Spin|The arrow and the arrow portion of the freeze arrow rotate on the Y-axis.|
+|Wave|The arrow and freeze arrow move while swaying from side to side.|
+|Storm|The arrows and freeze arrow swing violently from side to side and rotate as they move.|
+|Blinking|The arrow and freeze arrow will flash.|
+|Squids|The arrow and freeze arrow move while extending and retracting.|
+
+
+<img src="https://github.com/user-attachments/assets/c19ea05b-8dd6-49fe-afd6-d1ec6302aeec" width="45%"><img src="https://github.com/user-attachments/assets/07773aa6-0938-4bcd-9adc-12956a88c5f0" width="45%">
+
+### Camoufrage
+
+- The appearance of the arrow/freeze arrow mimics the color/shape of other arrows/freeze arrows.
+
+|Paramater|Description|
+|----|----|
+|OFF|Default|
+|Color|The color of the arrow and freeze arrow mimic other things.|
+|Arrow|The arrow and freeze arrow arrow shape mimic other objects.<br>\* If ImgType is "Note", it is automatically set to "OFF".|
+|ALL|Both the arrow and the color and arrow shape of the freeze arrow mimic other objects.<br>\* If ImgType is "Note", it is automatically set to "Color".|
+
+<img src="https://github.com/user-attachments/assets/63c6092f-9f65-4c5d-9cf0-904256e83f9b" width="45%">
+
+### Swapping
+
+- Swaps the position of step zones on a group-by-group basis.
+
+|Paramater|Description|
+|----|----|
+|OFF|Default|
+|Mirror|The position of the step zone is displayed inverted for each group.|
+|X-Mirror|Only the center of the step zone location is displayed inverted in group units.|
+
+<img src="https://github.com/user-attachments/assets/ae701662-193e-4b2e-9728-5a1116502f3a" width="45%">
+
+### JudgRange
+
+- Sets the allowable range of judgment.
+
+|Paramater|Description|
+|----|----|
+|Normal|Default judgment range.|
+|Narrow|The judgment range of Great and Good is narrower than that of Normal.|
+|Hard|The overall judgment range is harsher than Normal.|
+|ExHard|The overall judgment range is harsher than Hard.|
+
+### AutoRetry
+
+- This setting automatically retries when a mistake or Good judgment.
+
+|Paramater|Description|
+|----|----|
+|OFF|Default|
+|Miss|Automatically retries when a damage judgment (Bad, Miss, N.G.) occurs.|
+|Matari<br>(Good)|Automatically retries when a damage judgment or Good judgment occurs.|
+|Shakin<br>(Great)|Automatically retries when a damage judgment, Good judgment or Great judgment occurs.|
+|Fast/Slow|In addition to Great, Good, and damage determination, the system automatically retries when Fast/Slow occurs.|
