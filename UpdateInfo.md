@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v38 ([Changelog](./Changelog-latest))
+## ⭐ v38 ([Changelog](./Changelog-v38))
 
 - Changed so that formulas can be used in the gauge setting section.
 - Added Compress, Fountain to Motion options.

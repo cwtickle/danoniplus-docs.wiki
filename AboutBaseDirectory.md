@@ -66,6 +66,6 @@ If `syncBackPath=false (default)` is set in the background/mask motion, it canno
 
 |Version|Change details|
 |----|----|
-|[v38.1.0](./Changelog-latest#v3810-2024-12-02)|- Changed to automatically modify "danoni_main.js" to match the works directory if it is in "cwtickle.github.io"|
+|[v38.1.0](./Changelog-v38#v3810-2024-12-02)|- Changed to automatically modify "danoni_main.js" to match the works directory if it is in "cwtickle.github.io"|
 
 | [< CSS skin specification](./AboutSkin) | **Base directory specification** | [Query parameter specification for work URL >](./QueryParameter) |

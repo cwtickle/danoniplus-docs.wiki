@@ -1,12 +1,12 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)**
 
 [^ Back to All Version List (Security Policy)](./SecurityPolicy)  
-[^ Back to Update Info](./UpdateInfo#-v38-changelog)
+[^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
-| **v38** | [**v37 ->**](./Changelog-v37)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
+| **v39** | [**v38 ->**](./Changelog-v38)  
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
-## 🔃 Files changed (v38)
+## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
@@ -137,4 +137,4 @@
 
 - Chart settings specification ( [gaugeX](./dos-h0022-gaugeX) )
 
-| **v38** | [**v37 ->**](./Changelog-v37)
+| **v39** | [**v38 ->**](./Changelog-v38)

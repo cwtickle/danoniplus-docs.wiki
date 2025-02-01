@@ -96,7 +96,7 @@ As for the number of arrows and freeze arrows, the values will change according 
 
 |Version|Change details|
 |----|----|
-|[v38.0.0](Changelog-latest#v3800-2024-11-04)|- Support for writing mathematical expressions and special variables.|
+|[v38.0.0](Changelog-v38#v3800-2024-11-04)|- Support for writing mathematical expressions and special variables.|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v21.1.0](Changelog-v27#v2710-2022-03-25)|- Supports split formatting from the second chart onward|
 |[v19.0.0](Changelog-v19#v1900-2021-01-17)|- Added a setting that completes with the setting of the first chart when the second and later charts are not specified.|

@@ -52,7 +52,7 @@ Internally, `g_workObj.motionOnFrames` manages the amount of movement per frame.
 
 |Version|Change details|
 |----|----|
-|[v38.1.0](./Changelog-latest#v3810-2024-12-02)|- Added "Compress" and "Fountain" setting to Motion option from Settings.|
+|[v38.1.0](./Changelog-v38#v3810-2024-12-02)|- Added "Compress" and "Fountain" setting to Motion option from Settings.|
 |[v28.4.0](./Changelog-v28#v2840-2022-10-20)|- Changed the formula for orbit addition in Motion option from Settings.<br>- Added "Hi-Boost" setting to Motion option from Settings.|
 |[v23.1.1](./Changelog-v23#v2311-2021-09-17)|- Changed the formula for orbit addition in "Boost" of Motion option from Settings.|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Eliminate distinction between “speed_data” and “speed_change".|
