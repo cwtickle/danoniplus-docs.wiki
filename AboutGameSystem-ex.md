@@ -26,6 +26,7 @@
 ### StepArea
 
 - Change the position of the step zone.
+- If a scroll change exists, the selection is returned to Default.
 
 |Paramater|Description|
 |----|----|
