@@ -5,6 +5,7 @@
 # About Game System
 - See also [the shortcuts page](Shortcut).
 - For more information on the key types, including multiple keys, see the [About key types](./AboutKeys-fingering) page.
+- For information on the extended settings available from v39, see [About Game System (Expansion Settings)](./AboutGameSystem-ex).
 
 ## GameTitle
 - Press Click Here !! to start the game.
