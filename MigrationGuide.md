@@ -6,6 +6,137 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v38 -> v39
+See the "Files Changed" section of the "Changelog".
+
+### 1. change in freeze-arrow hierarchical structure
+
+- Starting with ver 39.0.0, the hierarchical structure of freeze-arrows has been changed as follows.
+- If you are changing coordinates for individual id's with custom JS, etc., it may be affected.
+
+#### Before modification
+
+- X = arrow type (0-N), Y = the arrow's count number (_arrowCnt).
+- If it is the first arrow of the 20th freeze arrow of a 5-key left arrow, it would be `frzTop0_20`.
+
+```
+frzRoot
+  - frzBarX_Y (freeze arrow bar)
+  - frzTopShadowX_Y (Shadow part of the top arrow of the freeze arrow)
+  - frzTopX_Y (top arrow of freeze arrow)
+  - frzBtmShadowX_Y (shadow part of the back arrow of the freeze arrow)
+  - frzBtmX_Y (back arrow of the freeze arrow)
+```
+
+#### After modification
+
+- frzTopRootX_Y, frzBtmRootX_Y are now in a group, making individual positioning easier.
+- frzBtmShadowX_Y and frzBtmX_Y now change to relative to frzBtmRootX_Y, so the default Y coordinate is 0px.
+
+```
+frzRoot
+  - frzBarX_Y (freeze-arrow bar)
+  - frzTopRootX_Y
+    - frzTopShadowX_Y (shadow part of the top arrow of the freeze arrow)
+    - frzTopX_Y (top arrow of freeze arrow)
+  - frzBtmRootX_Y
+    - frzBtmShadowX_Y (shadow part of the back arrow of the freeze arrow) * id affected by coordinates
+    - frzBtmX_Y (back arrow of freeze arrow) * id affected by coordinates
+```
+
+#### 🛠 Corrections
+
+- If you are changing coordinates by custom JS or other means for individual ids, please rewrite them with reference to the above.  
+If possible, we recommend using grouped frzTopRootX_Y, frzBtmRootX_Y for control.
+- Also, since ver 39.0.0, it is possible to insert custom JS for individual arrows and freeze arrows, so please consider using that method.
+- They are `g_customJsObj.makeArrow` and `g_customJsObj.makeFrzArrow`, respectively, and have arguments.  
+See [Release Notes for v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0) for details.
+
+### 2. change in the hierarchical structure of the play screen
+
+- Starting with ver 39.0.0, the hierarchical structure of the play screen has been changed as follows.
+- If you specify it for each id, it will not be affected, but if you use relative parent-child reference in custom JS, it will be affected.
+
+#### Before modification
+
+```
+mainSprite
+  - stepRoot0 - stepRootN
+  - arrowSprite0 / arrowSprite1
+  - frzHit0 - frzHitN
+```
+
+#### After modification
+
+- Grouped sprites are now created for the step zone and freeze arrow hit portion.  
+(stepSprite*N*, frzHitSprite*N*)
+- In addition, mainSprite*N* was created to handle the step zone, arrow/freeze arrow, and freeze arrow hit portions together.
+- The *N* part currently changes depending on the scroll direction, with "0" for the normal side and "1" for the reverse side.  
+The step zone/arrows located in the upper part of the step zone will be in "0" and the lower part will be in "1".
+
+```
+mainSprite
+  - mainSpriteN
+    - stepSpriteN
+      - stepRoot0 ～ stepRootN　* Only those belonging to Group N
+    - arrowSpriteN
+    - frzHitSpriteN
+      - frzHit0 ～ frzHitN　* Only those belonging to Group N
+```
+
+#### 🛠 Corrections
+
+- If you are using relative parent-child references in custom JS, please review the above as it will change the parent-child relationship of the div.
+- Also, if you are processing for individual arrows and freeze arrows, please consider that method as well, since it is possible to insert custom JS since ver 39.0.0.
+- They are `g_customJsObj.makeArrow` and `g_customJsObj.makeFrzArrow`, respectively, and have arguments.  
+See [Release Notes for v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0) for details.
+
+### 3. Obsolete variables and their replacements
+
+- g_baseDisp
+  - Moved to g_settings.settingWindows. It supports adding pages.
+It is now used in the same way as other settings systems.
+
+```javascript
+g_settings.settingWindows = [optionInit, settingsDisplayInit, exSettingInit];
+g_settings.settingWindowNum = 0;
+```
+
+- g_jumpSettingWindow
+  - Moved to g_moveSettingWindow. Use as follows.
+
+```javascript
+g_moveSettingWindow(); // go to the previous setting window (assumed to be used with the ">" button on the setting window)
+g_moveSettingWindow(true, -1); // go to the previous setting window (assumed to be used with the ">" button on the setting window)
+g_moveSettingWindow(false); // stay in the same window (specified by the return destination from the KeyConfig window)
+```
+
+#### 🛠 Corrections
+
+- If you have created custom setting screens, please review the above for reference.
+
+### 4. Handling of cases where judgment (g_judgObj) is rewritten directly
+
+- The JudgRange setting was added in ver 39.0.0, and the judgment range can be changed on the settings screen.
+- This screen also displays the currently set judging range.
+- Depending on how you define it in Custom JS, it may not be reflected properly.
+
+#### 🛠 Corrections
+
+- If you rewrite g_judgObj directly, please do it before the setting screen.
+  - g_customJsObj.preTitle (default setting, recommended since it only goes through once)
+  - g_customJsObj.title (after the title screen is displayed)
+- If you do not want other judgment types to be set, you can set them in the common setting file (`danoni_setting.js`) as follows  
+If you do not want other judgment types to be set, add `judgRange : false, ` in the `g_presetObj.setUse` section of the common settings file (`danoni_setting.js`).
+- If you want to change other judgments as well, you can rewrite `g_judgRanges` itself.
+
+```javascript
+g_judgRanges.Normal = [[2, 4, 6, 8, 16], [2, 4, 8]];
+g_judgRanges.Narrow = [[2, 3, 4, 8, 16], [2, 4, 8]];
+g_judgRanges.Hard = [[1, 3, 5, 8, 16], [1, 3, 8]];
+g_judgRanges.ExHard = [[1, 2, 3, 8, 16], [1, 2, 8]]; 
+```
+
 ## ⭐ v37 -> v38
 See the "Files Changed" section of the "Changelog".
 
