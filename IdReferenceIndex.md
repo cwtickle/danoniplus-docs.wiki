@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v38.3.0**](./Changelog-v38#v3830-2025-01-08)
+- Base Version: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -311,6 +311,79 @@
   - scSettings
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
+
+
+## Expansion settings
+
+- divBack
+- lblTitle
+- optionsprite - Setting drawing area
+  - playWindowSprite
+    - lblPlayWindow
+    - lnkPlayWindow
+    - lnkPlayWindowR
+    - lnkPlayWindowL
+    - scPlayWindow
+  - stepAreaSprite
+    - lblStepArea
+    - lnkStepArea
+    - lnkStepAreaR
+    - lnkStepAreaL
+    - scStepArea
+  - frzReturnSprite
+    - lblFrzReturn
+    - lnkFrzReturn
+    - lnkFrzReturnR
+    - lnkFrzReturnL
+    - scFrzReturn
+  - shakingSprite
+    - lblShaking
+    - lnkShaking
+    - lnkShakingR
+    - lnkShakingL
+    - scShaking
+  - effectSprite
+    - lblEffect
+    - lnkEffect
+    - lnkEffectR
+    - lnkEffectL
+    - scEffect
+  - camoufrageSprite
+    - lblCamoufrage
+    - lnkCamoufrage
+    - lnkCamoufrageR
+    - lnkCamoufrageL
+    - scCamoufrage
+  - swappingSprite
+    - lblSwapping
+    - lnkSwapping
+    - lnkSwappingR
+    - lnkSwappingL
+    - scSwapping
+  - judgRangeSprite
+    - lblJudgRange
+    - lnkJudgRange
+    - lnkJudgRangeR
+    - lnkJudgRangeL
+    - scJudgRange
+    - lblJudgRangeView
+  - autoRetrySprite
+    - lblAutoRetry
+    - lnkAutoRetry
+    - lnkAutoRetryR
+    - lnkAutoRetryL
+    - scAutoRetry
+- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+  - scBack
+- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
+  - scKeyConfig
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+  - scPlay
+- btnexSetting
+  - scexSetting
+- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
+  - scSave
+
 
 ## Key configuration screen
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
