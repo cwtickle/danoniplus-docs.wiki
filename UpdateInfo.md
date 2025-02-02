@@ -8,6 +8,29 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v39 ([Changelog](./Changelog-latest))
+
+- Added Ex-Settings screen. 
+- Added PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, and AutoRetry functions.
+- Add custom JS for makeArrow and makeFrzArrow functions on the play screen.
+- Partially changed the hierarchical structure of Freeze Arrow.
+- Changed the hierarchical structure of the play screen to support multi-layering.
+- Revised the layout of the setting name (PlayStyle) displayed on the results screen so that it fits in the entire screen.
+
+### 💡 Feature Updates
+
+- [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
+
+### 📔 Documentation
+
+- [About Game System (Expansion settings)](./AboutGameSystem-ex)
+- [Shortcuts](./Shortcut)
+- [ID Reference](./IdReferenceIndex)
+- [CSS skin specification](./AboutSkin)
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+- Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v38 ([Changelog](./Changelog-v38))
 
 - Changed so that formulas can be used in the gauge setting section.
