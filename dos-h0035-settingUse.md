@@ -4,7 +4,7 @@
 
 | [<- scoreDetailUse](dos-h0060-scoreDetailUse) | **settingUse** | [displayUse ->](dos-h0057-displayUse) |
 
-## motionUse / scrollUse / reverseUse / shuffleUse / autoPlayUse / gaugeUse / excessiveUse / appearanceUse
+## settingUse
 
 - Availability of configuration items
 - **Common settings -> [g_presetObj.settingUse](dos-s0006-settingUse)**
@@ -20,15 +20,45 @@
 |gaugeUse=false|
 |excessiveUse=false|
 |appearanceUse=false|
+
+|playWindowUse=false|
+|stepAreaUse=false|
+|frzReturnUse=false|
+|shakingUse=false|
+|effectUse=false|
+|camoufrageUse=false|
+|swappingUse=false|
+|judgRangeUse=false|
+|autoRetryUse=false|
 ```
 
 ### Overview
 
-- This is used when the items "Motion", "Scroll", "reverse", "Shuffle", "AutoPlay", "Gauge" and "Appearance" on the settings screen are not to be used for the convenience of the work.
-  For "scrollUse", Reverse can be set even if it is set to "false".
+- This is used when the items like "Motion", "Scroll", "reverse", etc. on the settings screen are not to be used for the convenience of the work. There is no settingUse, but actually a separate setting for each item.
+- For "scrollUse", Reverse can be set even if it is set to "false".
   Reverse can also be disabled by setting “reverseUse” to false. (ver 37.5.0 or later)
 - For "shuffleUse" only, you can change the setting to exclude "Random+", "S-Random+" and "Scatter+" by specifying `|shuffleUse=group|`.
   This setting is for chart settings only and cannot be used in danoni_setting.js.
+
+|Chart setting name|Control settings|Value and description|
+|----|----|----|
+|motionUse|Motion|`true`: Enable Motion<br>`false`: Disable Motion|
+|scrollUse|Scroll|`true`: Enable Scroll<br>`false`: Disable Scroll (Reverse does not disable)|
+|reverseUse|Reverse|`true`: Enable Reverse<br>`false`: Disable Reverse|
+|shuffleUse|Shuffle|`true`: Enable Shuffle<br>`group`: Exclude "Random+", "S-Random+", and "Scatter+"<br>`false`: Disable Reverse|
+|autoPlayUse|AutoPlay|`true`: Enable AutoPlayを有効化<br>`false`: Disable AutoPlay|
+|gaugeUse|Gauge|`true`: Enable Gaugeを有効化<br>`false`: Disable Gauge|
+|excessiveUse|Excessive|`true`: Enable Excessive<br>`false`: Disable Excessive|
+|appearanceUse|Appearance|`true`: Enable Appearance<br>`false`: Disable Appearance|
+|playWindowUse|PlayWindow|`true`: Enable PlayWindow<br>`false`: Disable PlayWindow|
+|stepAreaUse|StepArea|`true`: Enable StepArea<br>`false`: Disable StepArea|
+|frzReturnUse|FrzReturn|`true`: Enable FrzReturn<br>`false`: Disable FrzReturn|
+|shakingUse|Shaking|`true`: Enable Shaking<br>`false`: Disable Shaking|
+|effectUse|Effect|`true`: Enable Effect<br>`false`: Disable Effect|
+|camoufrageUse|Camoufrage|`true`: Enable Camoufrage<br>`false`: Disable Camoufrage|
+|swappingUse|Swapping|`true`: Enable Swapping<br>`false`: Disable Swapping|
+|judgRangeUse|JudgRange|`true`: Enable JudgRange<br>`false`: Disable JudgRange|
+|autoRetryUse|AutoRetry|`true`: Enable AutoRetry<br>`false`: Disable AutoRetry|
 
 | Value | Default | Description               |
 | ----- | ------- | ------------------------- |
@@ -37,7 +67,7 @@
 
 ### Examples of Use
 
-- When all options listed in "Usage" above are applied
+- Example of disabling some options
 
 ![dos-h0035-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0035-01.png)
 
@@ -55,6 +85,7 @@
 
 | Version                                                                | Change details                                                                               |
 | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| [v39.0.0](Changelog-latest#v3900-2025-02-01)                              | - Added "PlayWindow", "StepArea", "FrzReturn", "Shaking", "Effect", "Camoufrage", "Swapping", "JudgRange" and "AutoRetry" availability setting.                                                      |
 | [v37.5.0](Changelog-v37#v3750-2024-09-04)                              | - Added "Reverse" availability setting.                                                      |
 | [v32.5.0](Changelog-v32#v3250-2023-06-24)                              | - Added "Excessive" availability setting with the implementation of excessive miss judgment. |
 | [v22.1.0](Changelog-v22#v2210-2021-05-03)                              | - Added an option to partially apply "Shuffle" settings.                                     |
