@@ -457,6 +457,9 @@
 - backSprite - Background Motion (Main)
   - backSprite*N*
 - mainSprite
+  - filterBar*N* - Boundary filter for Appearance
+  - borderBar*N* - Arrow drawing (max) Boundary filter
+  - filterView - Appearance (Hidden+/Sudden+) display rate
   - mainSprite*N*
     - stepSprite*N*
       - stepRoot*N* - Step zone
@@ -479,9 +482,6 @@
       - frzHit*N* - Freeze Arrow hit part
         - frzHitShadow*N*
         - frzHitTop*N*
-  - filterBar*N* - Boundary filter for Appearance
-  - borderBar*N* - Arrow drawing (max) Boundary filter
-  - filterView - Appearance (Hidden+/Sudden+) display rate
 - infoSprite
   - lblLife - Numeric part of life gauge
   - lifeBackObj - Life Gauge Background Objects
