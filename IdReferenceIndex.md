@@ -457,28 +457,31 @@
 - backSprite - Background Motion (Main)
   - backSprite*N*
 - mainSprite
-  - stepRoot*N* - Step zone
-    - stepShadow*N* - Shadow part of the main body
-    - step*N* - Main body
-    - stepDiv*N* - Objects when striking empty
-    - stepHit*N* - Objects on hit
-  - stepBar - Substitute for step zone at Flat option
+  - mainSprite*N*
+    - stepSprite*N*
+      - stepRoot*N* - Step zone
+        - stepShadow*N* - Shadow part of the main body
+        - step*N* - Main body
+        - stepDiv*N* - Objects when striking empty
+        - stepHit*N* - Objects on hit
+      - stepBar - Substitute for step zone at Flat option
+    - arrowSprite*N*
+      - *arrowNameN*_*Cnt* - Arrow body
+        - *arrowName*Shadow*N*_*Cnt*
+        - *arrowName*Top*N*_*Cnt*
+      - *frzNameN*_*Cnt* - Freeze-arrow body
+        - *frzName*Bar*N*_*Cnt*
+        - *frzName*TopShadow*N*_*Cnt*
+        - *frzName*Top*N*_*Cnt*
+        - *frzName*BtmShadow*N*_*Cnt*
+        - *frzName*Btm*N*_*Cnt*
+    - frzHitSprite*N*
+      - frzHit*N* - Freeze Arrow hit part
+        - frzHitShadow*N*
+        - frzHitTop*N*
   - filterBar*N* - Boundary filter for Appearance
   - borderBar*N* - Arrow drawing (max) Boundary filter
   - filterView - Appearance (Hidden+/Sudden+) display rate
-  - arrowSprite*N*
-    - *arrowNameN*_*Cnt* - Arrow body
-      - *arrowName*Shadow*N*_*Cnt*
-      - *arrowName*Top*N*_*Cnt*
-    - *frzNameN*_*Cnt* - Freeze-arrow body
-      - *frzName*Bar*N*_*Cnt*
-      - *frzName*TopShadow*N*_*Cnt*
-      - *frzName*Top*N*_*Cnt*
-      - *frzName*BtmShadow*N*_*Cnt*
-      - *frzName*Btm*N*_*Cnt*
-  - frzHit*N* - Freeze Arrow hit part
-    - frzHitShadow*N*
-    - frzHitTop*N*
 - infoSprite
   - lblLife - Numeric part of life gauge
   - lifeBackObj - Life Gauge Background Objects
