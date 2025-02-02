@@ -46,8 +46,8 @@
 |scrollUse|Scroll|`true`: Enable Scroll<br>`false`: Disable Scroll (Reverse does not disable)|
 |reverseUse|Reverse|`true`: Enable Reverse<br>`false`: Disable Reverse|
 |shuffleUse|Shuffle|`true`: Enable Shuffle<br>`group`: Exclude "Random+", "S-Random+", and "Scatter+"<br>`false`: Disable Reverse|
-|autoPlayUse|AutoPlay|`true`: Enable AutoPlayを有効化<br>`false`: Disable AutoPlay|
-|gaugeUse|Gauge|`true`: Enable Gaugeを有効化<br>`false`: Disable Gauge|
+|autoPlayUse|AutoPlay|`true`: Enable AutoPlay<br>`false`: Disable AutoPlay|
+|gaugeUse|Gauge|`true`: Enable Gauge<br>`false`: Disable Gauge|
 |excessiveUse|Excessive|`true`: Enable Excessive<br>`false`: Disable Excessive|
 |appearanceUse|Appearance|`true`: Enable Appearance<br>`false`: Disable Appearance|
 |playWindowUse|PlayWindow|`true`: Enable PlayWindow<br>`false`: Disable PlayWindow|
