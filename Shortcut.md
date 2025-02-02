@@ -140,7 +140,38 @@
 | <kbd>Escape</kbd>                                  | Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>) |
 | <kbd>Space</kbd>                                   | Go to the key config screen                                              |
 | <kbd>Enter</kbd> or <kbd>NumEnter</kbd>            | Go to next screen                                                        |
-| <kbd>Tab</kbd>                                     | Go to display setting screen                                             |
+| <kbd>Tab</kbd>                                     | Go to expansion setting screen                                             |
+
+
+## Ex-Settings
+
+<img src="https://github.com/user-attachments/assets/d6692f8e-b080-41e2-9ff8-57c41cfbbcf3" width="70%">
+
+| Corresponding key                                  | Action when shortcut key is pressed                                      |
+|----|----|
+|<kbd>P</kbd>|PlayWindow (Next item)|
+|<kbd>Shift</kbd>+<kbd>P</kbd>|PlayWindow (Previous item)|
+|<kbd>S</kbd>|StepArea (Next item)|
+|<kbd>Shift</kbd>+<kbd>S</kbd>|StepArea (Previous item)|
+|<kbd>F</kbd>|FrzReturn (Next item)|
+|<kbd>Shift</kbd>+<kbd>F</kbd>|FrzReturn (Previous item)|
+|<kbd>H</kbd>|Shaking (Next item)|
+|<kbd>Shift</kbd>+<kbd>H</kbd>|Shaking (Previous item)|
+|<kbd>E</kbd>|Effect (Next item)|
+|<kbd>Shift</kbd>+<kbd>E</kbd>|Effect (Previous item)|
+|<kbd>C</kbd>|Camoufrage (Next item)|
+|<kbd>Shift</kbd>+<kbd>C</kbd>|Camoufrage (Previous item)|
+|<kbd>W</kbd>|Swapping (Next item)|
+|<kbd>Shift</kbd>+<kbd>W</kbd>|Swapping (Previous item)|
+|<kbd>J</kbd>|JudgRange (Next item)|
+|<kbd>Shift</kbd>+<kbd>H</kbd>|JudgRange (Previous item)|
+|<kbd>A</kbd>|AutoRetry (Next item)|
+|<kbd>Shift</kbd>+<kbd>A</kbd>|AutoRetry (Previous item)|
+|<kbd>Z</kbd>|Switch with or without save|
+|<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Space</kbd>|Go to the key config screen|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Go to next screen|
+|<kbd>Tab</kbd>|Go to settings screen|
 
 ## KeyConfig
 
