@@ -137,6 +137,15 @@ g_judgRanges.Hard = [[1, 3, 5, 8, 16], [1, 3, 8]];
 g_judgRanges.ExHard = [[1, 2, 3, 8, 16], [1, 2, 8]]; 
 ```
 
+### 5. Handling of PlayWindow and StepArea settings
+
+- - There is no problem in operation, but depending on the production direction, settings that collapse the screen, such as PlayWindow and StepArea, may cause unintended behavior.
+
+#### 🛠 Corrections
+
+- If you have a problem with unintended behavior, please specify `|playWindowUse=false|` or `|stepAreaUse=false|` individually.  
+(Or, specify this on the work page.)
+
 ## ⭐ v37 -> v38
 See the "Files Changed" section of the "Changelog".
 
