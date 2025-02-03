@@ -139,7 +139,7 @@ g_judgRanges.ExHard = [[1, 2, 3, 8, 16], [1, 2, 8]];
 
 ### 5. Handling of PlayWindow and StepArea settings
 
-- - There is no problem in operation, but depending on the production direction, settings that collapse the screen, such as PlayWindow and StepArea, may cause unintended behavior.
+- There is no problem in operation, but depending on the production direction, settings that collapse the screen, such as PlayWindow and StepArea, may cause unintended behavior.
 
 #### 🛠 Corrections
 
