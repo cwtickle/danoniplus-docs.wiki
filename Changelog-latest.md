@@ -4,16 +4,16 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.js)      | **v39.0.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_constants.js) | **v39.0.0**  |
-| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | **v39.0.0** |
-| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | **v39.0.0** |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.1.0/danoni_main.js)      | **v39.1.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.1.0/danoni_constants.js) | **v39.1.0**  |
+| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
+| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 
 <details>
 <summary>Changed file list before v38</summary>
@@ -27,6 +27,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.1.0 ([2025-02-04](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.1.0...master#files_bucket)
+
+- ⭐ StepArea: Halfway, Mismatched, and R-Mismatched are now applied regardless of the number of levels. ( PR [#1748](https://github.com/cwtickle/danoniplus/pull/1748) )
+- ⭐ Removed restrictions on StepArea settings when scroll reversed. ( PR [#1748](https://github.com/cwtickle/danoniplus/pull/1748) )
+- ⭐ Added assignment hierarchy by lane and CSS Transition definitions by hierarchy to custom key definitions. ( PR [#1748](https://github.com/cwtickle/danoniplus/pull/1748) )
+- ⭐ Scroll reversal (scrollch_data) data is extended to support additions to other levels. ( PR [#1748](https://github.com/cwtickle/danoniplus/pull/1748) )
+- 🛠️ Added variable for transform management. ( PR [#1748](https://github.com/cwtickle/danoniplus/pull/1748) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.0.0...v39.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.1.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.1.0/js/lib/danoni_constants.js)
 
 ## v39.0.0 ([2025-02-01](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0))
 
