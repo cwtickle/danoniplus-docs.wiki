@@ -7,6 +7,10 @@
 ## Scroll reversal (scrollch_data)
 ### Overview
 - Reverses the scrolling of the lanes of the target arrow, freeze arrow, and step zone by frame specification.
+- You can also move each lane to a different level.
+
+<img src="https://github.com/user-attachments/assets/45ef8538-3fef-43de-8a39-28ef496e21f2" width="80%">
+
 
 ### Usage
 ```
@@ -17,6 +21,8 @@
 2000,20,1
 2000,21,1
 2000,22,1
+3000,20,-1,1 // Move to other layer
+4000,20,1
 |
 
 |scrollch2_data=...|
@@ -36,6 +42,7 @@
 |1|Frame|200|Specifies the number of timing frames to be changed.|
 |2|ColorNo|20|Specify the object (arrow number) to be changed, such as an arrow or freeze arrow. See below.|
 |3|Scroll Direction|-1|Scroll reversal setting. `-1` to reverse, `1` to undo.|
+|4|LayerGroup|1|Layer group number. Same as layerGroupX_Y in the key type's specification. Defaults to "-1" and follows the default key type's definition.|
 
 ### Arrow number
 The color change specifies an arrow number indicating the target. The specifications are as follows.
@@ -49,6 +56,7 @@ The color change specifies an arrow number indicating the target. The specificat
 
 |Version|Change details|
 |----|----|
+|[v39.1.0](./Changelog-latest#v3910-2025-02-04)|- Added the layer group.|
 |[v34.0.0](./Changelog-v34#v3400-2023-09-24)|- Added the ability to combine individual scroll reversal settings while referencing data from other charts.|
 |[v31.2.0](./Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `scrollch_data` name of other chart.|
 |[v30.2.0](./Changelog-v30#v3020-2023-02-17)|- Initial implementation|
