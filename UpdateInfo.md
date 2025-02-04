@@ -16,10 +16,13 @@
 - Partially changed the hierarchical structure of Freeze Arrow.
 - Changed the hierarchical structure of the play screen to support multi-layering.
 - Revised the layout of the setting name (PlayStyle) displayed on the results screen so that it fits in the entire screen.
+- Added assignment hierarchy by lane and CSS Transition definitions by hierarchy to custom key definitions.
+- Scroll reversal (scrollch_data) data is extended to support additions to other levels.
+- Added variable for transform management.
 
 ### 💡 Feature Updates
 
-- [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
+- [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
 
 ### 📔 Documentation
 
@@ -27,6 +30,8 @@
 - [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - [CSS skin specification](./AboutSkin)
+- [Key type's specification](./keys)
+- [Scroll reversal (scrollch_data)](./dos-e0007-scrollchData)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 - [Migration Guide](./MigrationGuide)
