@@ -36,6 +36,8 @@ pos<b>11</b>_<b>0</b>
 |flatModeX_Y|Flat mode|If true, the step zone is always flattened. Default is false (no flattening).|
 |keyRetryX_Y|Retry key|Specify the key code of the key on which retries can be performed in the playing shortcut. Default is 8 (BackSpace).|
 |keyTitleBackX_Y|Title-back key|Specify the key code of the key on which the title back can be performed in the playing shortcut. Default is 46 (Delete).|
+|layerGroupX_Y|Layer group number|Specifies the layer group number to be assigned to each lane. The default is 0. There are two levels of layer, normal scroll and reverse scroll, and the two levels are counted as one set.|
+|layerTransX_Y|CSS Transition settings by layer|Specifies CSS Transition by layer. Default is empty. **Specify two layers of normal scrolling and reverse scrolling individually**, not in hierarchical groups (if there are three layers of hierarchical groups, then specify six layers).|
 
 ## Example (11key case)
 
@@ -101,8 +103,8 @@ List of key types to add. Since ver 31.3.1, if there is a key assignment setting
 - This is not normally used for custom key types.  
 - See also "About setting pattern appending for regular key types" below.
 
-### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX, flatModeX
-- Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, keyGroupOrderX_Y and flatModeX_Y.
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX, flatModeX, layerGroupX
+- Each of them corresponds to colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, keyGroupOrderX_Y, flatModeX_Y and layerGroupX_Y.
 - If there are multiple key patterns, separate them with "$". 
 - In the case of keyCtrl, the alternate key designations are separated by a slash (/).  
 - In the case of "keyGroup", use a slash (/) to separate partial key types if you want them to belong to more than one subkey type.
@@ -111,6 +113,14 @@ List of key types to add. Since ver 31.3.1, if there is a key assignment setting
 ```
 |keyGroupTr=5,5,5,5,5,7i,7i,7i,7i,7i,7i,7i,11,11,11,11,11L,11L,11L,11L,11W,11W,11W,11W,12,12,12,12,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,12,12,12,12,12,12,12,12|
 |keyGroupOrderTr=5,7i,11,11L,11W,12|
+```
+
+#### layerTransX
+- Equivalent to layerTransX_Y. The usage is almost the same as colorX, etc., but due to the use of commas in the Transition name,  
+The delimiter character for each layer is a **slash (/)**.
+- In the example below, the first two layers are empty, and the next two layers contain `rotate(30deg)` and `skew(10deg, -10deg) rotate(10deg)`.
+```
+|layerTransTr=//rotate(30deg)/skew(10deg, -10deg) rotate(10deg)|
 ```
 
 #### Specify multiple patterns for colorX, shuffleX and stepRtnX
@@ -385,6 +395,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
+|[v39.1.0](Changelog-latest#v3910-2025-02-04)|- Added layer group designation per lane (layerGroupX), CSS Transition settings per layer (layerTransX).|
 |[v37.6.0](Changelog-v37#v3760-2024-09-11)|- Added ability to specify key unit name in keyNameX.|
 |[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added setting (flatModeX) to force flattening of step zones.<br>- Changed some abbreviation extension setting specifications for charaX.|
 |[v35.3.0](Changelog-v35#v3530-2024-02-16)|- Extended abbreviation specification of posX, colorX, shuffleX, stepRtnX to other settings.|
