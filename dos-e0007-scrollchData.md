@@ -61,4 +61,4 @@ The color change specifies an arrow number indicating the target. The specificat
 |[v31.2.0](./Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `scrollch_data` name of other chart.|
 |[v30.2.0](./Changelog-v30#v3020-2023-02-17)|- Initial implementation|
 
-| [< Key types change](./dos-e0006-keychData) | **Scroll reversal** || [Speed change >](./dos-e0001-speedData) |
+| [< Key types change](./dos-e0006-keychData) | **Scroll reversal &amp; layer shift** || [Speed change >](./dos-e0001-speedData) |
