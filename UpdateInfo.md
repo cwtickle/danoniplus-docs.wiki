@@ -19,10 +19,11 @@
 - Added assignment hierarchy by lane and CSS Transition definitions by hierarchy to custom key definitions.
 - Scroll reversal (scrollch_data) data is extended to support additions to other levels.
 - Added variable for transform management.
+- Changed filter for Appearance to be defined by layer.
 
 ### 💡 Feature Updates
 
-- [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
+- [**v39.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.2.0) / [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
 
 ### 📔 Documentation
 
