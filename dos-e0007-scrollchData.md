@@ -4,7 +4,7 @@
 
 | [< Key types change](./dos-e0006-keychData) | **Scroll reversal** || [Speed change >](./dos-e0001-speedData) |
 
-## Scroll reversal (scrollch_data)
+## Scroll reversal &amp; layer shift (scrollch_data)
 ### Overview
 - Reverses the scrolling of the lanes of the target arrow, freeze arrow, and step zone by frame specification.
 - You can also move each lane to a different level.
