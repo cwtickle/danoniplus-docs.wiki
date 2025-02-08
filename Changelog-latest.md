@@ -33,6 +33,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.2.0...master#files_bucket)
 
 - ⭐ Changed filter for Appearance to be defined by layer. ( PR [#1750](https://github.com/cwtickle/danoniplus/pull/1750) )
+- 🛠️ Changed mainSprite*N* to be the axis of rotation for Mismatched, R-Mismatched, and X-Flower in StepArea settings. ( PR [#1750](https://github.com/cwtickle/danoniplus/pull/1750) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.1.0...v39.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.2.0)
