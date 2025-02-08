@@ -2,7 +2,7 @@
 
 [^ Return to Screen effects specification](./dos_effect)
 
-| [< Key types change](./dos-e0006-keychData) | **Scroll reversal** || [Speed change >](./dos-e0001-speedData) |
+| [< Key types change](./dos-e0006-keychData) | **Scroll reversal &amp; layer shift** || [Speed change >](./dos-e0001-speedData) |
 
 ## Scroll reversal &amp; layer shift (scrollch_data)
 ### Overview
