@@ -32,7 +32,7 @@
 |----|----|
 |Default|Default|
 |Halfway|Step zones are aligned in the center and the display area is halved.<br>\* For keys with up/down scrolling, the step zone is forced to change to Flat.|
-|Mismatched /<br>R-Mismatched|The scrolling direction flows in different directions up and down.<br>\*The "Hidden+" and "Sudden+" filter lines in Appearance will be shifted.|
+|Mismatched /<br>R-Mismatched|The scrolling direction flows in different directions up and down.|
 |X-Flower|Arrows descend from the left and right sides, bordering the center.|
 
 <img src="https://github.com/user-attachments/assets/6dd10f0d-d797-4549-89ad-7230e5b3cb3e" width="45%"><img src="https://github.com/user-attachments/assets/2acbb2a6-c22d-40fd-863c-78ef4ffc7d06" width="45%">
