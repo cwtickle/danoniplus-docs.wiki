@@ -26,12 +26,12 @@
 ### StepArea
 
 - Change the position of the step zone.
-- If a scroll change exists, the selection is returned to Default.
 
 |Paramater|Description|
 |----|----|
 |Default|Default|
 |Halfway|Step zones are aligned in the center and the display area is halved.<br>\* For keys with up/down scrolling, the step zone is forced to change to Flat.|
+|2Step|The scroll direction is the same, and one side flows in different steps.|
 |Mismatched /<br>R-Mismatched|The scrolling direction flows in different directions up and down.|
 |X-Flower|Arrows descend from the left and right sides, bordering the center.|
 
