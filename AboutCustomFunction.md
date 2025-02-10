@@ -42,6 +42,8 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |loading|Loading screen|customLoadingInit||
 |progress|Operation during sound source loading|customLoadingProgress|_event|
 |main|Playing screen (initial)|customMainInit||
+|makeArrow|When generating arrows|-|_attrs, _arrowName, _name, _arrowCnt|
+|makeFrzArrow|When generating freeze arrows|-|_attrs, _arrowName, _name, _arrowCnt|
 |dummyArrow|When judging dummy arrows|customJudgeDummyArrow||
 |dummyFrz|When judging dummy freeze-arrows|customJudgeDummyFrz||
 |judg_ii|When judging "Perfect"|customJudgeIi|_difFrame|
@@ -75,6 +77,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v39.0.0](./Changelog-latest#v3900-2025-02-01)|- Added interrupt processing when generating arrow or freeze arrow.<br>　(g_customJsObj.makeArrow, makeFrzArrow)|
 |[v31.7.0](./Changelog-v31#v3170-2023-05-03)|- Added interrupt processing for freeze arrow hits<br>　(g_customJsObj.judg_frzHit, judg_dummyFrzHit)|
 |[v26.3.1](./Changelog-v26#v2631-2022-02-23)|- Changed to allow custom functions to be inserted before the title screen is displayed.<br>　(g_customJsObj.preTitle)|
 |[v25.3.0](./Changelog-v25#v2530-2022-01-16)|- Updated custom function definitions.|
