@@ -201,6 +201,7 @@
 | <kbd>Backspace</kbd> | Play again (<kbd>Delete</kbd> in MacOS, iPad)                                       |
 | <kbd>PageUp</kbd>    | When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the far side.   |
 | <kbd>PageDown</kbd>  | When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the front side. |
+|<kbd>Shift</kbd>+<kbd>PageUp</kbd>/<kbd>PageDown</kbd>| Toggle lane cover boundaries when Hidden+, Sudden+. (Direction of movement is the same as <kbd>PageUp</kbd>/<kbd>PageDown</kbd>)|
 
 ### Special assignments for play screen shortcuts
 
@@ -233,6 +234,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v39.2.0](./Changelog-latest#v3920-2025-02-08)| - Added shortcut keys for switching borders for alpha masking when there are many layers. |
 | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |- Various shortcut keys added with the addition of the Ex-Settings screen.                                                                                                                                                                        |
 | [v37.1.0](Changelog-v37#v3710-2024-06-25) | - Added shortcut keys for the Lock button in Appearance.                                                                                                                                                                                      |
 | [v36.4.1](Changelog-v36#v3641-2024-05-18) | - Changed shortcut key for Twitter post from "T" to "X".<br>- Changed Gitter link to Discord link.<br>- Changed shortcut key for Discord link from "G" to "D".                                                                                |
