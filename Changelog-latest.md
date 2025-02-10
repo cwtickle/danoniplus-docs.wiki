@@ -37,7 +37,7 @@
 - 🛠️ Changed to use X, Y coordinate management functions for major objects in shaking settings and play screens. ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) )
 - 🛠️ PlayWindow, Effect processing on play screen changed before custom JS. ( PR [#1759](https://github.com/cwtickle/danoniplus/pull/1759) )
 - 🛠️ Changed the argument of the function that performs AutoRetry from a number to the name of the setting. ( PR [#1759](https://github.com/cwtickle/danoniplus/pull/1759) )
-- 🐞 Fixed an issue with Drunk not working when left edge is not 0px due to direct rewriting of coordinate position in Shaking. ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) ) <- :boom: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
+- 🐞 **C)** Fixed an issue with Drunk not working when left edge is not 0px due to direct rewriting of coordinate position in Shaking. ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) ) <- :boom: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.4.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.3.0...v39.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.4.0)
