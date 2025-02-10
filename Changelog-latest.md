@@ -101,5 +101,14 @@
 ## 📔 Documentation
 
 - [About Game System (Expansion settings)](./AboutGameSystem-ex)
+- [Shortcuts](./Shortcut)
+- [ID Reference](./IdReferenceIndex)
+- [CSS skin specification](./AboutSkin)
+- [Custom functions specification](./AboutCustomFunction)
+- [Key type's specification](./keys)
+- [Scroll reversal (scrollch_data)](./dos-e0007-scrollchData)
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+- Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
+- [Migration Guide](./MigrationGuide)
 
 | **v39** | [**v38 ->**](./Changelog-v38)
