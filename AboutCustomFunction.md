@@ -59,6 +59,28 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |result|Result screen (initial)|customResultInit||
 |resultEnterFrame|Result screen (process per frame)|customResultEnterFrame||
 
+### Arguments that can be used at the time of judgment
+
+|Argument name|Description|
+|----|----|
+|_difFrame|Number of frames from just timing (positive or negative)|
+
+### Arguments available for g_customJsObj.difficulty (when selecting difficulty)
+
+|Argument name|Description|
+|----|----|
+|_initFlg|Initial display flag|
+|_canLoadDifInfoFlg|Flag to allow loading of initial chart information. If you don't want to initialize, set to `false`.|
+
+### Arguments available for g_customJsObj.makeArrow / makeFrzArrow
+
+|Argument name|Description|
+|----|----|
+|_attrs|Arrow attributes. It has the following properties in object format: <br>　pos: Arrow type<br>　arrivalFrame: Number of arrival frames <br>　initY: Initial display position<br>　initBoostY: Additional initial display position when Motion is enabled<br>　motionFrame: Number of active animation frames|
+|_arrowName|Id name of arrow created|
+|_name|The type of arrow, either arrow or dummyArrow.|
+|_arrowCnt|Sequential number of arrows created|
+
 ## g_skinJsObj
 - This object stores functions defined in skinJs.
 Introduced in ver25.3.0, existing functions are also defined here.　　
