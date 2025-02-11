@@ -15,9 +15,10 @@
 - [Set your own Reverse with custom key types](./tips-0011-original-reverse) [:pencil:](./tips-0011-original-reverse/_edit)
 - [Abbreviated notation for custom key type's definitions](./tips-0016-custom-key-abbreviation) [:pencil:](./tips-0016-custom-key-abbreviation/_edit)
 
-## Web Uploading
+## Local play and Web Uploading
 
 - [Place work pages in an arbitrary directory](./tips-0007-works-folder) [:pencil:](./tips-0007-works-folder/_edit)
+- Multiple versions of file switching
 
 ## Related custom-JS
 
@@ -44,4 +45,3 @@
 - Use half-width comma in title and lyrics display
 - Bookmarklet Collection
 - Enable text input outside the play screen
-- Multiple versions of file switching
