@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
+- Base Version: [**v39.5.0**](./Changelog-latest#v3950-2025-02-15)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -21,7 +21,7 @@
 - lblWarning - Warning message area
 - btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - start button
   - scStart
-- btnReset - button to clear data from local storage
+- btnReset - button to move data management screen
 - btnReload - Reload button
 - btnHelp - Link button to game screen description *since ver 18.8.0
 - lnkMaker [[tuning](dos-h0017-tuning)] - link to creator
@@ -32,6 +32,33 @@
 - btnComment [[lbl.comment](obj-v0015-g_lblNameObj)] - button to show or hide comment area
 - maskTitleSprite - mask motion (title)
   - maskTitleSprite*N*
+
+## Data Management screen
+<img src="https://github.com/user-attachments/assets/fa484a6c-4208-4c4c-bd88-e13bf365710b" width="65%">
+
+- divBack
+- lblTitle
+- dataDelMsg
+- optionsprite
+  - lblWorkData
+  - btnEnvironment
+    - scEnvironment
+  - btnHighscores
+    - scHighscores
+  - btnCustomKey
+    - scCustomKey
+  - btnOthers
+    - scOthers
+  - lblKeyData
+  - lblTargetKey
+  - keyListSprite
+    - btn*KeyName*
+- lblWorkDataView
+- lblKeyDataView
+- btnBack
+  - scBack
+- btnReset
+- btnUndo
 
 ## Setup screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/0a1ba4d0-a729-4630-90d3-53e2e5c308df" width="100%">  
@@ -241,6 +268,7 @@
   - scDisplay
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
+- btnReset - button to move data management screen
 
 ## Display screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -311,7 +339,7 @@
   - scSettings
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
-
+- btnReset - button to move data management screen
 
 ## Expansion settings
 
@@ -383,7 +411,7 @@
   - scexSetting
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
-
+- btnReset - button to move data management screen
 
 ## Key configuration screen
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
