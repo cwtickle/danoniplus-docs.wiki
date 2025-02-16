@@ -14,6 +14,18 @@
 | <kbd>/ ?</kbd> or <kbd>F1</kbd>         | About game system (external link)                                                  |
 | <kbd>Enter</kbd> or <kbd>NumEnter</kbd> | Transition to the next screen                                                      |
 
+## Data Management
+
+<img src="https://github.com/user-attachments/assets/a0f3b84f-e43c-47e8-a177-cc2b86484fcf" width="70%">
+
+|Corresponding key|Action when shortcut key is pressed|
+|----|----|
+|<kbd>E</kbd>|Environment|
+|<kbd>H</kbd>|Highscores|
+|<kbd>K</kbd>|CustomKey|
+|<kbd>O</kbd>|Others|
+|<kbd>Escape</kbd>|Go to the title screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+
 ## Settings
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6495b8cf-5c55-4e75-98ce-c3e5106ce6c5" width="70%">
