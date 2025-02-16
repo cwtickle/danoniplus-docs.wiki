@@ -7,7 +7,7 @@
 
 ## Data Management
 
-<img src="https://github.com/user-attachments/assets/3e1f56bc-d55d-41aa-8637-6b74d7e58939" width="70%">
+<img src="https://github.com/user-attachments/assets/d870b39f-ee70-47af-9ec3-2b84b3a864a0" width="70%">
 
 |Setting name|Deletion Target|Deleted items|
 |----|----|----|
@@ -23,7 +23,21 @@
 If the "Restore" button is displayed, you can restore it.
 Note that depending on what you have erased, existing content may be overwritten.
 
-<img src="https://github.com/user-attachments/assets/a470bb4e-71df-43d7-b427-b2a612793188" width="90%">
+<img src="https://github.com/user-attachments/assets/325120b0-4f84-4fd3-93a7-18fe50dd28ea" width="90%">
+
+### About Safe Mode
+
+- To verify if the local storage information is corrupted for some reason,
+You can configure the safe mode in Data Management.
+
+#### Behavior in Safe Mode
+
+- Safe mode does not use local storage information. This applies regardless of the work or key.
+- Saving of local storage information is forcibly turned off. The “Data Save” button cannot be pressed.
+- Local storage information cannot be deleted from Data Management. Browsing is still possible.
+
+<img src="https://github.com/user-attachments/assets/6b52dbe2-6eb4-4b07-8ed6-b7a0c912fa36" width="50%"><img src="https://github.com/user-attachments/assets/a3d70efb-a61d-4d6e-a02c-2ea3cac18d04" width="50%">
+
 
 ## Expansion settings
 
