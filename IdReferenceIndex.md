@@ -34,7 +34,7 @@
   - maskTitleSprite*N*
 
 ## Data Management screen
-<img src="https://github.com/user-attachments/assets/fa484a6c-4208-4c4c-bd88-e13bf365710b" width="65%">
+<img src="https://github.com/user-attachments/assets/d32806e6-62c4-4b1b-9c44-0c0571d188cb" width="65%">
 
 - divBack
 - lblTitle
@@ -57,6 +57,7 @@
 - lblKeyDataView
 - btnBack
   - scBack
+- btnSafeMode
 - btnReset
 - btnUndo
 
