@@ -34,7 +34,7 @@
 
 - ⭐ Implement a safe mode that does not use local storage information. ( PR [#1771](https://github.com/cwtickle/danoniplus/pull/1771) )
 - 🛠️ Revise where the Back button from the Data Management screen is moved to. ( PR [#1771](https://github.com/cwtickle/danoniplus/pull/1771) )
-- 🛠️ Change function for formatting JSON data to a global function. ( PR [#1771](https://github.com/cwtickle/danoniplus/pull/1771) )
+- 🛠️ Changed function for formatting JSON data to a global function. ( PR [#1771](https://github.com/cwtickle/danoniplus/pull/1771) )
 - 🛠️ Changed logic for getFontsize function when string spans multiple lines. ( PR [#1771](https://github.com/cwtickle/danoniplus/pull/1771) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.6.0)
