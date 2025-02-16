@@ -16,7 +16,7 @@
 
 ## Data Management
 
-<img src="https://github.com/user-attachments/assets/a0f3b84f-e43c-47e8-a177-cc2b86484fcf" width="70%">
+<img src="https://github.com/user-attachments/assets/99d5274e-c84e-4a1f-8a44-01f182cd4cf2" width="70%">
 
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
@@ -24,7 +24,7 @@
 |<kbd>H</kbd>|Highscores|
 |<kbd>K</kbd>|CustomKey|
 |<kbd>O</kbd>|Others|
-|<kbd>Escape</kbd>|Go to the title screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Escape</kbd>|Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 
 ## Settings
 
