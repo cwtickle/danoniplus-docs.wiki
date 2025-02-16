@@ -3,7 +3,27 @@
 # About Game System (Expansion settings)
 
 - For a description of key features, see [About Game System](./AboutGameSystem) for key features.
-- This page describes the "Ex-Settings" available from v39.
+- This page describes the "Data Management" and "Ex-Settings" available from v39.
+
+## Data Management
+
+<img src="https://github.com/user-attachments/assets/3e1f56bc-d55d-41aa-8637-6b74d7e58939" width="70%">
+
+|Setting name|Deletion Target|Deleted items|
+|----|----|----|
+|Environment|By Works|Adjustment, Volume, Appearance, Opacity and ColorType|
+|Highscores|By Works|High score information for all scores (individual score high scores can be accessed from the Settings screen)|
+|CustomKey|By Works|Custom keymodes information defined on the work side (for data organization. Normally, individual deletion from KeyData is recommended)|
+|Others|By Works|Custom storage information other than above|
+|（KeyData）|By Keymodes|Reverse, KeyCtrl, KeyCtrlPtn, Color, Shuffle, StepRtn|
+
+- The stored information by key can be erased, except for the arrow color information.  
+\* The individual arrow color information is excluded from deletion because it can be easily overwritten and because of the possibility of an error due to the loss of the ColorType reference.
+- The previous saved contents can be restored until the tab is closed, as long as the operation is performed immediately after the deletion.
+If the "Restore" button is displayed, you can restore it.
+Note that depending on what you have erased, existing content may be overwritten.
+
+<img src="https://github.com/user-attachments/assets/a470bb4e-71df-43d7-b427-b2a612793188" width="90%">
 
 ## Expansion settings
 
