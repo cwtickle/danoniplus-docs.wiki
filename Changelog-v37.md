@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.8.8/total)](https://github.com/cwtickle/danoniplus/archive/v37.8.8.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.8.8/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.8.8...support/v37#files_bucket)
 
-- 🐞 **C)** Fixed an issue where the in-playing shortcut key would not change if the key pattern was in a different key mode and the default in-song shortcut was different. ( PR [#1773](https://github.com/cwtickle/danoniplus/pull/1773) ) <- :boom: **initial**
+- 🐞 **C)** Fixed an issue where the in-playing shortcut key would not change if the key pattern was in a different key mode and the default in-playing shortcut was different. ( PR [#1773](https://github.com/cwtickle/danoniplus/pull/1773) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.8.8)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.7...v37.8.8#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.8.8)
