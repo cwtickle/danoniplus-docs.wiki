@@ -21,10 +21,11 @@
 - Added variable for transform management.
 - Changed filter for Appearance to be defined by layer.
 - Implemented a screen to manage local storage data.
+- Implement a safe mode that does not use local storage information.
 
 ### 💡 Feature Updates
 
-- [**v39.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.5.0) / [v39.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.4.0) / [**v39.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0) / [**v39.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.2.0) / [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
+- [**v39.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.0) / [**v39.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.5.0) / [v39.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.4.0) / [**v39.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0) / [**v39.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.2.0) / [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
 
 ### 📔 Documentation
 
