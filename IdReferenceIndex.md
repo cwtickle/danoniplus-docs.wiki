@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v39.6.0**](./Changelog-latest#v3960-2025-02-16)
+- Base Version: [**v39.8.0**](./Changelog-latest#v3980-2025-02-21)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -55,6 +55,8 @@
     - btn*KeyName*
 - lblWorkDataView
 - lblKeyDataView
+- btnWorkStorage
+- btnKeyStorage
 - btnBack
   - scBack
 - btnSafeMode
