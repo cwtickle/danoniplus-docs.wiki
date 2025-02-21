@@ -6,12 +6,13 @@
 - This is the data storage specification for local storage used by Dancing☆Onigiri (CW Edition).
 Data is stored by domain and is not shared across domains.
 
-## Locale
+## Locale / Common
 - Key: `danoni-locale`.
 
 |Key|Example configurations|Description|
 |----|----|----|
 |locale|Ja|language(Ja: Japanese, En: English)|
+|safeMode|OFF|Safe mode (ON to not use local storage information when reading)|
 
 ## Localstorage by works
 - Key: work URL (http://...)  
@@ -90,6 +91,7 @@ Data is stored by domain and is not shared across domains.
 
 |Version|Change details|
 |----|----|
+|[v39.6.0](./Changelog-latest#v3960-2025-02-16)|- Added safe mode to locale (common) settings.|
 |[v36.2.0](./Changelog-v36#v3620-2024-05-01)|- Added Fast/Slow, rank, etc. information to highscores.|
 |[v31.5.0](./Changelog-v31#v3150-2023-04-16)|- Added a key type and Mirror enable/disable setting for another key mode to the highscores management keys.|
 |[v31.0.0](./Changelog-v31#v3100-2023-03-20)|- Automatic saving of HitPosition to local storage by work is implemented.|
