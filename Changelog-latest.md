@@ -33,6 +33,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.8.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.8.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.0...master#files_bucket)
 
 - ⭐ Added the ability to copy local storage information. ( PR [#1782](https://github.com/cwtickle/danoniplus/pull/1782) )
+- 🛠️ Changed the initial value for key type storage information to be taken from the currently selected chart. ( PR [#1782](https://github.com/cwtickle/danoniplus/pull/1782) )
 - 🐞 **C)** Fixed an issue where buttons on the Data Management screen were displayed extra left when the width is long. ( PR [#1781](https://github.com/cwtickle/danoniplus/pull/1781) ) <- :boom: [**v39.7.0**](./Changelog-latest#v3970-2025-02-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.0)
