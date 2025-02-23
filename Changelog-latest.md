@@ -217,6 +217,7 @@
 - [ID Reference](./IdReferenceIndex)
 - [CSS skin specification](./AboutSkin)
 - [Custom functions specification](./AboutCustomFunction)
+- [Local storage specification](./LocalStorage)
 - [Key type's specification](./keys)
 - [Scroll reversal (scrollch_data)](./dos-e0007-scrollchData)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
