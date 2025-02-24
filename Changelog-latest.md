@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.8.2/total)](https://github.com/cwtickle/danoniplus/archive/v39.8.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.2...master#files_bucket)
 
-- 🐞 **C)** Fixed an issue that could stop when changing key type patterns when there is no target key assist for a different key type pattern. ( PR [#1786](https://github.com/cwtickle/danoniplus/pull/1786) ) <- :boom: [**v15.0.0**](./Changelog-v15#v1500-2020-05-13)
+- 🐞 **C)** Fixed an issue that could stop when changing key type patterns when there is no target key assist for a different key type pattern. ( PR [#1786](https://github.com/cwtickle/danoniplus/pull/1786) ) <- :boom: [**v15.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1500-2020-05-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.1...v39.8.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.2)
