@@ -56,7 +56,7 @@ g_presetObj.settingUse = {
 
 | Version                                                                | Change details                                                                                                                      |
 | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| [v39.0.0](./Changelog-latest#v3900-2025-02-01)     | - Added PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange and AutoRetry setting for option activation settings (g_presetObj.settingUse).                                                    |
+| [v39.0.0](./Changelog-v39#v3900-2025-02-01)     | - Added PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange and AutoRetry setting for option activation settings (g_presetObj.settingUse).                                                    |
 | [v37.5.0](Changelog-v37#v3750-2024-09-04)                              | - Added reverse setting for option activation settings (g_presetObj.settingUse).                                                    |
 | [v32.5.0](Changelog-v32#v3250-2023-06-24)                              | - Added Excessive miss judgment setting for option activation settings (g_presetObj.settingUse).                                    |
 | [v26.3.1](Changelog-v26#v2631-2022-02-23)                              | << Variable name change >><br>　- g_presetSettingUse -> g_presetObj.settingUse                                                      |

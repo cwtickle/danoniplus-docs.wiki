@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v39 ([Changelog](./Changelog-latest))
+## ⭐ v39 ([Changelog](./Changelog-v39))
 
 - Added Ex-Settings screen. 
 - Added PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, and AutoRetry functions.

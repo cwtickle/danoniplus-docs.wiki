@@ -308,7 +308,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 |Version|Change details|
 |----|----|
-|[v39.0.0](./Changelog-latest#v3900-2025-02-01)|- Added first character color for PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgeRange, AutoRetry settings|
+|[v39.0.0](./Changelog-v39#v3900-2025-02-01)|- Added first character color for PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgeRange, AutoRetry settings|
 |[v36.4.1](./Changelog-v36#v3641-2024-05-18)|- Added color (`--button-bgHover-discord`) when hovering Discord links.|
 |[v36.4.0](./Changelog-v36#v3640-2024-05-12)|- Added keyconfig ColorGr./ShuffleGr./StepRtnGr. colors. (`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x`, `--keyconfig-stepRtnGr-x`)|
 |[v34.5.1](./Changelog-v34#v3451-2023-11-05)|- Added colors (`--settings-maxArrowCnts-x`, `--settings-minArrowCnts-x`) for maximum and minimum number of arrows by lane in chart detail screen (DifLevel).|

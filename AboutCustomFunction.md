@@ -103,8 +103,8 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
-|[v39.5.0](./Changelog-latest#v3950-2025-02-15)|- Added interrupt processing for data management screens.<br>　(g_customJsObj.dataMgt)|
-|[v39.0.0](./Changelog-latest#v3900-2025-02-01)|- Added interrupt processing for ex-settings screens.<br>　(g_customJsObj.exSetting)<br>- Added interrupt processing when generating arrow or freeze arrow.<br>　(g_customJsObj.makeArrow, makeFrzArrow)|
+|[v39.5.0](./Changelog-v39#v3950-2025-02-15)|- Added interrupt processing for data management screens.<br>　(g_customJsObj.dataMgt)|
+|[v39.0.0](./Changelog-v39#v3900-2025-02-01)|- Added interrupt processing for ex-settings screens.<br>　(g_customJsObj.exSetting)<br>- Added interrupt processing when generating arrow or freeze arrow.<br>　(g_customJsObj.makeArrow, makeFrzArrow)|
 |[v31.7.0](./Changelog-v31#v3170-2023-05-03)|- Added interrupt processing for freeze arrow hits<br>　(g_customJsObj.judg_frzHit, judg_dummyFrzHit)|
 |[v26.3.1](./Changelog-v26#v2631-2022-02-23)|- Changed to allow custom functions to be inserted before the title screen is displayed.<br>　(g_customJsObj.preTitle)|
 |[v25.3.0](./Changelog-v25#v2530-2022-01-16)|- Updated custom function definitions.|

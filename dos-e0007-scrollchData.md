@@ -56,7 +56,7 @@ The color change specifies an arrow number indicating the target. The specificat
 
 |Version|Change details|
 |----|----|
-|[v39.1.0](./Changelog-latest#v3910-2025-02-04)|- Added the layer group.|
+|[v39.1.0](./Changelog-v39#v3910-2025-02-04)|- Added the layer group.|
 |[v34.0.0](./Changelog-v34#v3400-2023-09-24)|- Added the ability to combine individual scroll reversal settings while referencing data from other charts.|
 |[v31.2.0](./Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `scrollch_data` name of other chart.|
 |[v30.2.0](./Changelog-v30#v3020-2023-02-17)|- Initial implementation|
