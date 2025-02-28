@@ -6,6 +6,19 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v39 -> v40
+See the "Files Changed" section of the "Changelog".
+
+### 1. change of `g_keyObj` property specification
+
+- Starting from ver40.0.0, the property information of keys not used in the chart is automatically deleted after the title screen is displayed.
+
+#### 🛠 Corrections
+
+- Basically, this should not affect you, but if you have changed the key name in the difData of the chart settings directly from external sources,  
+If you have changed the key name of difData in the chart settings directly from outside, please make sure to change it by the time the title screen is displayed at the latest.  
+- We recommend to use g_customJsObj.preTitle to change it. g_customJsObj.title (old function: customTitleInit) is also fine.
+
 ## ⭐ v38 -> v39
 See the "Files Changed" section of the "Changelog".
 
