@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v39.8.0**](./Changelog-v39#v3980-2025-02-21)
+- Base Version: [**v40.0.1**](./Changelog-latest#4001-2025-03-01)
 
 ## Title screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -34,7 +34,7 @@
   - maskTitleSprite*N*
 
 ## Data Management screen
-<img src="https://github.com/user-attachments/assets/d32806e6-62c4-4b1b-9c44-0c0571d188cb" width="65%">
+<img src="https://github.com/user-attachments/assets/40eb2cc8-70b1-4674-8343-e81be09c3fdf" width="65%">
 
 - divBack
 - lblTitle
@@ -59,9 +59,21 @@
 - btnKeyStorage
 - btnBack
   - scBack
+- btnPrecond
 - btnSafeMode
 - btnReset
 - btnUndo
+
+## Precondition screen
+<img src="https://github.com/user-attachments/assets/85be72bb-8e29-4963-9aa3-d52f0e922aeb" width="65%">
+
+- divBack
+- lblTitle
+- lblPrecondView
+- btnPrecond*N*
+- btnPrecondNext
+- btnBack
+  - scBack
 
 ## Setup screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/0a1ba4d0-a729-4630-90d3-53e2e5c308df" width="100%">  
@@ -272,6 +284,7 @@
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
+- btnPrecond
 
 ## Display screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -343,6 +356,7 @@
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
+- btnPrecond
 
 ## Expansion settings
 
@@ -415,6 +429,7 @@
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
+- btnPrecond
 
 ## Key configuration screen
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
