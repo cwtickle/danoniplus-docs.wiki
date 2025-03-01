@@ -8,6 +8,9 @@ We will include the information so that you can deal with the situation even in 
 - When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
+## v37
+- (Nothing)
+
 ## v36
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
