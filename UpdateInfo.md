@@ -8,6 +8,22 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v40 ([Changelog](./Changelog-latest))
+
+- Implement a screen that displays the contents of key objects for debugging purposes.
+- Changed to allow multiple custom key type definitions.
+- Changed unused g_keyObj properties to be deleted after the title is displayed.
+
+### 💡 Feature Updates
+
+- [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
+
+### 📔 Documentation
+
+- [ID Reference](./IdReferenceIndex)
+- [Custom functions specification](./AboutCustomFunction)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v39 ([Changelog](./Changelog-v39))
 
 - Added Ex-Settings screen. 
