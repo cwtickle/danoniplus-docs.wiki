@@ -18,6 +18,7 @@ See the "Files Changed" section of the "Changelog".
 - Basically, this should not affect you, but if you have changed the key name in the difData of the chart settings directly from external sources,  
 If you have changed the key name of difData in the chart settings directly from outside, please make sure to change it by the time the title screen is displayed at the latest.  
 - We recommend to use g_customJsObj.preTitle to change it. g_customJsObj.title (old function: customTitleInit) is also fine.
+- The decision is based on whether or not the target is in g_headerObj.keyLists. Be sure to put the necessary key types in this variable.
 
 ## ⭐ v38 -> v39
 See the "Files Changed" section of the "Changelog".
