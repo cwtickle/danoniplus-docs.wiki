@@ -13,10 +13,12 @@
 - Implement a screen that displays the contents of key objects for debugging purposes.
 - Changed to allow multiple custom key type definitions.
 - Changed unused g_keyObj properties to be deleted after the title is displayed.
+- Added the ability to automatically generate custom key type definitions for editors.
+- Added the ability to copy to the clipboard for objects in the Precondition screen.
 
 ### 💡 Feature Updates
 
-- [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
+- [v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0) / [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
 
 ### 📔 Documentation
 
