@@ -12,7 +12,7 @@ See the "Files Changed" section of the "Changelog".
 ### 1. change of `g_keyObj` property specification
 
 - Starting from ver40.0.0, the property information of keys not used in the chart is automatically deleted after the title screen is displayed.
-- In the process of deleting, the "_" delimiter is used, so key types containing "_" are no longer available.
+- In the process of deleting, the `_` delimiter is used, so key types containing `_` are no longer available.
 
 #### 🛠 Corrections
 
@@ -20,8 +20,8 @@ See the "Files Changed" section of the "Changelog".
 If you have changed the key name of difData in the chart settings directly from outside, please make sure to change it by the time the title screen is displayed at the latest.  
 - We recommend to use g_customJsObj.preTitle to change it. g_customJsObj.title (old function: customTitleInit) is also fine.
 - The decision is based on whether or not the target is in g_headerObj.keyLists. Be sure to put the necessary key types in this variable.
-- If the key species contains "_", change it to not use "_".
-If you want to include "_" in the name of a key species, you can use keyNameX.
+- If the key species contains `_`, change it to not use `_`.
+If you want to include `_` in the name of a key species, you can use keyNameX.
 
 ## ⭐ v38 -> v39
 See the "Files Changed" section of the "Changelog".
