@@ -10,8 +10,8 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.4.0/danoni_main.js)      | **v40.4.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.4.0/danoni_constants.js) | **v40.4.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.4.1/danoni_main.js)      | **v40.4.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.4.0/danoni_constants.js) | [v40.4.0](./Changelog-latest#v4040-2025-03-12)  |
 
 <details>
 <summary>Changed file list before v39</summary>
@@ -27,6 +27,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v40.4.1 ([2025-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v40.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.4.1...master#files_bucket)
+
+- 🐞 **C)** Fixed an issue that caused unnecessary file references when connecting remotely and the value is empty. ( PR [#1815](https://github.com/cwtickle/danoniplus/pull/1815) ) <- :boom: [**v38.1.0**](./Changelog-v38#v3810-2024-12-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.4.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.4.0...v40.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.4.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v40.4.1/js/danoni_main.js)
 
 ## v40.4.0 ([2025-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0))
 
