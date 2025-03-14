@@ -15,12 +15,13 @@
 - Changed unused g_keyObj properties to be deleted after the title is displayed.
 - Added the ability to automatically generate custom key type definitions for editors.
 - Added the ability to copy to the clipboard for objects in the Precondition screen.
-- Add jsdelivr as a CDN to remote targets.
+- Add jsdelivr and UNPKG as a CDN to remote targets.
 - Changed so that remote files are not retrieved except for the default skin file when remote is specified.
+- Changed to retrieve custom image files from own server when connecting remotely.
 
 ### 💡 Feature Updates
 
-- [v40.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0) / [v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0) / [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
+- [v40.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.2) / [v40.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0) / [v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0) / [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
 
 ### 📔 Documentation
 
