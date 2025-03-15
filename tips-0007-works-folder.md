@@ -41,10 +41,10 @@
 ```
 ```html
 <!-- UNPKG (Latest Major, Latest Minor (v40), Latest Patch (v40.5), Static) -->
-<script src="https://unpkg.com/danoniplus/js/danoni_main.min.js" charset="UTF-8">
-<script src="https://unpkg.com/danoniplus@40/js/danoni_main.min.js" charset="UTF-8">
-<script src="https://unpkg.com/danoniplus@40.5/js/danoni_main.min.js" charset="UTF-8">
-<script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.min.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus/js/danoni_main.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40/js/danoni_main.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40.5/js/danoni_main.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.js" charset="UTF-8">
 ```
 
 [^ Back to Tips Index](./tips-index)
