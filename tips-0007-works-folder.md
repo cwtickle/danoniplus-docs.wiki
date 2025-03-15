@@ -24,9 +24,27 @@
 
 - When using js/css/svg files placed in GitHub Pages
    - When using this method, you do not need to upload individual files such as js files and css files.
-   - This is not suitable for using individual js/css files. (It is possible if you use the current directory notation.)
+   - If you use individual js/css files, you can use ver38.1.0 or later, and for individual skin files, you can use ver40.4.0 or later.
 ```html
 <script src="https://cwtickle.github.io/danoniplus/js/danoni_main.js" charset="UTF-8">
+```
+
+- When using js/css/svg files of jsdelivr and UNPKG
+  - For jsdelivr and UNPKG, version specification is possible.
+
+```html
+<!-- jsdelivr (Latest Major, Latest Minor (v40), Latest Patch (v40.5), Static) -->
+<script src="https://cdn.jsdelivr.net/npm/danoniplus/js/danoni_main.min.js" charset="UTF-8">
+<script src="https://cdn.jsdelivr.net/npm/danoniplus@40/js/danoni_main.min.js" charset="UTF-8">
+<script src="https://cdn.jsdelivr.net/npm/danoniplus@40.5/js/danoni_main.min.js" charset="UTF-8">
+<script src="https://cdn.jsdelivr.net/npm/danoniplus@40.5.4/js/danoni_main.min.js" charset="UTF-8">
+```
+```html
+<!-- UNPKG (Latest Major, Latest Minor (v40), Latest Patch (v40.5), Static) -->
+<script src="https://unpkg.com/danoniplus/js/danoni_main.min.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40/js/danoni_main.min.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40.5/js/danoni_main.min.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.min.js" charset="UTF-8">
 ```
 
 [^ Back to Tips Index](./tips-index)
