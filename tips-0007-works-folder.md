@@ -47,4 +47,32 @@
 <script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.js" charset="UTF-8">
 ```
 
+### Dynamically update files using jsdelivr's CDN
+
+- You can use jsdelivr's CDN to dynamically change the version of the file.
+- Save and overwrite the following file as danoni_main.js and prepare "version.txt" on the js folder.
+
+```javascript
+// Get version information and generate script tags
+const randTime = Date.now();
+fetch(`../js/version.txt?${randTime}`)
+  .then(response => response.text())
+  .then(version => {
+    const script = document.createElement('script');
+    script.src = `https://cdn.jsdelivr.net/npm/danoniplus@${version}/js/danoni_main.min.js`;
+    document.head.appendChild(script);
+    console.log(`Loaded version: ${version}`);
+  })
+  .catch(error => {
+    console.error('Failed to load version:', error);
+  });
+```
+
+#### version.txt
+
+- In version.txt, specify the version name in the format "x.y.z".
+```
+40.5.4
+```
+
 [^ Back to Tips Index](./tips-index)
