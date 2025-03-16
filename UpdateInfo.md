@@ -18,10 +18,11 @@
 - Add jsdelivr and UNPKG as a CDN to remote targets.
 - Changed so that remote files are not retrieved except for the default skin file when remote is specified.
 - Changed to retrieve custom image files from own server when connecting remotely.
+- Allow external remotes to specify custom JS, CSS, and image files conditionally.
 
 ### 💡 Feature Updates
 
-- [v40.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.2) / [v40.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0) / [v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0) / [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
+- [v40.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.6.0) / [v40.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.2) / [v40.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0) / [v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0) / [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
 
 ### 📔 Documentation
 
