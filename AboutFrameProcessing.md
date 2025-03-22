@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutFrameProcessing)** 
 
-| [< Object hierarchy](./DOM) | **Pseudo-frame processing specification** | [Interrupt processing by custom js (skin js) >](./AboutCustomJs) |
+| [< Object viewing specification](./AboutObjectViewing) | **Pseudo-frame processing specification** | [Interrupt processing by custom js (skin js) >](./AboutCustomJs) |
 
 # Pseudo-frame processing specification
 - Dancing Onigiri "CW Edition" uses [setTimeout](https://developer.mozilla.org/ja/docs/Web/API/setTimeout) to reproduce the frame processing in Flash. An image of this is shown below.  
@@ -57,4 +57,4 @@ The amount of movement is counted backward until it exceeds the drawing area, an
 |[v23.0.0](Changelog-v23#v2300-2021-09-04)|- Extended to use pseudo 0.1 frame unit "Adjustment" by adjusting the music playback position.|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementaion|
 
-| [< Object hierarchy](./DOM) | **Pseudo-frame processing specification** | [Interrupt processing by custom js (skin js) >](./AboutCustomJs) |
+| [< Object viewing specification](./AboutObjectViewing) | **Pseudo-frame processing specification** | [Interrupt processing by custom js (skin js) >](./AboutCustomJs) |
