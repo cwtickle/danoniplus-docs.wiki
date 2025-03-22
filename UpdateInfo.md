@@ -28,6 +28,7 @@
 
 - [ID Reference](./IdReferenceIndex)
 - [Custom functions specification](./AboutCustomFunction)
+- [Object viewing specification](./AboutObjectViewing)
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v39 ([Changelog](./Changelog-v39))
