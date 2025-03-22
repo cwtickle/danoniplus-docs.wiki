@@ -9,6 +9,17 @@
 - Basically, it is formatted and displayed in JSON format, but decorated when displayed on the screen.
 
 ## Common
+
+- The list of objects to be displayed on the preconditions screen is managed in `g_settings.preconditions`.
+- The list as of ver40.6.0 is as follows. You can also add your own custom JS.
+
+```javascript
+g_settings.preconditions = [
+    `g_rootObj`, `g_headerObj`, `g_keyObj`, `g_scoreObj`, `g_workObj`,
+    `g_detailObj`, `g_stateObj`, `g_attrObj`, `g_editorTmp`,
+];
+```
+
 ### Objects
 
 - Display in the form `"property name": {content}`.
