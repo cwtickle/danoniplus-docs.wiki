@@ -86,7 +86,7 @@ const g_dataSetObj = {
 <img src="https://github.com/user-attachments/assets/5cb1e038-7b7e-4522-8676-eefb92d06e84" width="50%">
 
 
-## Custom key type definitions for External dditors (g_editorTmp)
+## Custom key type definitions for Dancing☆Onigiri editor (CW Edition compatible)
 
 - The g_editorTmp object automatically generates a definition format that can be used with the Dancing☆Onigiri editor (CW Edition compatible).
 
@@ -119,13 +119,32 @@ We cannot check if this is also the same as the existing editor's id value, so p
 
 <img src="https://github.com/user-attachments/assets/1e7fefe0-3695-486e-a702-a481e961d05a" width="90%">
 
+## Custom key type definitions for Dan-Oni chart editor ver3
+
+- The g_editorTmp2 object automatically generates a definition format that can be used in Dan-Oni chart editor ver3.
+
+### Basic Specifications
+
+- If there are multiple custom key types, the output will be for multiple keys, so it is assumed that they will be cut out and used.
+
+|Items|Auto-generated specifications|
+|----|----|
+|\$key|Key name in the custom key type definition, not the name set in keyNameX.|
+|\$map|Color for each lane. Up to 7 can be specified, so if more than 7 are specified, the number is reassigned from 0. Also, unlike CW Edition, rice balls are equivalent to 0 (2 for CW Editon), so only 0 to 2 are assigned in the order 1, 2, 0. |
+|\$pos|Column width. Defaults to 24, set to 28 if non-arrow is specified.<br>\* Determined by reference to the value of stepRtnX.|
+|\$txt|The text to display at the top of the column. Displays the name of the assigned key; even if there are multiple keys for one key, only one type is displayed. Also, commas are removed because commas cannot be used due to delimiters.|
+|\$conv1|Routine for performing in-range note position transformations. Only mirror placement is automatically generated. Use existing shuffle groups to set up mirrors between shuffle groups. If there is more than one, it will be auto-generated for more than one.|
+
+<img src="https://github.com/user-attachments/assets/a2d92a93-e04a-4305-b4b0-5a44d4a1f99f" width="80%">
+
 ## Changelog
 
 |Version|Change details|
 |----|----|
+|[v40.7.0](./Changelog-latest#v4070-2025-03-22)|- Added the ability to automatically generate custom key type definitions for Dan-Oni Chart Editor ver3.<br>- Supported for automatic generation of orderGroups for custom key type definitions for Dancing☆Onigiri Editor (CW Edition compatible).|
 |[v40.6.0](./Changelog-latest#v4060-2025-03-16)|- Added setting to display actual assigned keys for keyRetryX and keyTitleBackX.<br>- Added a setting that detects when the value is "ON" and decorates it.|
 |[v40.3.1](./Changelog-latest#v4031-2025-03-10)|- Added settings for array set display.|
-|[v40.3.0](./Changelog-latest#v4030-2025-03-08)|- Added the ability to automatically generate custom key definitions for editors.|
+|[v40.3.0](./Changelog-latest#v4030-2025-03-08)|- Added the ability to automatically generate custom key definitions for Dancing☆Onigiri Editor (CW Edition compatible).|
 |[v40.2.0](./Changelog-latest#v4020-2025-03-07)|- Added setting to detect and decorate Boolean values.<br>- Added scroll direction display decoration setting.|
 |[v40.0.0](./Changelog-latest#v4000-2025-03-01)|- Added a setting to display each array element when the array length is 100 or greater.|
 |[v39.7.0](./Changelog-v39#v3970-2025-02-20)|- Added setting to display actual color in the color code section.<br>- Added setting to display actual assigned keys in key code.|
