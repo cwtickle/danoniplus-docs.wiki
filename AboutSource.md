@@ -26,7 +26,7 @@ Please see below for information on setting up a chart.
 |img|aaShadow.svg(png)|*|For drawing the back side of AA characters. Used with Freeze Arrow.|
 |js|---|*|Many of the sources for *Dancing Onigiri* "CW Edition" are listed here. "danoni_main.js" is required. Other custom files can be renamed or configured for each work. You can configure them in [chart settings#customjs](dos-h0019-customjs).|
 |js|lib/danoni_constants.js|*|Constant management file, which may be updated as a set with "danoni_main.js".|
-|js|lib/danoni_legacy_function.js||Past compatibility function, not needed unless used in custom.|
+|js|lib/legacy_functions.js||Past compatibility function, not needed unless used in custom.|
 |js|lib/danoni_localbinary.js||Default image set for local startup. This file does not need to be uploaded to the server.|
 |js|danoni_main.js|*|Main source, used in combination with "danoni_main.css". This file is usually replaced with the new version every time the version is upgraded. If you want to modify it, we recommend you to use the following custom file.|
 |js|template/danoni_setting.js||User common settings, added from ver 3.0.0. Used for items that are common to all works. When you use it, place it directly under "js/".|
