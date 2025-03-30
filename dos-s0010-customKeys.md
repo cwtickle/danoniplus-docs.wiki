@@ -51,7 +51,6 @@ Since `g_presetObj.keysDataLib` is defined as an array, the custom definition it
 ```javascript
 g_presetObj.keysDataLib.push(`
 
-|keyExtraList=27k|
 |chara27k=...|
 |color27k=...|
 
