@@ -75,6 +75,7 @@ However, if the timing of the press is within ±2 frames of the previous arrow o
 
 |Version|Change details|
 |----|----|
+|[v38.3.1](Changelog-v38#v3831-2025-01-28)|- Fixed a judgment error when an arrow is near the end of a freeze arrow. [#1744](https://github.com/cwtickle/danoniplus/pull/1744)|
 |[v35.4.3](Changelog-v35#v3543-2024-03-17)|- Fixed an issue in judging when the end point of a freeze arrow and the beginning point of the next freeze arrow are close to each other.|
 |[v33.1.2](Changelog-v33#v3312-2023-08-14)|- Fixed an issue in judging when the end point of a freeze arrow and the beginning point of the next freeze arrow are close to each other.|
 |[v32.5.0](Changelog-v32#v3250-2023-06-24)|- Implemented excessive miss judgment.|
