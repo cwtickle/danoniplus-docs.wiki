@@ -141,12 +141,12 @@ We cannot check if this is also the same as the existing editor's id value, so p
 
 |Version|Change details|
 |----|----|
-|[v40.7.0](./Changelog-latest#v4070-2025-03-22)|- Added the ability to automatically generate custom key type definitions for Dan-Oni Chart Editor ver3.<br>- Supported for automatic generation of orderGroups for custom key type definitions for Dancing☆Onigiri Editor (CW Edition compatible).|
-|[v40.6.0](./Changelog-latest#v4060-2025-03-16)|- Added setting to display actual assigned keys for keyRetryX and keyTitleBackX.<br>- Added a setting that detects when the value is "ON" and decorates it.|
-|[v40.3.1](./Changelog-latest#v4031-2025-03-10)|- Added settings for array set display.|
-|[v40.3.0](./Changelog-latest#v4030-2025-03-08)|- Added the ability to automatically generate custom key definitions for Dancing☆Onigiri Editor (CW Edition compatible).|
-|[v40.2.0](./Changelog-latest#v4020-2025-03-07)|- Added setting to detect and decorate Boolean values.<br>- Added scroll direction display decoration setting.|
-|[v40.0.0](./Changelog-latest#v4000-2025-03-01)|- Added a setting to display each array element when the array length is 100 or greater.|
+|[v40.7.0](./Changelog-v40#v4070-2025-03-22)|- Added the ability to automatically generate custom key type definitions for Dan-Oni Chart Editor ver3.<br>- Supported for automatic generation of orderGroups for custom key type definitions for Dancing☆Onigiri Editor (CW Edition compatible).|
+|[v40.6.0](./Changelog-v40#v4060-2025-03-16)|- Added setting to display actual assigned keys for keyRetryX and keyTitleBackX.<br>- Added a setting that detects when the value is "ON" and decorates it.|
+|[v40.3.1](./Changelog-v40#v4031-2025-03-10)|- Added settings for array set display.|
+|[v40.3.0](./Changelog-v40#v4030-2025-03-08)|- Added the ability to automatically generate custom key definitions for Dancing☆Onigiri Editor (CW Edition compatible).|
+|[v40.2.0](./Changelog-v40#v4020-2025-03-07)|- Added setting to detect and decorate Boolean values.<br>- Added scroll direction display decoration setting.|
+|[v40.0.0](./Changelog-v40#v4000-2025-03-01)|- Added a setting to display each array element when the array length is 100 or greater.|
 |[v39.7.0](./Changelog-v39#v3970-2025-02-20)|- Added setting to display actual color in the color code section.<br>- Added setting to display actual assigned keys in key code.|
 |[v39.5.0](./Changelog-v39#v3950-2025-02-15)|- Initial implementation|
 

@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v40 ([Changelog](./Changelog-latest))
+## ⭐ v40 ([Changelog](./Changelog-v40))
 
 - Implement a screen that displays the contents of key objects for debugging purposes.
 - Changed to allow multiple custom key type definitions.

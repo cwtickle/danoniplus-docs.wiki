@@ -61,7 +61,7 @@ g_presetObj.keysDataLib.push(`
 
 |Version|Change details|
 |----|----|
-|[v40.0.0](Changelog-latest#v4000-2025-03-01)|- Add g_presetObj.keysDataLocal that extends the common custom key definitions.<br>　(The existing g_presetObj.keysData is still available)|
+|[v40.0.0](Changelog-v40#v4000-2025-03-01)|- Add g_presetObj.keysDataLocal that extends the common custom key definitions.<br>　(The existing g_presetObj.keysData is still available)|
 |[v31.3.1](Changelog-v31#v3131-2023-04-05)|- Custom key list (keyExtraList) specification is no longer required in principle.|
 |[v30.6.0](Changelog-v30#v3060-2023-03-18)|- Added custom key definitions for libraries (g_presetKeysData).|
 |[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetKeysData -> g_presetObj.keysData|
