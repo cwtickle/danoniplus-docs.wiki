@@ -8,6 +8,27 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v41 ([Changelog](./Changelog-latest))
+
+- Implemented music selection function. 
+- Extended musicTitle (music information) specification to support BPM notation. 
+- Supported line breaks in musicNo, startFrame, fadeFrame, endFrame.
+- Supported multiple name display in tuning.
+- Change to change local storage key for each music data in song selection mode.
+- Change to automatically enable makerView in music selection mode when there are multiple makers for a music, even if makerView is not enabled.
+- Added ability to display comments for each song in song selection mode. 
+- Added custom JS insert process when changing song selection.
+
+### 💡 Feature Updates
+
+- [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
+
+### 📔 Documentation
+
+- [ID Reference](./IdReferenceIndex)
+- [Custom functions specification](./AboutCustomFunction)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v40 ([Changelog](./Changelog-v40))
 
 - Implement a screen that displays the contents of key objects for debugging purposes.
