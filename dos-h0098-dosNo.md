@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
-| [<- difData](./dos-h0002-difData) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |
+| [<- packageName](./dos-h0101-packageName) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |
 
 ## dosNo
 - Set chart file number and chart number assigned to chart  
@@ -52,4 +52,4 @@ The chart number can be omitted, in which case a sequential number of the same c
 |----|----|
 |[v34.6.0](./Changelog-v34#v3460-2024-01-07)|- Initial implementation|
 
-| [<- difData](./dos-h0002-difData) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |
+| [<- packageName](./dos-h0101-packageName) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |
