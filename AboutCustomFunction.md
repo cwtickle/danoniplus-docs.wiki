@@ -69,6 +69,12 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |----|----|
 |_difFrame|Number of frames from just timing (positive or negative)|
 
+### Arguments available for g_customJsObj.musicSelect (When changing music selection)
+
+|Argument name|Description|
+|----|----|
+|_musicIdxNum|Music id|
+
 ### Arguments available for g_customJsObj.difficulty (when selecting difficulty)
 
 |Argument name|Description|
