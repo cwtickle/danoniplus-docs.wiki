@@ -25,7 +25,11 @@
 
 ### 📔 Documentation
 
+- [About Game System (Expansion settings)](./AboutGameSystem-ex)
+- [Shortcuts](./Shortcut)
+- Chart settings specification ( [musicTitle](./dos-h0001-musicTitle) / [packageName](./dos-h0101-packageName) / [musicNo](./dos-h0012-musicNo) / [blankFrame](./dos-h0006-blankFrame) / [endFrame](./dos-h0007-endFrame) / [fadeFrame](./dos-h0008-fadeFrame) / [commentVal*N*](./dos-h0066-commentVal) / [tuning](./dos-h0017-tuning) / [makerView](./dos-h0050-makerView) )
 - [ID Reference](./IdReferenceIndex)
+- [Local storage specification](./LocalStorage)
 - [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
 
