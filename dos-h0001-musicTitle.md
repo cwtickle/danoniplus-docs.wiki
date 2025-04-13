@@ -14,6 +14,14 @@
 
 |musicTitleEn=Cllema,Kinoshita Tamaki,https://...|
 |musicTitleJa=クレマ,木下たまき,https://...|
+
+|musicTitle=
+Destiny,Silvia,https://cw7.sakura.ne.jp/rdart/?artistId=11,,120-145
+Destiny -Precious memories-,,,,145
+JEWELS -more brightness mix-<br>(radio edit),Y.W,https://cw7.sakura.ne.jp/rdart/?artistId=2,,190
+R176,Cranky,https://cw7.sakura.ne.jp/rdart/?artistId=1,,190
+Careless Prince Came Back<br>from the Adventure - Web Style -,ASK,https://cw7.sakura.ne.jp/rdart/?artistId=20,,180
+|
 ```
 ### Overview
 Describes music and artist information. 
@@ -41,6 +49,7 @@ If only the music title name or artist name has a comma, as in the example below
 |2|Kinoshita Tamaki|Specify the artist name. |ArtistName|
 |3|https://github.com/|artist's website URL||
 |4||Specify the music title. <br>This item is available only when `0` (first track) is specified in [musicNo](dos-h0012-musicNo).<br>Specify if you want to separate the display of the first music title from the music title displayed in the title display.<br>The music title specified here has priority outside of the title screen display.||
+|5|180|BPM of music|----|
 
 For the line break tags for the music titles in items 1 and 4, the tags differ depending on whether they are displayed on a single line.
 
@@ -82,6 +91,7 @@ For the line break tags for the music titles in items 1 and 4, the tags differ d
 
 |Version|Change details|
 |----|----|
+|[v41.0.0](Changelog-latest#v4100-2025-04-12)|- BPM item added as a fifth item.|
 |[v34.1.0](Changelog-v34#v3410-2023-09-27)|- Changed so that only music title name and artist names can use the normal comma instead of the comma + one-byte space combination as a delimiter.|
 |[v29.1.0](Changelog-v29#v2910-2022-11-05)|- Support for language-specific settings|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
