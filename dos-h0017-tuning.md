@@ -12,6 +12,11 @@
 ```
 |tuning=ティックル,https://cw7.sakura.ne.jp/|
 |tuningEn=tickle,https://cw7.sakura.ne.jp/|
+
+|tuning=
+ティックル,https://...
+製作者A,https://...
+|
 ```
 ### Overview
 Specifies the name of the maker and the maker's home page. 
@@ -34,6 +39,7 @@ Default values can be specified by making the following entry in "danoni_setting
 
 |Version|Change details|
 |----|----|
+|[v41.0.0](Changelog-latest#v4100-2025-04-12)|- Changed to be able to specify by producer with “$” or new line separator|
 |[v29.2.0](Changelog-v29#v2920-2022-11-09)|- Support for language-specific settings|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
