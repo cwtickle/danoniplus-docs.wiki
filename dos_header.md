@@ -84,7 +84,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) Setting shortcut key to return to title screen
 
 ## ⚓️ Initial settings for title and result screens
-- [**commentVal**](dos-h0066-commentVal) (🌎) [:pencil:](dos-h0066-commentVal/_edit) Setting comments to be displayed on the title screen
+- [**commentVal / commentVal*N***](dos-h0066-commentVal) (🌎) [:pencil:](dos-h0066-commentVal/_edit) Setting comments to be displayed on the title screen
 - [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) Setting to automatically insert line break tags when displaying comments
 - [commentExternal](dos-h0068-commentExternal) [:pencil:](dos-h0068-commentExternal/_edit) Setting to place comments outside of the body
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) Enable/disable a set of buttons on the title screen
