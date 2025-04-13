@@ -34,12 +34,13 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |preTitle|Before displaying the title screen (initial)|-||
 |title|After displaying the title screen (initial)|customTitleInit||
 |titleEnterFrame|Title screen (process per frame)|customTitleInitEnterFrame||
-|dataMgt|Data management screen (initial)|||
-|precondition|Precondition screen (initial)|||
+|musicSelect|When changing music selection (only in music selection mode)|-|_musicIdxNum|
+|dataMgt|Data management screen (initial)|-||
+|precondition|Precondition screen (initial)|-||
 |option|Setup screen (initial)|customOptionInit||
 |difficulty|Setup screen (when selecting charts)|customSetDifficulty|_initFlg, _canLoadDifInfoFlg|
 |settingsDisplay|Display screen (initial)|customSettingsDisplayInit||
-|exSetting|Ex-Settings screen (initial)|||
+|exSetting|Ex-Settings screen (initial)|-||
 |keyconfig|Key configuration screen (initial)|customKeyConfigInit||
 |preloading|At the start of loading|customPreloadingInit||
 |loading|Loading screen|customLoadingInit||
@@ -105,6 +106,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Added interrupt processing for processing when changing music selection in music selection mode<br>　(g_customJsObj.musicSelect)|
 |[v40.0.0](./Changelog-v40#v4000-2025-03-01)|- Added interrupt processing for precondition screens.<br>　(g_customJsObj.precondition)|
 |[v39.5.0](./Changelog-v39#v3950-2025-02-15)|- Added interrupt processing for data management screens.<br>　(g_customJsObj.dataMgt)|
 |[v39.0.0](./Changelog-v39#v3900-2025-02-01)|- Added interrupt processing for ex-settings screens.<br>　(g_customJsObj.exSetting)<br>- Added interrupt processing when generating arrow or freeze arrow.<br>　(g_customJsObj.makeArrow, makeFrzArrow)|
