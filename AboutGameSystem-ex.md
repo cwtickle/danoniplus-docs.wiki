@@ -8,7 +8,7 @@
 ## GameTitle (Music Selection)
 
 - In the case of a work consisting of multiple tracks, this screen is displayed instead of the title screen.
-- Use the up/down keys or the "↑" and "↓" buttons to select a song, or the "Random" button to select a song at random.
+- Use the up/down keys or the "↑" and "↓" buttons to select a music, or the "Random" button to select a music at random.
 - Press ">" button or Enter to go to the setting screen.
 
 <img src="https://github.com/user-attachments/assets/54a8c1d3-da4f-4a0c-8e0b-ec7c44721af8" width="70%">
