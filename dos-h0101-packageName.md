@@ -27,11 +27,11 @@ If you want to go back to the original mode, click the link in the message.
 <img src="https://github.com/user-attachments/assets/07721ae2-d45a-4c53-ae1a-552d9383b60b" width="50%">
 
 ### Related pages
-- [**musicTitle**](dos-h0001-musicTitle) Music and artist information
-- [**difData**](dos-h0002-difData) Chart information 
-- [dosNo](dos-h0098-dosNo) Set chart file number and chart number assigned to chart
-- [**musicUrl**](dos-h0011-musicUrl) Music file locations setting
-- [musicNo](dos-h0012-musicNo) Associating music files with charts
+- [**musicTitle**](./dos-h0001-musicTitle) [:pencil:](./dos-h0001-musicTitle/_edit) Music and artist information
+- [**difData**](./dos-h0002-difData) [:pencil:](./dos-h0002-difData/_edit) Chart information 
+- [dosNo](./dos-h0098-dosNo) [:pencil:](./dos-h0098-dosNo/_edit) Set chart file number and chart number assigned to chart
+- [**musicUrl**](./dos-h0011-musicUrl) [:pencil:](./dos-h0011-musicUrl/_edit) Music file locations setting
+- [musicNo](./dos-h0012-musicNo) [:pencil:](./dos-h0012-musicNo/_edit) Associating music files with charts
 
 ### Changelog
 
