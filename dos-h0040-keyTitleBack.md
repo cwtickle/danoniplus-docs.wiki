@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Screen display and key Controls](dos_header#screen-display-and-key-controls)
 
-| [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** || [commentVal ->](dos-h0066-commentVal) |
+| [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** || [commentVal / commentVal*N* ->](dos-h0066-commentVal) |
 
 ## keyTitleBack
 - Set shortcut key to return to title screen
@@ -28,4 +28,4 @@ It takes precedence over [keyRetryX_Y](./keys), which is a per-key setting.
 |[v31.4.0](./Changelog-v31#v3140-2023-04-08)|- Support for specifying with [KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code) and abbreviations.|
 |[v5.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0)|- Initial implementation|
 
-| [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** || [commentVal ->](dos-h0066-commentVal) |
+| [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** || [commentVal / commentVal*N* ->](dos-h0066-commentVal) |
