@@ -5,9 +5,9 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v40.0.1**](./Changelog-v40#4001-2025-03-01)
+- Base Version: [**v41.0.0**](./Changelog-latest#4100-2025-04-12)
 
-## Title screen
+## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
 
 - divBack
@@ -22,7 +22,7 @@
 - btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - start button
   - scStart
 - btnReset - button to move data management screen
-- btnReload - Reload button
+- btnReload - Reload button (switched language)
 - btnHelp - Link button to game screen description *since ver 18.8.0
 - lnkMaker [[tuning](dos-h0017-tuning)] - link to creator
 - lnkArtist [[musicTitle](dos-h0001-musicTitle)]- artist link
@@ -30,6 +30,44 @@
 - lnkComparison - security policy link
 - lblComment [[commentVal](dos-h0066-commentVal)] - comment area
 - btnComment [[lbl.comment](obj-v0015-g_lblNameObj)] - button to show or hide comment area
+- maskTitleSprite - mask motion (title)
+  - maskTitleSprite*N*
+
+## Title screen (Music selection mode)
+<img src="https://github.com/user-attachments/assets/d9547fe2-74cc-4542-85df-1b63642c55ea" width="100%">
+
+- divBack
+- backTitleSprite - background motion (title)
+  - backTitleSprite*N*
+- lblTitle
+- lblWarning - Warning message area
+- btnMusicSelect-3
+- btnMusicSelect-2
+- btnMusicSelect-1
+- btnMusicSelect1
+- btnMusicSelect2
+- btnMusicSelect3
+- keyTitleSprite
+  - btnKeyTitle*N*
+- lblMusicSelect
+- lblMusicSelectDetail
+- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - start button
+  - scStart
+- btnMusicSelectPrev
+- btnMusicSelectNext
+- btnMusicSelectRandom
+- lblMusicCnt
+- lblComment [[commentVal](dos-h0066-commentVal)] - comment area
+- mSelectTitleSprite
+  - lblArrow
+  - lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - music title
+    - lblmusicTitle1 - music title (first line)
+    - lblmusicTitle2 - music title (second line)
+- btnReset - button to move data management screen
+- btnReload - Reload button (switched language)
+- btnHelp - Link button to game screen description
+- lnkVersion [[releaseDate](dos-h0036-releaseDate)]- version number, GitHub link
+- lnkComparison - security policy link
 - maskTitleSprite - mask motion (title)
   - maskTitleSprite*N*
 
@@ -82,6 +120,7 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/df9a60ff-c38d-407d-885f-3a04ca071b67" width="65%">
 
 - divBack
+- lblMusicInfo
 - lblTitle
 - optionsprite - Configuration drawing area
   - difficultySprite
