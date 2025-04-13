@@ -36,6 +36,7 @@ The pseudo-timer notation (`min:sec.difference frames`) is supported.
 
 |Version|Change details|
 |----|----|
+|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v13.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0)|- Supports pseudo-timer notation for fade-out start frame|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|- Changed to allow specifying the fade-out length of a music|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
