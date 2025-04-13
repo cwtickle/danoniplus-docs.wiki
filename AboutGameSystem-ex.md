@@ -3,7 +3,15 @@
 # About Game System (Expansion settings)
 
 - For a description of key features, see [About Game System](./AboutGameSystem) for key features.
-- This page describes the "Data Management" and "Ex-Settings" available from v39.
+- This page describes the new screens available from v39.
+
+## GameTitle (Music Selection)
+
+- In the case of a work consisting of multiple tracks, this screen is displayed instead of the title screen.
+- Use the up/down keys or the "↑" and "↓" buttons to select a song, or the "Random" button to select a song at random.
+- Press ">" button or Enter to go to the setting screen.
+
+<img src="https://github.com/user-attachments/assets/54a8c1d3-da4f-4a0c-8e0b-ec7c44721af8" width="70%">
 
 ## Data Management
 
