@@ -17,6 +17,7 @@ You can set whether or not the creator of each chart is displayed on the setting
 If enabled (true), creator's name can be added to high score key entry in chart data (LocalStorage). 
 
 Default is `false` (do not display).
+In the music selection mode, if there is more than one creator in `difData`, it is automatically set to `true` even if it is `false`.
 
 |Value|Default|Description|
 |----|----|----|
@@ -32,6 +33,7 @@ Default is `false` (do not display).
 
 |Version|Change details|
 |----|----|
+|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Changed to automatically set `false` to `true` in `difData` when there are multiple creators in the music selection mode.|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|- Initial implementation|
 
 | [<- tuning](dos-h0017-tuning) | **makerView** | [hashTag ->](dos-h0018-hashTag) |
