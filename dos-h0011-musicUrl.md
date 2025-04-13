@@ -13,6 +13,12 @@
 |musicUrl=PetitMagie.js|
 |musicUrl=rainbow.mp3$rainbow2.js|
 |musicUrl=(..)PetitMagie.mp3|  // Browse to the same directory as the work page
+
+|musicUrl=
+0001_rainbow.mp3
+0002_destiny.ogg
+0003_J219.js
+|
 ```
 
 ### Overview
