@@ -9,6 +9,7 @@ Settings that are frequently used or may be used at key points are bolded.
 ## 🎶 Music &amp; chart information
 - [**musicTitle**](dos-h0001-musicTitle) (🌎) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
 - [**difData**](dos-h0002-difData) ([🔧](dos-s0003-initialGauge), ◇) [:pencil:](dos-h0002-difData/_edit) Chart information 
+- [packageName](dos-h0101-packageName) [:pencil:](dos-h0101-packageName/_edit) Setting music selection mode and package name
 - [dosNo](dos-h0098-dosNo) (◇) [:pencil:](dos-h0098-dosNo/_edit) Set chart file number and chart number assigned to chart
 - [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 - [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
