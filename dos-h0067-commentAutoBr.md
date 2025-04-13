@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings for title and result screens](dos_header#%EF%B8%8F-initial-settings-for-title-and-result-screens)
 
-| [<- commentVal](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
+| [<- commentVal / commentVal*N*](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
 
 ## commentAutoBr
 - Setting to automatically insert line break tags when displaying comments
@@ -34,4 +34,4 @@ The [commentVal](dos-h0066-commentVal) automatically inserts a line break tag by
 |----|----|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|- Initial implementation|
 
-| [<- commentVal](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
+| [<- commentVal / commentVal*N*](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
