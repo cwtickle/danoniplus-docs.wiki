@@ -124,7 +124,7 @@ You can check the release details from the "Release" link next to the selected v
 
 <img src="https://github.com/user-attachments/assets/ad839320-4169-4bda-b385-cb869cca54f7" width="90%">
 
-### Changelog in Preview site
+## Changelog in Preview site
 
 |Update Date|Update Details|
 |----|----|
