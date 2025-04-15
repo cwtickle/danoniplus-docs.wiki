@@ -118,6 +118,12 @@ You can check the release details from the "Release" link next to the selected v
 - If you are using ver19.3.0 or earlier, you will not be able to upload custom CSS or chart files due to lack of functionality.
 - Since versions of ver0 often do not work in the usual way, we have inserted the initial settings in advance on the preview site.
 
+### How the preview site works
+
+- To ensure that the preview site works with past versions, a `.htaccess` RewriteRule on the server is defined to allow references to uploaded files.
+
+<img src="https://github.com/user-attachments/assets/ad839320-4169-4bda-b385-cb869cca54f7" width="90%">
+
 ### Changelog in Preview site
 
 |Update Date|Update Details|
