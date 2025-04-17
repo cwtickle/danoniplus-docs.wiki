@@ -48,8 +48,8 @@
 - ⭐ Supported multiple name display in tuning. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
 - ⭐ Change to change local storage key for each music data in music selection mode. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
 - ⭐ Change to automatically enable makerView in music selection mode when there are multiple makers for a music, even if makerView is not enabled. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
-- ⭐ Added ability to display comments for each song in song selection mode ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
-- ⭐ Added custom JS insert process when changing song selection ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) )
+- ⭐ Added ability to display comments for each music in music selection mode. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
+- ⭐ Added custom JS insert process when changing music selection. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) )
 - 🛠️ Add remote target domain. ( PR [#1836](https://github.com/cwtickle/danoniplus/pull/1836) )
 - 🛠️ Dynamically remove unnecessary properties, refactoring code. ( PR [#1837](https://github.com/cwtickle/danoniplus/pull/1837), [#1838](https://github.com/cwtickle/danoniplus/pull/1838) )
 
