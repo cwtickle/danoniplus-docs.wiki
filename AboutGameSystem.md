@@ -340,4 +340,41 @@ Positive values change the position to the front side, and negative values chang
    Result--CopyResult-->Result;
 ```
 
+### Settings screen details
+
+```mermaid
+ graph LR;
+   GameTitle--ClickHere-->Settings;
+   Settings--&gt;-->Display;
+   Display--&gt;-->ExSettings;
+   ExSettings--&gt;-->Settings;
+   Settings--Back-->GameTitle;
+   Display--Back-->GameTitle;
+   ExSettings--Back-->GameTitle;
+   Settings--KeyConfig-->KeyConfig;
+   Display--KeyConfig-->KeyConfig;
+   ExSettings--KeyConfig-->KeyConfig;
+   Settings--PLAY-->Main;
+   Display--PLAY-->Main;
+   ExSettings--PLAY-->Main;
+   KeyConfig--PLAY-->Main;
+   Settings--i-->VelocityGraph;
+   VelocityGraph--Density-->DensityGraph;
+   VelocityGraph--DifLevel-->DifficultyLevel;
+   VelocityGraph--Highscore-->HighscoreView;
+   VelocityGraph--i-->Settings;
+   DensityGraph--Velocity-->VelocityGraph;
+   DensityGraph--DifLevel-->DifficultyLevel;
+   DensityGraph--Highscore-->HighscoreView;
+   DensityGraph--i-->Settings;
+   DifficultyLevel--Velocity-->VelocityGraph;
+   DifficultyLevel--Density-->DensityGraph;
+   DifficultyLevel--Highscore-->HighscoreView;
+   DifficultyLevel--i-->Settings;
+   HighscoreView--Velocity-->VelocityGraph;
+   HighscoreView--Density-->DensityGraph;
+   HighscoreView--DifLevel-->DifficultyLevel;
+   HighscoreView--i-->Settings;
+```
+
 | [< Access Map by Usage](./AccessMap) | **About game system** | [Shortcuts >](./Shortcut) |
