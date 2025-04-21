@@ -33,7 +33,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.2...master#files_bucket)
 
 - 🛠️ Fixed the height of the music details section of the music selection screen. ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
-- 🐞 **C)** Fixed an issue with gauge settings not displaying allowable number of misses ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
+- 🐞 **C)** Fixed an issue with gauge settings not displaying allowable number of misses. ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.1...v41.0.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.2)
