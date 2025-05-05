@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
-| [<- musicUrl](dos-h0011-musicUrl) | **musicNo** | [musicFolder ->](dos-h0013-musicFolder) |
+| [<- musicUrl](dos-h0011-musicUrl) | **musicNo** | [musicGroup ->](./dos-h0102-musicGroup) |
 
 ## musicNo
 - Associating music files with charts
@@ -38,5 +38,4 @@ This is linked to "musicTitle" and "musicUrl". 1st track = 0, 2nd track = 1, 3rd
 |[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|- Initial implementation|
 
-| [<- musicUrl](dos-h0011-musicUrl) | **musicNo** | [musicFolder ->](dos-h0013-musicFolder) |
-
+| [<- musicUrl](dos-h0011-musicUrl) | **musicNo** | [musicGroup ->](./dos-h0102-musicGroup) |
