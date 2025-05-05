@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
-| [<- difData](./dos-h0012-musicNo) | **musicGroup** | [dosNo ->](./dos-h0013-musicFolder) |
+| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [musicFolder ->](./dos-h0013-musicFolder) |
 
 ## musicGroup
 - Music group setting in music selection mode
@@ -45,4 +45,4 @@ If the destination of application is the same, the following can be omitted. The
 |----|----|
 |[v41.1.0](./Changelog-latest#v4110-2025-05-05)|・初回実装|
 
-| [<- difData](./dos-h0012-musicNo) | **musicGroup** | [dosNo ->](./dos-h0013-musicFolder) |
+| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [musicFolder ->](./dos-h0013-musicFolder) |
