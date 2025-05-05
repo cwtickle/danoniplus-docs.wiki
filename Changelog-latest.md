@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v41-changelog)
 
 | **v41** | [**v40 ->**](./Changelog-v40)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
 
 ## 🔃 Files changed (v41)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.0.3/danoni_main.js)      | **v41.0.3**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.1.0/danoni_main.js)      | **v41.1.0**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.0.2/danoni_constants.js) | [v41.0.2](./Changelog-latest#v4102-2025-04-21)  |
 
 <details>
@@ -27,6 +27,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v41.1.0 ([2025-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.1.0...master#files_bucket)
+
+- ⭐ Implemented the ability to partially combine multiple musics in music selection mode. ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🛠️ Changed to switch the music name and BPM displayed on the settings screen when multiple musics are grouped together in the music selection mode. ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🛠️ Changed so that when there is scrolling in the comments column for each music in music selection mode, it does not switch between musics. ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🐞 **C)** Fixed an issue with the browser scrolling along with the music selection scrolling when in music selection mode. ( PR [#1847](https://github.com/cwtickle/danoniplus/pull/1847) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.3...v41.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.1.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.1.0/js/danoni_main.js)
 
 ## v41.0.3 ([2025-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.3))
 
