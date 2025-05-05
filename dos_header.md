@@ -13,6 +13,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [dosNo](dos-h0098-dosNo) (◇) [:pencil:](dos-h0098-dosNo/_edit) Set chart file number and chart number assigned to chart
 - [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 - [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) Associating music files with charts
+- [musicGroup](dos-h0102-musicGroup) [:pencil:](dos-h0102-musicGroup/_edit) Music group setting in music selection mode
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) Music file directory location
 - [dummyId](dos-h0042-dummyId) (◇) [:pencil:](dos-h0042-dummyId/_edit) Specify chart number to assign to dummy chart
 
