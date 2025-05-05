@@ -18,10 +18,11 @@
 - Change to automatically enable makerView in music selection mode when there are multiple makers for a music, even if makerView is not enabled.
 - Added ability to display comments for each song in song selection mode. 
 - Added custom JS insert process when changing song selection.
+- Implemented the ability to partially combine multiple musics in music selection mode.
 
 ### 💡 Feature Updates
 
-- [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
+- [v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0) / [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
 
 ### 📔 Documentation
 
