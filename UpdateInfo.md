@@ -19,17 +19,18 @@
 - Added ability to display comments for each song in song selection mode. 
 - Added custom JS insert process when changing song selection.
 - Implemented the ability to partially combine multiple musics in music selection mode.
+- Implemented a process to play background music during the music selection screen.
 
 ### 💡 Feature Updates
 
-- [v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0) / [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
+- [**v41.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0) / [v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0) / [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
 
 ### 📔 Documentation
 
 - [About Game System (Expansion settings)](./AboutGameSystem-ex)
 - [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
-- Chart settings specification ( [musicTitle](./dos-h0001-musicTitle) / [packageName](./dos-h0101-packageName) / [musicGroup](./dos-h0102-musicGroup) /  [musicNo](./dos-h0012-musicNo) / [blankFrame](./dos-h0006-blankFrame) / [endFrame](./dos-h0007-endFrame) / [fadeFrame](./dos-h0008-fadeFrame) / [commentVal*N*](./dos-h0066-commentVal) / [tuning](./dos-h0017-tuning) / [makerView](./dos-h0050-makerView) )
+- Chart settings specification ( [musicTitle](./dos-h0001-musicTitle) / [packageName](./dos-h0101-packageName) / [musicGroup](./dos-h0102-musicGroup) /  [musicUrl](./dos-h0011-musicUrl) /  [musicNo](./dos-h0012-musicNo) / [blankFrame](./dos-h0006-blankFrame) / [endFrame](./dos-h0007-endFrame) / [fadeFrame](./dos-h0008-fadeFrame) / [commentVal*N*](./dos-h0066-commentVal) / [tuning](./dos-h0017-tuning) / [makerView](./dos-h0050-makerView) )
 - [Query parameter specification for work URL](./QueryParameter)
 - [Local storage specification](./LocalStorage)
 - [Custom functions specification](./AboutCustomFunction)
