@@ -15,8 +15,8 @@
 |musicUrl=(..)PetitMagie.mp3|  // Browse to the same directory as the work page
 
 |musicUrl=
-0001_rainbow.mp3
-0002_destiny.ogg
+0001_rainbow.mp3,0:50-1:00
+0002_destiny.ogg,1:12-1:40
 0003_J219.js
 |
 ```
@@ -51,6 +51,8 @@ function musicInit(){
 Multiple musics can be specified by "$" or newline delimiter.  
 The "$" or newline delimiter in "musicTitle" is linked to the "musicNo" number.
 
+When in music selection mode (packageName is set), you can specify the section of BGM to play by connecting them with commas. Specify in the format of `x:xx-x:xx`. The default is `0:00-0:20`. If you specify only the start time, it is automatically set to 20 seconds from the start time.
+
 ### Related pages
 - [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) Music and artist information
 - [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information
@@ -62,6 +64,7 @@ The "$" or newline delimiter in "musicTitle" is linked to the "musicNo" number.
 
 |Version|Change details|
 |----|----|
+|[v41.2.0](Changelog-latest#v4120-2025-05-09)|- Support for specifying a section of BGM in music selection mode (second element separated by a comma).|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Changed to refer to the same directory as the work page by specifying `(..)` at the beginning.|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|- Changed so that multiple songs can be specified by separating them with "$".|
