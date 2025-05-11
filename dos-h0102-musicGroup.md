@@ -38,6 +38,7 @@ If the destination of application is the same, the following can be omitted. The
 
 ### Related pages
 - [packageName](dos-h0101-packageName) [:pencil:](dos-h0101-packageName/_edit) Setting music selection mode and package name
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) Music file locations setting
 
 ### Changelog
 
