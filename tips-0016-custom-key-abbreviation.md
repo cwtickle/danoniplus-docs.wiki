@@ -32,6 +32,8 @@
 |keyRetryX|RetryKey|BackSpace|
 |keyTitleBackX|Back to title key|Delete|
 |appendX|Pattern append setting for existing key types|false (not to be appended)|
+|layerGroupX|Layer group number to be assigned to each lane|0|
+|layerTransX|CSS Transition settings by layer|(Empty)|
 
 ### 1-1. Partially unspecified
 #### Custom-defined variables
