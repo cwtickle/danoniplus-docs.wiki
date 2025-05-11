@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v41.0.0**](./Changelog-latest#4100-2025-04-12)
+- Base Version: [**v41.3.0**](./Changelog-latest#4130-2025-05-10)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -58,6 +58,11 @@
 - btnMusicSelectRandom
 - lblMusicCnt
 - lblComment [[commentVal](dos-h0066-commentVal)] - comment area
+- lblBgmVolume
+- btnBgmMute
+- btnBgmVolume
+- btnBgmVolumeL
+- btnBgmVolumeR
 - mSelectTitleSprite
   - lblArrow
   - lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - music title
