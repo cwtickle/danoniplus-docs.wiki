@@ -13,6 +13,7 @@ Data is stored by domain and is not shared across domains.
 |----|----|----|
 |locale|Ja|language(Ja: Japanese, En: English)|
 |safeMode|OFF|Safe mode (ON to not use local storage information when reading)|
+|bgmVolume|50|BGM volume on song selection screen (in %)|
 
 ## Localstorage by works
 - Key: work URL (`https://.../.html?musicId=x`)  
