@@ -18,12 +18,16 @@
 
 - In addition to the following, you can use the mouse wheel to move to the previous and next tracks.
 
-<img src="https://github.com/user-attachments/assets/ae6a7c44-e36e-4da6-a6cb-5fc98d10b655" width="70%">
+<img src="https://github.com/user-attachments/assets/5c489f84-21c5-47bb-8832-2a92a1776d4e" width="70%">
 
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
 |<kbd>↑</kbd>|Go to previous music|
 |<kbd>↓</kbd>|Go to next music|
+|<kbd>R</kbd>|Random selection|
+|<kbd>←</kbd>|Turn up the volume|
+|<kbd>→</kbd>|Turn down the volume|
+|<kbd>M</kbd>|Toggle mute|
 |<kbd>/ ?</kbd> or <kbd>F1</kbd>|About game system (external link)|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Transition to the next screen|
 
