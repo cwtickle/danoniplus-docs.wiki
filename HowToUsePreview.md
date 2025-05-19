@@ -45,10 +45,10 @@ You can download the html file containing the chart data from "Download As File"
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/843a6677-2371-42b8-ab46-fb91b9c04291" width="50%">
 
-- The files used here such as "danoni_main.js" and "danoni_main.css" are from "cwtickle.github.io". Please note that these files are automatically updated with each new version, so if you are using custom Js, etc., please be careful. Also, the file cannot be used in a non-networkable environment, in which case, please download the complete source separately.
+- The files used here such as "danoni_main.js" and "danoni_main.css" are from "cdn.jsdelivr.net". Please note that these files are automatically updated with each new version, so if you are using custom Js, etc., please be careful. Also, the file cannot be used in a non-networkable environment, in which case, please download the complete source separately.
 - In that case, please download the complete source file separately.
 ```html
-<script src="https://cwtickle.github.io/danoniplus/js/danoni_main.js" charset="UTF-8"></script>
+<script src="https://cdn.jsdelivr.net/npm/danoniplus/js/danoni_main.js" charset="UTF-8"></script>
 ```
 
 ### Screen image after loading
