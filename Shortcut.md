@@ -25,8 +25,8 @@
 |<kbd>↑</kbd>|Go to previous music|
 |<kbd>↓</kbd>|Go to next music|
 |<kbd>R</kbd>|Random selection|
-|<kbd>←</kbd>|Turn up the volume|
-|<kbd>→</kbd>|Turn down the volume|
+|<kbd>→</kbd>|Turn up the volume|
+|<kbd>←</kbd>|Turn down the volume|
 |<kbd>M</kbd>|Toggle mute|
 |<kbd>/ ?</kbd> or <kbd>F1</kbd>|About game system (external link)|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Transition to the next screen|
