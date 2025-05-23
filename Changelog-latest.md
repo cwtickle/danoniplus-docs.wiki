@@ -44,7 +44,7 @@
 
 ## v41.4.1 ([2025-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.1...support/v41#files_bucket)
 
 - 🛠️ Revised process to avoid clearing cache more than necessary. ( PR [#1864](https://github.com/cwtickle/danoniplus/pull/1864) )
 
@@ -54,7 +54,7 @@
 
 ## v41.3.2 ([2025-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.2))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.2...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.2...support/v41#files_bucket)
 
 - 🐞 **C)** Fixed an issue in which BPM could not be obtained when more than the defined number of musicNo in the music information (musicTitle) was specified. ( PR [#1860](https://github.com/cwtickle/danoniplus/pull/1860), [#1862](https://github.com/cwtickle/danoniplus/pull/1862) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
 
@@ -64,7 +64,7 @@
 
 ## v41.3.0 ([2025-05-10](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.0...support/v41#files_bucket)
 
 - 🛠️ Support for local storage of BGM volume on the music selection screen. ( PR [#1858](https://github.com/cwtickle/danoniplus/pull/1858) )
 - 🐞 **C)** Fixed an issue where the BGM on the music selection screen sometimes played after the settings screen. ( PR [#1857](https://github.com/cwtickle/danoniplus/pull/1857) ) <- :boom: [**v41.2.0**](./Changelog-latest#v4120-2025-05-09)
@@ -75,7 +75,7 @@
 
 ## v41.2.1 ([2025-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.1...support/v41#files_bucket)
 
 - 🐞 **C)** Fixed an issue where escaping characters remain in music titles displayed on the settings screen. ( PR [#1855](https://github.com/cwtickle/danoniplus/pull/1855) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
 
@@ -85,7 +85,7 @@
 
 ## v41.2.0 ([2025-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.0...support/v41#files_bucket)
 
 - ⭐ Implemented a process to play background music during the music selection screen. ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850), [#1851](https://github.com/cwtickle/danoniplus/pull/1851), [#1852](https://github.com/cwtickle/danoniplus/pull/1852), [#1853](https://github.com/cwtickle/danoniplus/pull/1853) )
 - 🛠️ Added getter(elapsedTime) and close functions to get elapsed time in AudioPlayer class. ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850) )
@@ -98,7 +98,7 @@
 
 ## v41.1.0 ([2025-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.1.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.1.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.1.0...support/v41#files_bucket)
 
 - ⭐ Implemented the ability to partially combine multiple musics in music selection mode. ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
 - 🛠️ Changed to switch the music name and BPM displayed on the settings screen when multiple musics are grouped together in the music selection mode. ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
@@ -111,7 +111,7 @@
 
 ## v41.0.3 ([2025-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.3))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.3/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.3...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.3/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.3/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.3...support/v41#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the default creator URL could not be obtained when creator information was omitted in normal mode. ( PR [#1845](https://github.com/cwtickle/danoniplus/pull/1845) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
 
@@ -121,7 +121,7 @@
 
 ## v41.0.2 ([2025-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.2))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.2...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.2...support/v41#files_bucket)
 
 - 🛠️ Fixed the height of the music details section of the music selection screen.
 - 🐞 **C)** Fixed an issue with gauge settings not displaying allowable number of misses. ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
@@ -132,7 +132,7 @@
 
 ## v41.0.1 ([2025-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.1...support/v41#files_bucket)
 
 - 🐞 **C)** Fixed an issue in normal mode where the Maker notation on the title screen was different than expected when difData included the maker's name. ( PR [#1841](https://github.com/cwtickle/danoniplus/pull/1841) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
 
@@ -142,7 +142,7 @@
 
 ## v41.0.0 ([2025-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.0...support/v41#files_bucket)
 
 - ⭐ Implemented music selection function. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
 - ⭐ Extended musicTitle (music information) specification to support BPM notation. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) )
