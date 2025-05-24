@@ -1,26 +1,26 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)**
 
 [^ Back to All Version List (Security Policy)](./SecurityPolicy)  
-[^ Back to Update Info](./UpdateInfo#-v41-changelog)
+[^ Back to Update Info](./UpdateInfo#-v42-changelog)
 
-| **v41** | [**v40 ->**](./Changelog-v40)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+| **v42** | [**v41 ->**](./Changelog-v41)  
+(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
 
-## 🔃 Files changed (v41)
+## 🔃 Files changed (v42)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.2/danoni_main.js)      | **v41.4.2**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.2.0/danoni_constants.js) | [v41.2.0](./Changelog-latest#v4120-2025-05-09)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.0.0/danoni_main.js)      | **v42.0.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.0.0/danoni_constants.js) | **v42.0.0**  |
 
 <details>
-<summary>Changed file list before v40</summary>
+<summary>Changed file list before v41</summary>
 
 | Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
 | /js/lib   | danoni_localbinary.js                                                                                                                                  | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
-| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
-| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
+| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
+| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
 | /img      | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)               | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
 
 </details>
@@ -28,136 +28,21 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v41.4.2 ([2025-05-23](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.2))
+## v42.0.0 ([2025-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.2...support/v41#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.0.0...master#files_bucket)
 
-- 🐞 **C)** Fixed an issue in which arrows and freeze arrows of the lane to be assisted were not displayed when assisting. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) )
-- 🐞 **C)** Fixed an issue where the BPM notation on the settings screen could become undefined. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) )
+- ⭐ Added 9h, 9d, 11j, 12ikey to default keymodes. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868), [#1869](https://github.com/cwtickle/danoniplus/pull/1869), [#1870](https://github.com/cwtickle/danoniplus/pull/1870) ) 
+- ⭐ Added 11ikey as another keymode for 11key and 11Lkey. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) 
+- ⭐ Added 12ikey as another keymode for 12key. ( PR [#1870](https://github.com/cwtickle/danoniplus/pull/1870) ) 
+- 🛠️ Changed to display the target keymode on the setting and play screens when in another key mode. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) 
+- 🛠️ Changed the function for getting font size. ( PR [#1871](https://github.com/cwtickle/danoniplus/pull/1871) ) 
+- 🐞 **C)** Fixed an issue in which arrows and freeze arrows of the lane to be assisted were not displayed when assisting. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
+- 🐞 **C)** Fixed an issue where the BPM notation on the settings screen could become undefined. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.1...v41.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.2)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.2/js/danoni_main.js)
-> / 🎣 **v42.0.0** <!--[**v42.0.0**](./Changelog-latest#v4200-2025-05-24)-->
-
-----
-
-## v41.4.1 ([2025-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.1))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.1...support/v41#files_bucket)
-
-- 🛠️ Revised process to avoid clearing cache more than necessary. ( PR [#1864](https://github.com/cwtickle/danoniplus/pull/1864) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.3.2...v41.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.1/js/danoni_main.js)
-
-## v41.3.2 ([2025-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.2))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.2...support/v41#files_bucket)
-
-- 🐞 **C)** Fixed an issue in which BPM could not be obtained when more than the defined number of musicNo in the music information (musicTitle) was specified. ( PR [#1860](https://github.com/cwtickle/danoniplus/pull/1860), [#1862](https://github.com/cwtickle/danoniplus/pull/1862) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.3.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.3.0...v41.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.3.2)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.3.2/js/danoni_main.js)<br>❤️ izkdic
-
-## v41.3.0 ([2025-05-10](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.0...support/v41#files_bucket)
-
-- 🛠️ Support for local storage of BGM volume on the music selection screen. ( PR [#1858](https://github.com/cwtickle/danoniplus/pull/1858) )
-- 🐞 **C)** Fixed an issue where the BGM on the music selection screen sometimes played after the settings screen. ( PR [#1857](https://github.com/cwtickle/danoniplus/pull/1857) ) <- :boom: [**v41.2.0**](./Changelog-latest#v4120-2025-05-09)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.3.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.2.1...v41.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.3.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.3.0/js/danoni_main.js)
-
-## v41.2.1 ([2025-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.1))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.1...support/v41#files_bucket)
-
-- 🐞 **C)** Fixed an issue where escaping characters remain in music titles displayed on the settings screen. ( PR [#1855](https://github.com/cwtickle/danoniplus/pull/1855) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.2.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.2.0...v41.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.2.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.2.1/js/danoni_main.js)
-
-## v41.2.0 ([2025-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.0...support/v41#files_bucket)
-
-- ⭐ Implemented a process to play background music during the music selection screen. ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850), [#1851](https://github.com/cwtickle/danoniplus/pull/1851), [#1852](https://github.com/cwtickle/danoniplus/pull/1852), [#1853](https://github.com/cwtickle/danoniplus/pull/1853) )
-- 🛠️ Added getter(elapsedTime) and close functions to get elapsed time in AudioPlayer class. ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850) )
-- 🛠️ Added shortcut keys for random music selection. ( PR [#1853](https://github.com/cwtickle/danoniplus/pull/1853) )
-- 🐞 **C)** Fixed an issue where random music selection was not working. ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850) ) <- :boom: [**v41.1.0**](./Changelog-latest#v4110-2025-05-05)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.2.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.1.0...v41.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.2.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.2.0/js/lib/danoni_constants.js)
-
-## v41.1.0 ([2025-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.1.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.1.0...support/v41#files_bucket)
-
-- ⭐ Implemented the ability to partially combine multiple musics in music selection mode. ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
-- 🛠️ Changed to switch the music name and BPM displayed on the settings screen when multiple musics are grouped together in the music selection mode. ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
-- 🛠️ Changed so that when there is scrolling in the comments column for each music in music selection mode, it does not switch between musics. ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
-- 🐞 **C)** Fixed an issue with the browser scrolling along with the music selection scrolling when in music selection mode. ( PR [#1847](https://github.com/cwtickle/danoniplus/pull/1847) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.1.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.3...v41.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.1.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.1.0/js/danoni_main.js)
-
-## v41.0.3 ([2025-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.3))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.3/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.3/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.3...support/v41#files_bucket)
-
-- 🐞 **C)** Fixed an issue where the default creator URL could not be obtained when creator information was omitted in normal mode. ( PR [#1845](https://github.com/cwtickle/danoniplus/pull/1845) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.3)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.2...v41.0.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.3)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.3/js/danoni_main.js)<br>:heart: goe (@goe0)
-
-## v41.0.2 ([2025-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.2))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.2...support/v41#files_bucket)
-
-- 🛠️ Fixed the height of the music details section of the music selection screen.
-- 🐞 **C)** Fixed an issue with gauge settings not displaying allowable number of misses. ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.1...v41.0.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.2)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.0.2/js/lib/danoni_constants.js)
-
-## v41.0.1 ([2025-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.1))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.1...support/v41#files_bucket)
-
-- 🐞 **C)** Fixed an issue in normal mode where the Maker notation on the title screen was different than expected when difData included the maker's name. ( PR [#1841](https://github.com/cwtickle/danoniplus/pull/1841) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.0...v41.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.1/js/danoni_main.js)
-
-## v41.0.0 ([2025-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.0...support/v41#files_bucket)
-
-- ⭐ Implemented music selection function. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
-- ⭐ Extended musicTitle (music information) specification to support BPM notation. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) )
-- ⭐ Supported line breaks in musicNo, startFrame, fadeFrame, endFrame. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
-- ⭐ Supported multiple name display in tuning. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
-- ⭐ Change to change local storage key for each music data in music selection mode. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
-- ⭐ Change to automatically enable makerView in music selection mode when there are multiple makers for a music, even if makerView is not enabled. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
-- ⭐ Added ability to display comments for each music in music selection mode. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
-- ⭐ Added custom JS insert process when changing music selection. ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) )
-- 🛠️ Add remote target domain. ( PR [#1836](https://github.com/cwtickle/danoniplus/pull/1836) )
-- 🛠️ Dynamically remove unnecessary properties, refactoring code. ( PR [#1837](https://github.com/cwtickle/danoniplus/pull/1837), [#1838](https://github.com/cwtickle/danoniplus/pull/1838) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.1...v41.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.0.0/js/lib/danoni_constants.js)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.0.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.1...v42.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.0.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
 
@@ -169,4 +54,4 @@
 - [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
 
-| **v41** | [**v40 ->**](./Changelog-v40)
+| **v42** | [**v41 ->**](./Changelog-v41)
