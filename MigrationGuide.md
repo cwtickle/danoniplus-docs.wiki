@@ -6,6 +6,170 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v41 -> v42
+See the "Files Changed" section of the "Changelog".
+
+### 1. Effect of the change of the separate key mode for the 9key, 11key, and 12key series
+
+- There is a change in the alternate key mode for the 9key (9A, 9B, 9i, 9d, 9h), 11key (11, 11L), and 12key (12, 12i) series.  
+If you have appended a different key mode to these keys, you need to remove it and review it.
+- For 9key and 11key series, the minimum width has been changed to 650px because 11ikey has been converted.
+- For 12key, the minimum width is changed to 675px because 12ikey is now eligible for conversion.
+- The following table shows the changes in ***italics***.
+
+|Keymode|Minimum width|1|2|3|4|5|6|7|8|
+|----|----|----|----|----|----|----|----|----|----|
+|9Akey|650px|-|-|9B|11i|***9i***|***9i***|***9d***|***9h***|
+|9Bkey|(600→)***650px***|-|9A|9A|***11i***|***9i***|***9i***|***9d***|***9h***|
+|9ikey|(600→)***650px***|-|-|***9A***|***9A***|***9B***|***11i***|***9d***|***9h***|
+|***9dkey***|***650px***|-|***9A***|***9A***|***9B***|***11i***|***9i***|***9i***|***9h***|
+|***9hkey*** (himsiyauz)|***650px***|-|***9A***|***9A***|***9B***|***11i***|***9i***|***9i***|***9d***|
+|11key|(600→)***650px***|-|11L|***11i***|***12***|***12***|***12***|***12***||
+|11Lkey|(600→)***650px***|-|11|***11i***|***12***|***12***|***12***|***12***||
+|12key|(600→)***675px***|-|-|-|***12i***|***12i***||||
+|***12ikey***|***675px***|-|***12***|***12***|***12***|***12***||||
+
+#### 🛠 Corrections
+
+- If the keymode is already append to an existing keymodes, please refer to the table above to make the change.
+- If the keymode changes the minimum width and the background or mask motion is set to the existing 600px, it may be necessary to change the coordinates. Please check your work and review the coordinate values as necessary.
+
+### 2. Impact of adding 9hkey (previously named himsiyauz)
+
+- 9hkey originally defined the custom keymode as himsiyauz.
+- If the difData is himsiyauz, the internal conversion process in the source will automatically change it to "9h", but the abbreviation designation "himsiyauz_0" for the custom keymode will no longer be available.
+- Also, the key mapping order has been changed to conform to other keymodes, so if you have it set in a different keymode, you will need to delete it or change the posX definition.
+
+#### 🛠 Corrections
+
+- The abbreviated designation "himsiyauz_0" for the custom key must be changed to "9h_0" and the conventional mapping of posX must be changed as follows (for 9key series).
+
+|ー|Specify posX in another keymode definition|
+|----|----|
+|Before change|space,sright,sup,right,left,sleft,down,sdown,up|
+|After change|left,sleft,sdown,sright,down,up,right,space,sup|
+
+## ⭐ v40 -> v41
+See the "Files Changed" section of the "Changelog".
+
+### 1. Dynamic deletion of g_scoreObj and g_workObj properties
+
+- Starting from ver41.0.0, properties of functions that are not used in a work will be dynamically deleted.
+
+#### Dynamic deletion properties of g_scoreObj
+
+- acolorData
+- acolorDummyData
+
+#### Dynamic deletion properties of g_workObj (only when not used)
+
+##### i) Color change
+
+- mkColor
+- mkColorCd
+- mkColorShadow
+- mkColorShadowCd
+- mkFColorNormal
+- mkFColorNormalCd
+- mkFColorNormalBar
+- mkFColorNormalBarCd
+- mkFColorNormalShadow
+- mkFColorNormalShadowCd
+- mkFColorHit
+- mkFColorHitCd
+- mkFColorHitBar
+- mkFColorHitBarCd
+- mkFColorHitShadow
+- mkFColorHitShadowCd
+- mkArrowColorChangeAll
+- mkFrzColorChangeAll
+
+##### ii) scroll changed
+
+- mkScrollchArrow
+- mkScrollchStep
+- mkScrollchArrowDir
+- mkScrollchStepDir
+- mkScrollchArrowLayer
+- mkScrollchStepLayer
+
+##### iii) Arrow and Freeze-arrow motion
+
+- mkArrowCssMotion
+- mkArrowCssMotionName
+- mkFrzCssMotion
+- mkFrzCssMotionName
+
+##### iv) Dummy notes
+
+- mkDummyArrow
+- mkDummyFrzArrow
+- mkDummyFrzLength
+- mkDummyColor
+- mkDummyColorCd
+- mkDummyColorShadow
+- mkDummyColorShadowCd
+- mkDummyScrollchArrow
+- mkDummyScrollchStep
+- mkDummyScrollchArrowDir
+- mkDummyScrollchStepDir
+- mkDummyScrollchArrowLayer
+- mkDummyScrollchStepLayer
+- mkDummyFColorNormal
+- mkDummyFColorNormalCd
+- mkDummyFColorNormalBar
+- mkDummyFColorNormalBarCd
+- mkDummyFColorNormalShadow
+- mkDummyFColorNormalShadowCd
+- mkDummyFColorHit
+- mkDummyFColorHitCd
+- mkDummyFColorHitBar
+- mkDummyFColorHitBarCd
+- mkDummyFColorHitShadow
+- mkDummyFColorHitShadowCd
+- mkDummyArrowCssMotion
+- mkDummyArrowCssMotionName
+- mkDummyFrzCssMotion
+- mkDummyFrzCssMotionName
+- mkDummyArrowColorChangeAll
+- mkDummyFrzColorChangeAll
+- dummyArrowColors
+- dummyArrowShadowColors
+- dummyFrzNormalColors
+- dummyFrzNormalBarColors
+- dummyFrzHitColors
+- dummyFrzHitBarColors
+- dummyFrzNormalShadowColors
+- dummyFrzHitShadowColors
+- dummyArrowColorsAll
+- dummyArrowShadowColorsAll
+- dummyFrzNormalColorsAll
+- dummyFrzNormalBarColorsAll
+- dummyFrzHitColorsAll
+- dummyFrzHitBarColorsAll
+- dummyFrzNormalShadowColorsAll
+- dummyFrzHitShadowColorsAll
+- dummyArrowCssMotions
+- dummyFrzCssMotions
+- dummyFrzArrowCssMotions
+
+#### 🛠 Corrections
+
+- Basically, this will not affect you, but if you are using the above variables in your custom JS, it may be affected.
+- Please make sure that you are not doing any for statements, etc. for the above properties.
+- In the case of custom JS commonly used, it is possible to avoid this problem by performing the following checks.
+
+```javascript
+if (g_workObj.mkDummyArrow) {
+    // Processing if present
+}
+
+// ?. can be used to terminate the process in case of undefined
+g_workObj.mkDummyArrow?.forEach(val => {
+    // Processing if present
+});
+```
+
 ## ⭐ v39 -> v40
 See the "Files Changed" section of the "Changelog".
 
