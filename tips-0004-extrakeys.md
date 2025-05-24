@@ -88,6 +88,8 @@
 ```
 
 ## 9dkey
+-> Since ver42, it is no longer required.
+
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/a8c6349b-47c9-4876-91c6-7970ebcf5246" width="70%">
 
 ### Chart data
@@ -199,6 +201,8 @@ https://github.com/suzme/danoni-9t
 ```
 
 ## 11jkey
+-> Since ver42, it is no longer required.
+
 <img src="https://user-images.githubusercontent.com/44026291/221349884-3f1497f6-8fa8-470b-8ff8-c51e41a7b884.png" width="70%">
 
 ### Chart data
@@ -252,6 +256,8 @@ https://github.com/suzme/danoni-9t
 ```
 
 ## 12ikey
+-> Since ver42, it is no longer required.
+
 <img src="https://user-images.githubusercontent.com/44026291/221349966-82a28036-ecb6-405d-82c2-4be089a501b5.png" width="80%">
 
 ### Chart data
@@ -450,7 +456,9 @@ map=11110121212133331111
 |shuffle21i=0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,3,3,3,3$21i_0|
 ```
 
-## himsiyauz key
+## 9hkey (himsiyauz)
+-> Since ver42, it is no longer required.
+
 <img src="https://github.com/user-attachments/assets/7fba5d50-bf3d-4a6e-a30d-83dc37404e48" width="50%">
 
 ### Chart data
