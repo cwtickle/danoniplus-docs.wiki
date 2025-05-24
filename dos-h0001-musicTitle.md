@@ -91,7 +91,7 @@ For the line break tags for the music titles in items 1 and 4, the tags differ d
 
 |Version|Change details|
 |----|----|
-|[v41.0.0](Changelog-latest#v4100-2025-04-12)|- BPM item added as a fifth item.|
+|[v41.0.0](Changelog-v41#v4100-2025-04-12)|- BPM item added as a fifth item.|
 |[v34.1.0](Changelog-v34#v3410-2023-09-27)|- Changed so that only music title name and artist names can use the normal comma instead of the comma + one-byte space combination as a delimiter.|
 |[v29.1.0](Changelog-v29#v2910-2022-11-05)|- Support for language-specific settings|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|

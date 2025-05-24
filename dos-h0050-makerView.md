@@ -33,7 +33,7 @@ In the music selection mode, if there is more than one creator in `difData`, it 
 
 |Version|Change details|
 |----|----|
-|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Changed to automatically set `false` to `true` in `difData` when there are multiple creators in the music selection mode.|
+|[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Changed to automatically set `false` to `true` in `difData` when there are multiple creators in the music selection mode.|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|- Initial implementation|
 
 | [<- tuning](dos-h0017-tuning) | **makerView** | [hashTag ->](dos-h0018-hashTag) |

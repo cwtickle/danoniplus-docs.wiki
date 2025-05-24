@@ -93,8 +93,8 @@ Data is stored by domain and is not shared across domains.
 
 |Version|Change details|
 |----|----|
-|[v41.3.0](./Changelog-latest#v4130-2025-05-10)|- Added BGM volume for song selection to locale (common) settings.|
-|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Changed the key of each work so that it can be distinguished for the music selection mode.|
+|[v41.3.0](./Changelog-v41#v4130-2025-05-10)|- Added BGM volume for song selection to locale (common) settings.|
+|[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Changed the key of each work so that it can be distinguished for the music selection mode.|
 |[v39.6.0](./Changelog-v39#v3960-2025-02-16)|- Added safe mode to locale (common) settings.|
 |[v36.2.0](./Changelog-v36#v3620-2024-05-01)|- Added Fast/Slow, rank, etc. information to highscores.|
 |[v31.5.0](./Changelog-v31#v3150-2023-04-16)|- Added a key type and Mirror enable/disable setting for another key mode to the highscores management keys.|

@@ -112,7 +112,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
-|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Added interrupt processing for processing when changing music selection in music selection mode<br>　(g_customJsObj.musicSelect)|
+|[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Added interrupt processing for processing when changing music selection in music selection mode<br>　(g_customJsObj.musicSelect)|
 |[v40.0.0](./Changelog-v40#v4000-2025-03-01)|- Added interrupt processing for precondition screens.<br>　(g_customJsObj.precondition)|
 |[v39.5.0](./Changelog-v39#v3950-2025-02-15)|- Added interrupt processing for data management screens.<br>　(g_customJsObj.dataMgt)|
 |[v39.0.0](./Changelog-v39#v3900-2025-02-01)|- Added interrupt processing for ex-settings screens.<br>　(g_customJsObj.exSetting)<br>- Added interrupt processing when generating arrow or freeze arrow.<br>　(g_customJsObj.makeArrow, makeFrzArrow)|

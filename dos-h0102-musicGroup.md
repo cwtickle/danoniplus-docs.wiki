@@ -44,6 +44,6 @@ If the destination of application is the same, the following can be omitted. The
 
 |Version|変更内容|
 |----|----|
-|[v41.1.0](./Changelog-latest#v4110-2025-05-05)|・初回実装|
+|[v41.1.0](./Changelog-v41#v4110-2025-05-05)|・初回実装|
 
 | [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [musicFolder ->](./dos-h0013-musicFolder) |

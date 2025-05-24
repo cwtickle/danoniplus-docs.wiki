@@ -42,7 +42,7 @@ The "N" part is a number, and comments can be specified for the song correspondi
 
 |Version|Change details|
 |----|----|
-|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Implemented **commentVal*N*** to set comments by music.|
+|[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Implemented **commentVal*N*** to set comments by music.|
 |[v26.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0)|- Changed to allow embedding of predefined variables|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|- Support for language-specific settings|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|- Initial implementation|

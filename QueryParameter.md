@@ -48,7 +48,7 @@ Specify the number of the first music: 0, the second music: 1, the third music: 
 
 |Version|Change details|
 |----|----|
-|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Added "musicId" setting.|
+|[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Added "musicId" setting.|
 |[v40.0.0](./Changelog-v40#v4000-2025-03-01)|- Added "debug" setting.|
 |[v35.0.0](./Changelog-v35#v3500-2024-01-28)|- Added "h" (height) setting.|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1520-2020-06-13)|- Added "dos", "dosDivide", "dosLock" setting.|

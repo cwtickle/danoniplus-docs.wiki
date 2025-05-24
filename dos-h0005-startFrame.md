@@ -34,7 +34,7 @@ The pseudo-timer notation (`min:sec.difference frames`) is supported.
 
 |Version|Change details|
 |----|----|
-|[v41.0.0](./Changelog-latest#v4100-2025-04-12)|- Supports newline delimitation as an alternative to "$" delimitation|
+|[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v13.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0)|- Supports pseudo timer notation|
 |[v3.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.0)|- Changed so that startFrame can be set for each chart separated by "$".|
 |[v1.0.0<br>(v0.42.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
