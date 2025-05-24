@@ -11,8 +11,8 @@ See the "Files Changed" section of the "Changelog".
 
 ### 1. Effect of the change of the another keymode for the 9key, 11key, and 12key series
 
-- There is a change in the another key mode for the 9key (9A, 9B, 9i, 9d, 9h), 11key (11, 11L), and 12key (12, 12i) series.  
-If you have appended a different key mode to these keys, you need to remove it and review it.
+- There is a change in the another keymode for the 9key (9A, 9B, 9i, 9d, 9h), 11key (11, 11L), and 12key (12, 12i) series.  
+If you have appended a different keymode to these keymodes, you need to remove it and review it.
 - For 9key and 11key series, the minimum width has been changed to 650px because 11ikey has been converted.
 - For 12key, the minimum width is changed to 675px because 12ikey is now eligible for conversion.
 - The following table shows the changes in ***italics***.
