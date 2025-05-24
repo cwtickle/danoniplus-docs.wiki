@@ -49,6 +49,38 @@ If you have appended a different keymode to these keymodes, you need to remove i
 |Before change|space,sright,sup,right,left,sleft,down,sdown,up|
 |After change|left,sleft,sdown,sright,down,up,right,space,sup|
 
+### 3. Change function to get font size
+
+- The `getFontSize` function has been updated and the `getFontSize2` function has been added.
+- The old functions have been moved to `legacy_functions.js`.
+
+#### 🛠 Corrections
+
+- The new functions are defined as follows: 
+```javascript
+/**
+ * Get the font size that matches the specified width
+ * @param {string} _str 
+ * @param {number} _maxWidth 
+ * @param {string} [object.font=getBasicFont()]
+ * @param {number} [object.maxSiz=14]
+ * @param {number} [object.minSiz=5]
+ * @returns {number}
+ */
+const getFontSize2 = (_str, _maxWidth, { font = getBasicFont(), maxSiz = 14, minSiz = 5 } = {})
+```
+
+- The _font of the previous function has been changed to an object argument, which is easier to specify than before.
+- To replace the function, change as follows:
+```javascript
+// Before
+getFontSize(`String`, 500, getBasicFont(), 30);
+
+// After
+getFontSize2(`String`, 500, {maxSiz: 30});
+```
+- If you wish to continue using the conventional functions, put `legacy_functions.js` in the `/js/lib/` directory.
+
 ## ⭐ v40 -> v41
 See the "Files Changed" section of the "Changelog".
 
