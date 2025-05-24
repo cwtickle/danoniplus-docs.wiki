@@ -8,6 +8,20 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v42 ([Changelog](./Changelog-latest))
+
+- Added 9h, 9d, 11j, 12ikey to default keymodes.
+- Added 11ikey as another keymode for 11key and 11Lkey.
+- Added 12ikey as another keymode for 12key.
+
+### 💡 Feature Updates
+
+- [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+
+### 📔 Documentation
+
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v41 ([Changelog](./Changelog-v41))
 
 - Implemented music selection function. 
