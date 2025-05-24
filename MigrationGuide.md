@@ -38,13 +38,13 @@ If you have appended a different keymode to these keymodes, you need to remove i
 
 - 9hkey originally defined the custom keymode as himsiyauz.
 - If the difData is himsiyauz, the internal conversion process in the source will automatically change it to "9h", but the abbreviation designation "himsiyauz_0" for the custom keymode will no longer be available.
-- Also, the key mapping order has been changed to conform to other keymodes, so if you have it set in a different keymode, you will need to delete it or change the posX definition.
+- Also, the key mapping order has been changed to conform to other keymodes, so if you have it set in a different keymode, you will need to delete it or change the charaX definition.
 
 #### 🛠 Corrections
 
-- The abbreviated designation "himsiyauz_0" for the custom key must be changed to "9h_0" and the conventional mapping of posX must be changed as follows (for 9key series).
+- The abbreviated designation "himsiyauz_0" for the custom key must be changed to "9h_0" and the conventional mapping of charaX must be changed as follows (for 9key series).
 
-|ー|Specify posX in another keymode definition|
+|ー|Specify charaX in another keymode definition|
 |----|----|
 |Before change|space,sright,sup,right,left,sleft,down,sdown,up|
 |After change|left,sleft,sdown,sright,down,up,right,space,sup|
