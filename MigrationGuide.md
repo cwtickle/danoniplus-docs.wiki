@@ -46,8 +46,8 @@ If you have appended a different keymode to these keymodes, you need to remove i
 
 |ー|Specify charaX in another keymode definition|
 |----|----|
-|Before change|space,sright,sup,right,left,sleft,down,sdown,up|
-|After change|left,sleft,sdown,sright,down,up,right,space,sup|
+|Before change (HIMS1YAUZ)|space,sright,sup,right,left,sleft,down,sdown,up|
+|After change  (1YUIAZSHM)|left,sleft,sdown,sright,down,up,right,space,sup|
 
 ### 3. Change function to get font size
 
