@@ -266,16 +266,6 @@ Positive values change the position to the front side, and negative values chang
 
 <img src="https://user-images.githubusercontent.com/44026291/227932815-16131b18-40d1-4f2b-8b09-afa56e540048.png" width="95%">
 
-|Key type|Another key type|
-|----|----|
-|7key|7ikey, 12key(lower column)|
-|8key|12key(lower column)|
-|9Akey|9Bkey, 11ikey|
-|9Bkey|9Akey|
-|11key|11Lkey, 12key|
-|11Lkey|11key, 12key|
-|11Wkey|12key|
-
 ### KeySwitch (Switching config keys)
 - The buttons on the right side can be used to switch between the respective key types, basically limited to works with key type changes and some key types.
 
