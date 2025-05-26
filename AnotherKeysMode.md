@@ -9,11 +9,16 @@
 |----|----|
 |7key|7ikey, 12key(lower column)|
 |8key|12key(lower column)|
-|9Akey|9Bkey, 11ikey|
-|9Bkey|9Akey|
-|11key|11Lkey, 12key|
-|11Lkey|11key, 12key|
+|9Akey|9Bkey, 11ikey, 9ikey, 9dkey, 9hkey|
+|9Bkey|9Akey, 11ikey, 9ikey, 9dkey, 9hkey|
+|9ikey|9Akey, 9Bkey, 11ikey, 9dkey, 9hkey|
+|9dkey|9Akey, 9Bkey, 11ikey, 9ikey, 9hkey|
+|9hkey|9Akey, 9Bkey, 11ikey, 9ikey, 9dkey|
+|11key|11Lkey, 11ikey, 12key|
+|11Lkey|11key, 11ikey, 12key|
 |11Wkey|12key|
+|12key|12ikey|
+|12ikey|12key|
 
 ## Saving settings in another key mode
 - Some settings are restricted so that they do not overwrite the original key settings.
@@ -48,6 +53,7 @@
 
 |Version|Change details|
 |----|----|
+|[v42.0.0](./Changelog-latest#v4200-2025-05-27)|- Added another keymodes for 9key series and 12key with the addition of 9d, 9h, and 12ikey.<br>Added 11ikey as another keymode in 11key and 11Lkey.|
 |[v31.5.0](./Changelog-v31#v3150-2023-04-16)|- Supports for saving the high scores and some settings in another key mode.|
 |[v23.1.0](./Changelog-v23#v2310-2021-09-11)|- Changed so that 7ikey can be played as a separate key in 7key.|
 |[v19.4.1](./Changelog-v19#v1941-20@9-02-06)|- Changed so that 12key can be played as a separate key on 8key.|
