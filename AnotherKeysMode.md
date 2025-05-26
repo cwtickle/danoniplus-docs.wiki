@@ -59,6 +59,6 @@
 |[v31.5.0](./Changelog-v31#v3150-2023-04-16)|- Supports for saving the high scores and some settings in another key mode.|
 |[v23.1.0](./Changelog-v23#v2310-2021-09-11)|- Changed so that 7ikey can be played as another keymode in 7key.|
 |[v19.4.1](./Changelog-v19#v1941-20@9-02-06)|- Changed so that 12key can be played as another keymode on 8key.|
-|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Changed some color schemes for 9A/9Bkey in another key mode.|
+|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Changed some color schemes for 9A/9Bkey in another keymode.|
 |[v15.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.6.0)|- Changed so that 12key can be played as another keymode in 7, 11, 11L, and 11Wkey.|
 |[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|- Initial implementation (9A, 9B, 11, 11Lkey)|
