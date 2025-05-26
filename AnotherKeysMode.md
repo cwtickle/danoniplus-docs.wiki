@@ -8,6 +8,7 @@
 |Key type|Another Key type|
 |----|----|
 |7key|7ikey, 12key(lower column)|
+|7ikey|7key, 12key(lower column)|
 |8key|12key(lower column)|
 |9Akey|9Bkey, 11ikey, 9ikey, 9dkey, 9hkey|
 |9Bkey|9Akey, 11ikey, 9ikey, 9dkey, 9hkey|
@@ -54,9 +55,10 @@
 |Version|Change details|
 |----|----|
 |[v42.0.0](./Changelog-latest#v4200-2025-05-24)|- Added another keymodes for 9key series and 12key with the addition of 9d, 9h, and 12ikey.<br>- Added 11ikey as another keymode in 11key and 11Lkey.|
+|[v31.6.0](./Changelog-v31-3160-2023-04-26)|- Changed so that 7key and 12key can be played as another keymode in 7ikey.|
 |[v31.5.0](./Changelog-v31#v3150-2023-04-16)|- Supports for saving the high scores and some settings in another key mode.|
-|[v23.1.0](./Changelog-v23#v2310-2021-09-11)|- Changed so that 7ikey can be played as a separate key in 7key.|
-|[v19.4.1](./Changelog-v19#v1941-20@9-02-06)|- Changed so that 12key can be played as a separate key on 8key.|
+|[v23.1.0](./Changelog-v23#v2310-2021-09-11)|- Changed so that 7ikey can be played as another keymode in 7key.|
+|[v19.4.1](./Changelog-v19#v1941-20@9-02-06)|- Changed so that 12key can be played as another keymode on 8key.|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|- Changed some color schemes for 9A/9Bkey in alternate key mode.|
 |[v15.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.6.0)|- Changed so that 12key can be played as a separate key in 7, 11, 11L, and 11Wkey.|
 |[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|- Initial implementation (9A, 9B, 11, 11Lkey)|
