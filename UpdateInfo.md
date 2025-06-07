@@ -13,10 +13,11 @@
 - Added 9h, 9d, 11j, 12ikey to default keymodes.
 - Added 11ikey as another keymode for 11key and 11Lkey.
 - Added 12ikey as another keymode for 12key.
+- Supports specifying the root path of js files.
 
 ### 💡 Feature Updates
 
-- [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+- [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
 
 ### 📔 Documentation
 
