@@ -53,13 +53,24 @@
 - Save and overwrite the following file as danoni_main.js and prepare "version.txt" on the js folder.
 
 ```javascript
+const getQueryParamVal_local = _name => {
+    const param = new URL(location.href).searchParams.get(_name);
+    return param !== null ? decodeURIComponent(param.replace(/\+/g, ` `)) : null;
+};
+
 // Get version information and generate script tags
 const randTime = Date.now();
 fetch(`../js/version.txt?${randTime}`)
   .then(response => response.text())
   .then(version => {
     const script = document.createElement('script');
-    script.src = `https://cdn.jsdelivr.net/npm/danoniplus@${version}/js/danoni_main.min.js`;
+    const tmpVersion = getQueryParamVal_local('v') || version;
+    script.src = `https://cdn.jsdelivr.net/npm/danoniplus@${tmpVersion}/js/danoni_main.min.js`;
+    script.onerror = () => {
+        const script = document.createElement('script');
+        script.src = `../js/danoni_main_local.js`;
+        document.head.appendChild(script);
+    };
     document.head.appendChild(script);
     console.log(`Loaded version: ${version}`);
   })
