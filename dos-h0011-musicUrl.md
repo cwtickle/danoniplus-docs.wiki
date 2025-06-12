@@ -64,6 +64,7 @@ When in music selection mode (packageName is set), you can specify the section o
 
 |Version|Change details|
 |----|----|
+|[v42.1.1](./Changelog-latest#v4211-2025-06-08)|- Changed the reference directory when specifying the current path for music data to be obtained strictly like other JS or CSS files.|
 |[v41.2.0](Changelog-v41#v4120-2025-05-09)|- Support for specifying a section of BGM in music selection mode (second element separated by a comma).|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|- Changed to refer to the same directory as the work page by specifying `(..)` at the beginning.|
