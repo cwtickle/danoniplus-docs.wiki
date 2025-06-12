@@ -38,7 +38,7 @@ Comment　
 - In order to distinguish the work as an event piece, the chart report will usually announce that a specific hashtag should be added to the chart.
 - In "Dancing☆Onigiri (CW Edition)", the chart will include a [hashTag](./dos-h0018-hashTag) item in the chart.
 ```
-|hashTag=#festa7_24w|　*Hashtag names vary by event.
+|hashTag=#festa7_25|　*Hashtag names vary by event.
 ```
 
 ### 5. Upgrade the main unit
@@ -90,7 +90,7 @@ Please check the event page for the time limit on when you can submit your work.
 - We may accept entries in advance during the modification period. Please check the event page.
 - The template for submissions will be used as a reference. The hashtag portion will vary depending on the event.
 ```
-【#danoni #festa7_24w】
+【#danoni #festa7_25】
 Title of work:
 Composer's name:
 Chart written by:
