@@ -39,6 +39,8 @@ Comment　
 - In "Dancing☆Onigiri (CW Edition)", the chart will include a [hashTag](./dos-h0018-hashTag) item in the chart.
 ```
 |hashTag=#festa7_25|　*Hashtag names vary by event.
+|hashTag=#kirizma #festa7_25|　*When Kirizma
+|hashTag=#punpane #festa7_25|　*When Punching◇Panels
 ```
 
 ### 5. Upgrade the main unit
