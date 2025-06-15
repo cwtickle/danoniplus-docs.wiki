@@ -33,7 +33,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.0...master#files_bucket)
 
 - 🛠️ Changed calculation method of minimum width by keymode. ( PR [#1880](https://github.com/cwtickle/danoniplus/pull/1880), [#1881](https://github.com/cwtickle/danoniplus/pull/1881) )
-- 🛠️ Created objects for pictogram management.( PR [#1879](https://github.com/cwtickle/danoniplus/pull/1879) )
+- 🛠️ Created objects for pictogram management. ( PR [#1879](https://github.com/cwtickle/danoniplus/pull/1879) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.1.2...v42.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.0)
