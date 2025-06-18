@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v42-changelog)
 
 | **v42** | [**v41 ->**](./Changelog-v41)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
 
 ## 🔃 Files changed (v42)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.2.1/danoni_main.js)      | **v42.2.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.2.1/danoni_constants.js) | **v42.2.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.2.2/danoni_main.js)      | **v42.2.2**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.2.1/danoni_constants.js) | [v42.2.1](./Changelog-latest#v4221-2025-06-17)  |
 
 <details>
 <summary>Changed file list before v41</summary>
@@ -27,6 +27,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v42.2.2 ([2025-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.2...master#files_bucket)
+
+- 🐞 **C)** Fixed an issue where the music would remain playing when moving the cursor during the song fade-out on the music selection screen. ( PR [#1886](https://github.com/cwtickle/danoniplus/pull/1886) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.2.1...v42.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.2.2/js/danoni_main.js)
 
 ## v42.2.1 ([2025-06-17](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.1))
 
