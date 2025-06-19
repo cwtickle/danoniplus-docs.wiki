@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.3/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.3...master#files_bucket)
 
-- 🛠️ Changed to allow coexistence of comments for individual songs and the work as a whole. ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) )
+- 🛠️ Changed to allow coexistence of comments for individual music and the work as a whole. ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) )
 - 🐞 **C)** Fixed an issue where only a button was displayed when comments for the entire work were enabled in music selection mode. ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.3)
