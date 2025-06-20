@@ -395,7 +395,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
-|[v39.1.0](Changelog-v39#v3910-2025-02-04)|- Added layer group designation per lane (layerGroupX), CSS Transition settings per layer (layerTransX).|
+|[v39.1.0](Changelog-v39#v3910-2025-02-04)|- Added layer group designation per lane (layerGroupX), CSS Transition settings per layer (layerTransX).<br>\* Due to a bug, v42.2.4/v41.4.5/v40.7.4/v39.8.5 or later can be used.|
 |[v37.6.0](Changelog-v37#v3760-2024-09-11)|- Added ability to specify key unit name in keyNameX.|
 |[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added setting (flatModeX) to force flattening of step zones.<br>- Changed some abbreviation extension setting specifications for charaX.|
 |[v35.3.0](Changelog-v35#v3530-2024-02-16)|- Extended abbreviation specification of posX, colorX, shuffleX, stepRtnX to other settings.|
