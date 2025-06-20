@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.5/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.5/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.5...support/v41#files_bucket)
 
-- 🐞 **C)** Fixed an issue where arrow layer groups defined by custom key types were not working. ( PR [#1890](https://github.com/cwtickle/danoniplus/pull/1890) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
+- 🐞 **B)** Fixed an issue where arrow layer groups defined by custom key types were not working. ( PR [#1890](https://github.com/cwtickle/danoniplus/pull/1890) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.5)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.4...v41.4.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.5)
