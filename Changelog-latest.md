@@ -141,6 +141,8 @@
 
 ## 📔 Documentation
 
+- [Another key mode](./AnotherKeysMode)
 - [Migration Guide](./MigrationGuide)
+- [Scroll reversal & layer shift (scrollch_data)](./dos-e0007-scrollchData)
 
 | **v42** | [**v41 ->**](./Changelog-v41)
