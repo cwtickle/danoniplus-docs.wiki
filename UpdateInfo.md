@@ -14,10 +14,12 @@
 - Added 11ikey as another keymode for 11key and 11Lkey.
 - Added 12ikey as another keymode for 12key.
 - Supports specifying the root path of js files.
+- Supported multi-layers in the StepArea settings.
+- Supported the transition specification for both scroll reversal and layer shift.
 
 ### 💡 Feature Updates
 
-- [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+- [**v42.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0) / [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
 
 ### 📔 Documentation
 
