@@ -21,7 +21,7 @@
 2000,20,1
 2000,21,1
 2000,22,1
-3000,20,-1,1 // Move to other layer
+3000,20,-1,1,rotateX(60deg) // Move to other layer
 4000,20,1
 |
 
@@ -43,6 +43,7 @@
 |2|ColorNo|20|Specify the object (arrow number) to be changed, such as an arrow or freeze arrow. See below.|
 |3|Scroll Direction|-1|Scroll reversal setting. `-1` to reverse, `1` to undo.|
 |4|LayerGroup|1|Layer group number. Same as layerGroupX_Y in the key type's specification. Defaults to "-1" and follows the default key type's definition.|
+|5|layerTrans|rotateX(60deg)|Transition of the destination layer.|
 
 ### Arrow number
 The color change specifies an arrow number indicating the target. The specifications are as follows.
@@ -51,6 +52,15 @@ The color change specifies an arrow number indicating the target. The specificat
 |----|----|----|
 |0-19 or<br>1000-|Arrows (individual)|Specifies how many arrows are in the step zone when arranged in left-to-right and top-to-bottom order. Starts at 0. Used to apply arrows individually. Pattern 0 for each key is the standard. Other patterns are automatically selected in the source.|
 |20-24|Arrow groups 1-5|Set the arrow group specified by "setColor" from 1 to 5.|
+
+#### Transition setting for the destination layer
+
+- If omitted, the previous transition is inherited.
+- To restore the original transition, specify it explicitly using 'rotateX(0deg)' or a similar command.
+- To multiply transitions, specify them, separated by spaces.
+Example: 'rotateX(30deg) rotateY(20deg)'
+- A layer group consists of two layers, but only one layer can be specified here.
+To apply the transition to the reversed layer, specify the transition at the time of reversal, as shown above.
 
 ### Changelog
 
