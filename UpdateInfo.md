@@ -25,6 +25,7 @@
 
 - [Another key mode](./AnotherKeysMode)
 - [Migration Guide](./MigrationGuide)
+- [Scroll reversal & layer shift (scrollch_data)](./dos-e0007-scrollchData)
 
 ## ⭐ v41 ([Changelog](./Changelog-v41))
 
