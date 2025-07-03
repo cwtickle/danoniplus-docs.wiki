@@ -62,6 +62,7 @@
 |Alternate|Set the scroll direction to be reversed alternately.|
 |Twist|A variant of "Cross" that sets the scroll direction to be slightly more reversed.|
 |Asymmetry|A variant of "Alternate" that basically sets the scroll direction to be alternately reversed, but sets it to be asymmetrical.|
+|AA-Split|Reverses scrolling for ASCII art (AA) only.|
 |Flat|All lanes flow in the same direction regardless of arrow overlap. <br>Only some key types can be used.|
 
 #### Availability of scroll function by key types
