@@ -103,7 +103,7 @@
 
 #### Availability of key assist function by key types
 
-|Parameter|5key|9A, 11i, 17, 23key|Others|
+|Parameter|5key|9A, 9d, 11i, 17, 23key|Others|
 |----|----|----|----|
 |ALL|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Onigiri|:heavy_check_mark:|||
