@@ -92,7 +92,7 @@ You can configure the safe mode in Data Management.
 |Random|Randomly rotates to one of the X/Y/Z axes when the condition is met.|
 |XY-Axis|X-Y axis rotation when conditions are met.|
 |XZ-Axis|X-Z axis rotation when conditions are met.|
-|XY-Axis|Y-Z axis rotation when conditions are met.|
+|YZ-Axis|Y-Z axis rotation when conditions are met.|
 |Random+|Randomly rotates to one of the X/Y/Z/X-Y/X-Z/Y-Z axes when the condition is met.|
 
 <img src="https://github.com/user-attachments/assets/5651a637-c88f-40af-a4a4-b6c43b579b86" width="45%"><img src="https://github.com/user-attachments/assets/53a6dc09-b643-48e8-aa69-b735ce417b10" width="45%">
