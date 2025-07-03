@@ -72,7 +72,7 @@
 |Cross|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|
 |Split|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||||
 |Alternate|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||||
-|Twist||:heavy_check_mark:|:heavy_check_mark:||||:heavy_check_mark:|
+|Twist||:heavy_check_mark:||:heavy_check_mark:|||:heavy_check_mark:|
 |Asymmetry||:heavy_check_mark:|||||:heavy_check_mark:|
 |AA-Split|||:heavy_check_mark:|||||
 |Flat||||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
