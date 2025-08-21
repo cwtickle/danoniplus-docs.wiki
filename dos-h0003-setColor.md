@@ -9,8 +9,9 @@
 
 ### Usage
 ```
-|setColor=#9999ff,#ccffff,#ffffff,#ffff99,#ff9966|
+|setColor=#9999ff,#ccffff,#ffffff,#ffff99,#ff9966| // Common
 |setColor=#ffcccc:#ffffff@radial-gradient,#ff9999:#ffff99@conic-gradient,#ffffff,#ffff99,#ff9966|
+|setColor1=#ff9999,#ccffff,#ffffff,#ffff99,#ff9966| // 1st chart
 |setColor2=#ff9999,#ccffff,#ffffff,#ffff99,#ff9966| // 2nd chart
 |setColor3=#ff9999,#ccffff,#ffffff,#ffff99,#ff9966| // 3rd chart
 
@@ -59,6 +60,7 @@ If not specified, the value of "setColor" is used as before.
 
 |Version|Change details|
 |----|----|
+|[v42.4.0](./Changelog-latest#v4240-2025-08-21)|- Changed so that setColor1 can be used as an individual setting for the first page.|
 |[v36.3.0](./Changelog-v36#v3630-2024-05-08)|- Extended to specify up to 10 items.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `setColor` name of other chart.|
 |[v21.1.0](Changelog-v21#v2110-2021-03-19)|- Supports individual settings for the second and subsequent charts (when splitting chart files and variable chart numbering)|
