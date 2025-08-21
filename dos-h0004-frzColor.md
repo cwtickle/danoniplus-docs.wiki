@@ -9,9 +9,10 @@
 
 ### Usage
 ```
-|frzColor=#00ffff,#6600ff,#ffff66,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
+|frzColor=#00ffff,#6600ff,#ffff66,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66| // Common
 |frzColor=#00ffff:#00ff00,#6600ff:#9900ff,#ffff66:#ffff99,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
-|frzColor2=#00ffff,#6666ff,#ffffcc,#ffffcc$#ff00ff,#ff6600,#ffff66,#ffff66|
+|frzColor1=#00ffff,#6666ff,#ffffcc,#ffffcc$#ff00ff,#ff6600,#ffff66,#ffff66| // 1st chart
+|frzColor2=#00ffff,#6666ff,#ffffcc,#ffffcc$#ff00ff,#ff6600,#ffff66,#ffff66| // 2nd chart
 
 |frzColor3=frzColor2|  // The third chart is a copy of the data of the second chart
 ```
@@ -57,6 +58,7 @@ If not specified, the value of "frzColor" is used as before.
 
 |Version|Change details|
 |----|----|
+|[v42.4.0](./Changelog-latest#v4240-2025-08-21)|- Changed so that setColor1 can be used as an individual setting for the first page.|
 |[v36.3.0](./Changelog-v36#v3630-2024-05-08)|- Extended to specify up to 10 sets.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `frzColor` name of other chart.|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Supports newline delimitation as an alternative to "$" delimitation|
