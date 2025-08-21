@@ -58,7 +58,7 @@ If not specified, the value of "frzColor" is used as before.
 
 |Version|Change details|
 |----|----|
-|[v42.4.0](./Changelog-latest#v4240-2025-08-21)|- Changed so that setColor1 can be used as an individual setting for the first page.|
+|[v42.4.0](./Changelog-latest#v4240-2025-08-21)|- Changed so that frzColor1 can be used as an individual setting for the first page.|
 |[v36.3.0](./Changelog-v36#v3630-2024-05-08)|- Extended to specify up to 10 sets.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added a function to refer to data of other chart by specifying `frzColor` name of other chart.|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|- Supports newline delimitation as an alternative to "$" delimitation|
