@@ -16,13 +16,16 @@
 - Supports specifying the root path of js files.
 - Supported multi-layers in the StepArea settings.
 - Supported the transition specification for both scroll reversal and layer shift.
+- Implemented initial color settings (setColor1/frzColor1) that apply only to the first page.
+- Changed so that the initial color can be defined from the split file side when the chart number is fixed.
 
 ### 💡 Feature Updates
 
-- [**v42.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0) / [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+- [v42.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.0) / [**v42.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [**v42.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0) / [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
 
 ### 📔 Documentation
 
+- Chart settings specification ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) )
 - [Another key mode](./AnotherKeysMode)
 - [Migration Guide](./MigrationGuide)
 - [Scroll reversal & layer shift (scrollch_data)](./dos-e0007-scrollchData)
