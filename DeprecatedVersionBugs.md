@@ -9,12 +9,14 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v38
+- If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 - Gauge settings do not work as expected when splitting chart files. -> ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
-- (Nothing)
+- If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )- (Nothing)
 
 ## v36
+- If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
