@@ -43,7 +43,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.7.6/total)](https://github.com/cwtickle/danoniplus/archive/v40.7.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.6/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.6...support/v40#files_bucket)
 
-- 🐞 **C)** Fixed an issue where color changes would occur at unintended times when the initial color was included in individual color changes (temporary fix). ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
+- 🐞 **B)** Fixed an issue where color changes would occur at unintended times when the initial color was included in individual color changes (temporary fix). ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.7.6)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.5...v40.7.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.7.6)
