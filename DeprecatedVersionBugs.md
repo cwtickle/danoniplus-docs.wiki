@@ -8,6 +8,9 @@ We will include the information so that you can deal with the situation even in 
 - When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
+## v40
+- (Nothing)
+
 ## v38
 - When overall color changes and individual color changes occur within a short span, the previous color may revert. -> ( [v42.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1905) )
 - If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
@@ -29,6 +32,9 @@ In addition, there is a possibility that other problems other than those listed 
 - When changing the HitPosition in Hudden+/Sudden+, the bar for filtering and the position where it is actually hidden are not aligned. -> ( [v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0) / [Fix](https://gitlab.com/cwtickle/danoniplus/compare/v36.6.10...v36.6.11) )
 - Incorrect calculation of freeze-arrow length during freeze-arrow movement, and error in determining when an arrow is near the end of the freeze-arrow. -> ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
 - There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+
+## v34
+- (Nothing)
 
 ## v33
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
