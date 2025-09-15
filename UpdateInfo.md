@@ -8,6 +8,18 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v43 ([Changelog](./Changelog-latest))
+
+- Supports excessive settings per chart.
+
+### 💡 Feature Updates
+
+- [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
+
+### 📔 Documentation
+
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+
 ## ⭐ v42 ([Changelog](./Changelog-v42))
 
 - Added 9h, 9d, 11j, 12ikey to default keymodes.
