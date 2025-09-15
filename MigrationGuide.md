@@ -6,6 +6,9 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v42 -> v43
+See the "Files Changed" section of the "Changelog".
+
 ## ⭐ v41 -> v42
 See the "Files Changed" section of the "Changelog".
 
