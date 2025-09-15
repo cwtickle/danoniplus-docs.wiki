@@ -15,6 +15,9 @@
 ### Overview
 - Sets whether the excessive miss judgment is applied by default. The default setting is "do not apply".
 - Even if you set "true", players can use the Excessive miss judgment setting.
+- Starting with v43, `excessiveUse` allows setting default values per chart.  
+This `excessiveJdgUse` only controls whether the overall default is "enabled" or not.  
+For detailed settings, please use `excessiveUse` (see the `settingUse` page for details).
 
 ### Related pages
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
