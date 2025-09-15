@@ -3,18 +3,18 @@
 [^ Back to All Version List (Security Policy)](./SecurityPolicy)  
 [^ Back to Update Info](./UpdateInfo#-v42-changelog)
 
-| **v42** | [**v41 ->**](./Changelog-v41)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
+| **v43** | [**v42 ->**](./Changelog-v42)  
+(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
 
-## 🔃 Files changed (v42)
+## 🔃 Files changed (v43)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.3/danoni_main.js)      | **v42.5.3**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.0/danoni_constants.js) | [v42.5.0](./Changelog-latest#v4250-2025-08-22)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.0.0/danoni_main.js)      | **v43.0.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.0.0/danoni_constants.js) | **v43.0.0**  |
 
 <details>
-<summary>Changed file list before v41</summary>
+<summary>Changed file list before v42</summary>
 
 | Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
@@ -28,184 +28,18 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v42.5.3 ([2025-08-31](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.3))
+## v43.0.0 ([2025-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.3))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.3/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.3...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v43.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.0.0...master#files_bucket)
 
-- 🐞 **C)** Fixed an issue where the value of the fourth element in musicTitle was reflected when no musicNo was specified. ( PR [#1907](https://github.com/cwtickle/danoniplus/pull/1907) ) <- :boom: [**v41.3.2**](./Changelog-v41#v4132-2025-05-15)
-- 🐞 **C)** Fixed an issue where the value of the fourth element of musicTitle might be ignored when scoreId=X was specified in the URL during normal mode. ( PR [#1907](https://github.com/cwtickle/danoniplus/pull/1907) ) <- :boom: [**v41.3.2**](./Changelog-v41#v4132-2025-05-15)
+- ⭐ Supports excessive settings per chart. ( PR [#1910](https://github.com/cwtickle/danoniplus/pull/1910) )
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.5.3)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.2...v42.5.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.3)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.5.3/js/danoni_main.js)<br>❤️ goe ( @goe0 )
-
-## v42.5.2 ([2025-08-27](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.2/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.2...master#files_bucket)
-
-- 🐞 **C)** Fixed an issue where reverting to the previous color could occur when overall color changes and individual color changes alternate within a short span. ( PR [#1905](https://github.com/cwtickle/danoniplus/pull/1905), Issue [#1904](https://github.com/cwtickle/danoniplus/pull/1904) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.5.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.1...v42.5.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.2)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.5.2/js/danoni_main.js)
-
-## v42.5.1 ([2025-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.1...master#files_bucket)
-
-- 🐞 **B)** Fixed an issue where color changes would occur at unintended times when the initial color was included in individual color changes (temporary fix). ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.5.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.0...v42.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.5.1/js/danoni_main.js)<br>❤️ FUJI
-
-## v42.5.0 ([2025-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.0...master#files_bucket)
-
-- ⭐ Changed so that the initial color can be defined from the split file side when the chart number is fixed. ( PR [#1900](https://github.com/cwtickle/danoniplus/pull/1900) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.5.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.4.0...v42.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.5.0/js/lib/danoni_constants.js)
-
-## v42.4.0 ([2025-08-21](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.4.0...master#files_bucket)
-
-- ⭐ Implemented initial color settings (setColor1/frzColor1) that apply only to the first page. ( PR [#1897](https://github.com/cwtickle/danoniplus/pull/1897) )
-- 🛠️ Refactoring the source code. ( PR [#1896](https://github.com/cwtickle/danoniplus/pull/1896), [#1897](https://github.com/cwtickle/danoniplus/pull/1897) )
-- 🐞 **B)** Fixed an issue where gauge settings did not work as expected when splitting chart files. ( PR [#1898](https://github.com/cwtickle/danoniplus/pull/1898) ) <- :boom: [**v38.0.0**](./Changelog-v38#v3800-2024-11-04)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.4.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.3.1...v42.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.4.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.4.0/js/danoni_main.js)
-
-## v42.3.1 ([2025-06-28](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.1))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v42.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.1...master#files_bucket)
-
-- 🛠️ Changed to consider layers that have the same scrolling on different layers as the same for some options. ( PR [#1894](https://github.com/cwtickle/danoniplus/pull/1894) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.3.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.3.0...v42.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.3.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.3.1/js/danoni_main.js)
-
-## v42.3.0 ([2025-06-26](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.0...master#files_bucket)
-
-- ⭐ Supported multi-layers in the StepArea settings. ( PR [#1892](https://github.com/cwtickle/danoniplus/pull/1892) )
-- ⭐ Supported the transition specification for both scroll reversal and layer shift. ( PR [#1892](https://github.com/cwtickle/danoniplus/pull/1892) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.3.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.2.4...v42.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.3.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.3.0/js/lib/danoni_constants.js)
-
-## v42.2.4 ([2025-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.4))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.4/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.4/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.4...master#files_bucket)
-
-- 🐞 **B)** Fixed an issue where arrow layer groups defined by custom key types were not working. ( PR [#1890](https://github.com/cwtickle/danoniplus/pull/1890) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.4)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.2.3...v42.2.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.4)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.2.4/js/danoni_main.js)
-
-## v42.2.3 ([2025-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.3))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.3/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.3...master#files_bucket)
-
-- 🛠️ Changed to allow coexistence of comments for individual music and the work as a whole. ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) )
-- 🐞 **C)** Fixed an issue where only a button was displayed when comments for the entire work were enabled in music selection mode. ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.3)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.2.2...v42.2.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.3)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.2.3/js/danoni_main.js)
-
-## v42.2.2 ([2025-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.2))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.2...master#files_bucket)
-
-- 🐞 **A)** Fixed an issue where the music would remain playing when moving the cursor during the song fade-out on the music selection screen. ( PR [#1886](https://github.com/cwtickle/danoniplus/pull/1886) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.2.1...v42.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.2)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.2.2/js/danoni_main.js)
-
-## v42.2.1 ([2025-06-17](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.1))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.1...master#files_bucket)
-
-- 🛠️ Changed the default minimum width of 9key series to the original required width length. ( PR [#1883](https://github.com/cwtickle/danoniplus/pull/1883) )
-- 🛠️ Removed unused object properties. ( PR [#1884](https://github.com/cwtickle/danoniplus/pull/1884) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.2.0...v42.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.2.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.2.1/js/lib/danoni_constants.js)
-
-## v42.2.0 ([2025-06-15](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.0...master#files_bucket)
-
-- 🛠️ Changed calculation method of minimum width by keymode. ( PR [#1880](https://github.com/cwtickle/danoniplus/pull/1880), [#1881](https://github.com/cwtickle/danoniplus/pull/1881) )
-- 🛠️ Created objects for pictogram management. ( PR [#1879](https://github.com/cwtickle/danoniplus/pull/1879) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.1.2...v42.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.2.0/js/lib/danoni_constants.js)
-
-## v42.1.2 ([2025-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.2))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.1.2/total)](https://github.com/cwtickle/danoniplus/archive/v42.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.2...master#files_bucket)
-
-- 🛠️ Improved to not display pictograms directly on the source code. ( PR [#1877](https://github.com/cwtickle/danoniplus/pull/1877) )
-- 🛠️ Change to use Canvas elements that are created only for confirmation. ( PR [#1877](https://github.com/cwtickle/danoniplus/pull/1877) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.1.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.1.1...v42.1.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.1.2)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.1.2/js/danoni_main.js)
-
-## v42.1.1 ([2025-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.1))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v42.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.1...master#files_bucket)
-
-- 🛠️ Unified music data loading path specifications with other file methods. ( PR [#1875](https://github.com/cwtickle/danoniplus/pull/1875) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.1.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.1.0...v42.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.1.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.1.1/js/danoni_main.js)
-
-## v42.1.0 ([2025-06-07](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.0...master#files_bucket)
-
-- ⭐ Supports specifying the root path of js files. ( PR [#1873](https://github.com/cwtickle/danoniplus/pull/1873) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.1.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.0.0...v42.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.1.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.1.0/js/danoni_main.js)
-
-## v42.0.0 ([2025-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.0.0...master#files_bucket)
-
-- ⭐ Added 9h, 9d, 11j, 12ikey to default keymodes. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868), [#1869](https://github.com/cwtickle/danoniplus/pull/1869), [#1870](https://github.com/cwtickle/danoniplus/pull/1870) ) 
-- ⭐ Added 11ikey as another keymode for 11key and 11Lkey. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) 
-- ⭐ Added 12ikey as another keymode for 12key. ( PR [#1870](https://github.com/cwtickle/danoniplus/pull/1870) ) 
-- 🛠️ Changed to display the target keymode on the setting and play screens when in another key mode. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) 
-- 🛠️ Changed the function for getting font size. ( PR [#1871](https://github.com/cwtickle/danoniplus/pull/1871) ) 
-- 🐞 **C)** Fixed an issue in which arrows and freeze arrows of the lane to be assisted were not displayed when assisting. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
-- 🐞 **C)** Fixed an issue where the BPM notation on the settings screen could become undefined. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.0.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.1...v42.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.0.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/lib/danoni_constants.js)<br>❤️ SKB, izkdic, すずめ, apoi, goe
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.0.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.3...v43.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.0.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v43.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
 
-- [Another key mode](./AnotherKeysMode)
 - [Migration Guide](./MigrationGuide)
-- [Scroll reversal & layer shift (scrollch_data)](./dos-e0007-scrollchData)
 
-| **v42** | [**v41 ->**](./Changelog-v41)
+| **v43** | [**v42 ->**](./Changelog-v42)
