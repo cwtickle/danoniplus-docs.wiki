@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v42 ([Changelog](./Changelog-latest))
+## ⭐ v42 ([Changelog](./Changelog-v42))
 
 - Added 9h, 9d, 11j, 12ikey to default keymodes.
 - Added 11ikey as another keymode for 11key and 11Lkey.

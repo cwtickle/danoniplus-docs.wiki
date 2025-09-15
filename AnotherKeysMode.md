@@ -54,7 +54,7 @@
 
 |Version|Change details|
 |----|----|
-|[v42.0.0](./Changelog-latest#v4200-2025-05-24)|- Added another keymodes for 9key series and 12key with the addition of 9d, 9h, and 12ikey.<br>- Added 11ikey as another keymode in 11key and 11Lkey.|
+|[v42.0.0](./Changelog-v42#v4200-2025-05-24)|- Added another keymodes for 9key series and 12key with the addition of 9d, 9h, and 12ikey.<br>- Added 11ikey as another keymode in 11key and 11Lkey.|
 |[v31.6.0](./Changelog-v31-3160-2023-04-26)|- Changed so that 7key and 12key can be played as another keymode in 7ikey.|
 |[v31.5.0](./Changelog-v31#v3150-2023-04-16)|- Supports for saving the high scores and some settings in another key mode.|
 |[v23.1.0](./Changelog-v23#v2310-2021-09-11)|- Changed so that 7ikey can be played as another keymode in 7key.|
