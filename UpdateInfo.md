@@ -18,7 +18,8 @@
 
 ### 📔 Documentation
 
-- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) )
+- [Migration Guide](./MigrationGuide)
 
 ## ⭐ v42 ([Changelog](./Changelog-v42))
 
