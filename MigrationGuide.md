@@ -9,6 +9,21 @@
 ## ⭐ v42 -> v43
 See the "Files Changed" section of the "Changelog".
 
+### 1. Specification change for the Excessive button
+
+- The Excessive button in the settings screen was managed under the label `lnkExcessive` regardless of its enabled or disabled state.
+- Starting with v43, the label when disabled is now distinguished as `lblExcessive`, and the button is managed under the ID `lnkExcessive`.
+- The display attributes for these labels and buttons are as follows:
+
+|id|Button disabled<br>and initial OFF|Button disabled<br>and initial ON|Button enabled|
+|----|----|----|----|
+|lblExcessive|**NONE**|INHERIT|INHERIT|
+|lnkExcessive|**NONE**|**NONE**|INHERIT|
+
+#### 🛠 Corrections
+
+- If you are directly manipulating `lnkExcessive`, you may need to adjust your processing accordingly.
+
 ## ⭐ v41 -> v42
 See the "Files Changed" section of the "Changelog".
 
