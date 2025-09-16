@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v41.3.0**](./Changelog-v41#4130-2025-05-10)
+- Base Version: [**v43.0.0**](./Changelog-latest#4300-2025-09-15)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -198,6 +198,7 @@
     - lnkGaugeR
     - lnkGaugeL
     - scGauge
+    - lblExcessive
     - lnkExcessive - Excessive miss judgment setting
   - adjustmentSprite
     - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj)]
