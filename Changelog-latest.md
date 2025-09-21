@@ -33,8 +33,8 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v43.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.1.1...master#files_bucket)
 
 - ⭐ Added X-Horizontal, X-Vertical, and S-Drunk to Shaking settings. ( PR [#1914](https://github.com/cwtickle/danoniplus/pull/1914), [#1915](https://github.com/cwtickle/danoniplus/pull/1915) )
-- ⭐ Add Alt-Crossing to StepArea settings. ( PR [#1916](https://github.com/cwtickle/danoniplus/pull/1916) )
-- 🛠️ Add the StepArea setting value to g_lblNameObj. ( PR [#1918](https://github.com/cwtickle/danoniplus/pull/1918) )
+- ⭐ Added Alt-Crossing to StepArea settings. ( PR [#1916](https://github.com/cwtickle/danoniplus/pull/1916) )
+- 🛠️ Added the StepArea setting value to g_lblNameObj. ( PR [#1918](https://github.com/cwtickle/danoniplus/pull/1918) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.1.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.0.1...v43.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.1.1)
