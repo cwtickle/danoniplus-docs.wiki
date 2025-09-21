@@ -76,6 +76,7 @@ You can configure the safe mode in Data Management.
 |2Step|The scroll direction is the same, and one side flows in different steps.|
 |Mismatched /<br>R-Mismatched|The scrolling direction flows in different directions up and down.|
 |X-Flower|Arrows descend from the left and right sides, bordering the center.|
+|Alt-Crossing|The direction from which the arrows fall changes for each lane.|
 
 <img src="https://github.com/user-attachments/assets/6dd10f0d-d797-4549-89ad-7230e5b3cb3e" width="45%"><img src="https://github.com/user-attachments/assets/2acbb2a6-c22d-40fd-863c-78ef4ffc7d06" width="45%">
 
@@ -106,7 +107,10 @@ You can configure the safe mode in Data Management.
 |OFF|Default|
 |Horizontal|Swing the step zones and arrows left and right.|
 |Vertical|Swing the step zones and arrows up and down.|
+|X-Horizontal|Shakes the step zone and arrows left and right, but shakes in the opposite direction if the scroll direction is reversed.|
+|X-Vertical|Shakes the step zone and arrows up and down, but shakes in the opposite direction if the scroll direction is reversed.|
 |Drunk|The entire screen is randomly shaken up, down, left and right.|
+|S-Drunk|In addition to the Drunk effect, X-Horizontal and X-Vertical elements occur randomly. |
 
 <img src="https://github.com/user-attachments/assets/356b4eb6-41ba-43e9-a176-8c729c2c67cc" width="45%">
 
