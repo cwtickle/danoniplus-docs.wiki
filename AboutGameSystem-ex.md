@@ -107,8 +107,8 @@ You can configure the safe mode in Data Management.
 |OFF|Default|
 |Horizontal|Swing the step zones and arrows left and right.|
 |Vertical|Swing the step zones and arrows up and down.|
-|X-Horizontal|Shakes the step zone and arrows left and right, but shakes in the opposite direction if the scroll direction is reversed.|
-|X-Vertical|Shakes the step zone and arrows up and down, but shakes in the opposite direction if the scroll direction is reversed.|
+|X-Horizontal|Shakes the step zone and arrows left and right, <br>but shakes in the opposite direction if the scroll direction is reversed.|
+|X-Vertical|Shakes the step zone and arrows up and down, <br>but shakes in the opposite direction if the scroll direction is reversed.|
 |Drunk|The entire screen is randomly shaken up, down, left and right.|
 |S-Drunk|In addition to the Drunk effect, X-Horizontal and X-Vertical elements occur randomly. |
 
