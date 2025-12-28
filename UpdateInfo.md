@@ -13,10 +13,11 @@
 - Supports excessive settings per chart.
 - Added X-Horizontal, X-Vertical, and S-Drunk to Shaking settings.
 - Added Alt-Crossing to StepArea settings.
+- Supports for transferring high scores from old key type definitions.
 
 ### 💡 Feature Updates
 
-- [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
+- [v43.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0) / [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
 
 ### 📔 Documentation
 
