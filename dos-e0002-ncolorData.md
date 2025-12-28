@@ -22,6 +22,8 @@
 400,-              ,// Changed the arrow fill of the freeze arrow that appears after 400 frames to "#333333".
 500,1/3/5/7        ,#99ffff,all
 500,-              ,// Arrows 1, 3, 5, and 7 changed simultaneously to "#99ffff" at 500 frame timing (overall color change).
+600,g0             ,#9999ff
+600,-              ,// Change the arrow group belonging to Group 1 to "#9999ff" (including arrows changed to Group 1 in the key configuration screen)
 |
 
 |ncolor2_data=ncolor_data|  // // The second chart is a copy of the data of the first chart
