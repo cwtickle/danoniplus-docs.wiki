@@ -14,14 +14,17 @@
 - Added X-Horizontal, X-Vertical, and S-Drunk to Shaking settings.
 - Added Alt-Crossing to StepArea settings.
 - Supports for transferring high scores from old key type definitions.
+- Added gauge transition graph.
 
 ### 💡 Feature Updates
 
-- [v43.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0) / [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
+- [**v43.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.3.0) / [v43.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0) / [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
 
 ### 📔 Documentation
 
 - [About Game System (Expansion settings)](./AboutGameSystem-ex)
+- [Shortcuts](./Shortcut)
+- [ID Reference](./IdReferenceIndex)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) )
 - [Migration Guide](./MigrationGuide)
 
