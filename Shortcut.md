@@ -251,6 +251,7 @@
 | <kbd>X</kbd>                  | Post the results to X (Twitter)                                              |
 | <kbd>D</kbd>                  | Post the results to Discord server (link only)                               |
 | <kbd>P</kbd>                  | Create the result as an image for SNS posting and copy it to the clipboard   |
+| <kbd>I</kbd>                  | Switch gauge transition graph display                                        |
 | <kbd>Shift</kbd>+<kbd>P</kbd> | Display images for SNS posting (can be copied)                               |
 | <kbd>Backspace</kbd>          | Play again (<kbd>Delete</kbd> in MacOS, iPad)                                |
 
