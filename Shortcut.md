@@ -263,6 +263,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v43.3.0](./Changelog-latest#v4330-2026-01-02) | - Added shortcut keys for switching gauge transition graph display on the result screen. |
 | [v41.2.0](./Changelog-v41#v4120-2025-05-09) | - Added shortcut keys for volume change, mute switching, and random selection on the music selection screen. |
 | [v41.0.0](./Changelog-v41#v4100-2025-04-12) | - Various shortcut keys added with the addition of the music selection screen.                                                                                                                                                                        |
 | [v39.5.0](./Changelog-v39#v3950-2025-02-15) | - Various shortcut keys added with the addition of the Data management screen.                                                                                                                                                                        |
