@@ -107,6 +107,8 @@
 ## 📔 Documentation
 
 - [About Game System (Expansion settings)](./AboutGameSystem-ex)
+- [Shortcuts](./Shortcut)
+- [ID Reference](./IdReferenceIndex)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) )
 - [Migration Guide](./MigrationGuide)
 
