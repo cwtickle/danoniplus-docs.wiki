@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v43.3.0**](./Changelog-latest#4330-2026-01-02)
+- Base Version: [**v43.4.0**](./Changelog-latest#4340-2026-01-04)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -644,6 +644,8 @@
 - btnGaugeTransition
 - gaugeTransitionWindow
   - graphGaugeTransition
+  - btnGaugeTrL
+  - btnGaugeTrR
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
   - scBack
 - btnCopy [[lbl.b_copy](obj-v0015-g_lblNameObj)] - Button to copy result data to clipboard
