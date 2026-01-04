@@ -251,8 +251,12 @@
 | <kbd>X</kbd>                  | Post the results to X (Twitter)                                              |
 | <kbd>D</kbd>                  | Post the results to Discord server (link only)                               |
 | <kbd>P</kbd>                  | Create the result as an image for SNS posting and copy it to the clipboard   |
-| <kbd>I</kbd>                  | Switch gauge transition graph display                                        |
 | <kbd>Shift</kbd>+<kbd>P</kbd> | Display images for SNS posting (can be copied)                               |
+| <kbd>I</kbd>                  | Switch gauge transition graph display                                        |
+| <kbd>←</kbd>                  | When displaying the gauge transition graph, <br>slide the vertical time axis to the left in one-second increments.|
+| <kbd>Shift</kbd>+<kbd>←</kbd> | When displaying the gauge transition graph,  <br>slide the vertical time axis to the left in 10-second increments.|
+| <kbd>→</kbd>                  | When displaying the gauge transition graph, <br> slide the vertical time axis to the right in one-second increments.|
+| <kbd>Shift</kbd>+<kbd>→</kbd> | When displaying the gauge transition graph,  <br>slide the vertical time axis to the right in 10-second increments.|
 | <kbd>Backspace</kbd>          | Play again (<kbd>Delete</kbd> in MacOS, iPad)                                |
 
 ### Related pages
@@ -264,6 +268,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v43.4.0](./Changelog-latest#v4340-2026-01-04) | - Added shortcut keys to slide the time display on the gauge transition graph in the results screen. |
 | [v43.3.0](./Changelog-latest#v4330-2026-01-02) | - Added shortcut keys for switching gauge transition graph display on the result screen. |
 | [v41.2.0](./Changelog-v41#v4120-2025-05-09) | - Added shortcut keys for volume change, mute switching, and random selection on the music selection screen. |
 | [v41.0.0](./Changelog-v41#v4100-2025-04-12) | - Various shortcut keys added with the addition of the music selection screen.                                                                                                                                                                        |
