@@ -87,6 +87,8 @@
 | <kbd>3</kbd> or <kbd>Num3</kbd>              | View difficulty calculated value                                                                                                         |
 | <kbd>4</kbd> or <kbd>Num4</kbd>              | View highscore                                                                                                                           |
 | <kbd>Q</kbd>                                 | Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> screen non-display) |
+|<kbd>, &lt;</kbd>|Move the current velocity cursor to the left on the velocity graph|
+|<kbd>. &gt;</kbd>|Move the current velocity cursor to the right on the velocity graph|
 | <kbd>P</kbd>                                 | Output charts detail data                                                                                                                |
 | <kbd>C</kbd>                                 | Copy the highscore result to the clipboard                                                                                               |
 | <kbd>Z</kbd>                                 | Switch with or without save                                                                                                              |
@@ -268,6 +270,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v43.6.0](./Changelog-latest#v4360-2026-01-23)|- Added a shortcut key to toggle the cursor indicating the current velocity on the velocity graph between left and right.|
 | [v43.4.0](./Changelog-latest#v4340-2026-01-04) | - Added shortcut keys to slide the time display on the gauge transition graph in the results screen. |
 | [v43.3.0](./Changelog-latest#v4330-2026-01-02) | - Added shortcut keys for switching gauge transition graph display on the result screen. |
 | [v41.2.0](./Changelog-v41#v4120-2025-05-09) | - Added shortcut keys for volume change, mute switching, and random selection on the music selection screen. |
