@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v43.4.0**](./Changelog-latest#4340-2026-01-04)
+- Base Version: [**v43.6.0**](./Changelog-latest#4360-2026-01-23)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -236,6 +236,7 @@
       - scHighScoreG
     - detailSpeed - graph area for speed variation
       - graphSpeed
+      - graphSpeed2
       - lblspeedS [[lbl.s_speed](obj-v0015-g_lblNameObj)]
       - dataspeedS
       - lblboostS [[lbl.s_boost](obj-v0015-g_lblNameObj)]
@@ -246,6 +247,14 @@
       - dataavgDspeed
       - lblavgDboost [[lbl.s_avgDboost](obj-v0015-g_lblNameObj)]
       - dataavgDboost
+      - lblSpdHeader
+      - lblSpdBase
+      - lblSpdOverall
+      - lblSpdBoost
+      - lblSpdTotal
+      - lblSpdFrame
+      - btnSpdCursorL
+      - btnSpdCursorR
     - detailDensity - graph density graph drawing area
       - graphDensity
       - lblAPM [[lbl.s_apm](obj-v0015-g_lblNameObj)]
