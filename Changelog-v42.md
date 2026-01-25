@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.8/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.8.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.8/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.8...support/v42#files_bucket)
 
-- 🛠️ Implemented code refactoring around graph processing. ( PR [#1941](https://github.com/cwtickle/danoniplus/pull/1941) )
+- 🛠️ Implemented code refactoring around playback processing within the music selection screen. ( PR [#1941](https://github.com/cwtickle/danoniplus/pull/1941) )
 - 🛠️ Separate music playback variables for the music selection screen and normal use. ( PR [#1942](https://github.com/cwtickle/danoniplus/pull/1942) )
 - 🛠️ Added a muted method to the AudioPlayer class and modified the getter/setter for the volume method. ( PR [#1942](https://github.com/cwtickle/danoniplus/pull/1942) )
 
