@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v41-changelog)
 
 [**<- v42**](./Changelog-v42) | **v41** | [**v40 ->**](./Changelog-v40)  
-(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+(**🔖 [22 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
 
 ## 🔃 Files changed (v41)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.13/danoni_main.js)      | **v41.4.13**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.14/danoni_main.js)      | **v41.4.14**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.10/danoni_constants.js) | [v41.4.10](./Changelog-v41#v41410-2025-09-21)  |
 
 <details>
@@ -27,6 +27,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v41.4.14 ([2026-01-25](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.14))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.14/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.14.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.14/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.14...support/v41#files_bucket)
+
+- 🛠️ Implemented code refactoring around playback processing within the music selection screen. ( PR [#1925](https://github.com/cwtickle/danoniplus/pull/1925) )
+- 🛠️ Separate music playback variables for the music selection screen and normal use. ( PR [#1942](https://github.com/cwtickle/danoniplus/pull/1942) )
+- 🛠️ Added a muted method to the AudioPlayer class and modified the getter/setter for the volume method. ( PR [#1942](https://github.com/cwtickle/danoniplus/pull/1942) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.14)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.13...v41.4.14#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.14)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.14.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.14.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.14/js/danoni_main.js)
+> / 🎣 [**v43.6.2**](./Changelog-latest#v4362-2026-01-25)
 
 ## v41.4.13 ([2026-01-24](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.13))
 
