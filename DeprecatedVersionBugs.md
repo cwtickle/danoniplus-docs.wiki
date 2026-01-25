@@ -9,20 +9,24 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v40
+- Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v38
+- Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - When overall color changes and individual color changes occur within a short span, the previous color may revert. -> ( [v42.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1905) )
 - If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 - Gauge settings do not work as expected when splitting chart files. -> ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - When overall color changes and individual color changes occur within a short span, the previous color may revert. -> ( [v42.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1905) )
 - If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )- (Nothing)
 
 ## v36
+- Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - When overall color changes and individual color changes occur within a short span, the previous color may revert. -> ( [v42.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1905) )
 - If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
