@@ -19,6 +19,9 @@
 
 ### 📔 Documentation
 
+- [About Game System](./AboutGameSystem)
+- Chart settings specification ( [stretchYRate](./dos-h0103-stretchYRate) )
+
 ## ⭐ v43 ([Changelog](./Changelog-v43))
 
 - Supports excessive settings per chart.
