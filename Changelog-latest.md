@@ -42,7 +42,7 @@
 ## 📔 Documentation
 
 - [About Game System](./AboutGameSystem)
-- Chart settings specification ( stretchYRate )
+- Chart settings specification ( [stretchYRate](./dos-h0103-stretchYRate) )
 - [Migration Guide](./MigrationGuide)
 
 | **v44** | [**v43 ->**](./Changelog-v43)
