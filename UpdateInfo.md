@@ -8,6 +8,17 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v44 ([Changelog](./Changelog-latest))
+
+- Added setting to extend arrow drawing time.
+- Modified Compress and Fountain specifications in Motion settings; added Magnet option.
+
+### 💡 Feature Updates
+
+- [**v44.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)
+
+### 📔 Documentation
+
 ## ⭐ v43 ([Changelog](./Changelog-v43))
 
 - Supports excessive settings per chart.
