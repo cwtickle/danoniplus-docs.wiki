@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v43 ([Changelog](./Changelog-latest))
+## ⭐ v43 ([Changelog](./Changelog-v43))
 
 - Supports excessive settings per chart.
 - Added X-Horizontal, X-Vertical, and S-Drunk to Shaking settings.

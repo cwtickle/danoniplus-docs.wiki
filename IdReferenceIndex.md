@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v43.6.2**](./Changelog-latest#4362-2026-01-25)
+- Base Version: [**v43.6.2**](./Changelog-v43#4362-2026-01-25)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">

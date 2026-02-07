@@ -270,9 +270,9 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [v43.6.0](./Changelog-latest#v4360-2026-01-23)|- Added a shortcut key to toggle the cursor indicating the current velocity on the velocity graph between left and right.|
-| [v43.4.0](./Changelog-latest#v4340-2026-01-04) | - Added shortcut keys to slide the time display on the gauge transition graph in the results screen. |
-| [v43.3.0](./Changelog-latest#v4330-2026-01-02) | - Added shortcut keys for switching gauge transition graph display on the result screen. |
+| [v43.6.0](./Changelog-v43#v4360-2026-01-23)|- Added a shortcut key to toggle the cursor indicating the current velocity on the velocity graph between left and right.|
+| [v43.4.0](./Changelog-v43#v4340-2026-01-04) | - Added shortcut keys to slide the time display on the gauge transition graph in the results screen. |
+| [v43.3.0](./Changelog-v43#v4330-2026-01-02) | - Added shortcut keys for switching gauge transition graph display on the result screen. |
 | [v41.2.0](./Changelog-v41#v4120-2025-05-09) | - Added shortcut keys for volume change, mute switching, and random selection on the music selection screen. |
 | [v41.0.0](./Changelog-v41#v4100-2025-04-12) | - Various shortcut keys added with the addition of the music selection screen.                                                                                                                                                                        |
 | [v39.5.0](./Changelog-v39#v3950-2025-02-15) | - Various shortcut keys added with the addition of the Data management screen.                                                                                                                                                                        |

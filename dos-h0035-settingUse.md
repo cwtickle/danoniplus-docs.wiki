@@ -86,7 +86,7 @@
 
 | Version                                                                | Change details                                                                               |
 | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| [v43.0.0](./Changelog-latest#v4300-2025-09-15) | - Added extension settings in Excessive. |
+| [v43.0.0](./Changelog-v43#v4300-2025-09-15) | - Added extension settings in Excessive. |
 | [v39.0.0](Changelog-v39#v3900-2025-02-01)                              | - Added "PlayWindow", "StepArea", "FrzReturn", "Shaking", "Effect", "Camoufrage", "Swapping", "JudgRange" and "AutoRetry" availability setting.                                                      |
 | [v37.5.0](Changelog-v37#v3750-2024-09-04)                              | - Added "Reverse" availability setting.                                                      |
 | [v32.5.0](Changelog-v32#v3250-2023-06-24)                              | - Added "Excessive" availability setting with the implementation of excessive miss judgment. |
