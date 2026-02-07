@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
-| [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** || [maxLifeVal ->](dos-h0045-maxLifeVal) |
+| [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** | [stretchYRate ->](dos-h0103-stretchYRate) |
 
 ## wordAutoReverse
 - Setting for conditional reversal of lyrics display at reverse
@@ -40,4 +40,4 @@ In that case, the setting value is `g_presetObj.wordAutoReverse`. (The applicabl
 |----|----|
 |[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|- Initial implementation|
 
-| [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** || [maxLifeVal ->](dos-h0045-maxLifeVal) |
+| [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** | [stretchYRate ->](dos-h0103-stretchYRate) |
