@@ -68,6 +68,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [jdgPosReset](dos-h0065-jdgPosReset) [:pencil:](dos-h0065-jdgPosReset/_edit) Reset judgment character position setting (when Background:OFF)
 - [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) Setting to link the bottom lyric display position to the step zone position
 - [wordAutoReverse](dos-h0069-wordAutoReverse) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0069-wordAutoReverse/_edit) Setting for conditional reversal of lyrics display at reverse
+- [stretchYRate](dos-h0103-stretchYRate) [:pencil:](dos-h0103-stretchYRate/_edit) Arrow Drawing Time Extension Settings
 
 ### Life gauge and judgment related settings
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) Maximum life value
