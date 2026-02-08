@@ -68,7 +68,7 @@
 
 #### Availability of scroll function by key types
 
-|Parameter|5, 12i, 17*key|7, 7i, 8, 9A, 9B, 9i*, 9d, 11ikey|11jkey|12key|13key|9h, 11, 11L, 11W, 14, 14i, 15A, 15B, 16ikey|23key|
+|Parameter|5, 12i, 17*key|7, 7i, 8, 9A, 9B, 9i*, 9d, 11ikey|11jkey|12key|13key*|9h, 11*, 11L, 11W, 14, 14i, 15A, 15B, 16ikey|23key|
 |----|----|----|----|----|----|----|----|
 |Reverse|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Cross|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|
@@ -80,7 +80,7 @@
 |Flat||||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
 - 17key can use Cross, Split and Alternate for **KeyPattern: 1** only.
-- 9ikey can use Cross, Split, Alternate, Twist, and Asymmetry for **KeyPattern: 2** only.
+- 9ikey, 11key and 13key can use Cross, Split, Alternate, Twist, and Asymmetry for **KeyPattern: 2** only.
 
 ### Shuffle (Mirror, Random)
 - Flip the sequences left or right or make it random. If you make it random, it will be treated as another sequences, and the high score will not be saved.
