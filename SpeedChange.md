@@ -45,13 +45,16 @@ Internally, `g_workObj.motionOnFrames` manages the amount of movement per frame.
 <img src="https://github.com/user-attachments/assets/ae97ceb0-9e0d-40a8-837e-011821f34f82" width="70%">
 
 <img src="https://github.com/user-attachments/assets/6f9aea59-8e05-42ae-a3d6-7f598a7f015d" width="70%">
-
+<!--
 <img src="https://github.com/user-attachments/assets/7ad4905c-009c-4e1e-8b2c-57afe24e5c42" width="70%">
+-->
+<img width="90%" alt="image" src="https://github.com/user-attachments/assets/f402714e-a92b-4dfd-86b3-86a128d3e508" />
 
 ## Changelog
 
 |Version|Change details|
 |----|----|
+|[v44.0.0](./Changelog-latest#v4400-2026-02-07)|- Renamed the existing "Fountain" to "Magnet"<br>- Added a new "Fountain" with longer rendering times|
 |[v38.1.0](./Changelog-v38#v3810-2024-12-02)|- Added "Compress" and "Fountain" setting to Motion option from Settings.|
 |[v28.4.0](./Changelog-v28#v2840-2022-10-20)|- Changed the formula for orbit addition in Motion option from Settings.<br>- Added "Hi-Boost" setting to Motion option from Settings.|
 |[v23.1.1](./Changelog-v23#v2311-2021-09-17)|- Changed the formula for orbit addition in "Boost" of Motion option from Settings.|
