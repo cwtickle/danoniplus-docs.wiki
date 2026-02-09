@@ -59,9 +59,11 @@ You can configure the safe mode in Data Management.
 |----|----|
 |Default|Default. No rotation or other settings are made.|
 |Stairs /<br>R-Stairs|Step zones/arrows are displayed in a staircase-like pattern.|
-|Slope /<br>R-Slope|Step zone arrows are shown steeper than Stairs / R-Stairs.<br>\* Can be specified only when heightVariable is enabled.|
+|Slope /<br>R-Slope|Step zone arrows are shown steeper than Stairs / R-Stairs.\* |
 |Distorted /<br>R-Distorted|Step zones and arrows are shown distorted.|
-|SideScroll /<br>R-SideScroll|The arrows scroll horizontally.<br>* Can be specified only when heightVariable is enabled.|
+|SideScroll /<br>R-SideScroll|The arrows scroll horizontally.\* |
+
+\* In versions prior to 43.4.0, this can only be specified when heightVariable (height variable setting) is enabled.
 
 <img src="https://github.com/user-attachments/assets/48fd0ede-b0ca-493a-9c4c-9ce6e4d511e5" width="45%"><img src="https://github.com/user-attachments/assets/af340c0b-aa2b-4aee-adce-4e6ff8b62419" width="45%">
 
