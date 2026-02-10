@@ -48,7 +48,8 @@ Internally, `g_workObj.motionOnFrames` manages the amount of movement per frame.
 <!--
 <img src="https://github.com/user-attachments/assets/7ad4905c-009c-4e1e-8b2c-57afe24e5c42" width="70%">
 -->
-<img width="90%" alt="image" src="https://github.com/user-attachments/assets/f402714e-a92b-4dfd-86b3-86a128d3e508" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/979fcf6d-6c42-4856-8ec7-474b90b1b2e9" />
 
 ## Changelog
 
