@@ -53,6 +53,7 @@
 
 - [About Game System](./AboutGameSystem)
 - Chart settings specification ( [stretchYRate](./dos-h0103-stretchYRate) )
+- [Velocity change &amp; Motions](./SpeedChange)
 - [Migration Guide](./MigrationGuide)
 
 | **v44** | [**v43 ->**](./Changelog-v43)
