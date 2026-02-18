@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.2.0...master#files_bucket)
 
-- ⭐ Added an option to adjust the intensity of velocity changes in the Display Velocity settings ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
+- ⭐ Added an option to adjust the intensity of velocity changes in the Display Velocity settings. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
 - 🛠️ Display options support displaying items other than the ON/OFF status on the results screen. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
 - 🐞 Fixed an issue where "undefined" was displayed when right-clicking in the Display options. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) ) <- :boom: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
 
