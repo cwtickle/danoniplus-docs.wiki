@@ -34,7 +34,7 @@
 
 - ⭐ Added an option to adjust the intensity of velocity changes in the Display Velocity settings. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
 - 🛠️ Display options support displaying items other than the ON/OFF status on the results screen. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
-- 🐞 Fixed an issue where "undefined" was displayed when right-clicking in the Display options. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) ) <- :boom: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
+- 🐞 **C)** Fixed an issue where "undefined" was displayed when right-clicking in the Display options. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) ) <- :boom: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.1.1...v44.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.2.0)
