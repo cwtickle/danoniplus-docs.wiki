@@ -15,10 +15,13 @@
 - Added key type patterns where the step zone positions align horizontally in 11key and 13key layouts. 
 - Added an option to adjust the intensity of velocity changes in the Display Velocity settings. 
 - When applying the FrzReturn setting, change to add depth to the rotation.
+- When switching the filter bar for Appearance with multiple hierarchical groups, ensure the filter position remains unchanged.
+- When scrolling is only available in one direction, the filter bar will no longer be displayed unnecessarily.
+- Added custom function when changing Appearance filter.
 
 ### 💡 Feature Updates
 
-- [v44.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.3.0) / [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [v44.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.0) / [**v44.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)
+- [v44.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0) / [v44.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.3.0) / [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [v44.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.0) / [**v44.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)
 
 ### 📔 Documentation
 
