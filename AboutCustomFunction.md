@@ -50,6 +50,7 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |makeFrzArrow|When generating freeze arrows|-|_attrs, _arrowName, _name, _arrowCnt|
 |dummyArrow|When judging dummy arrows|customJudgeDummyArrow||
 |dummyFrz|When judging dummy freeze-arrows|customJudgeDummyFrz||
+|appearanceFilter|When the Appearance filter is active|-|_topNum, _bottomNum|
 |judg_ii|When judging "Perfect"|customJudgeIi|_difFrame|
 |judg_shakin|When judging "Great"|customJudgeShakin|_difFrame|
 |judg_matari|When judging "Good"|customJudgeMatari|_difFrame|
@@ -91,6 +92,13 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |_name|The type of arrow, either arrow or dummyArrow.|
 |_arrowCnt|Sequential number of arrows created|
 
+### Arguments available for g_customJsObj.appearanceFilter
+
+|Argument name|Description|
+|----|----|
+|_topNum|The number of the mainSprite corresponding to the filter at the top.|
+|_bottomNum|The number of the mainSprite corresponding to the filter at the bottom.|
+
 ## g_skinJsObj
 - This object stores functions defined in skinJs.
 Introduced in ver25.3.0, existing functions are also defined here.　　
@@ -112,6 +120,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v44.4.0](./Changelog-latest#v4440-2026-02-21)|- Added interrupt handling when changing the Appearance filter.<br>　(g_customJsObj.appearanceFilter)|
 |[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Added interrupt processing for processing when changing music selection in music selection mode<br>　(g_customJsObj.musicSelect)|
 |[v40.0.0](./Changelog-v40#v4000-2025-03-01)|- Added interrupt processing for precondition screens.<br>　(g_customJsObj.precondition)|
 |[v39.5.0](./Changelog-v39#v3950-2025-02-15)|- Added interrupt processing for data management screens.<br>　(g_customJsObj.dataMgt)|
