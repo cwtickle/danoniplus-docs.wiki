@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.3.0/danoni_main.js)      | **v44.3.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.2.0/danoni_constants.js) | [v44.2.0](./Changelog-latest#v4420-2026-02-18)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.4.0/danoni_main.js)      | **v44.4.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.4.0/danoni_constants.js) | **v44.4.0**  |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -27,6 +27,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.4.0 ([2026-02-21](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.0...master#files_bucket)
+
+- ⭐ When switching the filter bar for Appearance with multiple hierarchical groups, ensure the filter position remains unchanged. ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
+- ⭐ When scrolling is only available in one direction, the filter bar will no longer be displayed unnecessarily. ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
+- ⭐ Added custom function when changing Appearance filter. ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
+- 🛠️ Modified to append the CDN name to the version name so the CDN reference point is clear. ( PR [#1959](https://github.com/cwtickle/danoniplus/pull/1959) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.4.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.3.0...v44.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.4.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v44.4.0/js/lib/danoni_constants.js)
 
 ## v44.3.0 ([2026-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v44.3.0))
 
