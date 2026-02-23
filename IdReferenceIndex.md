@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v43.6.2**](./Changelog-v43#4362-2026-01-25)
+- Base Version: [**v44.5.1**](./Changelog-latest#4451-2026-02-23)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -340,6 +340,14 @@
   - scSave
 - btnReset - button to move data management screen
 - btnPrecond
+- btnSettingSummary
+- settingSumSprite
+  - lblSummaryHeader
+  - lblSummaryEnvironment
+  - lblSummaryDifInfo
+  - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayInfo
+  - lblSummaryDisplay2Info
 
 ## Display screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -412,6 +420,14 @@
   - scSave
 - btnReset - button to move data management screen
 - btnPrecond
+- btnSettingSummary
+- settingSumSprite
+  - lblSummaryHeader
+  - lblSummaryEnvironment
+  - lblSummaryDifInfo
+  - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayInfo
+  - lblSummaryDisplay2Info
 
 ## Expansion settings
 
@@ -485,6 +501,14 @@
   - scSave
 - btnReset - button to move data management screen
 - btnPrecond
+- btnSettingSummary
+- settingSumSprite
+  - lblSummaryHeader
+  - lblSummaryEnvironment
+  - lblSummaryDifInfo
+  - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayInfo
+  - lblSummaryDisplay2Info
 
 ## Key configuration screen
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
