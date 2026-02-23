@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v44.5.1**](./Changelog-latest#4451-2026-02-23)
+- Base Version: [**v44.5.2**](./Changelog-latest#4452-2026-02-23)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -344,8 +344,11 @@
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
+  - lblSummaryDifHeader
   - lblSummaryDifInfo
+  - lblSummaryPlaystyleHeader
   - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 
@@ -424,8 +427,11 @@
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
+  - lblSummaryDifHeader
   - lblSummaryDifInfo
+  - lblSummaryPlaystyleHeader
   - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 
@@ -505,8 +511,11 @@
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
+  - lblSummaryDifHeader
   - lblSummaryDifInfo
+  - lblSummaryPlaystyleHeader
   - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 
