@@ -96,6 +96,7 @@
 | <kbd>Space</kbd>                             | Go to the key config screen                                                                                                              |
 | <kbd>Enter</kbd> or <kbd>NumEnter</kbd>      | Go to next screen                                                                                                                        |
 | <kbd>Tab</kbd>                               | Go to display setting screen                                                                                                             |
+| <kbd>U</kbd>                                 | Toggle showing/hiding the settings summary|
 
 #### Obsolete Shortcut Keys
 
@@ -126,6 +127,7 @@
 | <kbd>Escape</kbd>                       | Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)                                                                 |
 | <kbd>Space</kbd>                        | Go to the key config screen                                                                                                              |
 | <kbd>Tab</kbd>                          | Go to display setting screen                                                                                                             |
+| <kbd>U</kbd>                                 | Toggle showing/hiding the settings summary|
 
 ## Display Settings
 
@@ -172,7 +174,7 @@
 | <kbd>Space</kbd>                                   | Go to the key config screen                                              |
 | <kbd>Enter</kbd> or <kbd>NumEnter</kbd>            | Go to next screen                                                        |
 | <kbd>Tab</kbd>                                     | Go to expansion setting screen                                             |
-
+| <kbd>U</kbd>                                 | Toggle showing/hiding the settings summary|
 
 ## Ex-Settings
 
@@ -203,6 +205,7 @@
 |<kbd>Space</kbd>|Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Go to next screen|
 |<kbd>Tab</kbd>|Go to settings screen|
+|<kbd>U</kbd>|Toggle showing/hiding the settings summary|
 
 ## KeyConfig
 
@@ -270,6 +273,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v44.5.0](./Changelog-latest#v4450-2026-02-23)|- Added a shortcut key to toggle the display of the settings summary.|
 | [v43.6.0](./Changelog-v43#v4360-2026-01-23)|- Added a shortcut key to toggle the cursor indicating the current velocity on the velocity graph between left and right.|
 | [v43.4.0](./Changelog-v43#v4340-2026-01-04) | - Added shortcut keys to slide the time display on the gauge transition graph in the results screen. |
 | [v43.3.0](./Changelog-v43#v4330-2026-01-02) | - Added shortcut keys for switching gauge transition graph display on the result screen. |
