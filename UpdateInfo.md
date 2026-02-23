@@ -27,6 +27,8 @@
 ### 📔 Documentation
 
 - [About Game System](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
+- [ID Reference](./IdReferenceIndex)
 - Chart settings specification ( [stretchYRate](./dos-h0103-stretchYRate) )
 - [Velocity change &amp; Motions](./SpeedChange)
 - [Custom functions specification](./AboutCustomFunction)
