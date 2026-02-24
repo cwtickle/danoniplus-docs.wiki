@@ -9,14 +9,17 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v41
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v38
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -25,6 +28,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Gauge settings do not work as expected when splitting chart files. -> ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -32,6 +36,7 @@ In addition, there is a possibility that other problems other than those listed 
 - If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )- (Nothing)
 
 ## v36
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -41,6 +46,7 @@ In addition, there is a possibility that other problems other than those listed 
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
 ## v35
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -50,9 +56,11 @@ In addition, there is a possibility that other problems other than those listed 
 - There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v34
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v33
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -67,6 +75,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When changing the "HitPosition" in Hudden+/Sudden+, the bar for filtering and the position where it is actually hidden are not aligned. -> ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
 
 ## v32
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -83,6 +92,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When the end point of a freeze arrow is close to the start point, the next freeze arrow may not respond to a key press. -> ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 
 ## v31
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -98,6 +108,7 @@ In addition, there is a possibility that other problems other than those listed 
 - "HitPosition" setting is not working. -> ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -115,6 +126,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When the end point of a freeze-arrow and the start point of the next freeze-arrow are close, if the former freeze-arrow is judged NG in the window, the latter freeze-arrows may not respond. -> ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v29
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -122,6 +134,7 @@ In addition, there is a possibility that other problems other than those listed 
 - There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v28
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -134,6 +147,7 @@ In addition, there is a possibility that other problems other than those listed 
 - In the chart list, when a chart is selected using the up or down keys and the key type is different, the screen stops when moving to the key configuration screen. -> ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1446), [Fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -147,6 +161,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Step zones do not line up horizontally when "divX" is undefined in custom key definition. -> ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -162,6 +177,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop. -> ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -179,6 +195,7 @@ In addition, there is a possibility that other problems other than those listed 
 - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged. -> ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v24
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -187,6 +204,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 
 ## v23
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -202,6 +220,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Duplicate ID names may not be able to change the design from *the custom js* side. -> ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v22
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -216,6 +235,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When passing through *9Bkeys* while moving key pattern with *9Akeys*, the color scheme of *9Akeys (Pattern: 1)* becomes wrong. -> ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) )
 
 ## v21
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -228,6 +248,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Duplicate ID names may not be able to change the design from *the custom js* side. -> ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v20
+- If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - If there is no target key assist for a different key type pattern, it may stop when changing key type patterns. -> ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - Shortcut using right shift key does not work in Blink-based browsers (e.g. Chrome). -> ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
