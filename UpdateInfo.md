@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v44 ([Changelog](./Changelog-latest))
+## ⭐ v44 ([Changelog](./Changelog-v44))
 
 - Added setting to extend arrow drawing time.
 - Modified Compress and Fountain specifications in Motion settings; added Magnet option.
