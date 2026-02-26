@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.3/danoni_main.js)      | **v44.5.3**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.4/danoni_main.js)      | **v44.5.4**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.2/danoni_constants.js) | [v44.5.2](./Changelog-latest#v4452-2026-02-23)  |
 
 <details>
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.5.4 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.4/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.4/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.4...support/v44#files_bucket)
+
+- 🐞 **C)** Fixed an issue where specifying `speedUse=false` in the chart settings disabled both the Speed and Velocity settings within the Display options. ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](./Changelog-v11#v1100-2019-12-14)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.4)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.4)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.4/js/danoni_main.js)
+
+---
 
 ## v44.5.3 ([2026-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3))
 
