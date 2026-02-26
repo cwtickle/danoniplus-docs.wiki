@@ -8,6 +8,21 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v45 ([Changelog](./Changelog-latest))
+
+- Added the "priority" argument to the addTransform function to enable changing the insertion order based on the priority value.
+- Added delTransform and rotateXY functions.
+- Regarding arrow and freeze arrow movement: Changed from coordinate-based movement to movement via transform.
+
+### 💡 Feature Updates
+
+- [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+
+### 📔 Documentation
+
+- [ID Reference](./IdReferenceIndex)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
 - Added setting to extend arrow drawing time.
