@@ -6,12 +6,12 @@
 | **v45** | [**v44 ->**](./Changelog-v44)  
 (**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
-## 🔃 Files changed (v44)
+## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.4/danoni_main.js)      | **v45.1.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.2/danoni_constants.js) | [v45.0.0](./Changelog-latest#v4500-2026-02-26)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.1.0/danoni_main.js)      | **v45.1.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.0.0/danoni_constants.js) | [v45.0.0](./Changelog-latest#v4500-2026-02-26)  |
 
 <details>
 <summary>Changed file list before v43</summary>
