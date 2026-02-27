@@ -6,6 +6,101 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v44 -> v45
+
+See the "Files Changed" section of the "Changelog".
+
+### 1. ID Change for the Velocity Item in Display Settings
+
+- To avoid duplication of settings for disabling the Speed setting and the Velocity item in Display settings, we modified the ID structure on the Display settings side.
+
+#### ID
+
+|Old id name|New id name|Description|
+|----|----|----|
+|lnkspeed|lnkvelocity|Velocity Settings button in the Display settings|
+|lnkspeedR|lnkvelocityR|Velocity Extension Settings button within the Display settings|
+
+#### g_lblNameObj
+
+|Old id name|New id name|Description|
+|----|----|----|
+|u_Speed|u_Velocity|Name of the Velocity setting within the Display settings|
+|rd_Speed|rd_Velocity|The value of the Velocity setting within the Display settings shown on the results screen|
+
+#### g_stateObj
+
+|Old id name|New id name|Description|
+|----|----|----|
+|d_speed|d_velocity|Velocity Settings (State Control) in Display Settings|
+
+#### g_settings
+
+|Old id name|New id name|Description|
+|----|----|----|
+|d_speeds|d_velocitys|Array for managing Velocity extension settings within Display settings|
+|displayNum.speed|displayNum.velocity|Array index position in the Velocity extension settings within Display settings|
+
+#### g_presetObj.settingUse
+
+|Old id name|New id name|Description|
+|----|----|----|
+|speed|velocity|Initial settings for the Velocity extension in Display settings (danoni_setting.js)|
+
+#### Chart settings
+
+|Old id name|New id name|Description|
+|----|----|----|
+|speedUse|velocityUse|Initial settings for Velocity Extension in Display Settings (per project)|
+
+#### 🛠 Corrections
+
+- If you are using any settings or variables related to the above, please replace them with the updated versions.
+
+
+### 2. Arrow/Freeze Arrow Movement Methods and Hierarchy Changes
+
+- The method for moving arrows and freeze arrows has changed from updating `#id.style.top` to updating `#id.style.transform`.
+- An additional div layer has been added to align with the arrow/freeze arrow motion (Effect).
+- The original ID names remain unchanged.
+
+#### Before modification
+```
+arrowRoot
+  - arrShadow (Shadowed portion of the arrow)
+
+frzRoot
+  - frzBarX_Y (Freeze Arrow Bar)
+  - frzTopRootX_Y
+    - frzTopShadowX_Y (The shadow portion of the leading arrowhead of the Freeze Arrow)
+    - frzTopX_Y (Freeze Arrow's leading arrow)
+  - frzBtmRootX_Y
+    - frzBtmShadowX_Y (The shadow portion of the arrowhead after the Freeze Arrow)
+    - frzBtmX_Y (Freeze Arrow's rear arrow)
+```
+
+#### After modification
+```
+arrowRoot (ID name: "arrow" + X_Y)
+  - arrowSubRoot (For animation control, ID name: "sub" + "arrow" + X_Y)
+    - arrShadow (Shadowed portion of the arrow)
+
+frzRoot (ID名: "frz" + X_Y)
+  - frzSubRoot (For animation control, ID name: "sub" + "frz" + X_Y)
+    - frzBarX_Y (Freeze Arrow Bar)
+    - frzTopRootX_Y
+      - frzTopShadowX_Y (The shadow portion of the leading arrowhead of the Freeze Arrow)
+      - frzTopX_Y (Freeze Arrow's leading arrow)
+    - frzBtmRootX_Y
+      - frzBtmShadowX_Y (The shadow portion of the arrowhead after the Freeze Arrow)
+      - frzBtmX_Y (Freeze Arrow's rear arrow)
+```
+
+#### 🛠 Corrections
+
+- If you are referencing parent-child relationships, modifications are required.
+- Additionally, since the traditional `#id.style.top` cannot retrieve values when using `#id.style.transform`, you must instead retrieve them from `g_attrObj[arrowRoot or frzRoot's id name].y`.
+
 ## ⭐ v43 -> v44
 See the "Files Changed" section of the "Changelog".
 
