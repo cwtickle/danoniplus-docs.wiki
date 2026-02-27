@@ -97,10 +97,20 @@ frzRoot (ID名: "frz" + X_Y)
       - frzBtmX_Y (Freeze Arrow's rear arrow)
 ```
 
+- Since it now uses relative positioning, if you want to overwrite the coordinates of existing arrows and freeze arrows,  
+  while this is a per-key setting, you can handle it using the `movLockX` and `initManualX` settings.
+- Arrow and freeze arrow motions can be used as-is.
+
+|Setting|Description|
+|----|----|
+|movLockX|Sets to `true` to disable movement of arrows and freeze arrows|
+|initManualX|Sets to `true` to reset the initial position of arrows and freeze arrows to (x=0, y=0)|
+
 #### 🛠 Corrections
 
 - If you are referencing parent-child relationships, modifications are required.
 - Additionally, since the traditional `#id.style.top` cannot retrieve values when using `#id.style.transform`, you must instead retrieve them from `g_attrObj[arrowRoot or frzRoot's id name].y`.
+- If you are overwriting coordinates, consider applying movLockX and initManualX as needed.
 
 ### 3. Changes to Custom JS for Kirizma
 
