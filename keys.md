@@ -18,6 +18,8 @@ pos<b>11</b>_<b>0</b>
 |----|----|----|
 |keyNameX|Key type's Name|Name of the key type. If unspecified, it will be X.|
 |minWidthX|Minimum width|The minimum width in pixels that the corresponding key will reserve. Default is 600px.|
+|movLockX|Movement Control|Specifies whether the corresponding key scrolls according to speed settings, etc. Default is `false` (scrolls).|
+|initManualX|Initial Position Control|Specifies whether the corresponding key **does not** perform positional specification aligned with the initial position based on the step zone position. Default is `false` (does).<br>Does not function unless movLockX is `true`.|
 |keyCtrlX_Y|Key configuration|Specify the [key code or key name](./KeyCtrlCodeList) corresponding to each step. It is represented as a multidimensional array. Multiple keys can be assigned to the same step.|
 |charaX_Y|Read variable prefix|Represents a string that precedes _data, such as left_data, down_data, etc.|
 |colorX_Y|Arrow color assignment|Assign the color code described in "setColor" in the chart data. Normally, 0 to 4 are available, and the color corresponding to the number in the "setColor" array is assigned as the initial color.|
@@ -395,6 +397,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
+|[v45.2.0](./Changelog-latest#v4520-2026-02-27)|- Added movLockX, initManualX.|
 |[v39.1.0](Changelog-v39#v3910-2025-02-04)|- Added layer group designation per lane (layerGroupX), CSS Transition settings per layer (layerTransX).<br>\* Due to a bug, v42.2.4/v41.4.5/v40.7.4/v39.8.5 or later can be used.|
 |[v37.6.0](Changelog-v37#v3760-2024-09-11)|- Added ability to specify key unit name in keyNameX.|
 |[v35.4.0](Changelog-v35#v3540-2024-02-23)|- Added setting (flatModeX) to force flattening of step zones.<br>- Changed some abbreviation extension setting specifications for charaX.|
