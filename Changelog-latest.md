@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.1.1...master#files_bucket)
 
-- 🛠️ Change from addX/addY to addTransform for operations that do not require coordinate position acquisition. ( PR [#1983](https://github.com/cwtickle/danoniplus/pull/1983) )
+- 🛠️ Changed from addX/addY to addTransform for operations that do not require coordinate position acquisition. ( PR [#1983](https://github.com/cwtickle/danoniplus/pull/1983) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.1.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.1.0...v45.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.1.1)
