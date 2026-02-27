@@ -4,7 +4,7 @@
 
 | [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
 
-## displayUse<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, speed, color, lyrics, background, arrowEffect, special)
+## displayUse<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, velocity, color, lyrics, background, arrowEffect, special)
 - Availability of Display item, initial value setting
 - **Common settings -> [g_presetObj.settingUse](dos-s0006-settingUse)**
 
@@ -17,7 +17,7 @@
 |scoreUse=false|
 |musicInfoUse=false,ON| <- Button enabled, initial value "ON"
 |filterLineUse=false|
-|speedUse=false|
+|velocityUse=false|
 |colorUse=false|
 |lyricsUse=false|
 |backgroundUse=false|
@@ -60,6 +60,7 @@ If both are specified, the chart settings side (displayUse) takes precedence.
 
 |Version|Change details|
 |----|----|
+|[v45.0.0](./Changelog-latest#v4500-2026-02-26)|- Due to duplicate names, speedUse has been changed to velocityUse.|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Added second element of displayUse (initial value setting of button)|
 |[v13.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.5.0)|- Added "filterLineUse"|
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|- Addition of items due to subdivision of "Judgment"|
