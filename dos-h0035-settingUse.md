@@ -44,7 +44,7 @@
 
 |Chart setting name|Control settings|Value and description|
 |----|----|----|
-|speedUse|Motion|`true`: Enable Speed<br>`false`: Disable Speed|
+|speedUse|Speed|`true`: Enable Speed<br>`false`: Disable Speed|
 |motionUse|Motion|`true`: Enable Motion<br>`false`: Disable Motion|
 |scrollUse|Scroll|`true`: Enable Scroll<br>`false`: Disable Scroll (Reverse does not disable)|
 |reverseUse|Reverse|`true`: Enable Reverse<br>`false`: Disable Reverse|
