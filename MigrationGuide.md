@@ -20,6 +20,7 @@ See the "Files Changed" section of the "Changelog".
 |----|----|----|
 |lnkspeed|lnkvelocity|Velocity Settings button in the Display settings|
 |lnkspeedR|lnkvelocityR|Velocity Extension Settings button within the Display settings|
+|scspeed|scvelocity|Display settings: Show Velocity shortcut|
 
 #### g_lblNameObj
 
