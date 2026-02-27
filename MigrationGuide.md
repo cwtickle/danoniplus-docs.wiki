@@ -102,7 +102,25 @@ frzRoot (ID名: "frz" + X_Y)
 - If you are referencing parent-child relationships, modifications are required.
 - Additionally, since the traditional `#id.style.top` cannot retrieve values when using `#id.style.transform`, you must instead retrieve them from `g_attrObj[arrowRoot or frzRoot's id name].y`.
 
-### 4. Function Specification Changes for addX, addY, and addXY
+### 3. Changes to Custom JS for Kirizma
+
+- Due to the changes in section 2, there are also modifications to the custom JS for Kirizma.
+- Applying [Kirizma (CW Edition)](https://github.com/cwtickle/kirizma-cw) version 2.3.0 or later will ensure compatibility.
+
+#### 🛠 Corrections
+
+- Users of Kirizma should apply the "kstyle.js" file from version 2.3.0 or later to the "js" directory.
+
+### 4. Changes to Custom JS for Punching◇Panels
+
+- Due to the changes in section 2, there are also modifications to the custom JS for Punching◇Panels (PunPane).
+- Applying [Punching◇Panels](https://github.com/cwtickle/punching-panels) version 1.6.0 or later will ensure compatibility.
+
+#### 🛠 Corrections
+
+- Users of Punching◇Panels (PanPane) should apply the "pstyle.js" file from version 1.6.0 or later to the "js" directory.
+
+### 5. Function Specification Changes for addX, addY, and addXY
 
 - The argument specifications for the functions managing the transform property of div elements have changed.
 - Note that the _overwrite argument present in the addX, addY, and addXY functions has been changed to an object argument starting in v45.
