@@ -12,6 +12,7 @@
 ### Usage
 
 ```
+|speedUse=false| * Available in v45.0.0 and later
 |motionUse=false|
 |scrollUse=false|
 |reverseUse=false|
@@ -43,6 +44,7 @@
 
 |Chart setting name|Control settings|Value and description|
 |----|----|----|
+|speedUse|Motion|`true`: Enable Speed<br>`false`: Disable Speed|
 |motionUse|Motion|`true`: Enable Motion<br>`false`: Disable Motion|
 |scrollUse|Scroll|`true`: Enable Scroll<br>`false`: Disable Scroll (Reverse does not disable)|
 |reverseUse|Reverse|`true`: Enable Reverse<br>`false`: Disable Reverse|
@@ -86,6 +88,7 @@
 
 | Version                                                                | Change details                                                                               |
 | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| [v45.0.0](./Changelog-latest#v4500-2025-02-26) | - Added "Speed" availability setting. |
 | [v43.0.0](./Changelog-v43#v4300-2025-09-15) | - Added extension settings in Excessive. |
 | [v39.0.0](Changelog-v39#v3900-2025-02-01)                              | - Added "PlayWindow", "StepArea", "FrzReturn", "Shaking", "Effect", "Camoufrage", "Swapping", "JudgRange" and "AutoRetry" availability setting.                                                      |
 | [v37.5.0](Changelog-v37#v3750-2024-09-04)                              | - Added "Reverse" availability setting.                                                      |
