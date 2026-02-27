@@ -102,6 +102,32 @@ frzRoot (ID名: "frz" + X_Y)
 - If you are referencing parent-child relationships, modifications are required.
 - Additionally, since the traditional `#id.style.top` cannot retrieve values when using `#id.style.transform`, you must instead retrieve them from `g_attrObj[arrowRoot or frzRoot's id name].y`.
 
+### 4. Function Specification Changes for addX, addY, and addXY
+
+- The argument specifications for the functions managing the transform property of div elements have changed.
+- Note that the _overwrite argument present in the addX, addY, and addXY functions has been changed to an object argument starting in v45.
+- Additionally, while the addX, addY, and addXY functions previously applied changes to `#id.style.top`, they now apply to `#id.style.transform(translateX or translateY)` starting in v45. This is generally not an issue, but if rotation or other effects are applied, the position may change depending on the order in which the transform property is applied.
+
+#### 🛠 Corrections
+
+1. If you are using the _overwrite argument in the addX, addY, or addXY functions, please change it to object argument notation.
+```javascript
+addX(`mainSprite`, `test`, 50, true);                 // For addX, the fourth argument is the _overwrite argument. This has been deprecated (addXY uses the fifth argument).
+addX(`mainSprite`, `test`, 50, { overwrite: true });  // In the above case, correct it like this.
+```
+
+2. If the position shifts, you must either reduce the priority value of the object argument to modify the coordinates before rotation, or change the coordinates to values that account for rotation. When performing coordinate transformation, it is convenient to use the rotateXY function provided for this purpose.
+
+```javascript
+// When the offset correction value is X=100 and it has been rotated 60 degrees beforehand
+const [x, y] = rotateXY(100, 0, 60);  // X-axis: 100, Y-axis: 0, rotation: 60 degrees
+// ⇒ x =50.000000000000014, y =86.60254037844386
+
+// Apply the converted values to addX and addY.
+addX(`mainSprite`, `testX`, x);
+addY(`mainSprite`, `testY`, y);
+```
+
 ## ⭐ v43 -> v44
 See the "Files Changed" section of the "Changelog".
 
