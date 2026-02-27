@@ -22,6 +22,8 @@
 
 - [ID Reference](./IdReferenceIndex)
 - [Migration Guide](./MigrationGuide)
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
+- Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
