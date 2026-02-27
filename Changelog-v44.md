@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.4/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.4/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.4...support/v44#files_bucket)
 
-- 🐞 **C)** Fixed an issue where specifying "speedUse=false" in the chart settings disabled both the Speed and Velocity settings within the Display options. ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](./Changelog-v11#v1100-2019-12-14)
+- 🐞 **C)** Fixed an issue where specifying "speedUse=false" in the chart settings disabled both the Speed and Velocity settings within the Display options. ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v11#v1100-2019-12-14)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.4)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.4)
