@@ -8,6 +8,9 @@ We will include the information so that you can deal with the situation even in 
 - When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
+## v42
+- (Nothing)
+
 ## v41
 - If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
