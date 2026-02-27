@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v44.5.2**](./Changelog-v44#4452-2026-02-23)
+- Base Version: [**v45.1.0**](./Changelog-latest#4510-2026-02-26)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -397,8 +397,9 @@
       - scmusicInfo
     - lnkfilterLine [[lbl.d_FilterLine](obj-v0015-g_lblNameObj)]
       - scfilterLine
-    - lnkspeed [[lbl.d_Speed](obj-v0015-g_lblNameObj)]
-      - scspeed
+    - lnkvelocity [[lbl.d_Velocity](obj-v0015-g_lblNameObj)]
+      - scvelocity
+    - lnkvelocityR
     - lnkcolor [[lbl.d_Color](obj-v0015-g_lblNameObj)]
       - sccolor
     - lnklyrics [[lbl.d_Lyrics](obj-v0015-g_lblNameObj)]
@@ -604,14 +605,18 @@
       - stepBar - Substitute for step zone at Flat option
     - arrowSprite*N*
       - *arrowNameN*_*Cnt* - Arrow body
-        - *arrowName*Shadow*N*_*Cnt*
-        - *arrowName*Top*N*_*Cnt*
+        - sub*arrowNameN*_*Cnt* 
+          - *arrowName*Shadow*N*_*Cnt*
+          - *arrowName*Top*N*_*Cnt*
       - *frzNameN*_*Cnt* - Freeze-arrow body
-        - *frzName*Bar*N*_*Cnt*
-        - *frzName*TopShadow*N*_*Cnt*
-        - *frzName*Top*N*_*Cnt*
-        - *frzName*BtmShadow*N*_*Cnt*
-        - *frzName*Btm*N*_*Cnt*
+        - sub*frzNameN*_*Cnt* 
+          - *frzName*Bar*N*_*Cnt*
+          - *frzName*TopRoot*N*_*Cnt*
+            - *frzName*TopShadow*N*_*Cnt*
+            - *frzName*Top*N*_*Cnt*
+          - *frzName*BtmRoot*N*_*Cnt*
+            - *frzName*BtmShadow*N*_*Cnt*
+            - *frzName*Btm*N*_*Cnt*
     - frzHitSprite*N*
       - frzHit*N* - Freeze Arrow hit part
         - frzHitShadow*N*
