@@ -156,6 +156,14 @@ addX(`mainSprite`, `testX`, x);
 addY(`mainSprite`, `testY`, y);
 ```
 
+### 6. Defaulting Note Skins to "classic", "classic-thin", and "note"
+
+- Using the common settings file (danoni_setting.js) as-is will work fine, but starting with the common settings file template from v45, "classic", "classic-thin", and "note" are now loaded by default.
+
+#### 🛠 Corrections
+
+- When using the template, simply upload the entire "img" folder like any other folder. If you encounter issues and wish to exclude it, you can modify it via `g_presetObj.imageSets`.
+
 ## ⭐ v43 -> v44
 See the "Files Changed" section of the "Changelog".
 
