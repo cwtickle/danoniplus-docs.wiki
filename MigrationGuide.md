@@ -156,7 +156,24 @@ addX(`mainSprite`, `testX`, x);
 addY(`mainSprite`, `testY`, y);
 ```
 
-### 6. Defaulting Note Skins to "classic", "classic-thin", and "note"
+### 6. Notes When Using Arrow/Freeze Arrow Motions
+
+- Due to the hierarchy change in point 2, arrow/freeze arrow motions now use arrowSubRoot/frzSubRoot instead of arrowRoot/frzRoot.
+- Since the motion now occurs within arrowSubRoot/frzSubRoot while maintaining the coordinates of arrowRoot/frzRoot, performing translateX/translateY within the animation of the arrow/freeze arrow motion will cause unintended deviations.
+- To reset the coordinates of the parent arrowRoot/frzRoot, the current approach requires per-key configuration. However, a simple workaround is possible by utilizing the movLockX and initManualX defined in 2.
+
+#### 🛠 Corrections
+
+- If applicable works exist, add the following to the chart settings.
+- As of ver45.2.1, only key-specific settings exist, so the method below is used. This is a temporary measure until chart-specific settings are added in the future.
+
+```
+|keyExtraList=7|  // Specify the key for the target chart (7key in this example)
+|movLock7=true|
+|initManual7=true|
+```
+
+### 7. Defaulting Note Skins to "classic", "classic-thin", and "note"
 
 - Using the common settings file (danoni_setting.js) as-is will work fine, but starting with the common settings file template from v45, "classic", "classic-thin", and "note" are now loaded by default.
 
