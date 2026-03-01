@@ -128,7 +128,9 @@ You can check the release details from the "Release" link next to the selected v
 
 |Update Date|Update Details|
 |----|----|
+|2026-02-28|⭐ Changed to switch custom JS/CSS files between versions prior to v44 and versions after v45 (v19.4.1 or later only).|
 |2025-04-24|⭐ Changed references in file downloads from github.io to jsDelivr (v19.4.1 or later only).|
+|2025-02-02|⭐ Changed to switch custom JS/CSS files between versions prior to v38 and versions after v39 (v19.4.1 or later only).|
 |2024-11-21|⭐ Support for specifying query parameters (v19.4.1 or later only).|
 |2024-03-24|⭐ Supports automatic escaping of back quotes and single quotes.<br>⭐ [Custom key type's definitions listed on this page](./tips-0004-extrakeys) embedded in preview site. (v31.3.1 or later only)|
 |2024-03-23|⭐ Support for creating Kirizma, Punching◇Panels (v31.3.1 or later only)<br>⭐ Added Preload Values / Preload JS Files setting (v19.4.1 or later only)|
