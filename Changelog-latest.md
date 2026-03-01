@@ -100,5 +100,7 @@
 - [Migration Guide](./MigrationGuide)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
+- [Key type's specification](./keys)
+- Screen effects specification ( [Arrow and freeze-arrow motion](./dos-e0005-motionData) )
 
 | **v45** | [**v44 ->**](./Changelog-v44)  
