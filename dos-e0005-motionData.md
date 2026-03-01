@@ -15,6 +15,8 @@
 |arrowMotion_data=
 300,20,toRight,toLeft
 900,20,none
+1000,20,move,move-rev,movLock,initManual
+1800,20
 |
 |frzMotion_data=
 300,20,toRight,toLeft
@@ -24,7 +26,7 @@
 |arrowMotion2_data=...|
 |arrowMotion3_data=arrowMotion2_data|  // The third chart is a copy of the data of the second chart
 ```
-One set of four. "arrowMotion_data" is for arrows and "frzMotion_data" is for freeze arrows. 
+One set of six. "arrowMotion_data" is for arrows and "frzMotion_data" is for freeze arrows. 
 Both have different names, but the usage is the same.
 
 ### Descriptive specification
@@ -35,6 +37,8 @@ Both have different names, but the usage is the same.
 |2|ColorNo|20|Specify the object (arrow number) to be changed, such as an arrow or freeze arrow. See below.|
 |3|styleName|toRight|CSS class name describing animation attribute (for upward scrolling)*.|
 |4|styleName|toLeft|CSS class name describing animation attribute (for downward scrolling)*.|
+|5|movLock|movLock|Specify "movLock" when leaving movement to CSS classes.<br>The default is empty, and scrolling occurs according to Speed and Motion settings. |
+|6|initManual|initManual|Specify "initManual" when leaving the initial position to CSS classes.<br>The default is empty, and the initial position is set according to the step zone position. |
 
 *It can be omitted. To remove the motion, specify `none` or leave it empty. 
 If you specify the third CSS class name and omit the fourth CSS class name, both will be the third CSS class.
@@ -76,6 +80,7 @@ However, the `animation-duration` attribute is automatically set and does not ne
 
 |Version|Change details|
 |----|----|
+|[v45.3.0](./Changelog-latest#v4530-2026-03-01)|- Added movement lock and initial position control as the fifth and sixth elements.|
 |[v34.0.0](Changelog-v34#v3400-2023-09-24)|- Added the ability to combine individual arrow and freeze-arrow motion settings while referencing data from other charts.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added the ability to specify the data name of another arrow or freeze-arrow motion to refer to the settings of that data name.|
 |[v26.0.0](Changelog-v26#v2600-2022-01-30)|- Support for dummy arrow and freeze arrow motion change (usage is the same as normal)|
