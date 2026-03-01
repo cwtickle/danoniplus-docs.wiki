@@ -97,20 +97,11 @@ frzRoot (ID名: "frz" + X_Y)
       - frzBtmX_Y (Freeze Arrow's rear arrow)
 ```
 
-- Since it now uses relative positioning, if you want to overwrite the coordinates of existing arrows and freeze arrows,  
-  while this is a per-key setting, you can handle it using the `movLockX` and `initManualX` settings.
-- Arrow and freeze arrow motions can be used as-is.
-
-|Setting|Description|
-|----|----|
-|movLockX|Sets to `true` to disable movement of arrows and freeze arrows|
-|initManualX|Sets to `true` to reset the initial position of arrows and freeze arrows to (x=0, y=0)|
-
 #### 🛠 Corrections
 
 - If you are referencing parent-child relationships, modifications are required.
 - Additionally, since the traditional `#id.style.top` cannot retrieve values when using `#id.style.transform`, you must instead retrieve them from `g_attrObj[arrowRoot or frzRoot's id name].y`.
-- If you are overwriting coordinates, consider applying movLockX and initManualX as needed.
+- If you are overwriting coordinates, configure movLockX and initManualX, or the advanced settings for arrow/freeze arrow motions as needed (Section 6).
 
 ### 3. Changes to Custom JS for Kirizma
 
@@ -164,13 +155,23 @@ addY(`mainSprite`, `testY`, y);
 
 #### 🛠 Corrections
 
-- If applicable works exist, add the following to the chart settings.
-- As of ver45.2.1, only key-specific settings exist, so the method below is used. This is a temporary measure until chart-specific settings are added in the future.
+- If applicable works exist, "movLock" and "initManual" to the 5th and 6th positions of the arrow/freeze arrow motion (available since ver45.3.0).
+```
+|arrowMotion_data=
+0,20,move,move-rev,movLock,initManual
+|
+```
+
+- To apply this to all specific keymodes, you can use custom key type definitions (available since ver45.2.0).
+
+|Setting|Description|
+|----|----|
+|movLockX|Sets to `true` to disable movement of arrows and freeze arrows|
+|initManualX|Sets to `true` to reset the initial position of arrows and freeze arrows to (x=0, y=0)|
 
 ```
-|keyExtraList=7|  // Specify the key for the target chart (7key in this example)
-|movLock7=true|
-|initManual7=true|
+|movLock18p=true|
+|initManual8p=true|
 ```
 
 ### 7. Defaulting Note Skins to "classic", "classic-thin", and "note"
