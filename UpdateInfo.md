@@ -14,10 +14,11 @@
 - Added delTransform and rotateXY functions.
 - Regarding arrow and freeze arrow movement: Changed from coordinate-based movement to movement via transform.
 - Implementation of movement lock and initial position reset functions via key-specific settings.
+- Added settings to enable movement lock and initial position control using arrow/freeze arrow motion.
 
 ### 💡 Feature Updates
 
-- [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+- [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
 
 ### 📔 Documentation
 
@@ -26,6 +27,7 @@
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 - [Key type's specification](./keys)
+- Screen effects specification ( [Arrow and freeze-arrow motion](./dos-e0005-motionData) )
 
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
