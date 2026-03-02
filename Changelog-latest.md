@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v45** | [**v44 ->**](./Changelog-v44)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
 ## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.3.0/danoni_main.js)      | **v45.3.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.3.0/danoni_constants.js) | **v45.3.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.3.1/danoni_main.js)      | **v45.3.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.3.1/danoni_constants.js) | **v45.3.1**  |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.3.1 ([2026-03-02](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.3.1...master#files_bucket)
+
+- 🛠️ Removed unused g_keyObj properties. ( PR [#1991](https://github.com/cwtickle/danoniplus/pull/1991) )
+- 🛠️ Changed the rendering of the Shaking option from 60fps to 30fps. ( PR [#1992](https://github.com/cwtickle/danoniplus/pull/1992) )
+- 🐞 **C)** Modified the array set length for the arrow and freeze arrow motion in the precondition screen. ( PR [#1993](https://github.com/cwtickle/danoniplus/pull/1993) ) <- :boom: [**v45.3.0**](./Changelog-latest#v4530-2026-03-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.3.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.3.0...v45.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.3.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.3.1/js/lib/danoni_constants.js)
 
 ## v45.3.0 ([2026-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0))
 
