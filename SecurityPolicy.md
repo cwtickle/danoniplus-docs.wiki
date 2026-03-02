@@ -19,7 +19,7 @@ Support for v43 is scheduled to end at the start of v46 release.
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
-| v45          | :heavy_check_mark: | [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0)         | [:memo:](./Changelog-latest) | 2026-02-26    | (At Release v48) |
+| v45          | :heavy_check_mark: | [v45.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.1)         | [:memo:](./Changelog-latest) | 2026-02-26    | (At Release v48) |
 | v44 :anchor: | :heavy_check_mark: | [v44.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.6)         | [:memo:](./Changelog-v44) | 2026-02-07    | (At Release v53) |
 | v43          | :warning: | [v43.6.10](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.10)         | [:memo:](./Changelog-v43) | 2025-09-15    | (At Release v46) |
 | v42          | :x: | [v42.5.13 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.13)         | [:memo:](./Changelog-v42) | 2025-05-24    | (At Release v45) |
