@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.3.1...master#files_bucket)
 
-- 🛠️ Removed unused g_keyObj properties. ( PR [#1991](https://github.com/cwtickle/danoniplus/pull/1991) )
+- 🛠️ Added unused keys "movLockX" and "initManualX" to the list of unused g_keyObj properties subject to dynamic deletion. ( PR [#1991](https://github.com/cwtickle/danoniplus/pull/1991) )
 - 🛠️ Changed the rendering of the Shaking option from 60fps to 30fps. ( PR [#1992](https://github.com/cwtickle/danoniplus/pull/1992) )
 - 🐞 **C)** Modified the array set length for the arrow and freeze arrow motion in the precondition screen. ( PR [#1993](https://github.com/cwtickle/danoniplus/pull/1993) ) <- :boom: [**v45.3.0**](./Changelog-latest#v4530-2026-03-01)
 
