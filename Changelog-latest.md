@@ -123,6 +123,8 @@
 
 ## 📔 Documentation
 
+- [About Game System](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - [Migration Guide](./MigrationGuide)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
