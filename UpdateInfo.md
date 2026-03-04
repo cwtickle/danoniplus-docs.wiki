@@ -25,6 +25,7 @@
 ### 📔 Documentation
 
 - [About Game System (Expansion settings)](./AboutGameSystem-ex)
+- [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - [Migration Guide](./MigrationGuide)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
