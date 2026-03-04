@@ -126,6 +126,7 @@ You can configure the safe mode in Data Management.
 |X-Vertical|Shakes the step zone and arrows up and down, <br>but shakes in the opposite direction if the scroll direction is reversed.|
 |Drunk|The entire screen is randomly shaken up, down, left and right.|
 |S-Drunk|In addition to the Drunk effect, X-Horizontal and X-Vertical elements occur randomly. |
+|H-Drunk|Drunk, S-Drunk actions become even more intense, and additionally, a spinning element occurs randomly. |
 
 <img src="https://github.com/user-attachments/assets/356b4eb6-41ba-43e9-a176-8c729c2c67cc" width="45%">
 
