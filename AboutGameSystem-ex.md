@@ -100,6 +100,19 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/5651a637-c88f-40af-a4a4-b6c43b579b86" width="45%"><img src="https://github.com/user-attachments/assets/53a6dc09-b643-48e8-aa69-b735ce417b10" width="45%">
 
+#### FrzReturnType
+
+- Starting with version 45.4.0, an advanced setting for adjusting the rotation amount is available.
+
+|Paramater|Description|
+|----|----|
+|360°|Rotates along a 0° ⇒ 360° path (no easing, 90 frames)|
+|120°|Rotates along a 0° ⇒ 120° ⇒ 0° path (with easing, approx. 80 frames)|
+|60°|Rotates along a 0° ⇒ 60° ⇒ 0° path (with easing, approx. 50 frames)|
+|±360°|Rotates along a path from 0° to 360° or 0° to -360° (no easing, 90 frames)|
+|±120°|Rotates along a path from 0° to 120° to 0° or 0° to -120° to 0°<br>(with easing, approx. 80 frames)|
+|Pendulum|Rotates along a path of 0° ⇒ -60° ⇒ 60° ⇒ 0°<br>or 0° ⇒ -70° ⇒ 70° ⇒ 0°<br>or 0° ⇒ -80° ⇒ 80° ⇒ 0°<br>(With easing, approx. 100 frames)|
+
 ### Shaking
 
 - This setting shakes the step zones, arrows, and the entire screen.
