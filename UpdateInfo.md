@@ -15,13 +15,16 @@
 - Regarding arrow and freeze arrow movement: Changed from coordinate-based movement to movement via transform.
 - Implementation of movement lock and initial position reset functions via key-specific settings.
 - Added settings to enable movement lock and initial position control using arrow/freeze arrow motion.
+- Added H-Drunk to Shaking settings, and modified S-Drunk specifications.
+- Added extended settings to the FrzReturn configuration.
 
 ### 💡 Feature Updates
 
-- [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+- [**v45.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0) / [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
 
 ### 📔 Documentation
 
+- [About Game System (Expansion settings)](./AboutGameSystem-ex)
 - [ID Reference](./IdReferenceIndex)
 - [Migration Guide](./MigrationGuide)
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
