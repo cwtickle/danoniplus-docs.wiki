@@ -10,8 +10,8 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.11/danoni_main.js)      | **v43.6.10**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.11/danoni_constants.js) | **v43.6.10**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.11/danoni_main.js)      | **v43.6.11**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.11/danoni_constants.js) | **v43.6.11**  |
 
 <details>
 <summary>Changed file list before v42</summary>
