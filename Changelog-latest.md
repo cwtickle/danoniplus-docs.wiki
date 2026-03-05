@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v45** | [**v44 ->**](./Changelog-v44)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
 ## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.4.0/danoni_main.js)      | **v45.4.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.4.0/danoni_constants.js) | **v45.4.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.0/danoni_main.js)      | **v45.5.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.0/danoni_constants.js) | **v45.5.0**  |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -27,6 +27,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.5.0 ([2026-03-05](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.5.0...master#files_bucket)
+
+- ⭐ Supports for custom JavaScript when updating the settings summary display. ( PR [#2003](https://github.com/cwtickle/danoniplus/pull/2003) )
+- 🛠️ Display whether high scores can be updated in the settings summary view. ( PR [#2003](https://github.com/cwtickle/danoniplus/pull/2003) )
+- 🛠️ Regarding the settings summary display, change innerHTML to textContent for all sections except where necessary. ( PR [#2003](https://github.com/cwtickle/danoniplus/pull/2003) )
+- 🛠️ Regarding the settings summary display, changed to increase opacity only when the background is light. ( PR [#2003](https://github.com/cwtickle/danoniplus/pull/2003) )
+- 🐞 **C)** Fixed an issue where the Velocity display on the chart details screen was showing as Speed. ( PR [#2002](https://github.com/cwtickle/danoniplus/pull/2002) ) <- :boom: [**v45.0.0**](./Changelog-latest#v4500-2026-02-26)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.4.0...v45.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.5.0/js/lib/danoni_constants.js)
 
 ## v45.4.0 ([2026-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0))
 
