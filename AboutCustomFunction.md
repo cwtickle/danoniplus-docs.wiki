@@ -41,6 +41,7 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |difficulty|Setup screen (when selecting charts)|customSetDifficulty|_initFlg, _canLoadDifInfoFlg|
 |settingsDisplay|Display screen (initial)|customSettingsDisplayInit||
 |exSetting|Ex-Settings screen (initial)|-||
+|settingSummary|Settings Summary Display|-||
 |keyconfig|Key configuration screen (initial)|customKeyConfigInit||
 |preloading|At the start of loading|customPreloadingInit||
 |loading|Loading screen|customLoadingInit||
@@ -120,6 +121,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v45.5.0](./Changelog-latest#v4550-2026-03-05)|- Added interrupt handling for setting summary display.<br>　(g_customJsObj.settingSummary)|
 |[v44.4.0](./Changelog-v44#v4440-2026-02-21)|- Added interrupt handling when changing the Appearance filter.<br>　(g_customJsObj.appearanceFilter)|
 |[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Added interrupt processing for processing when changing music selection in music selection mode<br>　(g_customJsObj.musicSelect)|
 |[v40.0.0](./Changelog-v40#v4000-2025-03-01)|- Added interrupt processing for precondition screens.<br>　(g_customJsObj.precondition)|
