@@ -33,6 +33,7 @@
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 - [Key type's specification](./keys)
 - Screen effects specification ( [Arrow and freeze-arrow motion](./dos-e0005-motionData) )
+- [Custom functions specification](./AboutCustomFunction)
 
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
