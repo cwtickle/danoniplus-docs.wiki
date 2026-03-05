@@ -17,10 +17,11 @@
 - Added settings to enable movement lock and initial position control using arrow/freeze arrow motion.
 - Added H-Drunk to Shaking settings, and modified S-Drunk specifications.
 - Added extended settings to the FrzReturn configuration.
+- Supports for custom JavaScript when updating the settings summary display.
 
 ### 💡 Feature Updates
 
-- [**v45.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0) / [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+- [v45.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.0) / [**v45.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0) / [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
 
 ### 📔 Documentation
 
