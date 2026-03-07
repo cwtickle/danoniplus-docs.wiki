@@ -111,6 +111,7 @@ frzRoot (ID名: "frz" + X_Y)
 #### 🛠 Corrections
 
 - Users of Kirizma should apply the "kstyle.js" file from version 2.3.0 or later to the "js" directory.
+- Users wishing to continue using the Kirizma Arrow motion edition should refer to item 6.
 
 ### 4. Changes to Custom JS for Punching◇Panels
 
