@@ -8,22 +8,40 @@ We will include the information so that you can deal with the situation even in 
 - When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
+## v44
+- In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
+\* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
+
+## v43
+- In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
+\* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
+
 ## v42
+- In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
+\* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 - The definition of the getTransform function is incorrect and cannot be used. -> ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
+\* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 - The definition of the getTransform function is incorrect and cannot be used. -> ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
+\* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 - The definition of the getTransform function is incorrect and cannot be used. -> ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - Unable to retrieve the number of freeze arrows in the CopyResult of the high score data. -> ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
+
+## v39
+- In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
+\* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v38
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
