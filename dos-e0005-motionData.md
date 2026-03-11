@@ -80,7 +80,7 @@ However, the `animation-duration` attribute is automatically set and does not ne
 
 |Version|Change details|
 |----|----|
-|[v45.3.0](./Changelog-latest#v4530-2026-03-01)|- Added movement lock and initial position control as the fifth and sixth elements.|
+|[v45.3.0](./Changelog-v45#v4530-2026-03-01)|- Added movement lock and initial position control as the fifth and sixth elements.|
 |[v34.0.0](Changelog-v34#v3400-2023-09-24)|- Added the ability to combine individual arrow and freeze-arrow motion settings while referencing data from other charts.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added the ability to specify the data name of another arrow or freeze-arrow motion to refer to the settings of that data name.|
 |[v26.0.0](Changelog-v26#v2600-2022-01-30)|- Support for dummy arrow and freeze arrow motion change (usage is the same as normal)|

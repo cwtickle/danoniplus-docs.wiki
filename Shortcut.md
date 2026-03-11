@@ -275,7 +275,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [v45.4.0](./Changelog-latest#v4540-2026-03-04)|- Added shortcut keys for advanced settings in the PlayWindow and FrzReturn sections of the Ex-Settings screen.|
+| [v45.4.0](./Changelog-v45#v4540-2026-03-04)|- Added shortcut keys for advanced settings in the PlayWindow and FrzReturn sections of the Ex-Settings screen.|
 | [v44.5.0](./Changelog-v44#v4450-2026-02-23)|- Added a shortcut key to toggle the display of the settings summary.|
 | [v43.6.0](./Changelog-v43#v4360-2026-01-23)|- Added a shortcut key to toggle the cursor indicating the current velocity on the velocity graph between left and right.|
 | [v43.4.0](./Changelog-v43#v4340-2026-01-04) | - Added shortcut keys to slide the time display on the gauge transition graph in the results screen. |
