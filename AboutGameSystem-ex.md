@@ -165,13 +165,13 @@ You can configure the safe mode in Data Management.
 \*1 If ImgType is "Note", it is automatically set to "OFF".  
 \*2 If ImgType is "Note", it is automatically set to "Color".
 
-<img src="https://github.com/user-attachments/assets/63c6092f-9f65-4c5d-9cf0-904256e83f9b" width="45%">
-
 #### CamoufrageType
 
 |Paramater|Description|
 |----|----|
 |FrzArrow|The Freeze Arrow's direction reverses 180 degrees, and the band becomes invisible. (It will be displayed upon hit or miss.)|
+
+<img src="https://github.com/user-attachments/assets/63c6092f-9f65-4c5d-9cf0-904256e83f9b" width="45%">
 
 ### Swapping
 
