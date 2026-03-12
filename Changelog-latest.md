@@ -32,10 +32,10 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.0...master#files_bucket)
 
-- ⭐ Camoufrage設定に拡張設定を追加 ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011) )
-- 🛠️ 拡張設定周りのコード整理 ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011), [#2012](https://github.com/cwtickle/danoniplus/pull/2012), [#2013](https://github.com/cwtickle/danoniplus/pull/2013) )
-- 🛠️ 設定を切り替えるボタンで、文字サイズが枠内に収まるように変更 ( PR [#2011](https://github.com/cwtickle/danoniplus/pull/2011) )
-- 🐞 **C)** ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう問題を修正 ( PR [#2014](https://github.com/cwtickle/danoniplus/pull/2014) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+- ⭐ Added advanced settings to the Camouflage settings. ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011) )
+- 🛠️ Refactoring the extension settings-related code. ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011), [#2012](https://github.com/cwtickle/danoniplus/pull/2012), [#2013](https://github.com/cwtickle/danoniplus/pull/2013) )
+- 🛠️ Using the button to switch settings, adjust the text size to fit within the frame. ( PR [#2011](https://github.com/cwtickle/danoniplus/pull/2011) )
+- 🐞 **C)** Fixed an issue where CopyResult in the high score display would retrieve the previous Excessive value. ( PR [#2014](https://github.com/cwtickle/danoniplus/pull/2014) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.2...v46.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.0.0)
