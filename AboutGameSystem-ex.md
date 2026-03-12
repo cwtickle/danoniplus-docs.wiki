@@ -157,10 +157,21 @@ You can configure the safe mode in Data Management.
 |----|----|
 |OFF|Default|
 |Color|The color of the arrow and freeze arrow mimic other things.|
-|Arrow|The arrow and freeze arrow arrow shape mimic other objects.<br>\* If ImgType is "Note", it is automatically set to "OFF".|
-|ALL|Both the arrow and the color and arrow shape of the freeze arrow mimic other objects.<br>\* If ImgType is "Note", it is automatically set to "Color".|
+|Arrow|The arrow and freeze arrow's arrow shape mimic other objects.\*1|
+|Step+Arrow|The arrow and freeze arrow's arrow shape and step zone mimic other objects.\*1|
+|Color+Arrow|Both the color and shape of the arrow and freeze arrow mimic other objects.\*2|
+|Color+Step+Arrow|The color of the arrow and freeze arrow, the arrow shape, and the step zone all mimic other objects.\*2|
+
+\*1 If ImgType is "Note", it is automatically set to "OFF".  
+\*2 If ImgType is "Note", it is automatically set to "Color".
 
 <img src="https://github.com/user-attachments/assets/63c6092f-9f65-4c5d-9cf0-904256e83f9b" width="45%">
+
+#### CamoufrageType
+
+|Paramater|Description|
+|----|----|
+|FrzArrow|The Freeze Arrow's direction reverses 180 degrees, and the band becomes invisible. (It will be displayed upon hit or miss.)|
 
 ### Swapping
 
