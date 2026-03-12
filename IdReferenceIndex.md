@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v45.4.0**](./Changelog-v45#4540-2026-03-04)
+- Base Version: [**v46.0.0**](./Changelog-latest#4600-2026-03-12)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -481,6 +481,8 @@
     - lnkCamoufrageR
     - lnkCamoufrageL
     - scCamoufrage
+    - lnkCamoufrageType
+      - scCamoufrageType
   - swappingSprite
     - lblSwapping
     - lnkSwapping
