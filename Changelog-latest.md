@@ -43,7 +43,7 @@
 
 ## 📔 Documentation
 
-- [About Game System](./AboutGameSystem)
+- [About Game System (Expansion settings)](./AboutGameSystem-ex)
 - [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - [Migration Guide](./MigrationGuide)
