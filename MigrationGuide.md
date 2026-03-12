@@ -6,6 +6,29 @@
 - For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v45 -> v46
+
+See the "Files Changed" section of the "Changelog".
+
+### 1. Changes to setSetting Function Argument Specifications
+
+- The argument specifications for setSetting (controls setting item changes) have been updated: "unitName" and "roundNum" are now object arguments.
+- The argument order has changed, so direct usage requires modification.
+- A new object argument, `maxSiz`, has been added to specify the maximum font size for text displayed on buttons.
+Text will now automatically shrink if it overflows the frame.
+
+```javascript
+// Before modification
+setSetting(0, `speed`, ` ${g_lblNameObj.multi}`);
+// After modification
+setSetting(0, `speed`, { unitName: ` ${g_lblNameObj.multi}` });
+```
+
+#### 🛠 Corrections
+
+- If you directly use the `setSetting` function in custom JS and utilize either `unitName` and `roundNum` or the existing object arguments, please make the necessary changes as described above.
+
+
 ## ⭐ v44 -> v45
 
 See the "Files Changed" section of the "Changelog".
