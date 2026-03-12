@@ -51,7 +51,7 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/e400e4e7-9208-4bd0-84f4-27d22be2d54d" width="70%">
 
-### PlayWindow
+### PlayWindow (Screen window rotation and distortion)
 
 - This setting rotates the entire step zone and arrow position.
 
@@ -67,7 +67,7 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/48fd0ede-b0ca-493a-9c4c-9ce6e4d511e5" width="45%"><img src="https://github.com/user-attachments/assets/af340c0b-aa2b-4aee-adce-4e6ff8b62419" width="45%">
 
-### StepArea
+### StepArea (Stepzone Placement)
 
 - Change the position of the step zone.
 
@@ -82,7 +82,7 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/6dd10f0d-d797-4549-89ad-7230e5b3cb3e" width="45%"><img src="https://github.com/user-attachments/assets/2acbb2a6-c22d-40fd-863c-78ef4ffc7d06" width="45%">
 
-### FrzReturn
+### FrzReturn (Freeze Arrow Gimmick)
 
 - Whenever the Freeze Arrow is reached or the arrow's recovery judgment reaches a multiple of 100, it rotates 360 degrees on either the X/Y/Z axis.
 
@@ -100,7 +100,7 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/5651a637-c88f-40af-a4a4-b6c43b579b86" width="45%"><img src="https://github.com/user-attachments/assets/53a6dc09-b643-48e8-aa69-b735ce417b10" width="45%">
 
-#### FrzReturnType
+#### FrzReturnType (Gimmick Type)
 
 - Starting with version 45.4.0, an advanced setting for adjusting the rotation amount is available.
 
@@ -113,7 +113,7 @@ You can configure the safe mode in Data Management.
 |±120deg|Rotates along a path from 0° to 120° to 0° or 0° to -120° to 0°<br>(with easing, approx. 80 frames)|
 |Pendulum|Rotates along a path of 0° ⇒ -60° ⇒ 60° ⇒ 0°<br>or 0° ⇒ -70° ⇒ 70° ⇒ 0°<br>or 0° ⇒ -80° ⇒ 80° ⇒ 0°<br>(With easing, approx. 100 frames)|
 
-### Shaking
+### Shaking (Screen window shaking)
 
 - This setting shakes the step zones, arrows, and the entire screen.
 
@@ -130,7 +130,7 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/356b4eb6-41ba-43e9-a176-8c729c2c67cc" width="45%">
 
-### Effect
+### Effect (Special arrow effect)
 
 - Applies effects to arrows and freeze arrow.  
 \* If Arrow and FreezeArrow motion is set, it will be set back to OFF even if it is set.  
@@ -149,7 +149,7 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/c19ea05b-8dd6-49fe-afd6-d1ec6302aeec" width="45%"><img src="https://github.com/user-attachments/assets/07773aa6-0938-4bcd-9adc-12956a88c5f0" width="45%">
 
-### Camoufrage
+### Camoufrage (Mimicry of other arrows)
 
 - The appearance of the arrow/freeze arrow mimics the color/shape of other arrows/freeze arrows.
 
@@ -165,7 +165,7 @@ You can configure the safe mode in Data Management.
 \*1 If ImgType is "Note", it is automatically set to "OFF".  
 \*2 If ImgType is "Note", it is automatically set to "Color".
 
-#### CamoufrageType
+#### CamoufrageType (Freeze Arrow mimicry settings)
 
 |Paramater|Description|
 |----|----|
@@ -173,7 +173,7 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/63c6092f-9f65-4c5d-9cf0-904256e83f9b" width="45%">
 
-### Swapping
+### Swapping (Reversing/Exchanging Step Zone Positions)
 
 - Swaps the position of step zones on a group-by-group basis.
 
@@ -185,7 +185,7 @@ You can configure the safe mode in Data Management.
 
 <img src="https://github.com/user-attachments/assets/ae701662-193e-4b2e-9728-5a1116502f3a" width="45%">
 
-### JudgRange
+### JudgRange (Setting the Severity of Judgment)
 
 - Sets the allowable range of judgment.
 
@@ -196,7 +196,7 @@ You can configure the safe mode in Data Management.
 |Hard|The overall judgment range is harsher than Normal.|
 |ExHard|The overall judgment range is harsher than Hard.|
 
-### AutoRetry
+### AutoRetry (Automatic Retry Settings for Errors)
 
 - This setting automatically retries when a mistake or Good judgment.
 
