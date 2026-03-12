@@ -8,6 +8,21 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v46 ([Changelog](./Changelog-latest))
+
+- Added advanced settings to the Camouflage settings. 
+
+### 💡 Feature Updates
+
+- [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
+
+### 📔 Documentation
+
+- [About Game System (Expansion settings)](./AboutGameSystem-ex)
+- [Shortcuts](./Shortcut)
+- [ID Reference](./IdReferenceIndex)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v45 ([Changelog](./Changelog-v45))
 
 - Added the "priority" argument to the addTransform function to enable changing the insertion order based on the priority value.
