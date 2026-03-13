@@ -47,5 +47,7 @@
 - [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - [Migration Guide](./MigrationGuide)
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+- Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
