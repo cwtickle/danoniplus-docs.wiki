@@ -41,6 +41,8 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.2...v46.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.0.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.0.0/js/lib/danoni_constants.js)
 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/4064cc9c-1ea8-49bf-b9c2-5ffecc9f5b83" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/7673111b-b8b3-41be-bf99-b21793c2a872" />
+
 ## 📔 Documentation
 
 - [About Game System (Expansion settings)](./AboutGameSystem-ex)
