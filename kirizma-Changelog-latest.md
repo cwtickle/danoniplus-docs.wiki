@@ -64,7 +64,7 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.2.2...v2.2.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.3.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.3.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.2.3/js/kstyle.js)
 
-## v2.2.2 ([2026-02-09](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.2))
+## v2.2.2 ([2025-09-21](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.2))
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.2/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.2...release#files_bucket)
 
