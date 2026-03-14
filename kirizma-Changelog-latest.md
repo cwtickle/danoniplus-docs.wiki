@@ -1,0 +1,141 @@
+**English | [Japanese](https://github.com/cwtickle/kirizma-cw/wiki/kirizma-Changelog-latest)**
+
+| **v2** | [**v1 ->**](./kirizma-Changelog-v1)  
+(**🔖 [11 Releases](https://github.com/cwtickle/kirizma-cw/releases?q=tag%3Av2)** )
+
+## 🔃 Files changed (v2)
+
+| Directory | FileName            |                                                                                            | Last Updated |
+| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
+| /js       | kstyle.js           | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.3.1/kstyle.js)           | **v2.3.1**   |
+| /css      | kstyle.css          | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.0.0/kstyle.css)          | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
+| /img/kirizma | arrowShadow.svg   | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.0.0/arrowShadow.svg)    | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
+
+<details>
+<summary>Changed file list before v1</summary>
+
+| Directory | FileName            |                                                                                            | Last Updated |
+| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
+| /js/lib | danoni_localBinary.js | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/danoni_localBinary.js) | [v1.5.1](./kirizma-Changelog-v1#v151-2023-01-11) |
+| /img/kirizma | c.svg<br>aaShadow.svg   | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.4.1/img.zip)       | [v1.4.1](./kirizma-Changelog-v1#v141-2023-01-10) |
+
+</details>
+
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
+( Files changed: ⚪ kstyle.js / 🔴 kstyle.css )
+
+## v2.3.1 ([2026-03-14](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.3.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.3.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.1...release#files_bucket)
+
+- 🐞 **C)** Fixed an issue in version 45 (danoniplus) and later where the filter bar position would shift when adjusting the position for Kirizma in the StepArea settings. ( PR [#14](https://github.com/cwtickle/kirizma-cw/pull/14) ) <- :boom: [**v2.3.0**](./kirizma-Changelog-latest#v230-2026-02-26)
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.3.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.3.0...v2.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.3.1.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.3.1/js/kstyle.js)
+
+## v2.3.0 ([2026-02-26](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.3.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.3.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.0...release#files_bucket)
+
+- 🛠️ Compatible with v45 (danoniplus). ( PR [#13](https://github.com/cwtickle/kirizma-cw/pull/13) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.3.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.2.4...v2.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.3.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.3.0/js/kstyle.js)
+
+## v2.2.4 ([2026-02-21](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.4))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.4/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.4/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.4...release#files_bucket)
+
+- 🛠️ Supports for 31k and 51k in the Appearance filter bar. ( PR [#12](https://github.com/cwtickle/kirizma-cw/pull/12) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.2.4)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.2.3...v2.2.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.4.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.4.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.2.4/js/kstyle.js)
+
+## v2.2.3 ([2026-02-09](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.3))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.3/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.3/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.3...release#files_bucket)
+
+- 🐞 **C)** Fixed an issue where the screen would display incorrectly when playing in SideScroll or R-SideScroll modes, caused by a specification change in the v43.5.0 (danoniplus). ( PR [#11](https://github.com/cwtickle/kirizma-cw/pull/11) ) <- :boom: [**v2.2.0**](./kirizma-Changelog-latest#v220-2025-02-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.2.3)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.2.2...v2.2.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.3.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.3.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.2.3/js/kstyle.js)
+
+## v2.2.2 ([2026-02-09](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.2/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.2...release#files_bucket)
+
+- 🐞 **C)** Fixed an issue where the relative positioning of the Dancing Onigiri section was partially insufficient. ( PR [#10](https://github.com/cwtickle/kirizma-cw/pull/10) ) <- :boom: [**v2.2.0**](./kirizma-Changelog-latest#v220-2025-02-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.2.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.2.1...v2.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.2.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.2.2/js/kstyle.js)
+
+## v2.2.1 ([2025-09-08](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.1...release#files_bucket)
+
+- 🐞 **C)** Fixed a keymode definition error involving numbers. ( PR [#9](https://github.com/cwtickle/kirizma-cw/pull/9) ) <- :boom: [**v2.0.0**](./kirizma-Changelog-latest#v200-2025-02-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.2.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.2.0...v2.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.1.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.2.1/js/kstyle.js)
+
+## v2.2.0 ([2025-02-09](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.0...release#files_bucket)
+
+- ⭐ Supports for new functions in version 39.3 (danoniplus); added special handling for StepArea. ( PR [#8](https://github.com/cwtickle/kirizma-cw/pull/8) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.2.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.1.2...v2.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.2.0/js/kstyle.js)
+
+## v2.1.2 ([2025-02-08](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.2/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.2...release#files_bucket)
+
+- 🛠️ Modified so that the process continues even if the `addTransform` function is undefined. ( PR [#7](https://github.com/cwtickle/kirizma-cw/pull/7) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.1.1...v2.1.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.2.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.1.2/js/kstyle.js)
+
+## v2.1.1 ([2025-02-06](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.1...release#files_bucket)
+
+- 🛠️ Applied the addTransform function ( PR [#6](https://github.com/cwtickle/kirizma-cw/pull/6) )
+- 🛠️ Implementing a shortcut for the Character Convert button. ( PR [#6](https://github.com/cwtickle/kirizma-cw/pull/6) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.1.0...v2.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.1.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.1.1/js/kstyle.js)
+
+## v2.1.0 ([2025-02-03](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.0...release#files_bucket)
+
+- 🛠️ Discontinuation of ArrowEffect in Kirizma and Removal of Restrictions on Effect Features. ( PR [#5](https://github.com/cwtickle/kirizma-cw/pull/5) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.0.0...v2.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.1.0/js/kstyle.js)
+
+## v2.0.0 ([2025-02-02](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.0.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.0.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.0.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.0.0...release#files_bucket)
+
+- ⭐ Compatible with v45 (danoniplus). ( PR [#4](https://github.com/cwtickle/kirizma-cw/pull/4) )
+- ⭐ Return of the Dancing Onigiri bonus mode; removal of hitbox restrictions. ( PR [#4](https://github.com/cwtickle/kirizma-cw/pull/4) )
+- 🛠️ Standard implementation of custom key definitions for Kirizma. ( PR [#4](https://github.com/cwtickle/kirizma-cw/pull/4) )
+- 🐞 **C)** Regarding the arrow (shadow): Replaced due to an error in the image. <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v1.5.1...v2.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.0.0.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.0.0/js/kstyle.js)[🔴](https://github.com/cwtickle/kirizma-cw/blob/v2.0.0/css/kstyle.css)
+
+| **v2** | [**v1 ->**](./kirizma-Changelog-v1)  
