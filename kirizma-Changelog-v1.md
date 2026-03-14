@@ -1,0 +1,41 @@
+**English | [Japanese](https://github.com/cwtickle/kirizma-cw/wiki/kirizma-Changelog-v1)**
+
+[**<- v2**](./kirizma-Changelog-latest) | **v1** |  
+(**🔖 [2 Releases](https://github.com/cwtickle/kirizma-cw/releases?q=tag%3Av1)** )
+
+## 🔃 Files changed (v1)
+
+| Directory | FileName            |                                                                                            | Last Updated |
+| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
+| /js       | kstyle.js           | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/kstyle.js)           | **v1.5.1**   |
+| /css      | kstyle.css          | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/kstyle.css)          | **v1.5.1**   |
+| /js/lib | danoni_localBinary.js | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/danoni_localBinary.js) | **v1.5.1** |
+| /img/kirizma | c.svg<br>aaShadow.svg   | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.4.1/img.zip)       | [v1.4.1](./kirizma-Changelog-v1#v141-2023-01-10) |
+
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
+( Files changed: ⚪ kstyle.js / 🔴 kstyle.css )
+
+## v1.5.1 ([2023-01-11](https://github.com/cwtickle/kirizma-cw/releases/tag/v1.5.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v1.5.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v1.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v1.5.1/support/v1?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v1.5.1...support/v1#files_bucket)
+
+- ⭐ Implemented Freeze Arrow ( PR [#1](https://github.com/cwtickle/kirizma-cw/pull/1), [#3](https://github.com/cwtickle/kirizma-cw/pull/3) )
+- 🛠️ Added local binary data for local play. ( PR [#2](https://github.com/cwtickle/kirizma-cw/pull/2) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v1.5.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v1.4.1...v1.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.3.4)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v1.5.1.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v1.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v1.5.1/js/kstyle.js)[🔴](https://github.com/cwtickle/kirizma-cw/blob/v1.5.1/css/kstyle.css)
+
+## v1.4.1 ([2023-01-10](https://github.com/cwtickle/kirizma-cw/releases/tag/v1.4.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v1.4.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v1.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v1.4.1/support/v1?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v1.4.1...support/v1#files_bucket)
+
+- ⭐ Supports Freeze Arrow (spacebar only).
+- ⭐ Supports Romanized mode (using numbers) and Kana mode (using a combination of numbers and letters)
+- 🛠️ Added version number for Kirizma.
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v1.4.1)
+> / ↕️ **Diffs** / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.3.4)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v1.4.1.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v1.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v1.4.1/js/kstyle.js)[🔴](https://github.com/cwtickle/kirizma-cw/blob/v1.4.1/css/kstyle.css)
+
+[**<- v2**](./kirizma-Changelog-latest) | **v1** | 
