@@ -48,7 +48,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.2...v45.5.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.3)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.3/js/danoni_main.js)
-> / 🎣 [**v46.0.0**](./Changelog-latest#v4600-2026-03-10)
+> / 🎣 [**v46.0.0**](./Changelog-latest#v4600-2026-03-12)
 
 ---
 
