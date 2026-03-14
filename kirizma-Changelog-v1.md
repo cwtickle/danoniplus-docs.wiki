@@ -38,4 +38,12 @@
 > / ↕️ **Diffs** / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.3.4)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v1.4.1.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v1.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v1.4.1/js/kstyle.js)[🔴](https://github.com/cwtickle/kirizma-cw/blob/v1.4.1/css/kstyle.css)
 
+## v1.3.2 (2022-09-24)
+
+- ⭐ Changed the flow speed of Kirizma to match that of Dancing Onigiri.
+- ⭐ Updated to enable the Motion options and velocity changes (overall and individual).
+- ⭐ Changed so that the "Hidden/Sudden" option in the Appearance section applies vertically.
+- ⭐ Set "Reverse" to reverse the playback direction. Split mode (where scrolling reverses at the center of the keyboard) is available only for 27k/47k models.
+- ⭐ Added a feature (Character Convert) that allows partial conversion of characters in the Display options, available only in Romanization mode.
+
 [**<- v2**](./kirizma-Changelog-latest) | **v1** | 
