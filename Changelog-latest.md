@@ -33,9 +33,11 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.1.0...master#files_bucket)
 
 - ⭐ Changed the behavior so that the step zones being swapped are highlighted when Swapping is enabled. ( PR [#2018](https://github.com/cwtickle/danoniplus/pull/2018) )
-- ⭐ Add "Mirror+" to the Swapping settings ( PR [#2020](https://github.com/cwtickle/danoniplus/pull/2020) )
+- ⭐ Add "Mirror+" to the Swapping settings. ( PR [#2020](https://github.com/cwtickle/danoniplus/pull/2020) )
 - 🛠️ Modified the code to add a flag when the shuffle group is customized during swapping. ( PR [#2018](https://github.com/cwtickle/danoniplus/pull/2018) )
 - 🐞 **C)** Corrected an error in the description of the "Accuracy" in the Gauge settings. ( PR [#2019](https://github.com/cwtickle/danoniplus/pull/2019) ) <- :boom: [**v44.3.0**](./Changelog-v44#v4430-2026-02-20)
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/ec47759e-bdb5-4b16-8e07-8aa0c6a2aaae" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/391ae541-fc52-4746-8a38-565fc7463bb5" />
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.1.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.0.1...v46.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.1.0)
