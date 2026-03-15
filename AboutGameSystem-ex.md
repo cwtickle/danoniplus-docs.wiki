@@ -175,13 +175,14 @@ You can configure the safe mode in Data Management.
 
 ### Swapping (Reversing/Exchanging Step Zone Positions)
 
-- Swaps the position of step zones on a group-by-group basis.
+- This setting allows you to swap the positions of the step zones.
 
 |Paramater|Description|
 |----|----|
 |OFF|Default|
 |Mirror|The position of the step zone is displayed inverted for each group.|
 |X-Mirror|Only the center of the step zone location is displayed inverted in group units.|
+|Mirror+|Flips the position of all step zones, regardless of shuffle groups.|
 
 <img src="https://github.com/user-attachments/assets/ae701662-193e-4b2e-9728-5a1116502f3a" width="45%">
 
