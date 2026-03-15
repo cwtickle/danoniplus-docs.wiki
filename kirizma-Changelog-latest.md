@@ -1,13 +1,13 @@
 **English | [Japanese](https://github.com/cwtickle/kirizma-cw/wiki/kirizma-Changelog-latest)**
 
 | **v2** | [**v1 ->**](./kirizma-Changelog-v1)  
-(**🔖 [11 Releases](https://github.com/cwtickle/kirizma-cw/releases?q=tag%3Av2)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/kirizma-cw/releases?q=tag%3Av2)** )
 
 ## 🔃 Files changed (v2)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | kstyle.js           | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.3.1/kstyle.js)           | **v2.3.1**   |
+| /js       | kstyle.js           | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.3.2/kstyle.js)           | **v2.3.2**   |
 | /css      | kstyle.css          | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.0.0/kstyle.css)          | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
 | /img/kirizma | arrowShadow.svg   | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.0.0/arrowShadow.svg)    | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
 
@@ -23,6 +23,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ kstyle.js / 🔴 kstyle.css )
+
+## v2.3.2 ([2026-03-15](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.3.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.3.2/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.2...release#files_bucket)
+
+- 🐞 **C)** Fixed an issue where the text in Kirizma was misaligned with the arrow when using effects in version 45 or later of the main application. ( PR [#15](https://github.com/cwtickle/kirizma-cw/pull/15) ) <- :boom: [**v2.3.0**](./kirizma-Changelog-latest#v230-2026-02-26)
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.3.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.3.1...v2.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.3.2.zip) / [tar.gz](https://github.com/cwtickle/kirizma-cw/archive/refs/tags/v2.3.2.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.3.2/js/kstyle.js)
 
 ## v2.3.1 ([2026-03-14](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.3.1))
 
