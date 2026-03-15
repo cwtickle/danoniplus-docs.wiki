@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.0.1/danoni_main.js)      | **v46.0.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.0.0/danoni_constants.js) | [v46.0.0](./Changelog-latest#v4600-2026-03-12)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.1.0/danoni_main.js)      | **v46.1.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.1.0/danoni_constants.js) | **v46.1.0**  |
 
 <details>
 <summary>Changed file list before v45</summary>
@@ -27,6 +27,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v46.1.0 ([2026-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.1.0...master#files_bucket)
+
+- ⭐ Changed the behavior so that the step zones being swapped are highlighted when Swapping is enabled. ( PR [#2018](https://github.com/cwtickle/danoniplus/pull/2018) )
+- ⭐ Add "Mirror+" to the Swapping settings ( PR [#2020](https://github.com/cwtickle/danoniplus/pull/2020) )
+- 🛠️ Modified the code to add a flag when the shuffle group is customized during swapping. ( PR [#2018](https://github.com/cwtickle/danoniplus/pull/2018) )
+- 🐞 **C)** Corrected an error in the description of the "Accuracy" in the Gauge settings. ( PR [#2019](https://github.com/cwtickle/danoniplus/pull/2019) ) <- :boom: [**v44.3.0**](./Changelog-v44#v4430-2026-02-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.0.1...v46.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.1.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.1.0/js/lib/danoni_constants.js)
 
 ## v46.0.1 ([2026-03-14](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.1))
 
