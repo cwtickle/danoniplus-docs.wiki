@@ -206,3 +206,9 @@ Although not specified here, if you enter a URL after the comma, a link to your 
 ```
 |tuning=tickle|
 ```
+
+## Related pages
+
+- [How to use "Dancing☆Onigiri Preview"](./HowToUsePreview)
+- [How to make chart overview](./HowtoMake) -> This is the traditional method of creation that does not use the preview site.
+- [How to publish your work data on the Web](./HowToFileUpload)
