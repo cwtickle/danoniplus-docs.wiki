@@ -77,7 +77,7 @@
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/d8656c7a-e5c2-4cde-b1a6-8a075df85429" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/9ed8a918-c713-4638-a588-1d59f60d7d05" />
 
-### 4. Modify the chart data and reload the hart
+### 4. Modify the chart data and reload
 
 - Let’s make a small change to the chart data pasted into the text box and update it.
 - Replace `|tuning=tickle|` at the very bottom with your own name. (This will be the creator's credit.)
