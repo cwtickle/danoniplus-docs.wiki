@@ -5,7 +5,7 @@
 # How to Use the Preview Site (Example)
 
 - This is an example using [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
-- You are free to arrange and modify the sheet music and songs published here for non-commercial use.
+- You are free to arrange and modify the charts and music published here for non-commercial use.
 
 ## 1. Materials
 
