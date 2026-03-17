@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowToUsePreview-Example)** 
 
+[^ Back to How to use "Dancing☆Onigiri Preview"](./HowToUsePreview)
+
 # How to Use the Preview Site (Example)
 
 - This is an example using [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
