@@ -15,7 +15,7 @@
 
 ### Chart Data (Copy and paste into the preview site to use)
 ```
-|musicTitle=Boisterous Bee Dance,tickle w/ Suno AI,https://cw7.sakura.ne.jp/rdart/?artistId=1822,,230|
+|musicTitle=Boisterous Bee Dance,tickle w/ Suno AI,https://suno.com/@cwtickle,,230|
 |difData=7,Easy,3.5,70,2,10$7,Normal,3.5,70,2,14$7,Hard,3.5,70,2,20|
 |setColor=#9999ff,#ffffcc,#ffffff,#ffccff,#ff9999|
 |frzColor=#00ffff,#6600ff,#cccc33,#999933$#00ffcc,#339999,#cccc33,#999933$#00ffff,#6600ff,#cccc33,#999933$#cc99ff,#9966ff,#cccc33,#999933$#ff99cc,#ff6699,#cccc33,#999933|
@@ -153,7 +153,7 @@ Click "Send" again to verify that the chart content has changed.
 ### Line 1: musicTitle (Song Information)
 - Specify the song title, composer's name, composer's URL, (space), and BPM in that order.
 ```
-|musicTitle=Boisterous Bee Dance,tickle w/ Suno AI,https://cw7.sakura.ne.jp/rdart/?artistId=1822,,230|
+|musicTitle=Boisterous Bee Dance,tickle w/ Suno AI,https://suno.com/@cwtickle,,230|
 ```
 
 ### Line 2: difData (Chart Information)
