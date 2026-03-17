@@ -5,6 +5,7 @@
 # How to use "Dancing☆Onigiri Preview"
 - You can create and debug your chart from [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
 - If you want to publish your work, please refer to [How to publish your work data on the web](./HowToFileUpload).
+- You may find it helpful to also refer to [How to Use the Preview Site (Example)](./HowToUsePreview-Example).
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/e0845266-44cc-4219-ad0a-1f25d5d36554" width="75%">
 
