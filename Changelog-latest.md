@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
-(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
+(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.1.0/danoni_main.js)      | **v46.1.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.1.0/danoni_constants.js) | **v46.1.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.2.0/danoni_main.js)      | **v46.2.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.1.0/danoni_constants.js) | [v46.1.0](./Changelog-latest#v4610-2026-03-15)  |
 
 <details>
 <summary>Changed file list before v45</summary>
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v46.2.0 ([2026-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.0...master#files_bucket)
+
+- 🛠️ Partial changes to the method for swapping groups in the Swapping settings. ( PR [#2022](https://github.com/cwtickle/danoniplus/pull/2022) )
+- 🛠️ If the content swapped via the Swapping setting matches the original, the behavior has been changed to revert to OFF. ( PR [#2023](https://github.com/cwtickle/danoniplus/pull/2023) )
+- 🛠️ Add a function to the object argument of the `createGeneralSettingEx` function. ( PR [#2024](https://github.com/cwtickle/danoniplus/pull/2024) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.2.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.1.0...v46.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.2.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.2.0/js/danoni_main.js)
 
 ## v46.1.0 ([2026-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0))
 
