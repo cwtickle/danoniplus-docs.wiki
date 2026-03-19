@@ -34,7 +34,7 @@
 
 - 🛠️ Partial changes to the method for swapping groups in the Swapping settings. ( PR [#2022](https://github.com/cwtickle/danoniplus/pull/2022) )
 - 🛠️ If the content swapped via the Swapping setting matches the original, the behavior has been changed to revert to OFF. ( PR [#2023](https://github.com/cwtickle/danoniplus/pull/2023) )
-- 🛠️ Add a function to the object argument of the `createGeneralSettingEx` function. ( PR [#2024](https://github.com/cwtickle/danoniplus/pull/2024) )
+- 🛠️ Add a function to the object argument of the "createGeneralSettingEx" function. ( PR [#2024](https://github.com/cwtickle/danoniplus/pull/2024) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.1.0...v46.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.2.0)
