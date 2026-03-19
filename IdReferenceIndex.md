@@ -598,17 +598,16 @@
 - backSprite - Background Motion (Main)
   - backSprite*N*
 - mainSprite
-  - filterBar*N* - Boundary filter for Appearance
-  - borderBar*N* - Arrow drawing (max) Boundary filter
   - filterView - Appearance (Hidden+/Sudden+) display rate
   - mainSprite*N*
+    - filterBar*N* - Boundary filter for Appearance
     - stepSprite*N*
       - stepRoot*N* - Step zone
         - stepShadow*N* - Shadow part of the main body
         - step*N* - Main body
         - stepDiv*N* - Objects when striking empty
         - stepHit*N* - Objects on hit
-      - stepBar - Substitute for step zone at Flat option
+      - stepBar*N* - Substitute for step zone at Flat option
     - arrowSprite*N*
       - *arrowNameN*_*Cnt* - Arrow body
         - sub*arrowNameN*_*Cnt* 
