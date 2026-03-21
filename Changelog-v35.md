@@ -33,7 +33,7 @@
 
 ## v35.5.7 ([2024-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.7))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.7/)](https://github.com/cwtickle/danoniplus/archive/v35.5.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.7/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.7...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.7/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.5.7/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.7/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.7...support/v35#files_bucket)
 
 - 🛠️ Added one-byte spaces before and after hashtags. ( PR [#1718](https://github.com/cwtickle/danoniplus/pull/1718) )
 
@@ -44,7 +44,7 @@
 
 ## v35.5.6 ([2024-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.6))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.6/)](https://github.com/cwtickle/danoniplus/archive/v35.5.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.6/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.6...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.6/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.5.6/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.6/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.6...support/v35#files_bucket)
 
 - 🐞 **C)** Fixed an issue with "ImgType" forcing a change to another extension when no extension is specified. ( PR [#1708](https://github.com/cwtickle/danoniplus/pull/1708) ) <- :boom: [**v23.1.0**](./Changelog-v23#v2310-2021-09-11)
 
@@ -55,7 +55,7 @@
 
 ## v35.5.5 ([2024-08-14](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.5))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.5/)](https://github.com/cwtickle/danoniplus/archive/v35.5.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.5/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.5...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.5/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.5.5/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.5/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.5...support/v35#files_bucket)
 
 - 🐞 **C)** Fixed an issue that caused some strings to be replaced incorrectly. ( PR [#1697](https://github.com/cwtickle/danoniplus/pull/1697) ) <- :boom: [**v27.0.0**](./Changelog-v27#v2700-2022-03-18)
 
@@ -66,7 +66,7 @@
 
 ## v35.5.4 ([2024-06-25](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.4/)](https://github.com/cwtickle/danoniplus/archive/v35.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.4/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.4...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.5.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.4/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.4...support/v35#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the average velocity change (AvgO, AvgB) display sometimes appeared higher than expected. ( PR [#1685](https://github.com/cwtickle/danoniplus/pull/1685) ) <- :boom: [**v32.2.0**](./Changelog-v32#v3220-2023-05-21)
 
@@ -77,7 +77,7 @@
 
 ## v35.5.3 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.3/)](https://github.com/cwtickle/danoniplus/archive/v35.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.3/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.3...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.3/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.3...support/v35#files_bucket)
 
 - 🐞 **C)** Fixed an issue with lyrics display auto-reversal not working when reverse. ( PR [#1679](https://github.com/cwtickle/danoniplus/pull/1679), [#1681](https://github.com/cwtickle/danoniplus/pull/1681) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
 - 🐞 **C)** Fixed an issue with start arrow fill color disappearing when dummy freeze arrow hit. ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
@@ -89,7 +89,7 @@
 
 ## v35.5.2 ([2024-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.2/)](https://github.com/cwtickle/danoniplus/archive/v35.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.2/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.2...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.2/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.2...support/v35#files_bucket)
 
 - 🛠️ Change of URL for X post. ( PR [#1671](https://github.com/cwtickle/danoniplus/pull/1671) )
 - 🐞 **C)** Fixed an issue in Hudden+ or Sudden+ where the bar for filtering and the position where it is actually hidden were not aligned when changing the "HitPosition". ( PR [#1673](https://github.com/cwtickle/danoniplus/pull/1673) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
@@ -101,7 +101,7 @@
 
 ## v35.5.1 ([2024-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.1/)](https://github.com/cwtickle/danoniplus/archive/v35.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.1...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.1...support/v35#files_bucket)
 
 - 🛠️ Changed Twitter and Gitter links on results screen to X, Discord. ( PR [#1661](https://github.com/cwtickle/danoniplus/pull/1661) )
 
@@ -114,7 +114,7 @@
 
 ## v35.5.0 ([2024-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.0/)](https://github.com/cwtickle/danoniplus/archive/v35.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.0...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.0...support/v35#files_bucket)
 
 - ⭐ Changed to fix button expansion and contraction when width exceeds 900px. ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
 - 🛠️ Changed to indicate when horizontal scrolling is required on the key configuration screen. ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
@@ -126,7 +126,7 @@
 
 ## v35.4.5 ([2024-03-28](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.5))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.4.5/)](https://github.com/cwtickle/danoniplus/archive/v35.4.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.5/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.5...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.4.5/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.4.5/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.5/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.5...support/v35#files_bucket)
 
 - 🐞 **C)** Fixed an issue with "keyGroupOrderX" and "flatModeX" in custom key type's definitions where the information could not be retrieved after local saving. ( PR [#1630](https://github.com/cwtickle/danoniplus/pull/1630), [#1632](https://github.com/cwtickle/danoniplus/pull/1632) ) <- :boom: [**v35.1.0**](./Changelog-v35#v3510-2024-02-03) / [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
 
@@ -136,7 +136,7 @@
 
 ## v35.4.3 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.4.3/)](https://github.com/cwtickle/danoniplus/archive/v35.4.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.3/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.3...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.4.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.4.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.3/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.3...support/v35#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the next freeze arrow would not respond to a key press when the end and start points of the freeze arrow were close to each other. ( PR [#1627](https://github.com/cwtickle/danoniplus/pull/1627), [#1628](https://github.com/cwtickle/danoniplus/pull/1628) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
 
@@ -146,7 +146,7 @@
 
 ## v35.4.2 ([2024-02-29](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.4.2/)](https://github.com/cwtickle/danoniplus/archive/v35.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.2/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.2...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.4.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.4.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.2/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.2...support/v35#files_bucket)
 
 - 🐞 **C)** Fixed an issue with title background arrows not displaying in some environments. ( PR [#1625](https://github.com/cwtickle/danoniplus/pull/1625) ) <- :boom: [**v34.7.0**](./Changelog-v34#v3470-2024-01-12)
 
@@ -156,7 +156,7 @@
 
 ## v35.4.1 ([2024-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.4.1/)](https://github.com/cwtickle/danoniplus/archive/v35.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.1...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.1...support/v35#files_bucket)
 
 - ⭐ Added setting to force flatten step zone to custom key type's definition. ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620) )
 - ⭐ Added "FlatBar" setting to "StepZone" in Display Options. ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620), [#1623](https://github.com/cwtickle/danoniplus/pull/1623) )
@@ -173,7 +173,7 @@
 
 ## v35.3.0 ([2024-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.3.0/)](https://github.com/cwtickle/danoniplus/archive/v35.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.3.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.3.0...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.3.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.3.0...support/v35#files_bucket)
 
 - ⭐ Supports combinations of abbreviation designations in custom key type's definitions. ( PR [#1618](https://github.com/cwtickle/danoniplus/pull/1618) )
 
@@ -184,7 +184,7 @@
 
 ## v35.2.1 ([2024-02-08](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.2.1/)](https://github.com/cwtickle/danoniplus/archive/v35.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.2.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.2.1...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.2.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.2.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.2.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.2.1...support/v35#files_bucket)
 
 - ⭐ Standard implementation of some partial key types definitions for custom key types. ( PR [#1614](https://github.com/cwtickle/danoniplus/pull/1614) )
 - ⭐ Added custom key types abbreviation specification pattern. ( PR [#1614](https://github.com/cwtickle/danoniplus/pull/1614), [#1616](https://github.com/cwtickle/danoniplus/pull/1616) )
@@ -196,7 +196,7 @@
 
 ## v35.1.0 ([2024-02-03](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.1.0/)](https://github.com/cwtickle/danoniplus/archive/v35.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.1.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.1.0...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.1.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.1.0...support/v35#files_bucket)
 
 - ⭐ Add "keyGroupOrder" as one item in custom key type's definition. ( PR [#1612](https://github.com/cwtickle/danoniplus/pull/1612) )
 
@@ -207,7 +207,7 @@
 
 ## v35.0.0 ([2024-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.0.0/)](https://github.com/cwtickle/danoniplus/archive/v35.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.0.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.0.0...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v35.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v35.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.0.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.0.0...support/v35#files_bucket)
 
 - ⭐ Changed specifications to change reference speed according to window size (height) and step zone position. ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
 - ⭐ Changed Appearance settings to specify visible range. ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
