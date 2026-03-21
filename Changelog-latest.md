@@ -10,18 +10,18 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.2.1/danoni_main.js)      | **v46.2.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.1.0/danoni_constants.js) | [v46.1.0](./Changelog-latest#v4610-2026-03-15)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.2.1/danoni_main.js)      | **v46.2.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.1.0/danoni_constants.js) | [v46.1.0](./Changelog-latest#v4610-2026-03-15)  |
 
 <details>
 <summary>Changed file list before v45</summary>
 
 | Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| /js/lib   | danoni_localbinary.js                                                                                                                                  | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
-| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
-| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
-| /img      | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)               | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
+| /js/lib   | danoni_localbinary.js                                                                                                                                  | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
+| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
+| /css      | danoni_main.css                                                                                                                                        | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
+| /img      | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip)               | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
 
 </details>
 
@@ -30,7 +30,7 @@
 
 ## v46.2.1 ([2026-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v46.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.2.1/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.1...master#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the display became distorted when configuring certain settings in the StepArea under Swapping settings. ( PR [#2027](https://github.com/cwtickle/danoniplus/pull/2027) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
 
@@ -40,7 +40,7 @@
 
 ## v46.2.0 ([2026-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.2.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.0...master#files_bucket)
 
 - 🛠️ Partial changes to the method for swapping groups in the Swapping settings. ( PR [#2022](https://github.com/cwtickle/danoniplus/pull/2022) )
 - 🛠️ If the content swapped via the Swapping setting matches the original, the behavior has been changed to revert to OFF. ( PR [#2023](https://github.com/cwtickle/danoniplus/pull/2023) )
@@ -52,7 +52,7 @@
 
 ## v46.1.0 ([2026-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.1.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.1.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.1.0...master#files_bucket)
 
 - ⭐ Changed the behavior so that the step zones being swapped are highlighted when Swapping is enabled. ( PR [#2018](https://github.com/cwtickle/danoniplus/pull/2018) )
 - ⭐ Add "Mirror+" to the Swapping settings. ( PR [#2020](https://github.com/cwtickle/danoniplus/pull/2020) )
@@ -67,7 +67,7 @@
 
 ## v46.0.1 ([2026-03-14](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v46.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.0.1/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.1...master#files_bucket)
 
 - 🐞 **C)** Fixed an issue where descriptions of other settings would appear when hovering over the "Reverse" setting. ( PR [#2016](https://github.com/cwtickle/danoniplus/pull/2016) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
 
@@ -77,7 +77,7 @@
 
 ## v46.0.0 ([2026-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.0.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.0...master#files_bucket)
 
 - ⭐ Added advanced settings to the Camouflage settings. ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011) )
 - 🛠️ Refactoring the extension settings-related code. ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011), [#2012](https://github.com/cwtickle/danoniplus/pull/2012), [#2013](https://github.com/cwtickle/danoniplus/pull/2013) )
