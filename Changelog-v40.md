@@ -33,7 +33,7 @@
 
 ## v40.7.7 ([2025-08-27](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.7))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.7/)](https://github.com/cwtickle/danoniplus/archive/v40.7.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.7/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.7...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.7/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.7.7/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.7/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.7...support/v40#files_bucket)
 
 - 🐞 **C)** Fixed an issue where reverting to the previous color could occur when overall color changes and individual color changes alternate within a short span. ( PR [#1905](https://github.com/cwtickle/danoniplus/pull/1905), Issue [#1904](https://github.com/cwtickle/danoniplus/pull/1904) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
@@ -44,7 +44,7 @@
 
 ## v40.7.6 ([2025-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.6))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.6/)](https://github.com/cwtickle/danoniplus/archive/v40.7.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.6/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.6...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.6/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.7.6/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.6/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.6...support/v40#files_bucket)
 
 - 🐞 **B)** Fixed an issue where color changes would occur at unintended times when the initial color was included in individual color changes (temporary fix). ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
@@ -55,7 +55,7 @@
 
 ## v40.7.5 ([2025-08-21](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.5))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.5/)](https://github.com/cwtickle/danoniplus/archive/v40.7.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.5/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.5...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.5/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.7.5/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.5/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.5...support/v40#files_bucket)
 
 - 🐞 **B)** Fixed an issue where gauge settings did not work as expected when splitting chart files. ( PR [#1898](https://github.com/cwtickle/danoniplus/pull/1898) ) <- :boom: [**v38.0.0**](./Changelog-v38#v3800-2024-11-04)
 
@@ -66,7 +66,7 @@
 
 ## v40.7.4 ([2025-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.4/)](https://github.com/cwtickle/danoniplus/archive/v40.7.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.4/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.4...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.7.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.4/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.4...support/v40#files_bucket)
 
 - 🐞 **B)** Fixed an issue where arrow layer groups defined by custom key types were not working. ( PR [#1890](https://github.com/cwtickle/danoniplus/pull/1890) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
 
@@ -77,7 +77,7 @@
 
 ## v40.7.3 ([2025-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.3/)](https://github.com/cwtickle/danoniplus/archive/v40.7.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.3/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.3...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.7.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.3/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.3...support/v40#files_bucket)
 
 - 🐞 **C)** Fixed an issue with gauge settings not displaying allowable number of misses. ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
 
@@ -88,7 +88,7 @@
 
 ## v40.7.2 ([2025-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.2/)](https://github.com/cwtickle/danoniplus/archive/v40.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.2/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.2...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.7.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.2/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.2...support/v40#files_bucket)
 
 - 🛠️ Add remote target domain. ( PR [#1836](https://github.com/cwtickle/danoniplus/pull/1836) )
 
@@ -99,7 +99,7 @@
 
 ## v40.7.1 ([2025-03-24](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.1/)](https://github.com/cwtickle/danoniplus/archive/v40.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.1/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.1...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.7.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.1/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.1...support/v40#files_bucket)
 
 - 🛠️ Changed initial loading method from window.onload to checking readyState. ( PR [#1834](https://github.com/cwtickle/danoniplus/pull/1834) )
 
@@ -109,7 +109,7 @@
 
 ## v40.7.0 ([2025-03-22](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.0/)](https://github.com/cwtickle/danoniplus/archive/v40.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.0...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.7.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.7.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.0...support/v40#files_bucket)
 
 - ⭐ Implemented automatic generation of Dan-Oni chart editor ver3 format. ( PR [#1830](https://github.com/cwtickle/danoniplus/pull/1830), [#1832](https://github.com/cwtickle/danoniplus/pull/1832) )
 - ⭐ Supported for automatic generation of orderGroups for custom key definitions for Dancing☆Onigiri Editor (CW Edition compatible). ( PR [#1831](https://github.com/cwtickle/danoniplus/pull/1831) )
@@ -123,7 +123,7 @@
 
 ## v40.6.0 ([2025-03-16](https://github.com/cwtickle/danoniplus/releases/tag/v40.6.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.6.0/)](https://github.com/cwtickle/danoniplus/archive/v40.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.6.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.6.0...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.6.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.6.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.6.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.6.0...support/v40#files_bucket)
 
 - ⭐ Allow external remotes to specify custom JS, CSS, and image files conditionally. ( PR [#1828](https://github.com/cwtickle/danoniplus/pull/1828) )
 - 🛠️ Changed domains that allow external references. ( PR [#1826](https://github.com/cwtickle/danoniplus/pull/1826) )
@@ -138,7 +138,7 @@
 
 ## v40.5.4 ([2025-03-14](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.5.4/)](https://github.com/cwtickle/danoniplus/archive/v40.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.5.4/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.5.4...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.5.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.5.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.5.4/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.5.4...support/v40#files_bucket)
 
 - 🛠️ Add UNPKG as a CDN to remote targets. ( PR [#1824](https://github.com/cwtickle/danoniplus/pull/1824) )
 
@@ -148,7 +148,7 @@
 
 ## v40.5.2 ([2025-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.5.2/)](https://github.com/cwtickle/danoniplus/archive/v40.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.5.2/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.5.2...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.5.2/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.5.2...support/v40#files_bucket)
 
 - ⭐ Changed to retrieve custom image files from own server when connecting remotely. ( PR [#1821](https://github.com/cwtickle/danoniplus/pull/1821), [#1822](https://github.com/cwtickle/danoniplus/pull/1822) )
 
@@ -158,7 +158,7 @@
 
 ## v40.4.3 ([2025-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.4.3/)](https://github.com/cwtickle/danoniplus/archive/v40.4.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.4.3/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.4.3...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.4.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.4.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.4.3/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.4.3...support/v40#files_bucket)
 
 - 🛠️ Changed to refer to the common configuration file from the own server when connecting remotely. ( PR [#1817](https://github.com/cwtickle/danoniplus/pull/1817), [#1819](https://github.com/cwtickle/danoniplus/pull/1819) )
 
@@ -168,7 +168,7 @@
 
 ## v40.4.1 ([2025-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.4.1/)](https://github.com/cwtickle/danoniplus/archive/v40.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.4.1/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.4.1...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.4.1/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.4.1...support/v40#files_bucket)
 
 - 🐞 **C)** Fixed an issue that caused unnecessary file references when connecting remotely and the value is empty. ( PR [#1815](https://github.com/cwtickle/danoniplus/pull/1815) ) <- :boom: [**v38.1.0**](./Changelog-v38#v3810-2024-12-02)
 
@@ -178,7 +178,7 @@
 
 ## v40.4.0 ([2025-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.4.0/)](https://github.com/cwtickle/danoniplus/archive/v40.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.4.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.4.0...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.4.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.4.0...support/v40#files_bucket)
 
 - ⭐ Add jsDelivr as a CDN to remote targets. ( PR [#1813](https://github.com/cwtickle/danoniplus/pull/1813) )
 - ⭐ Changed so that remote files are not retrieved except for the default skin file when remote is specified. ( PR [#1813](https://github.com/cwtickle/danoniplus/pull/1813) )
@@ -189,7 +189,7 @@
 
 ## v40.3.1 ([2025-03-10](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.3.1/)](https://github.com/cwtickle/danoniplus/archive/v40.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.3.1/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.3.1...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.3.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.3.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.3.1/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.3.1...support/v40#files_bucket)
 
 - 🛠️ Reorganized processing of formatObject function, added decorations for velocity change and color change. ( PR [#1811](https://github.com/cwtickle/danoniplus/pull/1811) )
 
@@ -201,7 +201,7 @@
 
 ## v40.3.0 ([2025-03-08](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.3.0/)](https://github.com/cwtickle/danoniplus/archive/v40.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.3.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.3.0...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.3.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.3.0...support/v40#files_bucket)
 
 - ⭐ Added the ability to automatically generate custom key type definitions for editors. ( PR [#1809](https://github.com/cwtickle/danoniplus/pull/1809) )
 - ⭐ Added the ability to copy to the clipboard for objects in the Precondition screen. ( PR [#1809](https://github.com/cwtickle/danoniplus/pull/1809) )
@@ -215,7 +215,7 @@
 
 ## v40.2.0 ([2025-03-07](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.2.0/)](https://github.com/cwtickle/danoniplus/archive/v40.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.2.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.2.0...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.2.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.2.0...support/v40#files_bucket)
 
 - 🛠️ Added link to Data Management screen from precondition screen. ( PR [#1804](https://github.com/cwtickle/danoniplus/pull/1804) )
 - 🛠️ Changed to use formatObject to add color and scroll direction for values of type boolean and scrollDirX. ( PR [#1805](https://github.com/cwtickle/danoniplus/pull/1805) )
@@ -227,7 +227,7 @@
 
 ## v40.1.0 ([2025-03-02](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.1.0/)](https://github.com/cwtickle/danoniplus/archive/v40.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.1.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.1.0...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.1.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.1.0...support/v40#files_bucket)
 
 - 🛠️ Changed to always be in debug mode only for local and specific domains. ( PR [#1799](https://github.com/cwtickle/danoniplus/pull/1799), [#1800](https://github.com/cwtickle/danoniplus/pull/1800) )
 - 🛠️ Changed g_btnWaitFrame and g_btnPatterns not to be required when adding a new screen. ( PR [#1801](https://github.com/cwtickle/danoniplus/pull/1801) )
@@ -239,7 +239,7 @@
 
 ## v40.0.1 ([2025-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.0.1/)](https://github.com/cwtickle/danoniplus/archive/v40.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.0.1/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.0.1...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.0.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.0.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.0.1/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.0.1...support/v40#files_bucket)
 
 - 🐞 **B)** Fixed an issue that divMax, keyGroupOrder disappeared in automatic deletion process of g_keyObj. ( PR [#1797](https://github.com/cwtickle/danoniplus/pull/1797) ) <- :boom: [**v40.0.0**](./Changelog-v40#v4000-2025-03-01)
 
@@ -249,7 +249,7 @@
 
 ## v40.0.0 ([2025-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.0.0/)](https://github.com/cwtickle/danoniplus/archive/v40.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.0.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.0.0...support/v40#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v40.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v40.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.0.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.0.0...support/v40#files_bucket)
 
 - ⭐ Implement a screen that displays the contents of key objects for debugging purposes. ( PR [#1790](https://github.com/cwtickle/danoniplus/pull/1790), [#1794](https://github.com/cwtickle/danoniplus/pull/1794), [#1795](https://github.com/cwtickle/danoniplus/pull/1795) )
 - ⭐ Changed to allow multiple custom key type definitions. ( PR [#1788](https://github.com/cwtickle/danoniplus/pull/1788) )
