@@ -33,7 +33,7 @@
 
 ## v42.5.13 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.13))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.13/)](https://github.com/cwtickle/danoniplus/archive/v42.5.13.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.13/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.13...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.13/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.13/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.13/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.13...support/v42#files_bucket)
 
 - 🐞 **C)** Fixed an issue where specifying "speedUse=false" in the chart settings disabled both the Speed and Velocity settings within the Display options. ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v11#v1100-2019-12-14)
 
@@ -44,7 +44,7 @@
 
 ## v42.5.12 ([2026-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.12))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.12/)](https://github.com/cwtickle/danoniplus/archive/v42.5.12.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.12/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.12...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.12/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.12/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.12/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.12...support/v42#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the original name was displayed when the page name property of g_presetObj.lblRenames was unspecified. ( PR [#1975](https://github.com/cwtickle/danoniplus/pull/1975) ) <- :boom: [**v20.3.1**](./Changelog-v20#v2031-2021-02-24)
 
@@ -55,7 +55,7 @@
 
 ## v42.5.11 ([2026-02-18](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.11))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.11/)](https://github.com/cwtickle/danoniplus/archive/v42.5.11.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.11/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.11...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.11/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.11/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.11/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.11...support/v42#files_bucket)
 
 - 🐞 **C)** Fixed an issue where "undefined" was displayed when right-clicking in the Display options. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) ) <- :boom: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
 
@@ -66,7 +66,7 @@
 
 ## v42.5.10 ([2026-01-31](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.10))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.10/)](https://github.com/cwtickle/danoniplus/archive/v42.5.10.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.10/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.10...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.10/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.10/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.10/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.10...support/v42#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the Audio event listener was not removed when switching from Audio to AudioPlayer in the music selection screen. ( PR [#1946](https://github.com/cwtickle/danoniplus/pull/1946) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
@@ -77,7 +77,7 @@
 
 ## v42.5.9 ([2026-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.9))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.9/)](https://github.com/cwtickle/danoniplus/archive/v42.5.9.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.9/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.9...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.9/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.9/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.9/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.9...support/v42#files_bucket)
 
 - 🐞 **C)** Fixed an issue where background music played in the music selection screen within the data management screen. ( PR [#1944](https://github.com/cwtickle/danoniplus/pull/1944) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
@@ -88,7 +88,7 @@
 
 ## v42.5.8 ([2026-01-25](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.8))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.8/)](https://github.com/cwtickle/danoniplus/archive/v42.5.8.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.8/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.8...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.8/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.8/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.8/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.8...support/v42#files_bucket)
 
 - 🛠️ Implemented code refactoring around playback processing within the music selection screen. ( PR [#1925](https://github.com/cwtickle/danoniplus/pull/1925) )
 - 🛠️ Separate music playback variables for the music selection screen and normal use. ( PR [#1942](https://github.com/cwtickle/danoniplus/pull/1942) )
@@ -101,7 +101,7 @@
 
 ## v42.5.7 ([2026-01-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.7))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.7/)](https://github.com/cwtickle/danoniplus/archive/v42.5.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.7/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.7...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.7/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.7/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.7/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.7...support/v42#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the number of freeze arrows could not be obtained in the CopyResult of high score data. ( PR [#1939](https://github.com/cwtickle/danoniplus/pull/1939) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
 
@@ -112,7 +112,7 @@
 
 ## v42.5.6 ([2025-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.6))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.6/)](https://github.com/cwtickle/danoniplus/archive/v42.5.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.6/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.6...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.6/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.6/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.6/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.6...support/v42#files_bucket)
 
 - 🐞 **A)** Improved an issue where music playback would be out of sync by several frames depending on the environment. ( PR [#1926](https://github.com/cwtickle/danoniplus/pull/1926), [#1928](https://github.com/cwtickle/danoniplus/pull/1928) ) <- :boom: [**v2.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v270-2019-02-15)
 
@@ -123,7 +123,7 @@
 
 ## v42.5.4 ([2025-09-21](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.4/)](https://github.com/cwtickle/danoniplus/archive/v42.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.4/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.4...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.4/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.4...support/v42#files_bucket)
 
 - 🛠️ Added the StepArea setting value to g_lblNameObj. ( PR [#1918](https://github.com/cwtickle/danoniplus/pull/1918) )
 
@@ -136,7 +136,7 @@
 
 ## v42.5.3 ([2025-08-31](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.3/)](https://github.com/cwtickle/danoniplus/archive/v42.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.3/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.3...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.3/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.3...support/v42#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the value of the fourth element in musicTitle was reflected when no musicNo was specified. ( PR [#1907](https://github.com/cwtickle/danoniplus/pull/1907) ) <- :boom: [**v41.3.2**](./Changelog-v41#v4132-2025-05-15)
 - 🐞 **C)** Fixed an issue where the value of the fourth element of musicTitle might be ignored when scoreId=X was specified in the URL during normal mode. ( PR [#1907](https://github.com/cwtickle/danoniplus/pull/1907) ) <- :boom: [**v41.3.2**](./Changelog-v41#v4132-2025-05-15)
@@ -147,7 +147,7 @@
 
 ## v42.5.2 ([2025-08-27](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.2/)](https://github.com/cwtickle/danoniplus/archive/v42.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.2...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.2...support/v42#files_bucket)
 
 - 🐞 **C)** Fixed an issue where reverting to the previous color could occur when overall color changes and individual color changes alternate within a short span. ( PR [#1905](https://github.com/cwtickle/danoniplus/pull/1905), Issue [#1904](https://github.com/cwtickle/danoniplus/pull/1904) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
@@ -157,7 +157,7 @@
 
 ## v42.5.1 ([2025-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.1/)](https://github.com/cwtickle/danoniplus/archive/v42.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.1...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.1...support/v42#files_bucket)
 
 - 🐞 **B)** Fixed an issue where color changes would occur at unintended times when the initial color was included in individual color changes (temporary fix). ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
@@ -167,7 +167,7 @@
 
 ## v42.5.0 ([2025-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.0/)](https://github.com/cwtickle/danoniplus/archive/v42.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.0...support/v42#files_bucket)
 
 - ⭐ Changed so that the initial color can be defined from the split file side when the chart number is fixed. ( PR [#1900](https://github.com/cwtickle/danoniplus/pull/1900) )
 
@@ -177,7 +177,7 @@
 
 ## v42.4.0 ([2025-08-21](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.4.0/)](https://github.com/cwtickle/danoniplus/archive/v42.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.4.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.4.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.4.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.4.0...support/v42#files_bucket)
 
 - ⭐ Implemented initial color settings (setColor1/frzColor1) that apply only to the first page. ( PR [#1897](https://github.com/cwtickle/danoniplus/pull/1897) )
 - 🛠️ Refactoring the source code. ( PR [#1896](https://github.com/cwtickle/danoniplus/pull/1896), [#1897](https://github.com/cwtickle/danoniplus/pull/1897) )
@@ -189,7 +189,7 @@
 
 ## v42.3.1 ([2025-06-28](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.3.1/)](https://github.com/cwtickle/danoniplus/archive/v42.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.1...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.3.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.3.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.1...support/v42#files_bucket)
 
 - 🛠️ Changed to consider layers that have the same scrolling on different layers as the same for some options. ( PR [#1894](https://github.com/cwtickle/danoniplus/pull/1894) )
 
@@ -199,7 +199,7 @@
 
 ## v42.3.0 ([2025-06-26](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.3.0/)](https://github.com/cwtickle/danoniplus/archive/v42.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.0...support/v42#files_bucket)
 
 - ⭐ Supported multi-layers in the StepArea settings. ( PR [#1892](https://github.com/cwtickle/danoniplus/pull/1892) )
 - ⭐ Supported the transition specification for both scroll reversal and layer shift. ( PR [#1892](https://github.com/cwtickle/danoniplus/pull/1892) )
@@ -212,7 +212,7 @@
 
 ## v42.2.4 ([2025-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.4/)](https://github.com/cwtickle/danoniplus/archive/v42.2.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.4/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.4...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.4/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.4...support/v42#files_bucket)
 
 - 🐞 **B)** Fixed an issue where arrow layer groups defined by custom key types were not working. ( PR [#1890](https://github.com/cwtickle/danoniplus/pull/1890) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
 
@@ -224,7 +224,7 @@
 
 ## v42.2.3 ([2025-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.3/)](https://github.com/cwtickle/danoniplus/archive/v42.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.3/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.3...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.3/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.3...support/v42#files_bucket)
 
 - 🛠️ Changed to allow coexistence of comments for individual music and the work as a whole. ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) )
 - 🐞 **C)** Fixed an issue where only a button was displayed when comments for the entire work were enabled in music selection mode. ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
@@ -237,7 +237,7 @@
 
 ## v42.2.2 ([2025-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.2/)](https://github.com/cwtickle/danoniplus/archive/v42.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.2...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.2...support/v42#files_bucket)
 
 - 🐞 **A)** Fixed an issue where the music would remain playing when moving the cursor during the song fade-out on the music selection screen. ( PR [#1886](https://github.com/cwtickle/danoniplus/pull/1886) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
@@ -247,7 +247,7 @@
 
 ## v42.2.1 ([2025-06-17](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.1/)](https://github.com/cwtickle/danoniplus/archive/v42.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.1...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.1...support/v42#files_bucket)
 
 - 🛠️ Changed the default minimum width of 9key series to the original required width length. ( PR [#1883](https://github.com/cwtickle/danoniplus/pull/1883) )
 - 🛠️ Removed unused object properties. ( PR [#1884](https://github.com/cwtickle/danoniplus/pull/1884) )
@@ -258,7 +258,7 @@
 
 ## v42.2.0 ([2025-06-15](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.0/)](https://github.com/cwtickle/danoniplus/archive/v42.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.0...support/v42#files_bucket)
 
 - 🛠️ Changed calculation method of minimum width by keymode. ( PR [#1880](https://github.com/cwtickle/danoniplus/pull/1880), [#1881](https://github.com/cwtickle/danoniplus/pull/1881) )
 - 🛠️ Created objects for pictogram management. ( PR [#1879](https://github.com/cwtickle/danoniplus/pull/1879) )
@@ -269,7 +269,7 @@
 
 ## v42.1.2 ([2025-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.2/)](https://github.com/cwtickle/danoniplus/archive/v42.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.2...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.1.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.2...support/v42#files_bucket)
 
 - 🛠️ Improved to not display pictograms directly on the source code. ( PR [#1877](https://github.com/cwtickle/danoniplus/pull/1877) )
 - 🛠️ Change to use Canvas elements that are created only for confirmation. ( PR [#1877](https://github.com/cwtickle/danoniplus/pull/1877) )
@@ -280,7 +280,7 @@
 
 ## v42.1.1 ([2025-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.1/)](https://github.com/cwtickle/danoniplus/archive/v42.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.1...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.1...support/v42#files_bucket)
 
 - 🛠️ Unified music data loading path specifications with other file methods. ( PR [#1875](https://github.com/cwtickle/danoniplus/pull/1875) )
 
@@ -290,7 +290,7 @@
 
 ## v42.1.0 ([2025-06-07](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.0/)](https://github.com/cwtickle/danoniplus/archive/v42.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.0...support/v42#files_bucket)
 
 - ⭐ Supports specifying the root path of js files. ( PR [#1873](https://github.com/cwtickle/danoniplus/pull/1873) )
 
@@ -300,7 +300,7 @@
 
 ## v42.0.0 ([2025-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.0.0/)](https://github.com/cwtickle/danoniplus/archive/v42.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.0.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.0.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.0.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.0.0...support/v42#files_bucket)
 
 - ⭐ Added 9h, 9d, 11j, 12ikey to default keymodes. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868), [#1869](https://github.com/cwtickle/danoniplus/pull/1869), [#1870](https://github.com/cwtickle/danoniplus/pull/1870) ) 
 - ⭐ Added 11ikey as another keymode for 11key and 11Lkey. ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) 
