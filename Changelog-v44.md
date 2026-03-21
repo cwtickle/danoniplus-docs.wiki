@@ -30,7 +30,7 @@
 
 ## v44.5.11 ([2026-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.11))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.11/)](https://github.com/cwtickle/danoniplus/archive/v44.5.11.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.11/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.11...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.11/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.11/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.11/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.11...support/v44#files_bucket)
 
 - 🛠️ Partial changes to the method for swapping groups in the Swapping settings. ( PR [#2022](https://github.com/cwtickle/danoniplus/pull/2022) )
 - 🐞 **C)** Fixed an issue where the display became distorted when configuring certain settings in the StepArea under Swapping settings. ( PR [#2027](https://github.com/cwtickle/danoniplus/pull/2027) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
@@ -42,7 +42,7 @@
 
 ## v44.5.10 ([2026-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.10))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.10/)](https://github.com/cwtickle/danoniplus/archive/v44.5.10.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.10/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.10...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.10/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.10/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.10/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.10...support/v44#files_bucket)
 
 - 🐞 **C)** Corrected an error in the description of the "Accuracy" in the Gauge settings. ( PR [#2019](https://github.com/cwtickle/danoniplus/pull/2019) ) <- :boom: [**v44.3.0**](./Changelog-v44#v4430-2026-02-20)
 
@@ -53,7 +53,7 @@
 
 ## v44.5.9 ([2026-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.9))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.9/)](https://github.com/cwtickle/danoniplus/archive/v44.5.9.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.9/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.9...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.9/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.9/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.9/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.9...support/v44#files_bucket)
 
 - 🐞 **C)** Fixed an issue where CopyResult in the high score display would retrieve the previous Excessive value. ( PR [#2014](https://github.com/cwtickle/danoniplus/pull/2014) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
 
@@ -64,7 +64,7 @@
 
 ## v44.5.8 ([2026-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.8))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.8/)](https://github.com/cwtickle/danoniplus/archive/v44.5.8.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.8/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.8...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.8/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.8/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.8/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.8...support/v44#files_bucket)
 
 - 🐞 **C)** Fixed an issue where settings reset when switching sheet music were not reflected in the settings summary display. ( PR [#2005](https://github.com/cwtickle/danoniplus/pull/2005) ) <- :boom: [**v44.5.0**](./Changelog-v44#v4450-2026-02-23)
 
@@ -75,7 +75,7 @@
 
 ## v44.5.7 ([2026-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.7))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.7/)](https://github.com/cwtickle/danoniplus/archive/v44.5.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.7/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.7...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.7/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.7/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.7/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.7...support/v44#files_bucket)
 
 - 🛠️ Added patterns where the right Shift key was not supported by shortcut keys. ( PR [#1997](https://github.com/cwtickle/danoniplus/pull/1997) )
 - 🐞 **C)** Fixed an error in the status condition expression for FrzReturn within judgeRecovery. ( PR [#1996](https://github.com/cwtickle/danoniplus/pull/1996) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
@@ -87,7 +87,7 @@
 
 ## v44.5.6 ([2026-02-28](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.6))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.6/)](https://github.com/cwtickle/danoniplus/archive/v44.5.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.6/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.6...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.6/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.6/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.6/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.6...support/v44#files_bucket)
 
 - 🛠️ Expanded the adjustment range from ±30 frames to ±90 frames. ( PR [#1987](https://github.com/cwtickle/danoniplus/pull/1987) )
 
@@ -98,7 +98,7 @@
 
 ## v44.5.5 ([2026-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.5/)](https://github.com/cwtickle/danoniplus/archive/v44.5.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.5/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.5...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.5/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.5/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.5/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.5...support/v44#files_bucket)
 
 - 🐞 **C)** Corrected an error in the definition of the getTransform function. ( PR [#1979](https://github.com/cwtickle/danoniplus/pull/1979) ) <- :boom: [**v39.4.0**](./Changelog-v39#v3940-2025-02-10)
 
@@ -108,7 +108,7 @@
 
 ## v44.5.4 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.4/)](https://github.com/cwtickle/danoniplus/archive/v44.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.4/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.4...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.4/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.4...support/v44#files_bucket)
 
 - 🐞 **C)** Fixed an issue where specifying "speedUse=false" in the chart settings disabled both the Speed and Velocity settings within the Display options. ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v11#v1100-2019-12-14)
 
@@ -120,7 +120,7 @@
 
 ## v44.5.3 ([2026-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.3/)](https://github.com/cwtickle/danoniplus/archive/v44.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.3/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.3...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.3/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.3...support/v44#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the original name was displayed when the page name property of g_presetObj.lblRenames was unspecified. ( PR [#1975](https://github.com/cwtickle/danoniplus/pull/1975) ) <- :boom: [**v20.3.1**](./Changelog-v20#v2031-2021-02-24)
 
@@ -130,7 +130,7 @@
 
 ## v44.5.2 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.2/)](https://github.com/cwtickle/danoniplus/archive/v44.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.2/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.2...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.2/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.2...support/v44#files_bucket)
 
 - 🛠️ Adjusted the layout of the settings summary display and changed it to an element that can be dragged vertically. ( PR [#1973](https://github.com/cwtickle/danoniplus/pull/1973) )
 - 🛠️ Add key pattern to settings summary display. ( PR [#1971](https://github.com/cwtickle/danoniplus/pull/1971) )
@@ -141,7 +141,7 @@
 
 ## v44.5.1 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.1/)](https://github.com/cwtickle/danoniplus/archive/v44.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.1...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.1...support/v44#files_bucket)
 
 - 🛠️ Automatically turn off the summary display of settings when viewing the chart details screen. ( PR [#1969](https://github.com/cwtickle/danoniplus/pull/1969) )
 - 🐞 **C)** Fixed an issue where the summary of settings was not visible against a light background. ( PR [#1969](https://github.com/cwtickle/danoniplus/pull/1969) ) <- :boom: [**v44.5.0**](./Changelog-v44#v4450-2026-02-23)
@@ -153,7 +153,7 @@
 
 ## v44.5.0 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.0/)](https://github.com/cwtickle/danoniplus/archive/v44.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.0...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.0...support/v44#files_bucket)
 
 - ⭐ Added a feature to view a summary of the settings. ( PR [#1966](https://github.com/cwtickle/danoniplus/pull/1966) )
 - 🛠️ For Hidden+, Sudden+, and Hid&Sud+, the filter position will now be reflected on the results screen only when the filter is locked. ( PR [#1965](https://github.com/cwtickle/danoniplus/pull/1965) )
@@ -169,7 +169,7 @@
 
 ## v44.4.1 ([2026-02-21](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.4.1/)](https://github.com/cwtickle/danoniplus/archive/v44.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.1...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.1...support/v44#files_bucket)
 
 - 🛠️ Changed the Appearance filter bar position setting to relative specification method. ( PR [#1962](https://github.com/cwtickle/danoniplus/pull/1962) )
 
@@ -179,7 +179,7 @@
 
 ## v44.4.0 ([2026-02-21](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.4.0/)](https://github.com/cwtickle/danoniplus/archive/v44.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.0...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.0...support/v44#files_bucket)
 
 - ⭐ When switching the filter bar for Appearance with multiple hierarchical groups, ensure the filter position remains unchanged. ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
 - ⭐ When scrolling is only available in one direction, the filter bar will no longer be displayed unnecessarily. ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
@@ -194,7 +194,7 @@
 
 ## v44.3.0 ([2026-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v44.3.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.3.0/)](https://github.com/cwtickle/danoniplus/archive/v44.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.3.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.3.0...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.3.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.3.0...support/v44#files_bucket)
 
 - ⭐ When applying the FrzReturn setting, change to add depth to the rotation. ( PR [#1957](https://github.com/cwtickle/danoniplus/pull/1957) )
 - 🛠️ Modify the allowable error count in gauge settings to fit within the table. ( PR [#1956](https://github.com/cwtickle/danoniplus/pull/1956) )
@@ -208,7 +208,7 @@
 
 ## v44.2.0 ([2026-02-18](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.2.0/)](https://github.com/cwtickle/danoniplus/archive/v44.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.2.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.2.0...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.2.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.2.0...support/v44#files_bucket)
 
 - ⭐ Added an option to adjust the intensity of velocity changes in the Display Velocity settings. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
 - 🛠️ Display options support displaying items other than the ON/OFF status on the results screen. ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
@@ -224,7 +224,7 @@
 
 ## v44.1.1 ([2026-02-15](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.1.1/)](https://github.com/cwtickle/danoniplus/archive/v44.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.1...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.1...support/v44#files_bucket)
 
 - 🛠️ Added color groups to swap the colors of the lower row for 12key, 14key, and 8key (lower row 12key) layouts. ( PR [#1952](https://github.com/cwtickle/danoniplus/pull/1952) )
 
@@ -236,7 +236,7 @@
 
 ## v44.1.0 ([2026-02-08](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.1.0/)](https://github.com/cwtickle/danoniplus/archive/v44.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.0...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.0...support/v44#files_bucket)
 
 - ⭐ Added key type patterns where the step zone positions align horizontally in 11key and 13key layouts. ( PR [#1950](https://github.com/cwtickle/danoniplus/pull/1950) )
 
@@ -248,7 +248,7 @@
 
 ## v44.0.0 ([2026-02-07](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.0.0/)](https://github.com/cwtickle/danoniplus/archive/v44.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.0.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.0.0...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.0.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.0.0...support/v44#files_bucket)
 
 - ⭐ Added setting to extend arrow drawing time. ( PR [#1948](https://github.com/cwtickle/danoniplus/pull/1948) )
 - ⭐ Modified Compress and Fountain specifications in Motion settings; added Magnet option. ( PR [#1948](https://github.com/cwtickle/danoniplus/pull/1948) )
