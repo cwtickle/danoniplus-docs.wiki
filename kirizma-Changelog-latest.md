@@ -7,17 +7,17 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | kstyle.js           | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.3.2/kstyle.js)           | **v2.3.2**   |
-| /css      | kstyle.css          | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.0.0/kstyle.css)          | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
-| /img/kirizma | arrowShadow.svg   | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v2.0.0/arrowShadow.svg)    | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
+| /js       | kstyle.js           | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.3.2/kstyle.js)           | **v2.3.2**   |
+| /css      | kstyle.css          | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.0.0/kstyle.css)          | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
+| /img/kirizma | arrowShadow.svg   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.0.0/arrowShadow.svg)    | [v2.0.0](./kirizma-Changelog-latest#v200-2025-02-02) |
 
 <details>
 <summary>Changed file list before v1</summary>
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js/lib | danoni_localBinary.js | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/danoni_localBinary.js) | [v1.5.1](./kirizma-Changelog-v1#v151-2023-01-11) |
-| /img/kirizma | c.svg<br>aaShadow.svg   | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.4.1/img.zip)       | [v1.4.1](./kirizma-Changelog-v1#v141-2023-01-10) |
+| /js/lib | danoni_localBinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v1.5.1/danoni_localBinary.js) | [v1.5.1](./kirizma-Changelog-v1#v151-2023-01-11) |
+| /img/kirizma | c.svg<br>aaShadow.svg   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v1.4.1/img.zip)       | [v1.4.1](./kirizma-Changelog-v1#v141-2023-01-10) |
 
 </details>
 
