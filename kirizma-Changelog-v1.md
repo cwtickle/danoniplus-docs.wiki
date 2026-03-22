@@ -17,7 +17,7 @@
 
 ## v1.5.1 ([2023-01-11](https://github.com/cwtickle/kirizma-cw/releases/tag/v1.5.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v1.5.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v1.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v1.5.1/support/v1?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v1.5.1...support/v1#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v1.5.1/)](https://github.com/cwtickle/kirizma-cw/archive/v1.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v1.5.1/support/v1?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v1.5.1...support/v1#files_bucket)
 
 - ⭐ Implemented Freeze Arrow ( PR [#1](https://github.com/cwtickle/kirizma-cw/pull/1), [#3](https://github.com/cwtickle/kirizma-cw/pull/3) )
 - 🛠️ Added local binary data for local play. ( PR [#2](https://github.com/cwtickle/kirizma-cw/pull/2) )
@@ -28,7 +28,7 @@
 
 ## v1.4.1 ([2023-01-10](https://github.com/cwtickle/kirizma-cw/releases/tag/v1.4.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v1.4.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v1.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v1.4.1/support/v1?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v1.4.1...support/v1#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v1.4.1/)](https://github.com/cwtickle/kirizma-cw/archive/v1.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v1.4.1/support/v1?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v1.4.1...support/v1#files_bucket)
 
 - ⭐ Supports Freeze Arrow (spacebar only).
 - ⭐ Supports Romanized mode (using numbers) and Kana mode (using a combination of numbers and letters)
