@@ -26,7 +26,7 @@
 
 ## v2.3.2 ([2026-03-15](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.3.2))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.3.2/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.2...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.3.2/)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.2...release#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the text in Kirizma was misaligned with the arrow when using effects in version 45 or later of the main application. ( PR [#15](https://github.com/cwtickle/kirizma-cw/pull/15) ) <- :boom: [**v2.3.0**](./kirizma-Changelog-latest#v230-2026-02-26)
 
@@ -36,7 +36,7 @@
 
 ## v2.3.1 ([2026-03-14](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.3.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.3.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.1...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.3.1/)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.1...release#files_bucket)
 
 - 🐞 **C)** Fixed an issue in version 45 (danoniplus) and later where the filter bar position would shift when adjusting the position for Kirizma in the StepArea settings. ( PR [#14](https://github.com/cwtickle/kirizma-cw/pull/14) ) <- :boom: [**v2.3.0**](./kirizma-Changelog-latest#v230-2026-02-26)
 
@@ -46,7 +46,7 @@
 
 ## v2.3.0 ([2026-02-26](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.3.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.3.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.0...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.3.0/)](https://github.com/cwtickle/kirizma-cw/archive/v2.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.3.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.3.0...release#files_bucket)
 
 - 🛠️ Compatible with v45 (danoniplus). ( PR [#13](https://github.com/cwtickle/kirizma-cw/pull/13) )
 
@@ -56,7 +56,7 @@
 
 ## v2.2.4 ([2026-02-21](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.4))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.4/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.4/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.4...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.2.4/)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.4/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.4...release#files_bucket)
 
 - 🛠️ Supports for 31k and 51k in the Appearance filter bar. ( PR [#12](https://github.com/cwtickle/kirizma-cw/pull/12) )
 
@@ -66,7 +66,7 @@
 
 ## v2.2.3 ([2026-02-09](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.3))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.3/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.3/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.3...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.2.3/)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.3/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.3...release#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the screen would display incorrectly when playing in SideScroll or R-SideScroll modes, caused by a specification change in the v43.5.0 (danoniplus). ( PR [#11](https://github.com/cwtickle/kirizma-cw/pull/11) ) <- :boom: [**v2.2.0**](./kirizma-Changelog-latest#v220-2025-02-09)
 
@@ -76,7 +76,7 @@
 
 ## v2.2.2 ([2025-09-21](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.2))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.2/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.2...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.2.2/)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.2...release#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the relative positioning of the Dancing Onigiri section was partially insufficient. ( PR [#10](https://github.com/cwtickle/kirizma-cw/pull/10) ) <- :boom: [**v2.2.0**](./kirizma-Changelog-latest#v220-2025-02-09)
 
@@ -86,7 +86,7 @@
 
 ## v2.2.1 ([2025-09-08](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.1...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.2.1/)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.1...release#files_bucket)
 
 - 🐞 **C)** Fixed a keymode definition error involving numbers. ( PR [#9](https://github.com/cwtickle/kirizma-cw/pull/9) ) <- :boom: [**v2.0.0**](./kirizma-Changelog-latest#v200-2025-02-02)
 
@@ -96,7 +96,7 @@
 
 ## v2.2.0 ([2025-02-09](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.2.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.2.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.0...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.2.0/)](https://github.com/cwtickle/kirizma-cw/archive/v2.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.2.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.2.0...release#files_bucket)
 
 - ⭐ Supports for new functions in version 39.3 (danoniplus); added special handling for StepArea. ( PR [#8](https://github.com/cwtickle/kirizma-cw/pull/8) )
 
@@ -106,7 +106,7 @@
 
 ## v2.1.2 ([2025-02-08](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.2))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.2/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.2...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.1.2/)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.2...release#files_bucket)
 
 - 🛠️ Modified so that the process continues even if the `addTransform` function is undefined. ( PR [#7](https://github.com/cwtickle/kirizma-cw/pull/7) )
 
@@ -116,7 +116,7 @@
 
 ## v2.1.1 ([2025-02-06](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.1/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.1...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.1.1/)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.1/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.1...release#files_bucket)
 
 - 🛠️ Applied the addTransform function ( PR [#6](https://github.com/cwtickle/kirizma-cw/pull/6) )
 - 🛠️ Implementing a shortcut for the Character Convert button. ( PR [#6](https://github.com/cwtickle/kirizma-cw/pull/6) )
@@ -127,7 +127,7 @@
 
 ## v2.1.0 ([2025-02-03](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.1.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.1.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.0...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.1.0/)](https://github.com/cwtickle/kirizma-cw/archive/v2.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.1.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.1.0...release#files_bucket)
 
 - 🛠️ Discontinuation of ArrowEffect in Kirizma and Removal of Restrictions on Effect Features. ( PR [#5](https://github.com/cwtickle/kirizma-cw/pull/5) )
 
@@ -137,7 +137,7 @@
 
 ## v2.0.0 ([2025-02-02](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/kirizma-cw/v2.0.0/total)](https://github.com/cwtickle/kirizma-cw/archive/v2.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.0.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.0.0...release#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v2.0.0/)](https://github.com/cwtickle/kirizma-cw/archive/v2.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v2.0.0/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v2.0.0...release#files_bucket)
 
 - ⭐ Compatible with v45 (danoniplus). ( PR [#4](https://github.com/cwtickle/kirizma-cw/pull/4) )
 - ⭐ Return of the Dancing Onigiri bonus mode; removal of hitbox restrictions. ( PR [#4](https://github.com/cwtickle/kirizma-cw/pull/4) )
