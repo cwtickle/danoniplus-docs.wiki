@@ -7,10 +7,10 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | kstyle.js           | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/kstyle.js)           | **v1.5.1**   |
-| /css      | kstyle.css          | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/kstyle.css)          | **v1.5.1**   |
-| /js/lib | danoni_localBinary.js | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.5.1/danoni_localBinary.js) | **v1.5.1** |
-| /img/kirizma | c.svg<br>aaShadow.svg   | [📥](https://github.com/cwtickle/kirizma-cw/releases/download/v1.4.1/img.zip)       | [v1.4.1](./kirizma-Changelog-v1#v141-2023-01-10) |
+| /js       | kstyle.js           | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v1.5.1/kstyle.js)           | **v1.5.1**   |
+| /css      | kstyle.css          | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v1.5.1/kstyle.css)          | **v1.5.1**   |
+| /js/lib | danoni_localBinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v1.5.1/danoni_localBinary.js) | **v1.5.1** |
+| /img/kirizma | c.svg<br>aaShadow.svg   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v1.4.1/img.zip)       | [v1.4.1](./kirizma-Changelog-v1#v141-2023-01-10) |
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ kstyle.js / 🔴 kstyle.css )
