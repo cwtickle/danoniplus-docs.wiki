@@ -6,8 +6,7 @@
 
 ## Preparation
 - DancingOnigiri "CW Edition" Source  
-([Releases](https://github.com/cwtickle/danoniplus/releases) or [Changelog](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) in Github, or download from `git clone`)
-  - When downloading from "Releases", press "download@version" icon or "Source code (zip)" to download a complete set.
+[![Download](https://dl-danoniplus.qu7-52m.workers.dev/dl-button/danoniplus/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/latest/archive.zip)
 - DancingOnigiri Editor　* Download either
   - [DancingOnigiri Editor (for "CW Edition")](https://superkuppabros.github.io/danoni-editor/#/)
   - [Kibuntenkan ni RPG](https://www.kt-rpg.sakura.ne.jp/) (FUJI's Editor)  
