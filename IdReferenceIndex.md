@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v46.0.0**](./Changelog-latest#4600-2026-03-12)
+- Base Version: [**v46.3.0**](./Changelog-latest#4630-2026-03-25)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -631,6 +631,8 @@
   - lifeBackObj - Life Gauge Background Objects
   - lifeBar - Life Gauge Body
   - lifeBorderObj - Life gauge quota display location
+  - lifeBackFrzObj - Life background for FrzReturn. Created only when FrzReturn is enabled.
+  - lifeBarFrz - The main body of the FrzReturn. Created only when FrzReturn is active.
 - judgeSprite
   - wordSprite - Lyrics display area
     - lblword*N*
