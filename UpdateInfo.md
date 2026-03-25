@@ -13,10 +13,11 @@
 - Added advanced settings to the Camouflage settings. 
 - Changed the behavior so that the step zones being swapped are highlighted when Swapping is enabled.
 - Add "Mirror+" to the Swapping settings.
+- Added a gauge to visualize the timing of rotation triggered by the arrow keys when configuring FrzReturn.
 
 ### 💡 Feature Updates
 
-- [v46.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0) / [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
+- [v46.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.3.0) / [v46.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0) / [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
 
 ### 📔 Documentation
 
