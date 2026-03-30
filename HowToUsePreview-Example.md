@@ -2,7 +2,7 @@
 
 [^ Back to How to use "Dancing☆Onigiri Preview"](./HowToUsePreview)
 
-# How to Use the Preview Site (Example)
+# Creating chart Using the Preview Site
 
 - This is an example using [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/).
 - You are free to arrange and modify the charts and music published here for non-commercial use.
