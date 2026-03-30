@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.0/danoni_main.js)      | **v46.5.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.0/danoni_constants.js) | **v46.5.0**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.1/danoni_main.js)      | **v46.5.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.1/danoni_constants.js) | **v46.5.1**  |
 
 <details>
 <summary>Changed file list before v45</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v46.5.1 ([2026-03-30](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.5.1...master#files_bucket)
+
+- 🛠️ Changed so that the Escape key can be assigned as a shortcut key during gameplay in the key configuration screen. ( PR [#2040](https://github.com/cwtickle/danoniplus/pull/2040) )
+- 🛠️ Added a simple check to ensure that the keys assigned to the title screen key and retry key do not conflict with the keys used during gameplay. ( PR [#2042](https://github.com/cwtickle/danoniplus/pull/2042) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.5.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.5.0...v46.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.5.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.5.1/js/lib/danoni_constants.js)
 
 ## v46.5.0 ([2026-03-29](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.0))
 
