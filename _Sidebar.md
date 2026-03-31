@@ -23,6 +23,7 @@
 * [Defect information for unsupported versions](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
 * [Security Policy](SecurityPolicy) [:pencil:](SecurityPolicy/_edit) 
 * [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
+* [Structure of Release Information](AboutReleaseInfo) [:pencil:](AboutReleaseInfo/_edit)
 
 ## Specification (for creators)
 * [Chart settings specification](dos_header) [:pencil:](dos_header/_edit)
