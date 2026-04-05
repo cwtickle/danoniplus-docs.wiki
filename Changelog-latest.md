@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.5.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.5.3...master#files_bucket)
 
-- 🛠️ Modified the code for loading ColorType data stored in local storage ( PR [#2047](https://github.com/cwtickle/danoniplus/pull/2047) )
+- 🛠️ Modified the code for loading ColorType data stored in local storage. ( PR [#2047](https://github.com/cwtickle/danoniplus/pull/2047) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.5.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.5.2...v46.5.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.5.3)
