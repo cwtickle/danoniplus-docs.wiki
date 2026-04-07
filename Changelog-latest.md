@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.3/danoni_main.js)      | **v46.5.3**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.5.2/danoni_constants.js) | [v46.5.2](./Changelog-latest#v4652-2026-03-31)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.6.0/danoni_main.js)      | **v46.6.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.6.0/danoni_constants.js) | **v46.6.0**  |
 
 <details>
 <summary>Changed file list before v45</summary>
@@ -27,6 +27,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v46.6.0 ([2026-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v46.6.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.6.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.6.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.6.0...master#files_bucket)
+
+- ⭐ Added chart information above the music-specific comments on the song selection screen. ( PR [#2052](https://github.com/cwtickle/danoniplus/pull/2052) )
+- ⭐ Added a difficulty-based color-coding feature to the music selection screen. ( PR [#2052](https://github.com/cwtickle/danoniplus/pull/2052) )
+- ⭐ Added a custom link feature for each song on the music selection screen. ( PR [#2052](https://github.com/cwtickle/danoniplus/pull/2052) )
+- 🛠️ Added a BGM usage flag to the song selection screen and set the default BGM setting to OFF. ( PR [#2051](https://github.com/cwtickle/danoniplus/pull/2051) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.6.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.5.3...v46.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.6.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.6.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.6.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.6.0/js/lib/danoni_constants.js)
 
 ## v46.5.3 ([2026-04-05](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.3))
 
