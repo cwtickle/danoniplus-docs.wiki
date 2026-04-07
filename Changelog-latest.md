@@ -35,7 +35,7 @@
 - ⭐ Added chart information above the music-specific comments on the song selection screen. ( PR [#2052](https://github.com/cwtickle/danoniplus/pull/2052) )
 - ⭐ Added a difficulty-based color-coding feature to the music selection screen. ( PR [#2052](https://github.com/cwtickle/danoniplus/pull/2052) )
 - ⭐ Added a custom link feature for each song on the music selection screen. ( PR [#2052](https://github.com/cwtickle/danoniplus/pull/2052) )
-- 🛠️ Added a BGM usage flag to the song selection screen and set the default BGM setting to OFF. ( PR [#2051](https://github.com/cwtickle/danoniplus/pull/2051) )
+- 🛠️ Added a BGM usage flag to the music selection screen and set the default BGM setting to OFF. ( PR [#2051](https://github.com/cwtickle/danoniplus/pull/2051) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.6.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.5.3...v46.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.6.0)
