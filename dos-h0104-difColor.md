@@ -21,6 +21,20 @@ In the example above, the default color applies for difficulty levels less than 
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/66cf48e4-b0f7-4f0e-8540-dfe5690ee3e1" />
 
+### Additional remark
+- The settings configured here are stored internally in `g_headerObj.difColorList` and saved in the format shown below.
+- You can use this data in custom JavaScript to apply colors to other screens.
+```javascript
+g_headerObj.difColorList = [
+    {threshold: 5, color: ``},
+    {threshold: 10, color: `#9999ff`},
+    {threshold: 15, color: `#ff9999`},
+    {threshold: 20, color: `#ffff00`},
+    {threshold: 25, color: `#cc99ff`},
+    {threshold: Infinity, color: ``},
+];
+```
+
 ### Related pages
 - [**difData**](./dos-h0002-difData) [:pencil:](./dos-h0002-difData/_edit) Chart information 
 
