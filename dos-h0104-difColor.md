@@ -17,7 +17,7 @@ Each set is separated by commas and specified as a pair of threshold difficulty 
 If you omit the color code, a color matching the background will be automatically applied (default value).  
 
 The threshold value indicates "less than."  
-In the example above, the default color applies for difficulty levels less than 5, “#9999ff” for difficulty levels less than 10, and “#ff9999” for difficulty levels less than 15.
+In the example above, the default color applies for difficulty levels less than 5, "#9999ff" for difficulty levels less than 10, and "#ff9999" for difficulty levels less than 15.
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/66cf48e4-b0f7-4f0e-8540-dfe5690ee3e1" />
 
