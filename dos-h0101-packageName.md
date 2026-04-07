@@ -10,10 +10,12 @@
 ### Usage
 ```
 |packageName=Package Name|
+|packageName=Package Name,ON|  // Enable audio playback during music selection mode (ver. 46.6.0 and later)
 ```
 ### Overview
 Set the name of the work if it is to be used as a package (selection) consisting of multiple pieces of music, rather than a single piece.
-Setting this item will automatically treat the work as a music selection mode.
+Setting this item will automatically treat the work as a music selection mode.  
+Also, starting with version 46.6.0, audio playback does not occur by default in song selection mode; therefore, if you want to enable it, you must add ",ON" at the end.
 
 #### Music selection mode overview 
 - After the splash screen shown below is displayed, the mode changes to the music selection mode on the right.
@@ -37,6 +39,7 @@ If you want to go back to the original mode, click the link in the message.
 
 |Version|Change details|
 |----|----|
+|[v46.6.0](./Changelog-latest#v4660-2026-04-07)|- Implemented background music feature.|
 |[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- initial implementation|
 
 | [<- difData](./dos-h0002-difData) | **packageName** | [dosNo ->](./dos-h0098-dosNo) |
