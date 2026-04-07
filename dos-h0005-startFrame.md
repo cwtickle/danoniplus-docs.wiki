@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Play time control & music position adjustment](dos_header#-play-time-control--music-position-adjustment)
 
-| [<- dummyId](dos-h0042-dummyId) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
+| [<- difCustomLink](dos-h0105-difCustomLink) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
 
 ## startFrame
 - Number of frames to start playing (by chart)
@@ -39,4 +39,4 @@ The pseudo-timer notation (`min:sec.difference frames`) is supported.
 |[v3.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.0)|- Changed so that startFrame can be set for each chart separated by "$".|
 |[v1.0.0<br>(v0.42.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
-| [<- dummyId](dos-h0042-dummyId) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
+| [<- difCustomLink](dos-h0105-difCustomLink) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
