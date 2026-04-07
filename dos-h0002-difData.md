@@ -16,6 +16,10 @@
 11W,Hard::tickle,3.5,70,2,7
 11W,Extra::ティックル,3.5,70,2,7
 |
+|difData=
+14,Normal::ティックル::9,3.5,70,2,10$14,Hard::tickle::17,3.5,70,2,14
+9A,Hard::::7,3.5,70,2,10
+|
 ```
 
 ### Overview
@@ -27,7 +31,7 @@ The comma delimiters are as follows.
 |Items|Example|Description|Default Setting|
 |----|----|----|----|
 |1|11W|Specifies the key type in the target chart.|7|
-|2|Normal|Specify the name of the target chart. If you put the creator's name after two colons, the creator's name will be displayed in the result copy and other pages (the creator's name is optional).|Normal|
+|2|Normal|Specify the name of the target chart. If you put the creator's name after two colons, the creator's name will be displayed in the result copy and other pages (the creator's name is optional).<br>On the music selection screen, if you enter two colons followed by the difficulty level, it will be displayed on the screen.|Normal|
 |3|3.5|Specifies the initial speed of the target chart.|3.5|
 |4|70|Specify the quota rate from 0 to 100 for the target chart. 0 means that the game is over when the number of lives reaches 0. If "x" is specified, the game is life-based and the amount of life increase/decrease is the same regardless of the number of arrows.|x|
 |5|2|Specify the percentage of life increase for the target chart from 0 to 100.|6|
@@ -57,6 +61,7 @@ The comma delimiters are as follows.
 
 |Version|Change details|
 |----|----|
+|[v46.6.0](Changelog-latest#v4660-2026-04-07)|- Expanded the specifications for song titles and added the ability to specify difficulty levels for the music selection screen.|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|- Support for displaying the creator of each chart|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- initial implementation|
