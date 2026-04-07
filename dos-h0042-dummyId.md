@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
-| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** || [startFrame ->](dos-h0005-startFrame) |
+| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** | [difColor ->](dos-h0104-difColor) |
 
 ## dummyId
 - Specify chart number to assign to dummy chart
@@ -30,4 +30,4 @@ In the above case, the following chart is played at the same time as the first c
 |----|----|
 |[v6.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.0.0)|- Initial implementation|
 
-| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** || [startFrame ->](dos-h0005-startFrame) |
+| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** | [difColor ->](dos-h0104-difColor) |
