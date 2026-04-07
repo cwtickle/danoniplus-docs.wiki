@@ -5,7 +5,7 @@
 | [<- difColor](./dos-h0104-difColor) | **difCustomLink** || [startFrame ->](dos-h0005-startFrame) |
 
 ## difCustomLink
-- Configuring the URL linked from the sheet music on the song selection screen
+- Configuring the URL linked from the chart on the music selection screen
 
 ### Overview
 ```
@@ -15,7 +15,7 @@
 |
 ```
 ### Usage
-You can set URLs that link to scores on the song selection screen.  
+You can set URLs that link to scores on the music selection screen.  
 Enter each chart ID (scoreId) and its corresponding URL on a separate line.  
 You do not need to specify every score; you can specify specific scores by skipping numbers.
 
