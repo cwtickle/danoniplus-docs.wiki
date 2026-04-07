@@ -15,10 +15,14 @@
 - Add "Mirror+" to the Swapping settings.
 - Added a gauge to visualize the timing of rotation triggered by the arrow keys when configuring FrzReturn.
 - Modified the code to minimize interruptions to the main process when an error occurs within a custom function.
+- Added chart information above the music-specific comments on the song selection screen.
+- Added a difficulty-based color-coding feature to the music selection screen.
+- Added a custom link feature for each song on the music selection screen.
+- Added a BGM usage flag to the music selection screen and set the default BGM setting to OFF.
 
 ### 💡 Feature Updates
 
-- [**v46.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.0) / [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [v46.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.3.0) / [v46.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0) / [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
+- [**v46.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.6.0) / [**v46.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.0) / [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [v46.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.3.0) / [v46.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0) / [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
 
 ### 📔 Documentation
 
