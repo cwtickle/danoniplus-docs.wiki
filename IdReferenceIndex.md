@@ -57,6 +57,11 @@
 - btnMusicSelectNext
 - btnMusicSelectRandom
 - lblMusicCnt
+- lblCommentM
+  - lblDifNameInfoM
+  - lblDiffiInfoM
+  - lblNotesInfoM
+  - lblCommentInfoM
 - lblComment [[commentVal](dos-h0066-commentVal)] - comment area
 - lblBgmVolume
 - btnBgmMute
