@@ -22,12 +22,12 @@ In the example above, the default color applies for difficulty levels less than 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/66cf48e4-b0f7-4f0e-8540-dfe5690ee3e1" />
 
 ### Related pages
-- [**difData**](./dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) Chart information 
+- [**difData**](./dos-h0002-difData) [:pencil:](./dos-h0002-difData/_edit) Chart information 
 
 ### Changelog
 
 |Version|Change details|
 |----|----|
-|[v46.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.6.0)|- initial implementation|
+|[v46.6.0](./Changelog-latest#v4660-2026-04-07)|- initial implementation|
 
 | [<- dummyId](./dos-h0042-dummyId) | **difColor** | [difCustomLink ->](dos-h0105-difCustomLink) |
