@@ -181,7 +181,7 @@
 - [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - [Migration Guide](./MigrationGuide)
-- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [difData](./dos-h0002-difData) / [packageName](./dos-h0101-packageName) / [difColor](./dos-h0104-difColor) / [difCustomLink](./dos-h0105-difCustomLink) )
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
