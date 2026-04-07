@@ -15,7 +15,7 @@
 ### Overview
 Set the name of the work if it is to be used as a package (selection) consisting of multiple pieces of music, rather than a single piece.
 Setting this item will automatically treat the work as a music selection mode.  
-Also, starting with version 46.6.0, audio playback does not occur by default in song selection mode; therefore, if you want to enable it, you must add ",ON" at the end.
+Also, starting with version 46.6.0, audio playback does not occur by default in music selection mode; therefore, if you want to enable it, you must add ",ON" at the end.
 
 #### Music selection mode overview 
 - After the splash screen shown below is displayed, the mode changes to the music selection mode on the right.
