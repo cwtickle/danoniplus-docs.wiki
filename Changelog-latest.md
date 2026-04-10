@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.6.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.6.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.6.1...master#files_bucket)
 
-- 🛠️ Regarding the rendering of the gauge trend graph: Adjust the graph so that its top and bottom edges fit within the frame, and review the rendering method. ( PR [#2054](https://github.com/cwtickle/danoniplus/pull/2054) )
+- 🛠️ Regarding the rendering of the gauge trend graph: Adjust the graph so that its top and bottom edges fit within the frame, and modify the rendering method. ( PR [#2054](https://github.com/cwtickle/danoniplus/pull/2054) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.6.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.6.0...v46.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.6.1)
