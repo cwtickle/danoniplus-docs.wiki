@@ -19,10 +19,11 @@
 - Added a difficulty-based color-coding feature to the music selection screen.
 - Added a custom link feature for each song on the music selection screen.
 - Added a BGM usage flag to the music selection screen and set the default BGM setting to OFF.
+- Modified to display a message on the screen if an error occurs while executing custom JavaScript.
 
 ### 💡 Feature Updates
 
-- [**v46.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.6.0) / [**v46.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.0) / [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [v46.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.3.0) / [v46.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0) / [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
+- [v46.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.0) / [**v46.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.6.0) / [**v46.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.0) / [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [v46.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.3.0) / [v46.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0) / [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
 
 ### 📔 Documentation
 
