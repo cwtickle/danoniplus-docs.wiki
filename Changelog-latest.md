@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
-(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
+(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.6.2/danoni_main.js)      | **v46.6.2**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.6.2/danoni_constants.js) | **v46.6.2**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.0/danoni_main.js)      | **v46.7.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.0/danoni_constants.js) | **v46.7.0**  |
 
 <details>
 <summary>Changed file list before v45</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v46.7.0 ([2026-04-13](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.7.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.7.0...master#files_bucket)
+
+- ⭐ Modified to display a message on the screen if an error occurs while executing custom JavaScript. ( PR [#2058](https://github.com/cwtickle/danoniplus/pull/2058) )
+- 🛠️ In the custom JavaScript for each frame of the gameplay screen, the specification has been changed to display an error on every play. ( PR [#2058](https://github.com/cwtickle/danoniplus/pull/2058) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.7.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.6.2...v46.7.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.7.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.7.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.7.0/js/lib/danoni_constants.js)
 
 ## v46.6.2 ([2026-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v46.6.2))
 
