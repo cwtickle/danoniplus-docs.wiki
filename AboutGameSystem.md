@@ -179,6 +179,14 @@ A "*" indicates that there are three or more simultaneous presses.
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/708c1cad-63f1-46d9-a1e6-ffb6ebc6a75e" width="50%">
 
+### Chart minimap display
+
+- Displays the sheet music content in editor format.
+- Click the "MapScroll" button to flip the view vertically.
+- The display position adjusts automatically based on the fade-in settings.
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/b254e764-8726-40ba-9687-46696692e636" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/1f130a48-c346-4320-a12b-790c83eee093" />
+
 ## Display Settings
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/baf1e9ad-dea6-4fb8-a4d6-87616606b74b" width="70%">
 
