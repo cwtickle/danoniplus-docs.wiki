@@ -58,7 +58,7 @@ g_presetObj.settingUse = {
 
 | Version                                                                | Change details                                                                                                                      |
 | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| [v46.0.0](./Changelog-latest#v4600-2026-03-12)     | - Added Camoufrage expanded setting (camoufrageType) for option activation settings (g_presetObj.settingUse).                                                    |
+| [v46.0.0](./Changelog-v46#v4600-2026-03-12)     | - Added Camoufrage expanded setting (camoufrageType) for option activation settings (g_presetObj.settingUse).                                                    |
 | [v45.0.0](./Changelog-v45#v4500-2026-02-26)     | - Added Speed and Velocity setting for option activation settings (g_presetObj.settingUse).                                                    |
 | [v39.0.0](./Changelog-v39#v3900-2025-02-01)     | - Added PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange and AutoRetry setting for option activation settings (g_presetObj.settingUse).                                                    |
 | [v37.5.0](Changelog-v37#v3750-2024-09-04)                              | - Added reverse setting for option activation settings (g_presetObj.settingUse).                                                    |

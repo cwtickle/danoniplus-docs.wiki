@@ -11,7 +11,7 @@
 - from v1 to v38, and v40 to v43 are **no longer updated**.  
 Support for v39 and v45 is scheduled to end at the start of v48 release. 
 - The current status of updatability by version follows the [LifecyclePolicy](LifecyclePolicy).
-- An overview of each version is available at [Changelog](Changelog-latest).
+- An overview of each version is available at [Changelog](Changelog-v46).
 
 :heavy_check_mark: Currently supported / 
 :warning: End of support in the near future / :x: End of support /  
@@ -19,7 +19,7 @@ Support for v39 and v45 is scheduled to end at the start of v48 release.
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
-| v46          | :heavy_check_mark: | [v46.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.0)         | [:memo:](./Changelog-latest) | 2026-03-12    | (At Release v49) |
+| v46          | :heavy_check_mark: | [v46.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.0)         | [:memo:](./Changelog-v46) | 2026-03-12    | (At Release v49) |
 | v45          | :heavy_check_mark: | [v45.5.11](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.11)         | [:memo:](./Changelog-v45) | 2026-02-26    | (At Release v48) |
 | v44 :anchor: | :heavy_check_mark: | [v44.5.14](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.14)         | [:memo:](./Changelog-v44) | 2026-02-07    | (At Release v53) |
 | v43          | :x: | [v43.6.12 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.12)         | [:memo:](./Changelog-v43) | 2025-09-15    | 2026-03-12 |
@@ -75,7 +75,7 @@ Support for v39 and v45 is scheduled to end at the start of v48 release.
 </details>
 
 ## Reporting a Vulnerability
-- See [Changelog](Changelog-latest) for details of the fixes.
+- See [Changelog](Changelog-v46) for details of the fixes.
 - Please note that there may be remaining bugs in the version that has been finished updating.  
 
 | [< Defect information for unsupported versions](./DeprecatedVersionBugs) | **Security Policy (Changelog)** || [Chart settings specification >](./dos_header) |

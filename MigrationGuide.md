@@ -3,7 +3,7 @@
 | [< How to upgrade](./HowToUpdate) | **Migration Guide** | [Update Info >](./UpdateInfo) |
 
 # Migration Guide
-- For the latest information, please visit [Changelog](./Changelog-latest) for the latest information.
+- For the latest information, please visit [Changelog](./Changelog-v46) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
 ## ⭐ v45 -> v46

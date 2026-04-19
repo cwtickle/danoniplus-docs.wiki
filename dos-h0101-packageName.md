@@ -39,7 +39,7 @@ If you want to go back to the original mode, click the link in the message.
 
 |Version|Change details|
 |----|----|
-|[v46.6.0](./Changelog-latest#v4660-2026-04-07)|- Implemented background music feature.|
+|[v46.6.0](./Changelog-v46#v4660-2026-04-07)|- Implemented background music feature.|
 |[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- initial implementation|
 
 | [<- difData](./dos-h0002-difData) | **packageName** | [dosNo ->](./dos-h0098-dosNo) |

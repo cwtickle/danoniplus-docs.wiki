@@ -42,6 +42,6 @@ g_headerObj.difColorList = [
 
 |Version|Change details|
 |----|----|
-|[v46.6.0](./Changelog-latest#v4660-2026-04-07)|- initial implementation|
+|[v46.6.0](./Changelog-v46#v4660-2026-04-07)|- initial implementation|
 
 | [<- dummyId](./dos-h0042-dummyId) | **difColor** | [difCustomLink ->](dos-h0105-difCustomLink) |

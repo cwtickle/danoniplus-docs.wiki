@@ -28,6 +28,6 @@ You do not need to specify every score; you can specify specific scores by skipp
 
 |Version|Change details|
 |----|----|
-|[v46.6.0](./Changelog-latest#v4660-2026-04-07)|- initial implementation|
+|[v46.6.0](./Changelog-v46#v4660-2026-04-07)|- initial implementation|
 
 | [<- difColor](./dos-h0104-difColor) | **difCustomLink** || [startFrame ->](dos-h0005-startFrame) |

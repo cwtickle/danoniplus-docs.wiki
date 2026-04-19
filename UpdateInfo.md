@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v46 ([Changelog](./Changelog-latest))
+## ⭐ v46 ([Changelog](./Changelog-v46))
 
 - Added advanced settings to the Camouflage settings. 
 - Changed the behavior so that the step zones being swapped are highlighted when Swapping is enabled.
