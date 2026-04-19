@@ -6,6 +6,22 @@
 - For the latest information, please visit [Changelog](./Changelog-v46) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v46 -> v47
+
+See the "Files Changed" section of the "Changelog".
+
+### 1. Addition of "MiniMap" to the Chart Details Screen
+
+- A "MiniMap" feature has been added to the Chart Details screen to display score content.
+- If you have restricted the display area by setting `scoreDetailUse` (`chartDetailUse`), you can now view chart content by specifying "MiniMap".
+
+#### 🛠 Corrections
+
+- If you have set `scoreDetailUse` (`chartDetailUse`) to restrict the display range but still want to allow the display of chart content, please add "MiniMap".
+```
+|scoreDetailUse=Density,MiniMap|
+```
+
 ## ⭐ v45 -> v46
 
 See the "Files Changed" section of the "Changelog".
