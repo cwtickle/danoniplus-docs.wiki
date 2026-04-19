@@ -11,7 +11,7 @@
 - from v1 to v38, and v40 to v43 are **no longer updated**.  
 Support for v39 and v45 is scheduled to end at the start of v48 release. 
 - The current status of updatability by version follows the [LifecyclePolicy](LifecyclePolicy).
-- An overview of each version is available at [Changelog](Changelog-v46).
+- An overview of each version is available at [Changelog](Changelog-latest).
 
 :heavy_check_mark: Currently supported / 
 :warning: End of support in the near future / :x: End of support /  
