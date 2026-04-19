@@ -8,6 +8,21 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v47 ([Changelog](./Changelog-latest))
+
+- Added a feature to display chart details on the chart details screen.
+
+### 💡 Feature Updates
+
+- [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
+
+### 📔 Documentation
+
+- [About Game System](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
+- [ID Reference](./IdReferenceIndex)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v46 ([Changelog](./Changelog-v46))
 
 - Added advanced settings to the Camouflage settings. 
