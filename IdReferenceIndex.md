@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v46.6.0**](./Changelog-v46#4660-2026-04-07)
+- Base Version: [**v47.0.0**](./Changelog-latest#4700-2026-04-19)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -239,6 +239,10 @@
       - scToolDifG
     - lnkHighScoreG - Button to toggle highscore display
       - scHighScoreG
+    - lnkMiniMapG - Button to toggle the chart minimap display
+      - scMiniMapG
+    - lnkMiniMapRev - Chart MiniMap Invert Button
+      - scMiniMapRev
     - detailSpeed - graph area for speed variation
       - graphSpeed
       - graphSpeed2
@@ -322,6 +326,9 @@
       - lblHAnother
       - lnkResetHighScore - Reset button [[lbl.s_resetResult](./obj-v0015-g_lblNameObj)]
       - lnkHighScore - CopyResult button [[lbl.s_result](./obj-v0015-g_lblNameObj)]
+    - detailMiniMap - Chart MiniMap Display Area
+      - detailMiniMapHeader
+      - detailMiniMapSub
   - difList - Selector for chart selection (right side)
     - dif*N* 
   - difCover - Selector for chart selection (left side)
