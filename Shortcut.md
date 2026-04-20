@@ -86,11 +86,13 @@
 | <kbd>2</kbd> or <kbd>Num2</kbd>              | View velocity change graph                                                                                                               |
 | <kbd>3</kbd> or <kbd>Num3</kbd>              | View difficulty calculated value                                                                                                         |
 | <kbd>4</kbd> or <kbd>Num4</kbd>              | View highscore                                                                                                                           |
-| <kbd>Q</kbd>                                 | Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> screen non-display) |
+| <kbd>5</kbd> or <kbd>Num5</kbd>         | View chart minimap                                                                                                                       |
+| <kbd>Q</kbd>                            | Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> MiniMap -> screen non-display) |
 |<kbd>, &lt;</kbd>|Move the current velocity cursor to the left on the velocity graph|
 |<kbd>. &gt;</kbd>|Move the current velocity cursor to the right on the velocity graph|
 | <kbd>P</kbd>                                 | Output charts detail data                                                                                                                |
 | <kbd>C</kbd>                                 | Copy the highscore result to the clipboard                                                                                               |
+| <kbd>X</kbd>                                 | Reverse the scroll direction of the chart minimap                                                                                              |
 | <kbd>Z</kbd>                                 | Switch with or without save                                                                                                              |
 | <kbd>Escape</kbd>                            | Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)                                                                 |
 | <kbd>Space</kbd>                             | Go to the key config screen                                                                                                              |
@@ -121,9 +123,11 @@
 | <kbd>2</kbd> or <kbd>Num2</kbd>         | View velocity change graph                                                                                                               |
 | <kbd>3</kbd> or <kbd>Num3</kbd>         | View difficulty calculated value                                                                                                         |
 | <kbd>4</kbd> or <kbd>Num4</kbd>         | View highscore                                                                                                                           |
-| <kbd>Q</kbd>                            | Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> screen non-display) |
+| <kbd>5</kbd> or <kbd>Num5</kbd>         | View chart minimap                                                                                                                       |
+| <kbd>Q</kbd>                            | Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> MiniMap -> screen non-display) |
 | <kbd>P</kbd>                            | Output charts detail data                                                                                                                |
 | <kbd>C</kbd>                            | Copy the highscore result to the clipboard                                                                                               |
+| <kbd>X</kbd>                            | Reverse the scroll direction of the chart minimap                                                                                              |
 | <kbd>Escape</kbd>                       | Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)                                                                 |
 | <kbd>Space</kbd>                        | Go to the key config screen                                                                                                              |
 | <kbd>Tab</kbd>                          | Go to display setting screen                                                                                                             |
@@ -276,6 +280,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v47.0.0](./Changelog-latest#v4700-2026-04-19)|- Added a shortcut key for displaying the chart minimap on the chart details screen.|
 | [v46.0.0](./Changelog-v46#v4600-2026-03-12)|- Added a shortcut key for advanced settings in the Camoufrage sections of the Ex-Settings screen.|
 | [v45.4.0](./Changelog-v45#v4540-2026-03-04)|- Added shortcut keys for advanced settings in the PlayWindow and FrzReturn sections of the Ex-Settings screen.|
 | [v44.5.0](./Changelog-v44#v4450-2026-02-23)|- Added a shortcut key to toggle the display of the settings summary.|
