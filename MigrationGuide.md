@@ -125,7 +125,7 @@ arrowRoot (ID name: "arrow" + X_Y)
   - arrowSubRoot (For animation control, ID name: "sub" + "arrow" + X_Y)
     - arrShadow (Shadowed portion of the arrow)
 
-frzRoot (ID名: "frz" + X_Y)
+frzRoot (ID name: "frz" + X_Y)
   - frzSubRoot (For animation control, ID name: "sub" + "frz" + X_Y)
     - frzBarX_Y (Freeze Arrow Bar)
     - frzTopRootX_Y
