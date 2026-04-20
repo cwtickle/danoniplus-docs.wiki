@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v47-changelog)
 
 | **v47** | [**v46 ->**](./Changelog-v46)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
+(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
 
 ## 🔃 Files changed (v47)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/danoni_main.js)      | **v47.0.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/danoni_constants.js) | **v47.0.0**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/danoni_main.js)      | **v47.0.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/danoni_constants.js) | [v47.0.0](./Changelog-latest#v4700-2026-04-19)  |
 
 <details>
 <summary>Changed file list before v46</summary>
@@ -28,6 +28,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## v47.0.1 ([2026-04-20](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.0.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.0.1...master#files_bucket)
+
+- 🐞 **C)** Fixed an issue where the chart minimap might not align to the left depending on site settings. ( PR [#2063](https://github.com/cwtickle/danoniplus/pull/2063) ) <- :boom: [**v47.0.0**](./Changelog-latest#v4700-2026-04-1901)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.0.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.0.0...v47.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.0.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.0.1/js/danoni_main.js)<br>:heart: izkdic
+
 ## v47.0.0 ([2026-04-19](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.0.0...master#files_bucket)
@@ -37,7 +47,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.7.0...v47.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.0.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.0.0/js/lib/danoni_constants.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.0.0/js/lib/danoni_constants.js)<br>:heart: ★ぞろり★
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/b254e764-8726-40ba-9687-46696692e636" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/1f130a48-c346-4320-a12b-790c83eee093" />
 
