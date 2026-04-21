@@ -11,10 +11,11 @@
 ## ⭐ v47 ([Changelog](./Changelog-latest))
 
 - Added a feature to display chart details on the chart details screen.
+- Modified to force a return to the default keymode if a custom keymode is undefined, thereby allowing the process to continue.
 
 ### 💡 Feature Updates
 
-- [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
+- [v47.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.0) / [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
 
 ### 📔 Documentation
 
