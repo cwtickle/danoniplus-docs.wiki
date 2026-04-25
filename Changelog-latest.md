@@ -33,7 +33,7 @@
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.3.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.3.2...master#files_bucket)
 
 - ⭐ Implemented measures to address situations where the order of arrow generation and arrival is disrupted due to changes in speed (reverse direction). ( PR [#2078](https://github.com/cwtickle/danoniplus/pull/2078), [#2079](https://github.com/cwtickle/danoniplus/pull/2079) )
-- 🛠️ Change the canvas resolution to improve readability. ( PR [#2073](https://github.com/cwtickle/danoniplus/pull/2073), [#2074](https://github.com/cwtickle/danoniplus/pull/2074) )
+- 🛠️ Updated the Canvas resolution to make the various graphs easier to read. ( PR [#2073](https://github.com/cwtickle/danoniplus/pull/2073), [#2074](https://github.com/cwtickle/danoniplus/pull/2074) )
 - 🛠️ Changed the behavior so that the height of the sheet music minimap now adjusts automatically when the window height changes. ( PR [#2075](https://github.com/cwtickle/danoniplus/pull/2075) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.3.2)
