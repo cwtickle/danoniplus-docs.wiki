@@ -14,10 +14,11 @@
 - Modified to force a return to the default keymode if a custom keymode is undefined, thereby allowing the process to continue.
 - Changed to retain the current scroll position (percentage) when switching charts.
 - Implemented measures to address situations where the order of arrow generation and arrival is disrupted due to changes in speed (reverse direction).
+- Changed the method for assigning individual velocities to arrows regarding velocity changes (individual acceleration). 
 
 ### 💡 Feature Updates
 
-- [v47.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.3.2) / [v47.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.2.0) / [v47.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.0) / [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
+- [v47.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.4.0) / [v47.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.3.2) / [v47.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.2.0) / [v47.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.0) / [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
 
 ### 📔 Documentation
 
