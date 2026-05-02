@@ -12,7 +12,7 @@
 
 - Added a feature to display chart details on the chart details screen.
 - Modified to force a return to the default keymode if a custom keymode is undefined, thereby allowing the process to continue.
-- Changed to retain the current scroll position (percentage) when switching charts.
+- Changed to retain the current scroll position (percentage) when switching charts in the chart minimap.
 - Implemented measures to address situations where the order of arrow generation and arrival is disrupted due to changes in speed (reverse direction).
 - Changed the method for assigning individual velocities to arrows regarding velocity changes (individual acceleration). 
 - Separated the chart details sub-screen internally as a separate page.
