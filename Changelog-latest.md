@@ -99,7 +99,7 @@
 
 - 🛠️ Implemented code refactoring around the chart minimap. ( PR [#2068](https://github.com/cwtickle/danoniplus/pull/2068) )
 - 🛠️ Changed the way the chart minimap is generated to appear only when needed. ( PR [#2068](https://github.com/cwtickle/danoniplus/pull/2068) )
-- 🐞 **C)** Fixed an issue where the chart minimap display exceeded the allowed limits on some operating systems. ( PR [#2068](https://github.com/cwtickle/danoniplus/pull/2068) ) <- :boom: [**v47.0.0**](./Changelog-latest#v4700-2026-04-1901)
+- 🐞 **C)** Fixed an issue where the chart minimap display exceeded the allowed limits on some operating systems. ( PR [#2068](https://github.com/cwtickle/danoniplus/pull/2068) ) <- :boom: [**v47.0.0**](./Changelog-latest#v4700-2026-04-19)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.1.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.1.0...v47.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.1.1)
