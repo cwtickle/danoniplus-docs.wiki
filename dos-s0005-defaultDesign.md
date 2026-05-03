@@ -54,7 +54,7 @@ g_presetObj.overrideExtension = `svg`;
 - The image set here can be used for the name set in stepRtnX_Y by storing it in the img directory with the specified name (i.e., available as a character).
 
 For instance, if you specify `ball`, you need to prepare the following images.  
-- ball.svg, ballShadow.svg, ballStepHit.svg (can be changed to png by setting g_presetOverrideExtension to png)
+- ball.svg, ballShadow.svg, ballStepHit.svg (can be changed to png by setting g_presetObj.overrideExtension to png)
 
 ```javascript
 g_presetObj.customImageList = [`ball`, `square`];
