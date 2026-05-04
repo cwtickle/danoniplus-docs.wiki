@@ -34,7 +34,7 @@
 
 - 🛠️ Added supplementary information to the tooltip that appears when hovering over a setting. ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) )
 - 🛠️ Add a shortcut key for the Excessive setting. ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) )
-- 🐞 **C)** Fixed an issue where incorrect default values for the Excessive setting could occur ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) ) <- :boom: [**v43.0.0**](./Changelog-v43#v4300-2025-09-15)
+- 🐞 **C)** Fixed an issue where incorrect default values for the Excessive setting could occur. ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) ) <- :boom: [**v43.0.0**](./Changelog-v43#v4300-2025-09-15)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.5.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.5.1...v47.5.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.5.2)
