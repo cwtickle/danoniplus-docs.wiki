@@ -13,6 +13,7 @@ In addition, there is a possibility that other problems other than those listed 
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v43
+- There is a possibility of an error in the default value of the Excessive setting. -> ( [v47.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2095) )
 - When changing shortcut keys for the game screen in the key configuration screen, combinations that cannot be assigned may sometimes be recognized. -> ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - Display issues occur in the Swapping settings when certain StepArea settings or shuffle groups span multiple scrolls. -> ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
