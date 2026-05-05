@@ -13,6 +13,16 @@ Many works have been published since O-Toro released it as a Flash source in 200
 The source published here is its **HTML5 (HTML Living Standard)** version. 
 
 ## How to Play, How to Make 
+
+This is a rhythm game where you press the arrows—known as "Freeze Arrows" — that appear in time with the beat on the step zone.  
+You play using the keyboard.
+
+When you press the keyboard with good timing *:D Perfect!!* *:) O.K.* and life will go up.
+On the other hand, if you remove the timing *:( Bad*, *:_( Miss*, *:( N.G.* will be, life falls.
+If the life of the life gauge remains by the end of the game or it is over the quota, the game is cleared.
+
+![HowtoPlay](http://cw7.sakura.ne.jp/danoni/wiki/howtoplay1.png)  
+
 See also the sidebars for details.
 
 - [About game system](AboutGameSystem)
