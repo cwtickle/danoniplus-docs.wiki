@@ -14,8 +14,7 @@ The source published here is its **HTML5 (HTML Living Standard)** version.
 
 ## How to Play, How to Make 
 
-This is a rhythm game where you press the arrows—known as "Freeze Arrows" — that appear in time with the beat on the step zone.  
-You play using the keyboard.
+This is a rhythm game where you press the arrows—known as "Freeze Arrows" — that appear in time with the beat on the step zone. You play using the keyboard.
 
 When you press the keyboard with good timing *:D Perfect!!* *:) O.K.* and life will go up.
 On the other hand, if you remove the timing *:( Bad*, *:_( Miss*, *:( N.G.* will be, life falls.
