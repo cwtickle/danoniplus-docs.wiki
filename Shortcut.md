@@ -88,8 +88,6 @@
 | <kbd>4</kbd> or <kbd>Num4</kbd>              | View highscore                                                                                                                           |
 | <kbd>5</kbd> or <kbd>Num5</kbd>         | View chart minimap                                                                                                                       |
 | <kbd>Q</kbd>                            | Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> MiniMap -> screen non-display) |
-|<kbd>, &lt;</kbd>|Move the current velocity cursor to the left on the velocity graph|
-|<kbd>. &gt;</kbd>|Move the current velocity cursor to the right on the velocity graph|
 | <kbd>P</kbd>                                 | Output charts detail data                                                                                                                |
 | <kbd>C</kbd>                                 | Copy the highscore result to the clipboard                                                                                               |
 | <kbd>X</kbd>                                 | Reverse the scroll direction of the chart minimap                                                                                              |
@@ -147,6 +145,8 @@
 |<kbd>4</kbd> or <kbd>Num4</kbd>|View highscore|
 |<kbd>5</kbd> or <kbd>Num5</kbd>|View chart minimap|
 |<kbd>Q</kbd>|Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> MiniMap -> screen non-display)|
+|<kbd>, &lt;</kbd>|Move the current velocity cursor to the left on the velocity graph|
+|<kbd>. &gt;</kbd>|Move the current velocity cursor to the right on the velocity graph|
 |<kbd>P</kbd>|Output charts detail data|
 |<kbd>C</kbd>|Copy the highscore result to the clipboard|
 |<kbd>X</kbd>|Reverse the scroll direction of the chart minimap|
