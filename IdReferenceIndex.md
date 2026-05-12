@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v47.0.0**](./Changelog-latest#4700-2026-04-19)
+- Base Version: [**v47.6.0**](./Changelog-latest#4760-2026-05-12)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -589,6 +589,10 @@
   - pickfrzBar*N*
 - lblKey
 - key*N*
+- btnKbPreview
+- kbPreviewArea
+  - kbCanvasBase
+  - kbCanvasMap
 - btnBack
   - scBack
 - lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj)]
