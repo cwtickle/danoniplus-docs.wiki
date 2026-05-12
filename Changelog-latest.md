@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v47-changelog)
 
 | **v47** | [**v46 ->**](./Changelog-v46)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
 
 ## 🔃 Files changed (v47)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.3/danoni_main.js)      | **v47.5.3**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.3/danoni_constants.js) | **v47.5.3**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/danoni_main.js)      | **v47.6.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/danoni_constants.js) | **v47.6.0**  |
 
 <details>
 <summary>Changed file list before v46</summary>
@@ -27,6 +27,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v47.6.0 ([2026-05-12](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.0...master#files_bucket)
+
+- ⭐ Added a keyboard map preview to the key configuration screen. ( PR [#2103](https://github.com/cwtickle/danoniplus/pull/2103), [#2104](https://github.com/cwtickle/danoniplus/pull/2104) )
+- ⭐ Changed the X-Mirror setting in Swapping to InnerSwap, and added OuterSwap. ( PR [#2102](https://github.com/cwtickle/danoniplus/pull/2102) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.6.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.5.3...v47.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.6.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.6.0/js/lib/danoni_constants.js)
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/21a72cb2-4777-4e89-8425-4d7363bba41b" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/b9554783-3849-49cd-bb7c-5e5c279d2680" />
 
 ## v47.5.3 ([2026-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.3))
 
