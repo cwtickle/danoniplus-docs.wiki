@@ -180,8 +180,9 @@ You can configure the safe mode in Data Management.
 |Paramater|Description|
 |----|----|
 |OFF|Default|
+|InnerSwap<br>(X-Mirror)|Only the center portion of the step zone will be displayed inverted as a group. <br>For 5-key layouts, this corresponds to what is commonly referred to as "OldStyle".|
+|OuterSwap|Only the areas outside the step zone will be highlighted by group.|
 |Mirror|The position of the step zone is displayed inverted for each group.|
-|X-Mirror|Only the center of the step zone location is displayed inverted in group units.|
 |Mirror+|Flips the position of all step zones, regardless of shuffle groups.|
 
 <img src="https://github.com/user-attachments/assets/ae701662-193e-4b2e-9728-5a1116502f3a" width="45%">
