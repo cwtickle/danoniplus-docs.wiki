@@ -10,8 +10,8 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/danoni_main.js)      | **v47.6.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/danoni_constants.js) | **v47.6.0**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/danoni_main.js)      | **v47.6.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/danoni_constants.js) | **v47.6.1**  |
 
 <details>
 <summary>Changed file list before v46</summary>
@@ -27,6 +27,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v47.6.1 ([2026-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.1...master#files_bucket)
+
+- 🛠️ Adjusted the layout of the keyboard map preview and added support for displaying shortcut keys. ( PR [#2106](https://github.com/cwtickle/danoniplus/pull/2106) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.6.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.6.0...v47.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.6.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.6.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.6.1/js/lib/danoni_constants.js)
 
 ## v47.6.0 ([2026-05-12](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.0))
 
