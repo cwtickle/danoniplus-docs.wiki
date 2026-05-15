@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](./SecurityPolicy)  
 [^ Back to Update Info](./UpdateInfo#-v46-changelog)
 
-| **v46** | [**v45 ->**](./Changelog-v45)  
+[**<- v47**](./Changelog-latest) | **v46** | [**v45 ->**](./Changelog-v45)  
 (**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
@@ -241,4 +241,4 @@
 - Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [difData](./dos-h0002-difData) / [packageName](./dos-h0101-packageName) / [difColor](./dos-h0104-difColor) / [difCustomLink](./dos-h0105-difCustomLink) )
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 
-| **v46** | [**v45 ->**](./Changelog-v45)  
+[**<- v47**](./Changelog-latest) | **v46** | [**v45 ->**](./Changelog-v45)  
