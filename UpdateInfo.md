@@ -8,6 +8,21 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v48 ([Changelog](./Changelog-latest))
+
+- Added lane number as an argument to custom functions in the evaluation system.
+- Added a feature to partially display the color at frame 0 of the color transition (ncolor_data) on the key configuration screen.
+- Separate the CSS custom properties for the FrzReturn gauge in the score details sub-screen. 
+
+### 💡 Feature Updates
+
+- [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+
+### 📔 Documentation
+
+- [ID Reference](./IdReferenceIndex)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v47 ([Changelog](./Changelog-v47))
 
 - Added a feature to display chart details on the chart details screen.
