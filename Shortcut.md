@@ -304,8 +304,8 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [v47.5.0](./Changelog-latest#v4750-2026-05-02)|- Separated the page displayed in the shortcut menu of the chart details sub-screen.|
-| [v47.0.0](./Changelog-latest#v4700-2026-04-19)|- Added a shortcut key for displaying the chart minimap on the chart details screen.|
+| [v47.5.0](./Changelog-v47#v4750-2026-05-02)|- Separated the page displayed in the shortcut menu of the chart details sub-screen.|
+| [v47.0.0](./Changelog-v47#v4700-2026-04-19)|- Added a shortcut key for displaying the chart minimap on the chart details screen.|
 | [v46.0.0](./Changelog-v46#v4600-2026-03-12)|- Added a shortcut key for advanced settings in the Camoufrage sections of the Ex-Settings screen.|
 | [v45.4.0](./Changelog-v45#v4540-2026-03-04)|- Added shortcut keys for advanced settings in the PlayWindow and FrzReturn sections of the Ex-Settings screen.|
 | [v44.5.0](./Changelog-v44#v4450-2026-02-23)|- Added a shortcut key to toggle the display of the settings summary.|

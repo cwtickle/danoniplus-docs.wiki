@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v47 ([Changelog](./Changelog-latest))
+## ⭐ v47 ([Changelog](./Changelog-v47))
 
 - Added a feature to display chart details on the chart details screen.
 - Modified to force a return to the default keymode if a custom keymode is undefined, thereby allowing the process to continue.
