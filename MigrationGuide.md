@@ -6,6 +6,66 @@
 - For the latest information, please visit [Changelog](./Changelog-v46) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v47 -> v48
+
+See the "Files Changed" section of the "Changelog".
+
+### 1. Adding Lane Numbers as Arguments to Decision-Making Custom Functions
+
+- Lane numbers have been added as arguments to decision-making custom functions.
+
+### Arguments that can be used at the time of judgment
+
+|Argument name|Description|
+|----|----|
+|_difFrame|Number of frames from just timing (positive or negative)|
+|_j|Lane number|
+
+|Property name|Description|Conventional function|Specifiable arguments|
+|----|----|----|----|
+|judg_ii|When judging "Perfect"|customJudgeIi|_difFrame, _j|
+|judg_shakin|When judging "Great"|customJudgeShakin|_difFrame, _j|
+|judg_matari|When judging "Good"|customJudgeMatari|_difFrame, _j|
+|judg_shobon|When judging "Bad"|customJudgeShobon|_difFrame, _j|
+|judg_uwan|When judging "Miss"|customJudgeUwan|_difFrame, _j|
+|judg_kita|When judging "O.K."|customJudgeKita|_difFrame, _j|
+|judg_iknai|When judging "N.G."|customJudgeIknai|_difFrame, _j|
+|judg_frzHit|When hitting normal freeze-arrows|-|_difFrame, _j|
+|judg_dummyFrzHit|When hitting dummy freeze-arrows|-|_difFrame, _j|
+
+#### 🛠 Corrections
+
+- The program will work fine even if you don't add the additional arguments, but please add them if necessary.
+
+### 2. Separated the CSS custom properties for the FrzReturn gauge in the score details sub-screen
+
+- The following CSS classes have been added.
+
+```css
+.life_frzNormal {
+	background: var(--life-frz-normal, var(--main-stepShobon, #ccccff));
+}
+.life_frzActive {
+	background: var(--life-frz-active, var(--main-stepMatari, #ff9966));
+}
+.common_auto {
+	color: var(--common-auto, var(--common-kita, #ffff99));
+}
+.common_shuffle {
+	color: var(--settings-shuffle-x, var(--common-iknai, #99ff66));
+}
+.common_assist {
+	color: var(--settings-assist-x, var(--common-kita, #ffff99));
+}
+.common_another {
+	color: var(--settings-another-x, var(--common-ii, #66ffff));
+}
+```
+
+#### 🛠 Corrections
+
+- It works as is. If you're using a custom skin, you can change the color by defining the added custom properties in the skin file.
+
 ## ⭐ v46 -> v47
 
 See the "Files Changed" section of the "Changelog".
