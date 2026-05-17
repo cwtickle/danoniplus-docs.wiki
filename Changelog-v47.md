@@ -30,7 +30,7 @@
 
 ## v47.6.4 ([2026-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.4/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.4...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.4/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.4...support/v47#files_bucket)
 
 - 🛠️ Hide the border of the mini buttons on the key configuration screen. ( PR [#2112](https://github.com/cwtickle/danoniplus/pull/2112) )
 
@@ -40,7 +40,7 @@
 
 ## v47.6.3 ([2026-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.3...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.3/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.3...support/v47#files_bucket)
 
 - 🛠️ Changed some key names in the keyboard map preview to their official names. ( PR [#2110](https://github.com/cwtickle/danoniplus/pull/2110) )
 - 🐞 **C)** Fixed an issue where the keyboard map preview was not centered depending on the situation. ( PR [#2110](https://github.com/cwtickle/danoniplus/pull/2110) ) <- :boom: [**v47.6.0**](./Changelog-v47#v4760-2026-05-12)
@@ -51,7 +51,7 @@
 
 ## v47.6.2 ([2026-05-14](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.2...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.2/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.2...support/v47#files_bucket)
 
 - 🛠️ Changed the legend and key labels in the keyboard map preview to make them easier to read. ( PR [#2108](https://github.com/cwtickle/danoniplus/pull/2108) )
 
@@ -61,7 +61,7 @@
 
 ## v47.6.1 ([2026-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.1/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.1...support/v47#files_bucket)
 
 - 🛠️ Adjusted the layout of the keyboard map preview and added support for displaying shortcut keys. ( PR [#2106](https://github.com/cwtickle/danoniplus/pull/2106) )
 
@@ -73,7 +73,7 @@
 
 ## v47.6.0 ([2026-05-12](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.0/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.0...support/v47#files_bucket)
 
 - ⭐ Added a keyboard map preview to the key configuration screen. ( PR [#2103](https://github.com/cwtickle/danoniplus/pull/2103), [#2104](https://github.com/cwtickle/danoniplus/pull/2104) )
 - ⭐ Changed the X-Mirror setting in Swapping to InnerSwap, and added OuterSwap. ( PR [#2102](https://github.com/cwtickle/danoniplus/pull/2102) )
@@ -86,7 +86,7 @@
 
 ## v47.5.3 ([2026-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.3...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.3/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.3...support/v47#files_bucket)
 
 - 🛠️ Changed the character position for collision detection during side-scrolling. ( PR [#2099](https://github.com/cwtickle/danoniplus/pull/2099) )
 - 🐞 **C)** Fixed an issue where some shortcut keys for Velocity in the Chart Details sub-screen were not working. ( PR [#2100](https://github.com/cwtickle/danoniplus/pull/2100) ) <- :boom: [**v47.5.0**](./Changelog-v47#v4753-2026-05-02)
@@ -97,7 +97,7 @@
 
 ## v47.5.2 ([2026-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.2...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.2/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.2...support/v47#files_bucket)
 
 - 🛠️ Added supplementary information to the tooltip that appears when hovering over a setting. ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) )
 - 🛠️ Add a shortcut key for the Excessive setting. ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) )
@@ -109,7 +109,7 @@
 
 ## v47.5.1 ([2026-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.1/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.1...support/v47#files_bucket)
 
 - 🐞 **C)** Fixed an issue with the initial cursor position for the down arrow key in the shortcut keys section of the chart details sub-screen. ( PR [#2093](https://github.com/cwtickle/danoniplus/pull/2093) ) <- :boom: [**v47.5.0**](./Changelog-v47#v4750-2026-05-02)
 
@@ -119,7 +119,7 @@
 
 ## v47.5.0 ([2026-05-02](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.0/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.0...support/v47#files_bucket)
 
 - 🛠️ Added an indicator to show that autoplay is active during gameplay. ( PR [#2089](https://github.com/cwtickle/danoniplus/pull/2089) )
 - 🛠️ Separated the chart details sub-screen internally as a separate page. ( PR [#2090](https://github.com/cwtickle/danoniplus/pull/2090) )
@@ -130,7 +130,7 @@
 
 ## v47.4.1 ([2026-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v47.4.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.4.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.4.1/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.4.1...support/v47#files_bucket)
 
 - 🛠️ Improvements to the display around the chart minimap. ( PR [#2084](https://github.com/cwtickle/danoniplus/pull/2084), [#2086](https://github.com/cwtickle/danoniplus/pull/2086) )
 - 🛠️ Adjusting the layout of the chart details screen. ( PR [#2085](https://github.com/cwtickle/danoniplus/pull/2085), [#2086](https://github.com/cwtickle/danoniplus/pull/2086) )
@@ -142,7 +142,7 @@
 
 ## v47.4.0 ([2026-04-26](https://github.com/cwtickle/danoniplus/releases/tag/v47.4.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.4.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.4.0/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.4.0...support/v47#files_bucket)
 
 - ⭐ Changed the method for assigning individual velocities to arrows regarding velocity changes (individual acceleration). ( PR [#2082](https://github.com/cwtickle/danoniplus/pull/2082) )
 
@@ -152,7 +152,7 @@
 
 ## v47.3.2 ([2026-04-25](https://github.com/cwtickle/danoniplus/releases/tag/v47.3.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.3.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.3.2...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.3.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.3.2/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.3.2...support/v47#files_bucket)
 
 - ⭐ Implemented measures to address situations where the order of arrow generation and arrival is disrupted due to changes in speed (reverse direction). ( PR [#2078](https://github.com/cwtickle/danoniplus/pull/2078), [#2079](https://github.com/cwtickle/danoniplus/pull/2079) )
 - 🛠️ Updated the Canvas resolution to make the various graphs easier to read. ( PR [#2073](https://github.com/cwtickle/danoniplus/pull/2073), [#2074](https://github.com/cwtickle/danoniplus/pull/2074) )
@@ -164,7 +164,7 @@
 
 ## v47.2.0 ([2026-04-22](https://github.com/cwtickle/danoniplus/releases/tag/v47.2.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.2.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.2.0/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.2.0...support/v47#files_bucket)
 
 - ⭐ Changed to retain the current scroll position (percentage) when switching charts in the chart minimap. ( PR [#2070](https://github.com/cwtickle/danoniplus/pull/2070) )
 
@@ -174,7 +174,7 @@
 
 ## v47.1.1 ([2026-04-22](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.1.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.1.1/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.1.1...support/v47#files_bucket)
 
 - 🛠️ Implemented code refactoring around the chart minimap. ( PR [#2068](https://github.com/cwtickle/danoniplus/pull/2068) )
 - 🛠️ Changed the way the chart minimap is generated to appear only when needed. ( PR [#2068](https://github.com/cwtickle/danoniplus/pull/2068) )
@@ -186,7 +186,7 @@
 
 ## v47.1.0 ([2026-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.1.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.1.0/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.1.0...support/v47#files_bucket)
 
 - ⭐ Modified to force a return to the default keymode if a custom keymode is undefined, thereby allowing the process to continue. ( PR [#2065](https://github.com/cwtickle/danoniplus/pull/2065), [#2066](https://github.com/cwtickle/danoniplus/pull/2066) )
 
@@ -196,7 +196,7 @@
 
 ## v47.0.1 ([2026-04-20](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.0.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.0.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.0.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.0.1/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.0.1...support/v47#files_bucket)
 
 - 🐞 **C)** Fixed an issue where the chart minimap might not align to the left depending on site settings. ( PR [#2063](https://github.com/cwtickle/danoniplus/pull/2063) ) <- :boom: [**v47.0.0**](./Changelog-v47#v4700-2026-04-1901)
 
@@ -206,7 +206,7 @@
 
 ## v47.0.0 ([2026-04-19](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.0.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.0.0/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.0.0...support/v47#files_bucket)
 
 - ⭐ Added a feature to display chart details on the chart details screen. ( PR [#2061](https://github.com/cwtickle/danoniplus/pull/2061) )
 - 🛠️ Changed the behavior so that the frame count is set to 0 only in debug mode. ( PR [#2060](https://github.com/cwtickle/danoniplus/pull/2060) )
