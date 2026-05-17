@@ -52,15 +52,15 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |dummyArrow|When judging dummy arrows|customJudgeDummyArrow||
 |dummyFrz|When judging dummy freeze-arrows|customJudgeDummyFrz||
 |appearanceFilter|When the Appearance filter is active|-|_topNum, _bottomNum|
-|judg_ii|When judging "Perfect"|customJudgeIi|_difFrame|
-|judg_shakin|When judging "Great"|customJudgeShakin|_difFrame|
-|judg_matari|When judging "Good"|customJudgeMatari|_difFrame|
-|judg_shobon|When judging "Bad"|customJudgeShobon|_difFrame|
-|judg_uwan|When judging "Miss"|customJudgeUwan|_difFrame|
-|judg_kita|When judging "O.K."|customJudgeKita|_difFrame|
-|judg_iknai|When judging "N.G."|customJudgeIknai|_difFrame|
-|judg_frzHit|When hitting normal freeze-arrows|-|_difFrame|
-|judg_dummyFrzHit|When hitting dummy freeze-arrows|-|_difFrame|
+|judg_ii|When judging "Perfect"|customJudgeIi|_difFrame, _j|
+|judg_shakin|When judging "Great"|customJudgeShakin|_difFrame, _j|
+|judg_matari|When judging "Good"|customJudgeMatari|_difFrame, _j|
+|judg_shobon|When judging "Bad"|customJudgeShobon|_difFrame, _j|
+|judg_uwan|When judging "Miss"|customJudgeUwan|_difFrame, _j|
+|judg_kita|When judging "O.K."|customJudgeKita|_difFrame, _j|
+|judg_iknai|When judging "N.G."|customJudgeIknai|_difFrame, _j|
+|judg_frzHit|When hitting normal freeze-arrows|-|_difFrame, _j|
+|judg_dummyFrzHit|When hitting dummy freeze-arrows|-|_difFrame, _j|
 |mainEnterFrame|Playing screen (process per frame)|customMainEnterFrame||
 |result|Result screen (initial)|customResultInit||
 |resultEnterFrame|Result screen (process per frame)|customResultEnterFrame||
@@ -70,6 +70,7 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |Argument name|Description|
 |----|----|
 |_difFrame|Number of frames from just timing (positive or negative)|
+|_j|Lane number|
 
 ### Arguments available for g_customJsObj.musicSelect (When changing music selection)
 
@@ -121,6 +122,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v48.0.0](./Changelog-latest#v4800-2026-05-17)|- Added lane numbers to evaluation-type custom functions.|
 |[v45.5.0](./Changelog-v45#v4550-2026-03-05)|- Added interrupt handling for setting summary display.<br>　(g_customJsObj.settingSummary)|
 |[v44.4.0](./Changelog-v44#v4440-2026-02-21)|- Added interrupt handling when changing the Appearance filter.<br>　(g_customJsObj.appearanceFilter)|
 |[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Added interrupt processing for processing when changing music selection in music selection mode<br>　(g_customJsObj.musicSelect)|
