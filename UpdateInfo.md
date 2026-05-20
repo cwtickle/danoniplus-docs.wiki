@@ -13,10 +13,13 @@
 - Added lane number as an argument to custom functions in the evaluation system.
 - Added a feature to partially display the color at frame 0 of the color transition (ncolor_data) on the key configuration screen.
 - Separate the CSS custom properties for the FrzReturn gauge in the score details sub-screen. 
+- Added a preview feature to the Display settings and implemented a function to change the detection position.
+- Combined the "Judgment" and "FastSlow" settings, as well as the "Background" and "Lyrics" settings, which are part of the display settings.
+- Regarding the Opacity setting, the filter bars for "Hidden+" and "Sudden+" have been excluded from the selection.
 
 ### 💡 Feature Updates
 
-- [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+- [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
 
 ### 📔 Documentation
 
