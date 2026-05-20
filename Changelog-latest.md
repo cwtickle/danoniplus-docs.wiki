@@ -4,16 +4,16 @@
 [^ Back to Update Info](./UpdateInfo#-v48-changelog)
 
 | **v48** | [**v47 ->**](./Changelog-v47)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
+(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
 ## 🔃 Files changed (v48)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.js)      | **v48.0.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_constants.js) | **v48.0.0**  |
-| /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | **v48.0.0** |
-| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | **v48.0.0** |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.0/danoni_main.js)      | **v48.1.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.0/danoni_constants.js) | **v48.1.0**  |
+| /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | [v48.0.0](./Changelog-latest#v4800-2026-05-17) |
+| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | [v48.0.0](./Changelog-latest#v4800-2026-05-17) |
 
 <details>
 <summary>Changed file list before v47</summary>
@@ -27,6 +27,22 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v48.1.0 ([2026-05-20](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.1.0...master#files_bucket)
+
+- ⭐ Added a preview feature to the Display settings and implemented a function to change the detection position. ( PR [#2121](https://github.com/cwtickle/danoniplus/pull/2121) )
+- ⭐ Combined the "Judgment" and "FastSlow" settings, as well as the "Background" and "Lyrics" settings, which are part of the display settings. ( PR [#2121](https://github.com/cwtickle/danoniplus/pull/2121) )
+- ⭐ Regarding the Opacity setting, the filter bars for "Hidden+" and "Sudden+" have been excluded from the selection. ( PR [#2121](https://github.com/cwtickle/danoniplus/pull/2121) )
+- 🛠️ Changed the height and position of the buttons in the Display settings. ( PR [#2121](https://github.com/cwtickle/danoniplus/pull/2121) )
+- 🛠️ Refactored the code related to the configuration object. ( PR [#2121](https://github.com/cwtickle/danoniplus/pull/2121) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.0.0...v48.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.1.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v48.1.0/js/lib/danoni_constants.js)<br>:heart: ittn-exe (@ittn-exe)
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/ddb07542-76fa-4215-8e55-234afcfb6746" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/3a3f9eee-03ba-4108-934b-44d029d11564" />
 
 ## v48.0.0 ([2026-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0))
 
