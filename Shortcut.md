@@ -45,8 +45,7 @@
 
 ## Settings
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6495b8cf-5c55-4e75-98ce-c3e5106ce6c5" width="70%">
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f685887a-e020-4783-8a09-2d7d586ccf3d" width="45%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/84f8551d-6968-4df1-8173-d05e7eaa4f1f" width="45%">
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/355f8880-9aec-4357-86a7-8219d6b4bb8f" />
 
 | Corresponding key                            | Action when shortcut key is pressed                                                                                                      |
 | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -132,6 +131,8 @@
 
 ### Settings - Chart Details
 
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/7543e175-35b0-46ce-850c-67c0e6722982" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/cc102c29-7c97-4ba0-bc89-fa7fd1438789" />
+
 |Corresponding key|Action when shortcut key is pressed |
 |----|----|
 |<kbd>D</kbd>|Difficulty (Next item)|
@@ -159,7 +160,7 @@
 
 ## Display Settings
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ba7e292a-f6c2-4326-b0a9-3af45ad585b3" width="70%">
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/73ec028d-324f-40f9-9414-b9a47c3236bf" />
 
 | Corresponding key                                  | Action when shortcut key is pressed                                      |
 | -------------------------------------------------- | ------------------------------------------------------------------------ |
@@ -204,6 +205,8 @@
 
 ### Display Preview
 
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/225d0cbf-40ab-430f-92b2-ef8bf4be49a9" />
+
 | Corresponding key                                  | Action when shortcut key is pressed                                      |
 | -------------------------------------------------- | ------------------------------------------------------------------------ |
 | <kbd>P</kbd>                                       | Closed preview                                                           |
@@ -215,7 +218,7 @@
 
 ## Ex-Settings
 
-<img src="https://github.com/user-attachments/assets/d6692f8e-b080-41e2-9ff8-57c41cfbbcf3" width="70%">
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/5c82d37e-b36d-4191-a42a-e582e1c46dbd" />
 
 | Corresponding key                                  | Action when shortcut key is pressed                                      |
 |----|----|
@@ -249,7 +252,7 @@
 
 ## KeyConfig
 
-<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/87c50b21-b018-4b30-9c7d-554ca71c3468" width="70%">
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/aa94d8fa-0627-4a9c-873b-5687492bd420" />
 
 | Corresponding key                                                                     | Action when shortcut key is pressed                     |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------------- |
