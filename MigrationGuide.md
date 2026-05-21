@@ -66,6 +66,16 @@ See the "Files Changed" section of the "Changelog".
 
 - It works as is. If you're using a custom skin, you can change the color by defining the added custom properties in the skin file.
 
+### 3. Changing the height of Display Settings buttons (ver 48.1.0 and later)
+
+- Starting with ver 48.1.0, the layout has changed due to adjustments to the height of buttons in the general Display settings and the consolidation of settings.
+- If you have added custom skins or features, you may need to review your coordinate settings.
+
+#### 🛠 Corrections
+
+- The height of Display settings (StepZone, LifeGauge, etc.) has been changed from 22px to 20px.
+- If the layout appears misaligned after applying the update, please adjust as necessary.
+
 ## ⭐ v46 -> v47
 
 See the "Files Changed" section of the "Changelog".
