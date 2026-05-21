@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v47.6.0**](./Changelog-v47#4760-2026-05-12)
+- Base Version: [**v48.1.0**](./Changelog-latest#4810-2026-05-20)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -424,6 +424,8 @@
       - scspecial
 - sdDesc - Display screen description area
 - scMsg - Attention display area on Display screen
+- btnDisplayPreview
+  - scDisplayPreview
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
   - scBack
 - btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
@@ -447,6 +449,35 @@
   - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
+- displayPreviewOverlay
+  - lblDisplayPreview
+  - btnDisplayPreview2
+  - lblDisplayPreviewMsg
+  - previewFrame
+    - previewDisableBox_StepZone (\*A)
+    - previewDisableBox_StepZone_Rev (\*A)
+    - previewStep*N* (\*B)
+    - previewStepR*N* (\*B)
+    - previewDisableBox_Judgment (\*A)
+    - previewGrp_jdgJ (\*B)
+      - previewChara_jdgJ (\*B)
+      - previewCombo_jdgJ (\*B)
+      - previewDiff_jdgJ (\*B)
+      - lblHandle_jdgJ (\*B)
+    - previewGrp_jdgFJ (\*B)
+      - previewChara_jdgFJ (\*B)
+      - previewCombo_jdgFJ (\*B)
+      - previewDiff_jdgFJ (\*B)
+      - lblHandle_jdgFJ (\*B)
+    - previewDisableBox_LifeGauge (\*A)
+    - previewLifeBack (\*B)
+    - previewLifeBar (\*B)
+    - previewLifeNum (\*B)
+    - previewDisableBox_Score (\*A)
+    - previewScore*N* (\*B)
+
+\*A: Displayed when the setting is disabled  
+\*B: Displayed when the setting is enabled
 
 ## Expansion settings
 
