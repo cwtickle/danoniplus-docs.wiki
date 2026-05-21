@@ -23,6 +23,8 @@
 
 ### 📔 Documentation
 
+- [About Game System](./AboutGameSystem)
+- [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
 - Chart settings specification ( [displayUse](./dos-h0057-displayUse) )
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
