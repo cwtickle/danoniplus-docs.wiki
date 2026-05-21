@@ -39,7 +39,7 @@ This allows for settings such as enabling the "ON/OFF" setting but turning the d
 
 ### Example of Use
 
-![dos-h0057-01.png](https://github.com/cwtickle/danoniplus/wiki/wiki/dos-h0057-01.png)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c31224a6-31f3-4bb0-b01c-80543b55311d" />
 
 ### Additional information
 - You can specify the same setting for all works in `g_presetObj.settingUse` in "danoni_setting.js". 
