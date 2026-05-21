@@ -167,28 +167,24 @@
 | <kbd>Shift</kbd>+(<kbd>1</kbd> or <kbd>Num1</kbd>) | Display - StepZone (For Extended Settings)                               |
 | <kbd>2</kbd> or <kbd>Num2</kbd>                    | Display - Judgment                                                       |
 | <kbd>Shift</kbd>+(<kbd>2</kbd> or <kbd>Num2</kbd>) | Display - Judgment (For Extended Settings)                               |
-| <kbd>3</kbd> or <kbd>Num3</kbd>                    | Display - FastSlow                                                       |
-| <kbd>Shift</kbd>+(<kbd>3</kbd> or <kbd>Num3</kbd>) | Display - FastSlow (For Extended Settings)                               |
-| <kbd>4</kbd> or <kbd>Num4</kbd>                    | Display - LifeGauge                                                      |
-| <kbd>Shift</kbd>+(<kbd>4</kbd> or <kbd>Num4</kbd>) | Display - LifeGauge (For Extended Settings)                              |
-| <kbd>5</kbd> or <kbd>Num5</kbd>                    | Display - Score                                                          |
-| <kbd>Shift</kbd>+(<kbd>5</kbd> or <kbd>Num5</kbd>) | Display - Score (For Extended Settings)                                  |
-| <kbd>6</kbd> or <kbd>Num6</kbd>                    | Display - MusicInfo                                                      |
-| <kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>) | Display - MusicInfo (For Extended Settings)                              |
-| <kbd>7</kbd> or <kbd>Num7</kbd>                    | Display - FilterLine                                                     |
-| <kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>) | Display - FilterLine (For Extended Settings)                             |
-| <kbd>8</kbd> or <kbd>Num8</kbd>                    | Display - Velocity                                                       |
-| <kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>) | Display - Velocity (For Extended Settings)                               |
-| <kbd>9</kbd> or <kbd>Num9</kbd>                    | Display - Color                                                          |
-| <kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>) | Display - Color (For Extended Settings)                                  |
-| <kbd>0</kbd> or <kbd>Num0</kbd>                    | Display - Lyrics                                                         |
-| <kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>) | Display - Lyrics (For Extended Settings)                                 |
-| <kbd>+</kbd> or <kbd>Num+</kbd>                    | Display - Background                                                     |
-| <kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>) | Display - Background (For Extended Settings)                             |
-| <kbd>-</kbd> or <kbd>Num-</kbd>                    | Display - ArrowEffect                                                    |
-| <kbd>Shift</kbd>+(<kbd>-</kbd> or <kbd>Num-</kbd>) | Display - ArrowEffect (For Extended Settings)                            |
-| <kbd>/</kbd> or <kbd>Num/</kbd>                    | Display - Special                                                        |
-| <kbd>Shift</kbd>+(<kbd>/</kbd> or <kbd>Num/</kbd>) | Display - Special (For Extended Settings)                                |
+| <kbd>3</kbd> or <kbd>Num3</kbd>                    | Display - LifeGauge                                                      |
+| <kbd>Shift</kbd>+(<kbd>3</kbd> or <kbd>Num3</kbd>) | Display - LifeGauge (For Extended Settings)                              |
+| <kbd>4</kbd> or <kbd>Num4</kbd>                    | Display - Score                                                          |
+| <kbd>Shift</kbd>+(<kbd>4</kbd> or <kbd>Num4</kbd>) | Display - Score (For Extended Settings)                                  |
+| <kbd>5</kbd> or <kbd>Num5</kbd>                    | Display - MusicInfo                                                      |
+| <kbd>Shift</kbd>+(<kbd>5</kbd> or <kbd>Num5</kbd>) | Display - MusicInfo (For Extended Settings)                              |
+| <kbd>6</kbd> or <kbd>Num6</kbd>                    | Display - FilterLine                                                     |
+| <kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>) | Display - FilterLine (For Extended Settings)                             |
+| <kbd>7</kbd> or <kbd>Num7</kbd>                    | Display - Velocity                                                       |
+| <kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>) | Display - Velocity (For Extended Settings)                               |
+| <kbd>8</kbd> or <kbd>Num8</kbd>                    | Display - Color                                                          |
+| <kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>) | Display - Color (For Extended Settings)                                  |
+| <kbd>9</kbd> or <kbd>Num9</kbd>                    | Display - Background                                                     |
+| <kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>) | Display - Background (For Extended Settings)                             |
+| <kbd>0</kbd> or <kbd>Num0</kbd>                    | Display - ArrowEffect                                                    |
+| <kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>) | Display - ArrowEffect (For Extended Settings)                            |
+| <kbd>+</kbd> or <kbd>Num+</kbd>                    | Display - Special                                                        |
+| <kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>) | Display - Special (For Extended Settings)                                |
 | <kbd>A</kbd>                                       | Appearance (Next item)                                                   |
 | <kbd>Shift</kbd>+<kbd>A</kbd>                      | Appearance (Previous item)                                               |
 | <kbd>L</kbd>                                       | Lock button for Appearance (Hidden+/Sudden+/Hid&Sud+)                    |
@@ -198,11 +194,24 @@
 | <kbd>T</kbd>                                       | HitPosition (Previous item, every 1px)                                   |
 | <kbd>Shift</kbd>+<kbd>B</kbd>                      | HitPosition (Next item, every 5px)                                       |
 | <kbd>Shift</kbd>+<kbd>T</kbd>                      | HitPosition (Previous item, every 5px)                                   |
+| <kbd>P</kbd>                                       | Display preview                                                          |
+| <kbd>Z</kbd>                                       | Switch with or without save                                              |
 | <kbd>Escape</kbd>                                  | Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>) |
 | <kbd>Space</kbd>                                   | Go to the key config screen                                              |
 | <kbd>Enter</kbd> or <kbd>NumEnter</kbd>            | Go to next screen                                                        |
 | <kbd>Tab</kbd>                                     | Go to expansion setting screen                                             |
 | <kbd>U</kbd>                                 | Toggle showing/hiding the settings summary|
+
+### Display Preview
+
+| Corresponding key                                  | Action when shortcut key is pressed                                      |
+| -------------------------------------------------- | ------------------------------------------------------------------------ |
+| <kbd>P</kbd>                                       | Closed preview                                                           |
+| <kbd>Escape</kbd>                                  | Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>) |
+| <kbd>Space</kbd>                                   | Go to the key config screen                                              |
+| <kbd>Enter</kbd> or <kbd>NumEnter</kbd>            | Go to next screen                                                        |
+| <kbd>Tab</kbd>                                     | Go to expansion setting screen                                             |
+
 
 ## Ex-Settings
 
@@ -304,6 +313,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v48.1.0](./Changelog-latest#v4810-2026-05-20)|- Added a shortcut key for previewing the display screen; separated the preview page.<br>- Due to the consolidation of certain Display settings, the assigned keys have been changed.|
 | [v47.5.0](./Changelog-v47#v4750-2026-05-02)|- Separated the page displayed in the shortcut menu of the chart details sub-screen.|
 | [v47.0.0](./Changelog-v47#v4700-2026-04-19)|- Added a shortcut key for displaying the chart minimap on the chart details screen.|
 | [v46.0.0](./Changelog-v46#v4600-2026-03-12)|- Added a shortcut key for advanced settings in the Camoufrage sections of the Ex-Settings screen.|
