@@ -77,6 +77,8 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--settings-border-gaugeTable-x|.settings_gaugeDivCover|border-image|Setting of gauge details other than frame color and border-image-slice|
 |--settings-maxArrowCnts-x|.settings_maxArrowCnts|color|Color of the maximum number of arrows by lane in the chart details screen (DifLevel)<br>(If not specified, colors of `--common-uwan` are applied.)|
 |--settings-minArrowCnts-x|.settings_minArrowCnts|color|Color of the minimum number of arrows by lane in the chart details screen (DifLevel)<br>(If not specified, colors of `--common-ii` are applied.)|
+|--settings-assist-x|.common_assist|color|Color of the assist type of the Autoplay in the chart details screen (HighScore)<br>(If not specified, colors of `--common-kita` are applied.)|
+|--settings-another-x|.common_another|color|Color of the another key type mode in the chart details screen (HighScore)<br>(If not specified, colors of `--common-ii` are applied.)|
 
 ### KeyConfig
 ```
@@ -132,6 +134,15 @@ Gradient notation cannot be used for custom property names ending in "-x".
 |--life-background|.life_Background|background||
 |--life-bg-border|.life_BorderColor|background||
 |--life-color-border-x|.life_BorderColor|color||
+
+### Gauge for FrzReturn settings
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c1a4d3d1-2b6d-49d6-89e9-88bfe4398b25" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/03f8b246-b793-49a2-8a48-ff3bc4842453" />
+
+|Custom property name|CSS style application destination|Setting attribute|Remarks|
+|----|----|----|----|
+|--life-frz-normal|.life_frzNormal|background|If not specified, colors of `--main-stepShobon` are applied.|
+|--life-frz-active|.life_frzActive|background|If not specified, colors of `--main-stepMatari` are applied.|
 
 ### Judgment and Result
 ```
@@ -308,6 +319,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 |Version|Change details|
 |----|----|
+|[v48.0.0](./Changelog-latest#v4800-2026-05-17)|- Added colors for the FrzReturn gauge and the chart details sub-screen (High Score).|
 |[v39.0.0](./Changelog-v39#v3900-2025-02-01)|- Added first character color for PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgeRange, AutoRetry settings|
 |[v36.4.1](./Changelog-v36#v3641-2024-05-18)|- Added color (`--button-bgHover-discord`) when hovering Discord links.|
 |[v36.4.0](./Changelog-v36#v3640-2024-05-12)|- Added keyconfig ColorGr./ShuffleGr./StepRtnGr. colors. (`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x`, `--keyconfig-stepRtnGr-x`)|
