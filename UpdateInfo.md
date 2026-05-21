@@ -29,6 +29,7 @@
 - Chart settings specification ( [displayUse](./dos-h0057-displayUse) )
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 - [Migration Guide](./MigrationGuide)
+- [CSS skin specification](./AboutSkin)
 
 ## ⭐ v47 ([Changelog](./Changelog-v47))
 
