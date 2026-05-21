@@ -29,14 +29,12 @@ g_presetObj.settingUse = {
 
   stepZone: `true`,
   judgment: `true`,
-  fastSlow: `true`,
   lifeGauge: `true,OFF`, // For multiple designations, join them with a comma like this
   score: `true`,
   musicInfo: `false,ON`, // For multiple designations, join them with a comma like this
   filterLine: `true`,
   velocity: `true`,
   color: `true`,
-  lyrics: `true`,
   background: `true`,
   arrowEffect: `true`,
   special: `true`,
@@ -58,6 +56,7 @@ g_presetObj.settingUse = {
 
 | Version                                                                | Change details                                                                                                                      |
 | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| [v48.1.0](./Changelog-latest#v4810-2026-05-20)     | - Removed FastSlow and Lyrics setting (fastSlow, lyrics) for option activation settings (g_presetObj.settingUse).                                                    |
 | [v46.0.0](./Changelog-v46#v4600-2026-03-12)     | - Added Camoufrage expanded setting (camoufrageType) for option activation settings (g_presetObj.settingUse).                                                    |
 | [v45.0.0](./Changelog-v45#v4500-2026-02-26)     | - Added Speed and Velocity setting for option activation settings (g_presetObj.settingUse).                                                    |
 | [v39.0.0](./Changelog-v39#v3900-2025-02-01)     | - Added PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange and AutoRetry setting for option activation settings (g_presetObj.settingUse).                                                    |
