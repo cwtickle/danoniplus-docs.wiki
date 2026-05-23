@@ -160,7 +160,7 @@
 
 ## Display Settings
 
-<img width="70%" alt="image" src="https://github.com/user-attachments/assets/73ec028d-324f-40f9-9414-b9a47c3236bf" />
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/b68acec6-99b4-4900-9a8b-8061d58f06a1" />
 
 | Corresponding key                                  | Action when shortcut key is pressed                                      |
 | -------------------------------------------------- | ------------------------------------------------------------------------ |
@@ -174,18 +174,18 @@
 | <kbd>Shift</kbd>+(<kbd>4</kbd> or <kbd>Num4</kbd>) | Display - Score (For Extended Settings)                                  |
 | <kbd>5</kbd> or <kbd>Num5</kbd>                    | Display - MusicInfo                                                      |
 | <kbd>Shift</kbd>+(<kbd>5</kbd> or <kbd>Num5</kbd>) | Display - MusicInfo (For Extended Settings)                              |
-| <kbd>6</kbd> or <kbd>Num6</kbd>                    | Display - FilterLine                                                     |
-| <kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>) | Display - FilterLine (For Extended Settings)                             |
-| <kbd>7</kbd> or <kbd>Num7</kbd>                    | Display - Velocity                                                       |
-| <kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>) | Display - Velocity (For Extended Settings)                               |
-| <kbd>8</kbd> or <kbd>Num8</kbd>                    | Display - Color                                                          |
-| <kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>) | Display - Color (For Extended Settings)                                  |
-| <kbd>9</kbd> or <kbd>Num9</kbd>                    | Display - Background                                                     |
-| <kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>) | Display - Background (For Extended Settings)                             |
-| <kbd>0</kbd> or <kbd>Num0</kbd>                    | Display - ArrowEffect                                                    |
-| <kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>) | Display - ArrowEffect (For Extended Settings)                            |
-| <kbd>+</kbd> or <kbd>Num+</kbd>                    | Display - Special                                                        |
-| <kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>) | Display - Special (For Extended Settings)                                |
+| <kbd>+</kbd> or <kbd>Num+</kbd>                    | Display - FilterLine                                                     |
+| <kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>) | Display - FilterLine (For Extended Settings)                             |
+| <kbd>6</kbd> or <kbd>Num6</kbd>                    | Display - Velocity                                                       |
+| <kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>) | Display - Velocity (For Extended Settings)                               |
+| <kbd>7</kbd> or <kbd>Num7</kbd>                    | Display - Color                                                          |
+| <kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>) | Display - Color (For Extended Settings)                                  |
+| <kbd>8</kbd> or <kbd>Num8</kbd>                    | Display - Background                                                     |
+| <kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>) | Display - Background (For Extended Settings)                             |
+| <kbd>9</kbd> or <kbd>Num9</kbd>                    | Display - ArrowEffect                                                    |
+| <kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>) | Display - ArrowEffect (For Extended Settings)                            |
+| <kbd>0</kbd> or <kbd>Num0</kbd>                    | Display - Special                                                        |
+| <kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>) | Display - Special (For Extended Settings)                                |
 | <kbd>A</kbd>                                       | Appearance (Next item)                                                   |
 | <kbd>Shift</kbd>+<kbd>A</kbd>                      | Appearance (Previous item)                                               |
 | <kbd>L</kbd>                                       | Lock button for Appearance (Hidden+/Sudden+/Hid&Sud+)                    |
