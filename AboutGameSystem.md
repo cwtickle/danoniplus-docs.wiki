@@ -189,7 +189,7 @@ A "*" indicates that there are three or more simultaneous presses.
 
 ## Display Settings
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/16a9cc24-b24c-4908-b717-cf24ae348beb" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/b751cf85-09ca-4d54-a324-84dee635f67d" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/70e7934f-1bb2-41c9-bb45-a4390a981cb8" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/b751cf85-09ca-4d54-a324-84dee635f67d" />
 
 ### Display (Show and hide objects, etc.)
 - Switch between showing and hiding what exists on the play screen.
