@@ -51,6 +51,7 @@
 - [About Game System](./AboutGameSystem)
 - [Shortcuts](./Shortcut)
 - [ID Reference](./IdReferenceIndex)
+- Chart settings specification ( [scoreDetailUse](./dos-h0060-scoreDetailUse) )
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v46 ([Changelog](./Changelog-v46))
