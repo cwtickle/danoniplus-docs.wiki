@@ -224,8 +224,8 @@ A "*" indicates that there are three or more simultaneous presses.
 
 <img src="https://user-images.githubusercontent.com/44026291/193053461-47c77dc3-4509-4a6e-923f-1f8e1a440b16.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193053721-93c59089-daf0-47ed-9192-3c0ab0b21ff0.png" width="45%">
 
-### Opacity (Transparency of judgment character and the border line display of "Hidden+" and "Sudden+")
-- Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".
+### Opacity (Transparency of judgment character)
+- Set the transparency of the judgment character, the number of combos, and Fast and Slow.
 
 ### HitPosition (Adjust hit position of arrows and freeze arrow)
 - If you have a tendency to press the arrow or freeze arrow too early or too late, you can change the judgment position by changing this value.  
