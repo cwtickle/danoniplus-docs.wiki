@@ -45,6 +45,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - When changing shortcut keys for the game screen in the key configuration screen, combinations that cannot be assigned may sometimes be recognized. -> ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - Display issues occur in the Swapping settings when certain StepArea settings or shuffle groups span multiple scrolls. -> ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - When using `CopyResult` in the high score display, it retrieves the previous "Excessive" value -> ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
@@ -58,10 +59,12 @@ In addition, there is a possibility that other problems other than those listed 
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
+- An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v38
+- An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - When changing shortcut keys for the game screen in the key configuration screen, combinations that cannot be assigned may sometimes be recognized. -> ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - When using `CopyResult` in the high score display, it retrieves the previous "Excessive" value -> ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -74,6 +77,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Gauge settings do not work as expected when splitting chart files. -> ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - When using `CopyResult` in the high score display, it retrieves the previous "Excessive" value -> ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -84,6 +88,7 @@ In addition, there is a possibility that other problems other than those listed 
 - If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )- (Nothing)
 
 ## v36
+- An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - When using `CopyResult` in the high score display, it retrieves the previous "Excessive" value -> ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -96,6 +101,7 @@ In addition, there is a possibility that other problems other than those listed 
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
 ## v35
+- An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - If the page name property of g_presetObj.lblRenames is unspecified, the original name will be displayed. -> ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
