@@ -22,7 +22,7 @@ Support for v46 is scheduled to end at the start of v49 release.
 | v48          | :heavy_check_mark: | [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2)         | [:memo:](./Changelog-latest) | 2026-04-19    | (At Release v51) |
 | v47          | :heavy_check_mark: | [v47.6.5](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.5)         | [:memo:](./Changelog-v47) | 2026-04-19    | (At Release v50) |
 | v46          | :warning:          | [v46.7.3](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.3)         | [:memo:](./Changelog-v46) | 2026-03-12    | (At Release v49) |
-| v45          | :x:                | [v45.5.13 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.13)         | [:memo:](./Changelog-v45) | 2026-02-26    | 2026-05-17 |
+| v45          | :x:                | [v45.5.13 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.13)         | [:memo:](./Changelog-v45) | 2026-02-26    | 2026-05-17 / Launched v48 |
 | v44 :anchor: | :heavy_check_mark: | [v44.5.17](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.17)         | [:memo:](./Changelog-v44) | 2026-02-07    | (At Release v53) |
 
 <details>
