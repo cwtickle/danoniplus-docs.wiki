@@ -33,6 +33,7 @@
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 - [Migration Guide](./MigrationGuide)
 - [CSS skin specification](./AboutSkin)
+- [Custom functions specification](./AboutCustomFunction)
 
 ## ⭐ v47 ([Changelog](./Changelog-v47))
 
