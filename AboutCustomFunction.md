@@ -40,6 +40,7 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |option|Setup screen (initial)|customOptionInit||
 |difficulty|Setup screen (when selecting charts)|customSetDifficulty|_initFlg, _canLoadDifInfoFlg|
 |settingsDisplay|Display screen (initial)|customSettingsDisplayInit||
+|displayPreview|Display Preview|-|_parent, _playingWidth, _playingHeight|
 |exSetting|Ex-Settings screen (initial)|-||
 |settingSummary|Settings Summary Display|-||
 |keyconfig|Key configuration screen (initial)|customKeyConfigInit||
@@ -85,6 +86,14 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |_initFlg|Initial display flag|
 |_canLoadDifInfoFlg|Flag to allow loading of initial chart information. If you don't want to initialize, set to `false`.|
 
+### Arguments available for g_customJsObj.displayPreview
+
+|Argument name|Description|
+|----|----|
+|_parent|The parent element of the preview in the Display settings|
+|_playingWidth|Width of the game screen|
+|_playingHeight|Height of the game screen|
+
 ### Arguments available for g_customJsObj.makeArrow / makeFrzArrow
 
 |Argument name|Description|
@@ -122,6 +131,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v48.2.0](./Changelog-latest#v4820-2026-05-30)|- Added interrupt processing for display preview.<br>　(g_customJsObj.displayPreview)|
 |[v48.0.0](./Changelog-latest#v4800-2026-05-17)|- Added lane numbers to evaluation-type custom functions.|
 |[v45.5.0](./Changelog-v45#v4550-2026-03-05)|- Added interrupt handling for setting summary display.<br>　(g_customJsObj.settingSummary)|
 |[v44.4.0](./Changelog-v44#v4440-2026-02-21)|- Added interrupt handling when changing the Appearance filter.<br>　(g_customJsObj.appearanceFilter)|
