@@ -16,10 +16,13 @@
 - Added a preview feature to the Display settings and implemented a function to change the detection position.
 - Combined the "Judgment" and "FastSlow" settings, as well as the "Background" and "Lyrics" settings, which are part of the display settings.
 - Regarding the Opacity setting, the filter bars for "Hidden+" and "Sudden+" have been excluded from the selection.
+- Added a custom function for previewing display settings.
+- Changed the display to show the gauge name on the gameplay screen.
+- Added gauge names and the FrzReturn gauge display to the Display settings preview.
 
 ### 💡 Feature Updates
 
-- [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+- [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
 
 ### 📔 Documentation
 
