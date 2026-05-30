@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v48.1.0**](./Changelog-latest#4810-2026-05-20)
+- Base Version: [**v48.2.0**](./Changelog-latest#4820-2026-05-30)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -470,7 +470,17 @@
     - previewLifeBar (\*B)
     - previewLifeNum (\*B)
     - previewDisableBox_Score (\*A)
+    - previewDisableBox_FrzReturnBar (\*A)
     - previewScore*N* (\*B)
+    - previewFrzLifeBack (\*B)
+    - previewFrzLifeBar (\*B)
+    - previewDisableBox_MusicInfo (\*A)
+    - previewDisableBox_GaugeName (\*A)
+    - previewCredit (\*B)
+    - previewDifName (\*B)
+    - previewTime1 (\*B)
+    - previewTime2 (\*B)
+    - previewGauge (\*B)
 
 \*A: Displayed when the setting is disabled  
 \*B: Displayed when the setting is enabled
@@ -671,6 +681,7 @@
         - frzHitTop*N*
 - infoSprite
   - lblLife - Numeric part of life gauge
+  - lblGaugeMode
   - lifeBackObj - Life Gauge Background Objects
   - lifeBar - Life Gauge Body
   - lifeBorderObj - Life gauge quota display location
