@@ -66,7 +66,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [scArea](dos-h0096-scArea) ([🔧](./dos-s0007-viewControl)) [:pencil:](dos-h0096-scArea/_edit) Shortcut key display width expansion setting
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) Y coordinate position of step zone
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) Difference from the current Y coordinate position of the step zone (bottom)
-- [arrowJdgX / arrowJdgY / frzJdgX / frzJdgY / shortcutX / shortcutY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) X/Y coordinate position of judgment character and shortcut area
+- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) X/Y coordinate position of judgment character and shortcut area
 - [jdgPosReset](dos-h0065-jdgPosReset) [:pencil:](dos-h0065-jdgPosReset/_edit) Reset judgment character position setting (when Background:OFF)
 - [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) Setting to link the bottom lyric display position to the step zone position
 - [wordAutoReverse](dos-h0069-wordAutoReverse) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0069-wordAutoReverse/_edit) Setting for conditional reversal of lyrics display at reverse
