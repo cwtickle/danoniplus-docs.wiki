@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
-| [<- stepYR](dos-h0049-stepYR) | **arrowJdgY / frzJdgY** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
+| [<- stepYR](dos-h0049-stepYR) | **arrowJdgX/Y, frzJdgX/Y, shortcutX/Y** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
 
 ## arrowJdgY, frzJdgY
 - Y coordinate position of judgment character
@@ -11,10 +11,12 @@
 ```
 |arrowJdgY=10|
 |frzJdgY=10|
+|shortcutX=-300|
+|shortcutY=-30|
 ```
 
 ### Overview
-Changes the Y coordinate position of the decision characters (arrow and freeze arrow) with respect to the current position. 
+Changes the X/Y coordinate position of the decision characters (arrow and freeze arrow) and shortcut area with respect to the current position. 
 Default is `0px` for each.
 
 <img src="https://user-images.githubusercontent.com/44026291/168832182-bbcaef19-da10-4852-9c41-d7358d3978ac.png" width="70%">
@@ -30,6 +32,7 @@ Default is `0px` for each.
 
 |Version|Change details|
 |----|----|
+|[v48.3.0](./Changelog-latest#v4830-2026-05-31)|- Implemented arrowJdgX, frzJdgX, shortcutX and shortcutY.|
 |[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|- Initial implementation|
 
-| [<- stepYR](dos-h0049-stepYR) | **arrowJdgY / frzJdgY** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
+| [<- stepYR](dos-h0049-stepYR) | **arrowJdgX/Y, frzJdgX/Y, shortcutX/Y** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
