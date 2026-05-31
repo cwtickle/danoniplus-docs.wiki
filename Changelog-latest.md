@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v48-changelog)
 
 | **v48** | [**v47 ->**](./Changelog-v47)  
-(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
 ## 🔃 Files changed (v48)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.2.0/danoni_main.js)      | **v48.2.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.2.0/danoni_constants.js) | **v48.2.0**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.3.0/danoni_main.js)      | **v48.3.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.3.0/danoni_constants.js) | **v48.3.0**  |
 | /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | [v48.0.0](./Changelog-latest#v4800-2026-05-17) |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | [v48.0.0](./Changelog-latest#v4800-2026-05-17) |
 
@@ -27,6 +27,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v48.3.0 ([2026-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.3.0...master#files_bucket)
+
+- ⭐ Implemented a feature that allows users to adjust shortcut display settings in the Display settings preview. ( PR [#2135](https://github.com/cwtickle/danoniplus/pull/2135) )
+- ⭐ Added a chart header to control the initial position of shortcut indicators and the X-coordinate of the target character. ( PR [#2135](https://github.com/cwtickle/danoniplus/pull/2135) )
+- ⭐ Added the coordinates adjusted in the Display Settings preview to local storage. ( PR [#2135](https://github.com/cwtickle/danoniplus/pull/2135) )
+- 🛠️ Refactored the code related to the preview feature in the Display settings. ( PR [#2134](https://github.com/cwtickle/danoniplus/pull/2134) )
+- 🐞 **C)** Fixed an issue where the cursor did not follow the mouse exactly when dragging in the Display settings preview. ( PR [#2135](https://github.com/cwtickle/danoniplus/pull/2135) ) <- :boom: [**v48.0.0**](./Changelog-latest#v4800-2026-05-17)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.3.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.2.0...v48.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.3.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.3.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.3.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v48.3.0/js/lib/danoni_constants.js)
 
 ## v48.2.0 ([2026-05-30](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0))
 
