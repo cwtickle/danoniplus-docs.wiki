@@ -210,10 +210,11 @@
 | Corresponding key                                  | Action when shortcut key is pressed                                      |
 | -------------------------------------------------- | ------------------------------------------------------------------------ |
 | <kbd>P</kbd>                                       | Closed preview                                                           |
+| <kbd>R</kbd>                                       | Reset the display positions of the judgment characters and shortcuts.    |
 | <kbd>Escape</kbd>                                  | Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>) |
 | <kbd>Space</kbd>                                   | Go to the key config screen                                              |
 | <kbd>Enter</kbd> or <kbd>NumEnter</kbd>            | Go to next screen                                                        |
-| <kbd>Tab</kbd>                                     | Go to expansion setting screen                                             |
+| <kbd>Tab</kbd>                                     | Go to expansion setting screen                                           |
 
 
 ## Ex-Settings
@@ -316,6 +317,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v48.3.0](./Changelog-latest#v4830-2026-05-31)|- Added a shortcut key to reset the judgment character and shortcut display positions in the display preview.|
 | [v48.1.0](./Changelog-latest#v4810-2026-05-20)|- Added a shortcut key for previewing the display screen; separated the preview page.<br>- Due to the consolidation of certain Display settings, the assigned keys have been changed.|
 | [v47.5.0](./Changelog-v47#v4750-2026-05-02)|- Separated the page displayed in the shortcut menu of the chart details sub-screen.|
 | [v47.0.0](./Changelog-v47#v4700-2026-04-19)|- Added a shortcut key for displaying the chart minimap on the chart details screen.|
