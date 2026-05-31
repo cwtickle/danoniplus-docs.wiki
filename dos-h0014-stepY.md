@@ -23,7 +23,7 @@ For reverse, place it at the bottom minus "stepY".
 
 ### Related pages
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) Difference from the current Y coordinate position of the step zone (bottom)
-- [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) Y coordinate position of judgment character
+- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) X/Y coordinate position of judgment character
 
 ### Changelog
 
