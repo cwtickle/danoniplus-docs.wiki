@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v48.2.0**](./Changelog-latest#4820-2026-05-30)
+- Base Version: [**v48.3.0**](./Changelog-latest#4830-2026-05-31)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -481,6 +481,11 @@
     - previewTime1 (\*B)
     - previewTime2 (\*B)
     - previewGauge (\*B)
+    - previewScGroup
+      - lblRetry
+      - lblRetrySc
+      - lblTitleBack
+      - lblTitleBackSc
 
 \*A: Displayed when the setting is disabled  
 \*B: Displayed when the setting is enabled
