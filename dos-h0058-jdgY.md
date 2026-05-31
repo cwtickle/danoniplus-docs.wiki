@@ -5,7 +5,7 @@
 | [<- stepYR](dos-h0049-stepYR) | **arrowJdgX/Y, frzJdgX/Y, shortcutX/Y** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
 
 ## arrowJdgY, frzJdgY
-- Y coordinate position of judgment character
+- X/Y coordinate position of judgment character and shortcut area
 
 ### Usage
 ```
