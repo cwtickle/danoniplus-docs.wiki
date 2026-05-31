@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
-| [<- jdgY](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
+| [<- arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
 
 ## jdgPosReset
 - Reset judgment character position setting (when Background:OFF)
@@ -21,7 +21,7 @@ Sets whether [arrowJdgY / frzJdgY](dos-h0058-jdgY) is initialized when the Backg
 |true|*|Initialize (Background: When OFF, return the judgment position to default)|
 
 ### Related pages
-- [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) Y coordinate position of judgment character
+- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) Y coordinate position of judgment character
 
 ### Changelog
 
@@ -29,4 +29,4 @@ Sets whether [arrowJdgY / frzJdgY](dos-h0058-jdgY) is initialized when the Backg
 |----|----|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|- Initial implementation|
 
-| [<- jdgY](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
+| [<- arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
