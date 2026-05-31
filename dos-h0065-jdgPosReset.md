@@ -21,7 +21,7 @@ Sets whether [arrowJdgY / frzJdgY](dos-h0058-jdgY) is initialized when the Backg
 |true|*|Initialize (Background: When OFF, return the judgment position to default)|
 
 ### Related pages
-- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) Y coordinate position of judgment character
+- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) X/Y coordinate position of judgment character
 
 ### Changelog
 
