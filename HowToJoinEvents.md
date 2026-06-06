@@ -34,13 +34,13 @@ Comment　
 - For detailed settings such as staging, please refer to [Access Map by Usage](./AccessMap) and the menu on the right are useful for detailed settings such as staging.
 - If you have any trouble, visit [Dancing☆Onigiri's Discord server](https://discord.gg/TegbHFY7zg) to get some hints.
 
-### 4. Set a hashtag for your work (* Not needed for V-Keys Festival '26)
+### 4. Set a hashtag for your work
 - In order to distinguish the work as an event piece, the chart report will usually announce that a specific hashtag should be added to the chart.
 - In "Dancing☆Onigiri (CW Edition)", the chart will include a [hashTag](./dos-h0018-hashTag) item in the chart.
 ```
-|hashTag=#festa7_25|　*Hashtag names vary by event.
-|hashTag=#kirizma #festa7_25|　*When Kirizma
-|hashTag=#punpane #festa7_25|　*When Punching◇Panels
+|hashTag=#festa7_26|　*Hashtag names vary by event.
+|hashTag=#kirizma #festa7_26|　*When Kirizma
+|hashTag=#punpane #festa7_26|　*When Punching◇Panels
 ```
 
 ### 5. Upgrade the main unit
