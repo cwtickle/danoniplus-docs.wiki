@@ -34,7 +34,7 @@ Comment　
 - For detailed settings such as staging, please refer to [Access Map by Usage](./AccessMap) and the menu on the right are useful for detailed settings such as staging.
 - If you have any trouble, visit [Dancing☆Onigiri's Discord server](https://discord.gg/TegbHFY7zg) to get some hints.
 
-### 4. Set a hashtag for your work
+### 4. Set a hashtag for your work (* Not needed for V-Keys Festival '26)
 - In order to distinguish the work as an event piece, the chart report will usually announce that a specific hashtag should be added to the chart.
 - In "Dancing☆Onigiri (CW Edition)", the chart will include a [hashTag](./dos-h0018-hashTag) item in the chart.
 ```
@@ -92,7 +92,7 @@ Please check the event page for the time limit on when you can submit your work.
 - We may accept entries in advance during the modification period. Please check the event page.
 - The template for submissions will be used as a reference. The hashtag portion will vary depending on the event.
 ```
-【#danoni #festa7_25】
+【#danoni #festa7_26】
 Title of work:
 Composer's name:
 Chart written by:
