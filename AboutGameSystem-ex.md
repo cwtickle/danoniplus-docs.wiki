@@ -19,7 +19,7 @@
 
 |Setting name|Deletion Target|Deleted items|
 |----|----|----|
-|Environment|By Works|Adjustment, Volume, Appearance, Opacity, HitPosition and ColorType|
+|Environment|By Works|Adjustment, Volume, Appearance, Opacity, HitPosition, ColorType,<br>judgment character positions and shortcut display position|
 |Highscores|By Works|High score information for all scores (individual score high scores can be accessed from the Settings screen)|
 |CustomKey|By Works|Custom keymodes information defined on the work side (for data organization. Normally, individual deletion from KeyData is recommended)|
 |Others|By Works|Custom storage information other than above|
