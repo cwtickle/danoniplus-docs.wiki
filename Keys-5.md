@@ -7,7 +7,7 @@
 
 # 5key
 - Difficulty Table :link: : [One-handed play:Normal](http://dodl4.g3.xrea.com/normal5s/) / [Two-handed play:Normal](http://dodl4.g3.xrea.com/normal5d/) / [One-handed play:Insane](http://dodl4.g3.xrea.com/insane5s/) / [Two-handed play:Insane](http://dodl4.g3.xrea.com/insane5d/) 
-- The danoni table for orthodox keymodes :link: : [5key](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=5)
+- The danoni table for orthodox keymodes :link: : [5key(One-handed)](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?keys=5-1) / [5key(Two-handed)](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?keys=5-2)
 
 <img src="https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/wiki/keyimg/key5_02.png" width="40%">
 <img src="https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/wiki/keyimg/key5_03.png" width="40%">
