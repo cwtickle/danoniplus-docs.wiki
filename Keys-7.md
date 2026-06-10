@@ -24,7 +24,7 @@
 - Step spacing: 55px
 
 ## Key Patterns
-- The CW Edition supports another keymodes for 7-key and 12-key layouts.
+- The CW Edition supports 7-key and 12-key alternate modes.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
