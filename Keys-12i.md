@@ -6,7 +6,7 @@
 [9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
 
 # 12ikey
-- 多鍵データベース :link: : [12ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12i)
+- The danoni table for unorthodox keymodes :link: : [12ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12i)
 
 <img width="70%" alt="image" src="https://github.com/user-attachments/assets/59deea1a-71e7-4411-8d1b-b0de66db3fae" />
 
