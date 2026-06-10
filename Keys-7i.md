@@ -7,7 +7,7 @@
 
 
 # 7ikey
-- Difficulty Table :link: : [通常](http://dodl4.g3.xrea.com/normal7i/) / [発狂](http://dodl4.g3.xrea.com/insane7i/)
+- Difficulty Table :link: : [Normal](http://dodl4.g3.xrea.com/normal7i/) / [Insane](http://dodl4.g3.xrea.com/insane7i/)
 - The danoni table for orthodox keymodes :link: : [7ikey](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=7i)
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key7i_02.png" width="40%">
