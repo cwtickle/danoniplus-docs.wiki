@@ -8,7 +8,7 @@
 # 17key
 - The danoni table for unorthodox keymodes :link: : [17key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=17)
 
-<img src="./wiki/keyimg/key17_01.png" width="60%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key17_01.png" width="60%">
 
 ## Overview
 
