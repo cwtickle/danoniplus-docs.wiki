@@ -12,7 +12,7 @@
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key11L_01.png" width="30%">
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key23_02.png" width="40%">
 
-## CW Edition Standard Key Layout
+## CW Edition Standard Keymodes Layout
 
 ### Single-Scroll Keymodes
 
