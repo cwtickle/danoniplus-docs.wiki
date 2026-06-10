@@ -1,0 +1,40 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Keys-8)** 
+
+[^ Back to Types and Functions of Keymodes](./AboutKeyMode)
+
+[5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | **8key** | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
+[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
+
+# 8key
+- The danoni table for unorthodox keymodes :link:  : [8key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=8)
+
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key8_01.png" width="40%">
+
+## Overview
+
+- This is a 7-key layout with an added Enter key.
+- Because the addition of the Enter key creates physical space between the keys, you will need to move your fingers to reach it.
+
+## Specifications
+
+- Minimum width: 600px
+- Step spacing: 55px
+
+## Key Patterns
+- The CW Edition supports 12-key alternate mode.
+
+|Pattern|Default Key Config (Ja/En)|Keyboard Map|
+|----|----|----|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/332cd900-5d05-46c4-bde9-066fa0bc4d2e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bb2fea7c-4d41-4fb9-997c-db80458ffccf" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/022d12fb-37f4-452e-b8ad-0b803f6b8dcc" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9358f11e-0ec5-438c-b30a-6fc8f756a840" />|
+
+## Options Specific to Keymode
+### Scroll
+
+|Pattern|KeyPattern: 1|
+|----|----|
+|Cross|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/07857276-2c31-414c-af11-80b4b8071856" />|
+|Split|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e76754fb-a769-4942-81c1-be96180df7b3" />|
+|Alternate|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8222d1f1-5969-4568-8253-aa867ace4828" />|
+|Twist|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/95d20bd1-7364-4022-a521-4815772e76f7" />|
+|Asymmetry|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f37e5756-9fb2-4f4b-ad91-448ea326b52e" />|
