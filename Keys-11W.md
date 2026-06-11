@@ -26,7 +26,7 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 - Minimum width: 600px
 - Step spacing: 55px
 
-## Key Pattern
+## Key Patterns
 - The CW Edition supports 12key alternate mode.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
