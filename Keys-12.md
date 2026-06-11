@@ -19,6 +19,7 @@ You use the keyboard vertically, dividing the arrow keys between your left and r
 - You must press the keys in the top row (U I 8 O), middle row (J K L), and bottom row (N M < >) as the arrows approach, and the correct way to press them varies depending on the situation.
 - A key feature of this layout is to establish a basic pattern in your mind and then adapt it as needed.  
 Due to the complexity of the key types, you’ll also find charts that focus solely on the bottom row or specific parts of the layout.
+- In the danoni table for unorthodox keymodes, charts that consist only of the lower staff are denoted as 8(12) keys for convenience.
 
 ## Specifications
 
