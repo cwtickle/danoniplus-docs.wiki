@@ -42,4 +42,5 @@ While it features ASCII art, like 7key, it does not assign a key to the space ba
 
 |Pattern|Image|
 |----|----|
-|AA|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/429c4fc7-b4ab-42f5-ae41-8ce6c291eb7c" />|
+|Left|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/dfdcf313-ce56-4baf-8500-4f1342688604" />|
+|Right|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/3c4130fe-806d-43cd-8266-ee7177da299c" />|
