@@ -1,0 +1,38 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Keys-15B)** 
+
+[^ Back to Types and Functions of Keymodes](./AboutKeyMode)
+
+[5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
+[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14i) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | **15Bkey** | [16ikey](./Keys-16i) | [23key](./Keys-23)  
+
+# 15Bkey
+- The danoni table for unorthodox keymodes :link: : [15Bkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15B)
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/2aefba1f-8476-47f0-9eaf-b25ff36ff04e" />
+
+## Overview
+
+- The 15Bkey is configured with a 9Akey stacked on top of a 7key.  
+- This key’s defining feature is its ability to move rapidly up and down, taking advantage of the 11Lkey’s ease of movement.
+
+## Specifications
+
+- Minimum width: 600px
+- Step spacing: 55px
+
+## Key Patterns
+
+|Pattern|Default Key Config (Ja/En)|Keyboard Map|
+|----|----|----|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/09c8e336-9e09-459e-9987-dcbd7e7a6994" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2e757dea-1044-4a91-864e-8c293544741d" />|
+
+### Shuffle group options
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/87d1f765-83f9-4d90-89b2-9f54af347902" />
+
+## Options Specific to Keymode
+### Scroll
+
+|Pattern|KeyPattern: 1|
+|----|----|
+|Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/ea34245e-19f8-42cc-9f01-62f5f4520029" />|
