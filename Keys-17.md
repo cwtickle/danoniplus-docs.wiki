@@ -22,14 +22,14 @@
 - Step spacing:  **45px**
 - Scale of the Stepzone: **0.95x**
 
-## Key Pattern
+## Key Patterns
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8fdd6822-33a4-4dc8-b47b-57accae95f6f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b20f201e-433d-4cb0-b72d-1ce62f252ad2" />|
 |2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/638d7cf2-8441-4f61-b0f9-9b1640a83f7a" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0289f6ef-f74b-4d10-96a2-2ef45f677ead" />|
 
-### Color group option
+### Color group options
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/078dda3d-194b-4d99-82ac-47e3f84263ad" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/089016a9-b67f-4a40-be49-0e5192cc6d5a" />
 
@@ -38,13 +38,13 @@
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/0064263b-661c-45c2-bdfc-cd303f8950b4" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/910dd773-88d3-4ba6-8d4c-ae61f7d15af0" />
 
 
-### Shuffle group option
+### Shuffle group options
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/9b335318-cf00-4e3b-ac1b-78d3d997e965" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/2cb75465-8c1f-42bc-a974-6457d55f5dda" />
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/d94eb04f-0004-41d2-a853-85f21d5e93ee" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/fb858299-0418-419c-9e3d-d1b460d682ad" />
 
-### Shape group option
+### Shape group options
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/f563e3a1-353a-402a-8098-38dd472d3c17" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/ba5f21cc-fa14-450f-a171-f62d673676d9" />
 
