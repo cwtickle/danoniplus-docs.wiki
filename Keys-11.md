@@ -30,7 +30,7 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 - Minimum width: **650px**
 - Step spacing: 55px
 
-## Key Pattern
+## Key Patterns
 - The CW Edition supports 11L, 11i and 12key alternate modes.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
@@ -38,7 +38,7 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3df8a109-10c6-46fc-bd84-8d73e3dde8a5" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/18506c44-5d43-4ec0-879b-8f348d2a60bf" />|
 |2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/276720db-729b-44d7-81b6-303d8cbfd88e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/11465b0c-a772-4cf7-b4a4-f106300226ad" />|
 
-### Shuffle group option
+### Shuffle group options
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/cd2fd42e-b45e-4cc2-94ea-ae92560123e7" />
 
