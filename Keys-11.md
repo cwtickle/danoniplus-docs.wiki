@@ -1,0 +1,55 @@
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Keys-9h)** 
+
+[^ Back to Types and Functions of Keymodes](./AboutKeyMode)
+
+[5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
+[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | **11key** | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
+
+# 11key
+- Difficulty Table :link: : [Normal](http://dodl4.g3.xrea.com/normal11/) / [Insane](http://dodl4.g3.xrea.com/insane11/)
+- The danoni table for orthodox keymodes :link: : [11key](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=11)
+
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key11_01.jpg" width="40%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key11_02.png" width="40%">
+
+## Overview
+
+- The 11-key layout combines elements of both the 5-key and 7-key layouts.  
+- Since it supports both styles, you can switch between 5-key and 7-key modes depending on the situation.  
+- A major feature is the ability to create dynamic expressions through “right-hand movement” (where the right hand handles the 5-key section [arrow keys] and the right side of the 7-key layout [J, K, L]),  
+as well as “left-hand movement” or “cross movement” (where the left hand handles both the 5-key section and the right side of the 7-key layout).   
+
+### Note: About Mov Levels
+
+- On some sites, such as difficulty charts, symbols ranging from A to G are listed separately from the difficulty rating.  
+These are called “Mov Levels” and indicate the hand movement and Alt components inherent in finger-movement-type keys, distinct from the overall difficulty.  
+They are not dependent on the chart’s difficulty but focus on whether finger-movement-type key techniques are required.
+
+## Specifications
+
+- Minimum width: **650px**
+- Step spacing: 55px
+
+## Key Pattern
+- The CW Edition supports 11L, 11i and 12key alternate modes.
+
+|Pattern|Default Key Config (Ja/En)|Keyboard Map|
+|----|----|----|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3df8a109-10c6-46fc-bd84-8d73e3dde8a5" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/18506c44-5d43-4ec0-879b-8f348d2a60bf" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/276720db-729b-44d7-81b6-303d8cbfd88e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/11465b0c-a772-4cf7-b4a4-f106300226ad" />|
+
+### Shuffle group option
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/cd2fd42e-b45e-4cc2-94ea-ae92560123e7" />
+
+## Options Specific to Keymode
+### Scroll
+
+|Pattern|KeyPattern: 1|2|
+|----|----|----|
+|Flat|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e0f921b5-c8fa-4cc7-b015-46cd36e9f822" />|-|
+|Cross|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/88e3f4ae-5b08-471f-87d3-5b672a98f47e" />|
+|Split|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eb3bfd5a-700b-4d9e-ab6b-dee5da8139ed" />|
+|Alternate|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4b0f90f6-8aaa-4b3f-9d2f-82315927eda9" />|
+|Twist|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b3891415-5c0a-4282-a55b-5f84a6cffd0d" />|
+|Asymmetry|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3619e806-ded2-405e-9c9b-b2263f3ba553" />|
