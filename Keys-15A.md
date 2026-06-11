@@ -8,7 +8,7 @@
 # 15Akey
 - The danoni table for unorthodox keymodes :link: : [15Akey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15A)
 
-<img src="./wiki/keyimg/key15A_01.png" width="50%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key15A_01.png" width="50%">
 
 ## Overview
 
