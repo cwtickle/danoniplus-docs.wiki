@@ -7,7 +7,7 @@
 
 # 12key
 - Difficulty Table :link: : [Normal](http://dodl4.g3.xrea.com/normal12/) / [Insane](http://dodl4.g3.xrea.com/insane12/)
-- The danoni table for unorthodox keymodes :link: : [12key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12)
+- The danoni table for unorthodox keymodes :link: : [12key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=8%2812%29_12)
 
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key12_01.png" width="45%">
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key12_02.png" width="45%">
