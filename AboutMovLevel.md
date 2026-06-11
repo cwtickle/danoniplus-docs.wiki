@@ -90,8 +90,8 @@
 
 ### ≫ Modifier Component
 *(Common to both 11key and 11Lkey)*
-※ Modifiers such as "↓" or "－" do not exist for Mov:A, and "＋" or "↑" do not exist for Mov:G (as they represent the lower and upper limits, respectively).
-※ If a chart has a local difficulty spike (－) but features a highly intense Alt element (＋), the modifiers may cancel each other out (resulting in no modifier / blank).
+- Modifiers such as "↓" or "－" do not exist for Mov:A, and "＋" or "↑" do not exist for Mov:G (as they represent the lower and upper limits, respectively).
+- If a chart has a local difficulty spike (－) but features a highly intense Alt element (＋), the modifiers may cancel each other out (resulting in no modifier / blank).
 
 | Symbol | Pronunciation | 11 / 11L key Criteria |
 | :---: | :--- | :--- |
