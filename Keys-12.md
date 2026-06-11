@@ -25,7 +25,7 @@ Due to the complexity of the key types, you’ll also find charts that focus sol
 - Minimum width: 600px (**675px** including alternate key modes)
 - Step spacing: 55px
 
-## Key Pattern
+## Key Patterns
 - The CW Edition supports 12ikey alternate mode.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
@@ -35,7 +35,7 @@ Due to the complexity of the key types, you’ll also find charts that focus sol
 |3|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f14c843f-76d7-49ec-8e56-dfb610fbca8f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eecee9d7-3696-4aaf-bcfc-ea635ffa83c9" />|
 |4|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b8f9ce1-f5c7-4274-9576-9172e704bf45" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8e697e28-e6f2-4683-b6c6-a8eb592c02cb" />|
 
-### Color group option
+### Color group options
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/c9ab762b-37f6-4fe1-acca-86679f04d38d" />
 
