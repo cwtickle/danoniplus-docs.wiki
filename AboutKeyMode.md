@@ -12,6 +12,8 @@
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key11L_01.png" width="30%">
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key23_02.png" width="40%">
 
+-> [Click here for the explanation page on traditional keymode systems](./AboutKeys-fingering)
+
 ## CW Edition Standard Keymodes Layout
 
 ### Single-Scroll Keymodes
