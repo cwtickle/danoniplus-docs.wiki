@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Shortcut)**
 
-| [< About game system](./AboutGameSystem) | **Shortcuts** | [AboutKeyTypes >](./AboutKeys-fingering) |
+| [< About game system](./AboutGameSystem) | **Shortcuts** | [Types and Functions of Keymodes >](./AboutKeyMode) |
 
 # Shortcuts
 
@@ -362,4 +362,4 @@
 | [v20.1.2](Changelog-v20#v2012-2021-02-14) | - Assign numeric keypad to "Adjustment" shortcut keys.                                                                                                                                                                                        |
 | [v19.5.0](Changelog-v19#v1950-2021-02-09) | - Expanded shortcut keys.                                                                                                                                                                                                                     |
 
-| [< About game system](./AboutGameSystem) | **Shortcuts** | [AboutKeyTypes >](./AboutKeys-fingering) |
+| [< About game system](./AboutGameSystem) | **Shortcuts** | [Types and Functions of Keymodes >](./AboutKeyMode) |
