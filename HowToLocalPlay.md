@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/HowToLocalPlay)** 
 
-| [< AboutKeyTypes](./AboutKeys-fingering) | **How to set up and play on a local server** || [How to make chart overview >](./HowtoMake) |
+| [< Types and Functions of Keymodes](./AboutKeyMode) | **How to set up and play on a local server** || [How to make chart overview >](./HowtoMake) |
 
 # How to set up and play on a local server
 - Dancing Onigiri "CW Edition" can be played by opening files directly.
@@ -98,4 +98,4 @@ Open Xampp and click Config -> httpd.conf.
 Note that if you change the Listen number to 10000, the access point will be `http://localhost:10000/`.  
 (If you change the Listen number, you need to change this 10000 part.)
 
-| [< AboutKeyTypes](./AboutKeys-fingering) | **How to set up and play on a local server** || [How to make chart overview >](./HowtoMake) |
+| [< Types and Functions of Keymodes](./AboutKeyMode) | **How to set up and play on a local server** || [How to make chart overview >](./HowtoMake) |
