@@ -16,8 +16,8 @@
 
 - The 11-key layout combines elements of both the 5-key and 7-key layouts.  
 - Since it supports both styles, you can switch between 5-key and 7-key modes depending on the situation.  
-- A major feature is the ability to create dynamic expressions through “right-hand movement” (where the right hand handles the 5-key section [arrow keys] and the right side of the 7-key layout [J, K, L]),  
-as well as “left-hand movement” or “cross movement” (where the left hand handles both the 5-key section and the right side of the 7-key layout).   
+- A major feature is the ability to create dynamic expressions through "right-hand movement" (where the right hand handles the 5-key section [arrow keys] and the right side of the 7-key layout [J, K, L]),  
+as well as "left-hand movement" or "cross movement" (where the left hand handles both the 5-key section and the right side of the 7-key layout).   
 
 ### Note: About Mov Levels
 
