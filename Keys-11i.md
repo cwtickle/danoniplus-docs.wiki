@@ -20,17 +20,17 @@ The down key is unique compared to other keymodes.
 - Minimum width: **650px**
 - Step spacing: **52.5px**
 
-## Key Pattern
+## Key Patterns
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a08cdcbe-0489-44c2-9540-ae46b94b512b" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ea2d3423-b05e-40c4-81ed-ca4c486cf408" />|
 
-### Shuffle group option
+### Shuffle group options
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/157988ab-89f0-45e3-a547-ee9455cc144a" />
 
-### Shape group option
+### Shape group options
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/ace62799-edc8-4673-81a0-1320ccf3bdef" />
 
