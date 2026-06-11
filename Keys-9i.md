@@ -20,7 +20,7 @@
 - Minimum width: 600px
 - Distance between steps: 55px (KeyPattern: 2 only **52.5px**)
 
-## Key Pattern
+## Key Patterns
 - The CW Edition supports 9A, 9B, 9d, 9h, and 11ikey alternate modes.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
