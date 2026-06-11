@@ -9,7 +9,7 @@
 - Difficulty Table :link: : [Normal](http://dodl4.g3.xrea.com/normal11L/) / [Insane](http://dodl4.g3.xrea.com/insane11L/)
 - The danoni table for orthodox keymodes :link: : [11Lkey](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=11L)
 
-<img src="./wiki/keyimg/key11L_01.png" width="50%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key11L_01.png" width="50%">
 
 ## Overview
 
