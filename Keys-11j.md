@@ -20,13 +20,13 @@ It incorporates skip keys on both sides, similar to the 8key layout, allowing fo
 - Minimum width: **650px**
 - Step spacing: **50px**
 
-## Key Pattern
+## Key Patterns
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/27c07f54-5c91-4afe-9de1-2419ba61551c" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/37e4d532-3851-473f-8e37-038a0c215b1e" />|
 
-### Shuffle group option
+### Shuffle group options
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/a6d75dc6-5e55-41ee-9f23-00e880a0b97a" />
 
