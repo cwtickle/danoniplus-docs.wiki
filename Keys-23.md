@@ -8,8 +8,8 @@
 # 23key
 - The danoni table for unorthodox keymodes :link: : [23key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=23)
 
-<img src="./wiki/keyimg/key23_01.png" width="45%">
-<img src="./wiki/keyimg/key23_02.png" width="45%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key23_01.png" width="45%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/keyimg/key23_02.png" width="45%">
 
 ## Overview
 
