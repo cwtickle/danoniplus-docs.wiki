@@ -21,14 +21,14 @@ It allows for more dynamic expression than the 7key and is commonly used in pian
 - Minimum width: 600px (**650px** including alternate key modes)
 - Step spacing: **52.5px**
 
-## Key Pattern
+## Key Patterns
 - The CW Edition supports 9A, 9i, 9d, 9h, and 11ikey alternate modes.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f1c9813d-57dc-4337-ac1f-d1e6a2d95923" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/27489f89-138d-42b0-8416-8e9d54e9a760" />|
 
-### Color group option
+### Color group options
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/bbbf9e7d-1bff-441e-940d-ec9186128faf" />
 
