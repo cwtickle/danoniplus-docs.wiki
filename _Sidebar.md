@@ -7,7 +7,7 @@
 ## How To Play
 * [About game system](AboutGameSystem) [:pencil:](AboutGameSystem/_edit)
 * [Shortcuts](Shortcut) [:pencil:](Shortcut/_edit)
-* [About KeyTypes](AboutKeys-fingering) [:pencil:](AboutKeys-fingering/_edit)
+* [Types and Functions of Keymodes](AboutKeyMode) [:pencil:](AboutKeyMode/_edit)
 * [How to set up and play on a local server](HowToLocalPlay) [:pencil:](HowToLocalPlay/_edit)
 
 ## How To Make
