@@ -39,7 +39,7 @@
 - Some key patterns have different assigned keys, while others have different step zone layouts.
 - These are extensions designed to make the game easier to play. Even if a certain key pattern is difficult, another one might be easier, so it’s a good idea to try out different key patterns to find the one you prefer.
 
-<img width="40%" alt="image" src="https://github.com/user-attachments/assets/2d57536b -1138-4c06-bd95-bc59674df465" /><img width="40%" src="https://github.com/user-attachments/assets/fbe4446a-34b0-457c-b07a-1d279a26a2f0" />
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/2d57536b-1138-4c06-bd95-bc59674df465" /><img width="40%" src="https://github.com/user-attachments/assets/fbe4446a-34b0-457c-b07a-1d279a26a2f0" />
 
 - As shown below, you can also play a certain key mode as a different key mode.
 - This is a unique feature of Dancing☆Onigiri (CW Edition), which offers a wide variety of play styles.
