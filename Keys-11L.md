@@ -23,6 +23,7 @@
 - On some sites, such as difficulty charts, symbols ranging from A to G are listed separately from the difficulty rating.  
 These are called "Mov Levels" and indicate the hand movement and Alt components inherent in finger-movement-type keys, distinct from the overall difficulty.  
 They are not dependent on the chart’s difficulty but focus on whether finger-movement-type key techniques are required.
+- For more details, please refer to the [About Mov Level](./AboutMovLevel) section.
 
 ## Specifications
 
