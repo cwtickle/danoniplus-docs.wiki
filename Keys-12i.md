@@ -20,7 +20,7 @@
 - Minimum width: **675px**
 - Step spacing: **50px**
 
-## Key Pattern
+## Key Patterns
 - The CW Edition supports 12key alternate mode.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
@@ -29,7 +29,7 @@
 |2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/21bea6a5-e20b-4d66-a372-cda786cff465" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6fd4c32f-a7f6-451c-bb7f-eb5437159e82" />|
 
 
-### Shuffle group option
+### Shuffle group options
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/af1a51c8-57da-43f4-9f21-25d38d455d78" />
 
