@@ -42,6 +42,8 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 |2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/276720db-729b-44d7-81b6-303d8cbfd88e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/11465b0c-a772-4cf7-b4a4-f106300226ad" />|
 
 ### Shuffle group options
+- In 11-key mode, simply using the Mirror function increases the difficulty of moving, so a Shuffle Group option is provided to mitigate this.
+- The Shuffle option basically shuffles lanes with the same numbers.
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/cd2fd42e-b45e-4cc2-94ea-ae92560123e7" />
 
