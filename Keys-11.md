@@ -33,6 +33,8 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 
 ## Key Patterns
 - The CW Edition supports 11L, 11i and 12key alternate modes.
+- KeyPattern: 1 has different scroll directions for the 5-key and 7-key sections, making it easy to tell when to move.
+- KeyPattern: 2 appears easier to anticipate because the scroll directions are the same, but the timing for movement can be difficult to grasp until you get used to it.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
