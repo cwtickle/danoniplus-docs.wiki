@@ -44,3 +44,10 @@ It allows for more dynamic expression than the 7key and is commonly used in pian
 |Asymmetry|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/27be57fa-85f1-4b67-beeb-a6dfed3d0c76" />|
 
 
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[9Akey](./Keys-9A)| Similar to 9Bkey, but uses the E/I keys instead of the A and Semicolon keys.|
+|[9ikey](./Keys-9i)| The left half has the same key layout as 9Bkey. The right side uses the arrow keys. <br>The default is vertical scrolling, but there is also a horizontal key pattern.|
+
