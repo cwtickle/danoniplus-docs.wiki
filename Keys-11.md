@@ -19,6 +19,13 @@
 - A major feature is the ability to create dynamic expressions through "right-hand movement" (where the right hand handles the 5-key section [arrow keys] and the right side of the 7-key layout [J, K, L]),  
 as well as "left-hand movement" or "cross movement" (where the left hand handles both the 5-key section and the right side of the 7-key layout).   
 
+### Basics of Movement
+- In 11key, there is a distance between the top row (up, down, left, and right arrow keys) and the bottom row (S, D, F, Space, J, K, L), so you need to physically move your hands.
+- For example, if the arrow appears in the green box as shown below, move your right hand toward the arrow keys; if it appears in the red box, move it toward the J, K, and L keys.
+- The tutorial is easy to follow. Please also see the [11key Tutorial (External Link)](https://apoi108.sakura.ne.jp/danoni/nfes21R/tutorial_11.html).
+
+<img width="90%" alt="image" src="https://github.com/user-attachments/assets/2a9458e7-da07-4e7e-88bc-f65d3df52e88" />
+
 ### Note: About Mov Levels
 
 - On some sites, such as difficulty charts, symbols ranging from A to G are listed separately from the difficulty rating.  
