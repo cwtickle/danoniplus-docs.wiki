@@ -1,3 +1,7 @@
+**This page has been updated. [Click here for the new page](./AboutKeyMode).**
+
+---
+
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutKeys-finger-movement)** 
 
 [<- Home](./) || [Fingering](AboutKeys-fingering) | [Balance](AboutKeys-balance) | [Finger-moving](AboutKeys-finger-movement) | [Scratch](AboutKeys-scratch) | [Original](AboutKeys-customKeys)
