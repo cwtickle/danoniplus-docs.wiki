@@ -52,3 +52,11 @@ On the other hand, it is said to be unsuitable for charts with many â€œOnigiriâ€
 |----|----|
 |Onigiri|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d57da3f1-6ca4-4303-b6c0-9cd9dedce580" width="40%">|
 
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[7key](./Keys-7) | A keymode that horizontally expands the KeyPattern: 3 (5-key, two-handed) layout. |
+|[7ikey](./Keys-7i)| A keymode that uses the Z, X, and C keys instead of the spacebar. |
+|[11key](./Keys-11)| A keymode that combines elements of the 5key and 7key layouts. It is characterized by a style that involves hand movement. |
