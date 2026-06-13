@@ -40,3 +40,10 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 |Pattern|KeyPattern: 1|
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/00d97b6b-88d1-4dd2-8c12-691dc5dc749a" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[9hkey](./Keys-9h)| A keymode that requires reaching out, similar to the 11Wkey. It is asymmetrical and highly unconventional. |
+|[15Bkey](./Keys-15B)| The keys in the top row are not as widely spaced as in the 11Wkey; the layout resembles the 9Akey with an additional key. |
