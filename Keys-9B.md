@@ -13,7 +13,7 @@
 
 ## Overview
 
-- The 9Bkey is a 7key layout expanded horizontally, with the “A” and “+” keys joined together.  
+- The 9Bkey is a 7key layout expanded horizontally, with the "A" and "Semicolon" keys joined together.  
 It allows for more dynamic expression than the 7key and is commonly used in piano pieces.
 
 ## Specifications
