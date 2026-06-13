@@ -43,3 +43,11 @@ The ability to switch between 5-key and 7-key modes depending on the situation i
 |Twist|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6a144fce-ebaf-46c7-804a-d76f8e936604" width="50%">|
 |Asymmetry|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/fbfaeafd-5dcb-4378-9e1e-52437c69ad22" width="50%">|
 
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[7key](./Keys-7)| Similar to 7ikey. A style that uses the center of the keyboard. |
+|[9ikey](./Keys-9i)| A style where the number of ASCII art patterns in 7ikey has increased from 3 to 5. <br> Although it is a vertical scrolling style, it can also be played like 7ikey. |
+|[11key](./Keys-11)| A keymode that combines elements of 5key and 7key. It is characterized by a style that involves moving your hands. <br> You can also utilize skills from 7ikey. |
