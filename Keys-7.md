@@ -42,7 +42,7 @@
 |Twist|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/54fc65d5-73d0-483f-94bb-87e7baad6bd1" width="50%">|
 |Asymmetry|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/23113dfa-96ea-4982-a356-386bb17edd6b" width="50%">|
 
-## Related keymodes (Next Steps)
+## Related Keymodes (Next Steps)
 
 |Related keymodes|Description|
 |----|----|
