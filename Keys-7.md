@@ -41,3 +41,14 @@
 |Alternate|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/35dedf9a-1eb3-4eb3-9cff-a40c2f9a1adb" width="50%">|
 |Twist|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/54fc65d5-73d0-483f-94bb-87e7baad6bd1" width="50%">|
 |Asymmetry|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/23113dfa-96ea-4982-a356-386bb17edd6b" width="50%">|
+
+## Related keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[7ikey](./Keys-7i)| Similar to 7key, but this multi-key layout feels lighter since it doesn’t use the space bar. |
+|[11key](./Keys-11)| A keymode that combines elements of 5key and 7key. It is characterized by a style that involves moving your hands. |
+|[8key](./Keys-8)| A keymode that adds the Enter key to 7key. It is characterized by a style where the right hand is spread out. |
+|[9Akey](./Keys-9A)| A keymode that adds the E and I keys to 7key. It is shaped like two 5keys connected and is also called "double play." |
+|[9Bkey](./Keys-9B)| A keymode where the 7key is spread out horizontally. It is similar to the 9Akey, but this one uses the little finger. |
+|[9dkey](./Keys-9d)| A keymode where the Space key in the 7key is replaced by V, B, and N. It features a style where both hands are extended inward to reach the keys. |
