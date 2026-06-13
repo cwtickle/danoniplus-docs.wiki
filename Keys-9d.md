@@ -44,3 +44,9 @@ While it features ASCII art, like 7key, it does not assign a key to the space ba
 |----|----|
 |Left|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/dfdcf313-ce56-4baf-8500-4f1342688604" />|
 |Right|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/3c4130fe-806d-43cd-8266-ee7177da299c" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[12ikey](./Keys-12i)| Like 9dkey, this is a keymode where the inner keys are shared between the left and right sides. It uses more keys than 9dkey. |
