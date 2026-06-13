@@ -56,3 +56,11 @@ It was originally developed as an extension of the 5key, and retains the key pat
 |----|----|
 |Left|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/ea3d2b32-25ab-4393-aaec-24d3f6e50257" />|
 |Right|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8d16f187-ed9a-4f00-9775-c81ef8eaba06" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[9Bkey](./Keys-9B)| Similar to 9Akey, but with the keys spread out horizontally instead of stacked vertically, designed for use with the little finger.|
+|[11ikey](./Keys-11i)| A keymode that extends the lower section (X/C, M/&lt;) of the 9Akey. |
+|[13key](./Keys-13)| A keymode that adds up, down, left, and right keys to the 9Akey. It is also known as Triple Play. |
