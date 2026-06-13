@@ -65,3 +65,11 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 |Alternate|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4b0f90f6-8aaa-4b3f-9d2f-82315927eda9" />|
 |Twist|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b3891415-5c0a-4282-a55b-5f84a6cffd0d" />|
 |Asymmetry|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3619e806-ded2-405e-9c9b-b2263f3ba553" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[11Lkey](./Keys-11L)| A movement-based keymode that is easier to play than the 11key layout. <br> The destination keys are closer together than in the 11key layout, allowing for a different playing style. |
+|[13key](./Keys-13)| A keymode that adds the E and I keys to the 11key layout. It is also known as "Triple Play." |
+|[14ikey](./Keys-14i)| A keymode that adds keys similar to those in the 7ikey layout to the 11key layout. |
