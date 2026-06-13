@@ -47,3 +47,11 @@ Due to the complexity of the key types, you’ll also find charts that focus sol
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c982d60b-a907-440c-80e3-e8024418e29a" />|
 |Twist|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0c00d9d0-2148-480d-bba0-2ff4cbaa4919" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[14key](./Keys-14)| A keymode with two additional keys on the top left and right of the 12key layout. It allows for even more flexible fingering than the 12key layout. |
+|[17key](./Keys-17)| A keymode that makes use of the lower row skills and double play from the 12key. It also serves as a good stepping stone to the 23key. |
+|[23key](./Keys-23)| Double play using the 12key. It is even better if you have playing skills for both the 12key and 17key. |
