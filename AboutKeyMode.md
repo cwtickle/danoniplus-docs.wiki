@@ -41,7 +41,7 @@
 
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/2d57536b-1138-4c06-bd95-bc59674df465" /><img width="40%" src="https://github.com/user-attachments/assets/fbe4446a-34b0-457c-b07a-1d279a26a2f0" />
 
-- As shown below, you can also play a certain key mode as a different key mode.
+- As shown below, you can also play a certain key mode as [different keymodes](./AnotherKeysMode).
 - This is a unique feature of Dancing☆Onigiri (CW Edition), which offers a wide variety of play styles.
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ee66d83-1783-4a55-972d-f1ee5b79d875" width="60%">
