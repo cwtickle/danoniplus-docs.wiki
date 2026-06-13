@@ -49,3 +49,11 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 |Pattern|KeyPattern: 1|
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/57bb94f1-c876-45f3-822a-ae2b9e5842c6" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[11Wkey](./Keys-11W)| A keymode similar to the 11Lkey, with keys on the top row of the 7-key layout. |
+|[15Akey](./Keys-15A)| A keymode that combines elements of the 11key and 11Lkey. It allows you to enjoy the best of both worlds. |
+|[15Bkey](./Keys-15B)| A keymode that adds U/I/8/O keys to the 11Lkey. <br>Unlike the 15A, it is symmetrical and also incorporates elements similar to the 9Akey. |
