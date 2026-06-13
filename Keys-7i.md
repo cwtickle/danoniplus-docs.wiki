@@ -51,3 +51,8 @@ The ability to switch between 5-key and 7-key modes depending on the situation i
 |[7key](./Keys-7)| Similar to 7ikey. A style that uses the center of the keyboard. |
 |[9ikey](./Keys-9i)| A style where the number of ASCII art patterns in 7ikey has increased from 3 to 5. <br> Although it is a vertical scrolling style, it can also be played like 7ikey. |
 |[11key](./Keys-11)| A keymode that combines elements of 5key and 7key. It is characterized by a style that involves moving your hands. <br> You can also utilize skills from 7ikey. |
+
+---
+
+[5key](./Keys-5) | [7key](./Keys-7) | **7ikey** | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
+[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
