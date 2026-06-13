@@ -32,17 +32,15 @@ See also the sidebars for details.
 ## Dancing Onigiri Works
 
 There are various key types (*Taken*) centering on 5key and 7key in *Dancing Onigiri*.  
-Corresponding keys vary by key types, allowing for different playing styles.
-
+Corresponding keys vary by key types, allowing for different playing styles.  
+For more details, see [Types and Functions of Keymodes](./AboutKeyMode).
 
 |Type|Corresponding key types|
 |----|----|
-|[Fingering](AboutKeys-fingering)|[5key](AboutKeys-fingering#5key) / [12key](AboutKeys-fingering#12key) / [14key](AboutKeys-fingering#14key) / [11ikey](AboutKeys-fingering#11ikey) / [17key](AboutKeys-fingering#17key) / [23key](AboutKeys-fingering#23key)|
-|[Balance](AboutKeys-balance)|[7key](AboutKeys-balance#7key) / [9Akey[DoublePlay]](AboutKeys-balance#9akey-DoublePlay) / [9Bkey](AboutKeys-balance#9bkey) / [7ikey](AboutKeys-balance#7ikey) / [9ikey](AboutKeys-balance#9ikey)|
-|[Finger-moving](AboutKeys-finger-movement)|[11key](AboutKeys-finger-movement#11key) / [11Lkey](AboutKeys-finger-movement#11lkey) / [13key[TriplePlay]](AboutKeys-finger-movement#13key-TriplePlay) / [15Akey](AboutKeys-finger-movement#15akey) / [15Bkey](AboutKeys-finger-movement#15Bkey) / [14ikey](AboutKeys-finger-movement#14ikey) / [16ikey](AboutKeys-finger-movement#16ikey)|
-|[Scratch](AboutKeys-scratch)|[8key](AboutKeys-scratch#8key) / [11Wkey](AboutKeys-scratch#11wkey)|
+|Single Scrolling|**[5key](./Keys-5) / [7key](./Keys-7) / [7ikey](./Keys-7i) / [8key](./Keys-8) / [9Akey](./Keys-9A) / [9Bkey](./Keys-9B) / [9dkey](./Keys-9d) / [11ikey](./Keys-11i) / [11jkey](./Keys-11j) / [12ikey](./Keys-12i) / [17key](./Keys-17)** |
+|Double Scrolling|**[9ikey](./Keys-9i) / [9hkey](./Keys-9h) / [11key](./Keys-11) / [11Lkey](./Keys-11L) / [11Wkey](./Keys-11W) / [12key](./Keys-12) / [13key](./Keys-13) / [14key](./Keys-14i) / [14ikey](./Keys-14i) / [15Akey](./Keys-15A) / [15Bkey](./Keys-15B) / [16ikey](./Keys-16i) / [23key](./Keys-23)**|
 |[Original](AboutKeys-customKeys)|(Various Keys)|
-|excepting *Dancing Onigiri*|[Punching◇Panels](https://github.com/cwtickle/punching-panels) / Kirizma|
+|Excepting *Dancing Onigiri*|[Punching◇Panels](https://github.com/cwtickle/punching-panels) / Kirizma|
 
 
 ## Dancing☆Onigiri History
