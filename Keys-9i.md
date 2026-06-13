@@ -1,4 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Keys-9h)** 
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Keys-9i)** 
 
 [^ Back to Types and Functions of Keymodes](./AboutKeyMode)
 
