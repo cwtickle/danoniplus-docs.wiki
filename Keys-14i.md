@@ -33,3 +33,10 @@ Due to the key layout and the influence of 11L, some players reverse the keys or
 |Pattern|KeyPattern: 1|
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/a0173c47-f5e4-4dec-8464-f5097097f8d3" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[15Akey](./Keys-15A)| A keymode where three types of 14ikey ASCII art are placed on the top row of the 11Lkey. |
+|[16ikey](./Keys-16i)| A keymode where the bottom row of the 14ikey has been changed from 7key to 9Bkey. |
