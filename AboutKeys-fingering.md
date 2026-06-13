@@ -1,3 +1,7 @@
+**This page has been updated. [Click here for the new page](./AboutKeyMode).**
+
+---
+
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutKeys-fingering)** 
 
 | [< Shortcuts](./Shortcut) | **AboutKeyTypes** | [How to set up and play on a local server >](./HowToLocalPlay) |
