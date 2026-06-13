@@ -51,3 +51,9 @@ The down key is unique compared to other keymodes.
 |----|----|
 |Left|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/83ad6e5f-1eb2-4b46-ba12-e4cccc62b7f0" />|
 |Right|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/0e49a514-095c-42e5-9411-3421dfe3785d" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[9hkey](./Keys-9h)| Although the style is different, it resembles the diagonal-down press used with 11ikey. <br> If you're not used to vertical scrolling, trying 11Wkey or similar options is one approach. |
