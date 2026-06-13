@@ -38,3 +38,10 @@
 |Alternate|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8222d1f1-5969-4568-8253-aa867ace4828" />|
 |Twist|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/95d20bd1-7364-4022-a521-4815772e76f7" />|
 |Asymmetry|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f37e5756-9fb2-4f4b-ad91-448ea326b52e" />|
+
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[9Akey](./Keys-9A)| A keymode that adds the E and I keys to the 7-key layout. It is also called “double play” because it resembles two 5-key layouts connected together. |
+|[11jkey](./Keys-11j)| A style that adds the Enter and Tab keys to the 9Akey layout. It is a keymode that combines elements of the 8-key and 9Akey layouts. |
