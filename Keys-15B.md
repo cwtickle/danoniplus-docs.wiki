@@ -41,7 +41,7 @@
 
 |Related keymodes|Description|
 |----|----|
-|[23key](./Keys-23)| Uses the bottom row of keys in addition to the 15Bkey configuration. <br> If you're not used to the staggered layout, you might want to try the 12key or 17key configurations first. |
+|[23key](./Keys-23)| Uses the bottom row of keys in addition to the 15Bkey configuration. If you're not used to the staggered layout, you might want to try the 12key or 17key configurations first. |
 
 ---
 
