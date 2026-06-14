@@ -97,8 +97,24 @@ List of key types to add. Since ver 31.3.1, if there is a key assignment setting
 |keyExtraList=6|
 </pre>
 
-### keyNameX, minWidthX
+### keyNameX
+
+- Specify the keymode name followed by the unit name. Separate them with commas. (ver 37.6.0 and later)
+- The unit name may be omitted.
+
+### minWidthX, movLockX, initManualX
+
 - No delimiter. Specify concrete values as they are.
+
+### keyHelpX, keyHelpJaX, keyHelpEnX
+
+- Specify the link to the description of the currently selected key mode in the settings screen.
+- keyHelpX applies to all languages, while keyHelpJaX and keyHelpEnX apply to specific languages; language-specific settings take precedence.
+
+```
+|keyHelp27k=https://github.com/cwtickle/kirizma-cw/wiki|
+|keyHelpJa27k=https://github.com/cwtickle/kirizma-cw/wiki|
+```
 
 ### appendX
 - Specify `true` to use the notation to append the key pattern to an regular key types.  
@@ -397,6 +413,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
+|[v48.5.0](./Changelog-latest#v4850-2026-06-14)|- Added keyHelpX, keyHelpJaX and keyHelpEnX.|
 |[v45.3.0](./Changelog-v45#v4530-2026-03-01)|- Removed the prerequisite for specifying movLockX in initManualX.|
 |[v45.2.0](./Changelog-v45#v4520-2026-02-27)|- Added movLockX, initManualX.|
 |[v39.1.0](Changelog-v39#v3910-2025-02-04)|- Added layer group designation per lane (layerGroupX), CSS Transition settings per layer (layerTransX).<br>\* Due to a bug, v42.2.4/v41.4.5/v40.7.4/v39.8.5 or later can be used.|
