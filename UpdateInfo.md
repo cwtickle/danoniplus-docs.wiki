@@ -24,10 +24,11 @@
 - Added the coordinates adjusted in the Display Settings preview to local storage.
 - Changed the preview in the Display settings to visualize the Opacity and HitPosition values.
 - Changed the preview in the Display settings to adjust based on the brightness of the background.
+- Added a link explaining the key mode of the currently selected chart near the Difficulty setting in the settings screen.
 
 ### 💡 Feature Updates
 
-- [v48.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.0) / [**v48.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0) / [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+- [v48.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.0) / [v48.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.0) / [**v48.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0) / [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
 
 ### 📔 Documentation
 
