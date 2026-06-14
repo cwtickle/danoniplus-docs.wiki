@@ -32,9 +32,9 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.5.0...master#files_bucket)
 
-- ⭐ Added a link explaining the key mode of the currently selected chart near the Difficulty setting in the settings screen. (PR [#2149](https://github.com/cwtickle/danoniplus/pull/2149), [#2150](https://github.com/cwtickle/danoniplus/pull/2150))
-- 🛠️ Changed the positioning of label and message processing by language. (PR [#2149](https://github.com/cwtickle/danoniplus/pull/2149))
-- 🛠️ Changed and splited HTML div elements that do not require direct configuration. (PR [#2148](https://github.com/cwtickle/danoniplus/pull/2148))
+- ⭐ Added a link explaining the key mode of the currently selected chart near the Difficulty setting in the settings screen. ( PR [#2149](https://github.com/cwtickle/danoniplus/pull/2149), [#2150](https://github.com/cwtickle/danoniplus/pull/2150) )
+- 🛠️ Changed the positioning of label and message processing by language. ( PR [#2149](https://github.com/cwtickle/danoniplus/pull/2149) )
+- 🛠️ Changed and splited HTML div elements that do not require direct configuration. ( PR [#2148](https://github.com/cwtickle/danoniplus/pull/2148) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.5.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.4.2...v48.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.5.0)
