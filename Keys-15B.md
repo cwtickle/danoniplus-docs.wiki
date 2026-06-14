@@ -37,6 +37,12 @@
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/ea34245e-19f8-42cc-9f01-62f5f4520029" />|
 
+## Related Keymodes (Next Steps)
+
+|Related keymodes|Description|
+|----|----|
+|[23key](./Keys-23)| Uses the bottom row of keys in addition to the 15Bkey configuration. <br> If you're not used to the staggered layout, you might want to try the 12key or 17key configurations first. |
+
 ---
 
 [5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
