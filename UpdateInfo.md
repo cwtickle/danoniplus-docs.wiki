@@ -37,6 +37,7 @@
 - [ID Reference](./IdReferenceIndex)
 - Chart settings specification ( [displayUse](./dos-h0057-displayUse) / [displayChainOFF](./dos-h0064-displayChainOFF) / [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](./dos-h0058-jdgY) )
 - Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
+- [Key type's specification](./keys)
 - [Migration Guide](./MigrationGuide)
 - [CSS skin specification](./AboutSkin)
 - [Custom functions specification](./AboutCustomFunction)
