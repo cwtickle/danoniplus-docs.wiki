@@ -5,7 +5,7 @@
 - For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
 
 # ID Reference
-- Base Version: [**v48.3.0**](./Changelog-latest#4830-2026-05-31)
+- Base Version: [**v48.5.0**](./Changelog-latest#4850-2026-06-14)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -139,6 +139,7 @@
     - lnkDifficultyR
     - lnkDifficultyL
     - scDifficulty
+    - btnKeymodeHelp
   - speedSprite
     - lblSpeed [[lbl.Speed](obj-v0015-g_lblNameObj)]
     - lnkSpeed
@@ -208,6 +209,8 @@
   - adjustmentSprite
     - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj)]
     - lnkAdjustment
+    - lnkAdjustment1 - where playbackRate is not equal to 1
+    - lnkAdjustment2 - where playbackRate is not equal to 1
     - lnkAdjustmentR
     - lnkAdjustmentL
     - lnkAdjustmentRR
