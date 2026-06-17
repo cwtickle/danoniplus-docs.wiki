@@ -4,7 +4,7 @@
 
 # Object Reference
 
-* Base Version: **[v48.5.1](./Changelog-latest%23v4851-2026-06-15)**
+* Base Version: **[v48.5.1](./Changelog-latest#v4851-2026-06-15)**
 
 > This document covers the major objects and functions available via custom JS (through `g_customJsObj`). In principle, internal-only processes are omitted.
 
@@ -120,7 +120,7 @@
 * [**escapeHtmlForEnabledTag** (_str)](./fnc-c0032-escapeHtml) — Escapes HTML while allowing specific tags
 * [**unEscapeHtml** (_str)](./fnc-c0033-unEscapeHtml) — Unescapes escaped HTML strings
 * [**splitLF** (_str)](./fnc-c0045-splitLF) — Converts a string into an array split by line feeds
-* [**splitLF2** (_str, _delim)](./fnc-c0045-splitLF%23splitlf2) — Converts line feeds into delimiters and outputs an array
+* [**splitLF2** (_str, _delim)](./fnc-c0045-splitLF#splitlf2) — Converts line feeds into delimiters and outputs an array
 * getCurrentNo (_list, _target) — Returns the position within an array (returns 0 if not found)
 
 ### Files & Links
