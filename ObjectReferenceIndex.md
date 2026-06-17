@@ -52,8 +52,8 @@
 * **[g_shortcutObj](./obj-v0017-g_shortcutObj)** — Shortcut key definitions by screen
 * **[g_btnWaitFrame](./obj-v0020-g_btnWaitFrame)** — Timing validation for enabling buttons and shortcuts
 * [g_btnPatterns](./obj-v0021-g_btnPatterns) — Major button lists by screen
-* [**g_btnAddFunc** / **g_cxtAddFunc**](./obj-v0018-g_btnAddFunc)** — Adding logic/processes to buttons
-* [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](./obj-v0019-g_btnDeleteFlg)** — Disable flags for button logic
+* [**g_btnAddFunc** / **g_cxtAddFunc**](./obj-v0018-g_btnAddFunc) — Adding logic/processes to buttons
+* [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](./obj-v0019-g_btnDeleteFlg) — Disable flags for button logic
 
 ### Custom Function Hooks
 
