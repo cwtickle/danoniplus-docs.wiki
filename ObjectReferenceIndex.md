@@ -8,8 +8,6 @@
 
 > This document covers the major objects and functions available via custom JS (through `g_customJsObj`). In principle, internal-only processes are omitted.
 
--> Click [here](ObjectReferenceIndex-v41) for older page versions.
-
 ---
 
 ## Key Objects
