@@ -40,7 +40,8 @@
 * [Runtime Error List](ErrorList) [:pencil:](ErrorList/_edit)
 
 ## Specification (for developers)
-* [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
+* [ID Reference](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)   
+* [Object Reference](ObjectReferenceIndex) [:pencil:](ObjectReferenceIndex/_edit)  
 * [Object hierarchy](AboutObjectViewing) [:pencil:](AboutObjectViewing/_edit)  
 * [Object viewing specification](DOM) [:pencil:](DOM/_edit)  
 * [Pseudo-frame processing specification](AboutFrameProcessing) [:pencil:](AboutFrameProcessing/_edit)  
