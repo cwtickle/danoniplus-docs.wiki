@@ -1,8 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/IdReferenceIndex)** 
 
-| [< Runtime Error List](./ErrorList) || **ID Reference** | [Object hierarchy >](./DOM) |
-
-- For more information about functions, please see [Object list (Japanese)](https://github.com/cwtickle/danoniplus/wiki/ObjectReferenceIndex).
+| [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
 - Base Version: [**v48.5.0**](./Changelog-latest#4850-2026-06-14)
@@ -777,4 +775,4 @@
 - maskResultSprite - Mask motion (main)
   - maskResultSprite*N*
 
-| [< Runtime Error List](./ErrorList) || **ID Reference** | [Object hierarchy >](./DOM) |
+| [< Runtime Error List](./ErrorList) || **ID Reference** | [Object Reference >](./ObjectReferenceIndex) |
