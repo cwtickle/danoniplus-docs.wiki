@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/DOM/)** 
 
-| [< ID Reference](./IdReferenceIndex) | **Object hierarchy** | [Object viewing specification >](./AboutObjectViewing) |
+|  [< Object Reference](./ObjectReferenceIndex) | **Object hierarchy** | [Object viewing specification >](./AboutObjectViewing) |
 
 # Object hierarchy
 - Dancing☆Onigiri(CW Edition) basically uses JavaScript to manipulate the object structure called DOM.
@@ -90,4 +90,4 @@ When hit (when held down), the start arrow (body) is hidden and the start arrow 
 |Gitter|Gitter (Element), which can be posted in place of Twitter, is displayed in a separate tab.|
 |Retry|Play again with the same settings.|
 
-| [< ID Reference](./IdReferenceIndex) | **Object hierarchy** | [Object viewing specification >](./AboutObjectViewing) |
+|  [< Object Reference](./ObjectReferenceIndex) | **Object hierarchy** | [Object viewing specification >](./AboutObjectViewing) |
