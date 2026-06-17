@@ -4,11 +4,11 @@
 
 # Object Reference
 
-* Base Version: **[v48.5.1](./Changelog-latest#v4851-2026-06-15)**
+* Base Version: **[v48.5.1](./Changelog-latest%23v4851-2026-06-15)**
 
 > This document covers the major objects and functions available via custom JS (through `g_customJsObj`). In principle, internal-only processes are omitted.
 
--> Click [[here](ObjectReferenceIndex-v41)](./ObjectReferenceIndex-v41) for older page versions.
+-> Click [here](ObjectReferenceIndex-v41) for older page versions.
 
 ---
 
@@ -16,49 +16,49 @@
 
 ### Game Data
 
-* [[g_rootObj](./obj-v0001-g_rootObj)](./obj-v0001-g_rootObj) — Raw chart data (dos data)
-* **[[g_headerObj](./obj-v0002-g_headerObj)](./obj-v0002-g_headerObj)** — Configuration values after parsing the chart header
-* **[[g_keyObj](./obj-v0003-g_keyObj)](./obj-v0003-g_keyObj)** — Key definitions (patterns, placements, colors, shuffle groups, etc.)
-* **[[g_stateObj](./obj-v0004-g_stateObj)](./obj-v0004-g_stateObj)** — Various states during gameplay (speed, gauge, options, etc.)
-* [[g_scoreObj](./obj-v0005-g_scoreObj)](./obj-v0005-g_scoreObj) — Chart placement data (arrows, freeze arrows, motions, etc.)
-* [[g_detailObj](./obj-v0008-g_detailObj)](./obj-v0008-g_detailObj) — Detailed chart information (density, speed data, etc.)
-* [[g_wordObj](./obj-v0009-g_wordObj)](./obj-v0009-g_wordObj) — Lyrics display state management
-* **[[g_attrObj](./obj-v0010-g_attrObj)](./obj-v0010-g_attrObj)** — Attributes for individual arrows and freeze arrows (position, color, counters, etc.)
-* [[g_workObj](./obj-v0027-g_workObj)](./obj-v0027-g_workObj) — Dynamic work variables for the main screen (step zone position, scroll direction, etc.)
-* [[g_resultObj](./obj-v0011-g_resultObj)](./obj-v0011-g_resultObj) — Result data including judgment counters, score, and combo
-* [[g_presetObj](./dos_setting)](./dos_setting) — Configuration values from the common settings file (`danoni_setting.js`)
-* [[g_loadObj](./obj-v0006-g_loadObj)](./obj-v0006-g_loadObj) — File loading state management
+* [g_rootObj](./obj-v0001-g_rootObj) — Raw chart data (dos data)
+* **[g_headerObj](./obj-v0002-g_headerObj)** — Configuration values after parsing the chart header
+* **[g_keyObj](./obj-v0003-g_keyObj)** — Key definitions (patterns, placements, colors, shuffle groups, etc.)
+* **[g_stateObj](./obj-v0004-g_stateObj)** — Various states during gameplay (speed, gauge, options, etc.)
+* [g_scoreObj](./obj-v0005-g_scoreObj) — Chart placement data (arrows, freeze arrows, motions, etc.)
+* [g_detailObj](./obj-v0008-g_detailObj) — Detailed chart information (density, speed data, etc.)
+* [g_wordObj](./obj-v0009-g_wordObj) — Lyrics display state management
+* **[g_attrObj](./obj-v0010-g_attrObj)** — Attributes for individual arrows and freeze arrows (position, color, counters, etc.)
+* [g_workObj](./obj-v0027-g_workObj) — Dynamic work variables for the main screen (step zone position, scroll direction, etc.)
+* [g_resultObj](./obj-v0011-g_resultObj) — Result data including judgment counters, score, and combo
+* [g_presetObj](./dos_setting) — Configuration values from the common settings file (`danoni_setting.js`)
+* [g_loadObj](./obj-v0006-g_loadObj) — File loading state management
 
 ### Settings & Options
 
-* **[[g_settings](./obj-v0025-g_settings)](./obj-v0025-g_settings)** — Management of various lists and cursor positions on the settings screen
-* [[g_gaugeOptionObj](./obj-v0007-g_gaugeOptionObj)](./obj-v0007-g_gaugeOptionObj) — Gauge configuration options
-* [[g_rankObj](./obj-v0013-g_rankObj)](./obj-v0013-g_rankObj) — Rank conditions and color definitions
-* [[g_judgObj](./obj-v0028-g_judgObj)](./obj-v0028-g_judgObj) — Configuration values for judgment windows
+* **[g_settings](./obj-v0025-g_settings)** — Management of various lists and cursor positions on the settings screen
+* [g_gaugeOptionObj](./obj-v0007-g_gaugeOptionObj) — Gauge configuration options
+* [g_rankObj](./obj-v0013-g_rankObj) — Rank conditions and color definitions
+* [g_judgObj](./obj-v0028-g_judgObj) — Configuration values for judgment windows
 
 ### UI & Display
 
 * [**g_lblNameObj** / g_lang_lblNameObj](./obj-v0015-g_lblNameObj) — Label string definitions (multilingual support)
 * [**g_msgObj** / g_lang_msgObj](./obj-v0016-g_msgObj) — Mouse-over and confirmation message definitions
-* [[g_msgInfoObj](./obj-v0024-g_msgInfoObj)](./obj-v0024-g_msgInfoObj) — Warning and information message definitions
-* [[g_errMsgObj](./obj-v0026-g_errMsgObj)](./obj-v0026-g_errMsgObj) — Error message management by screen
-* [[g_cssObj](./fnc-c0004-createCss2Button)](./fnc-c0004-createCss2Button) — CSS class name constants
-* [[g_hidSudObj / g_hidSudFunc](./obj-v0014-g_hidSudObj)](./obj-v0014-g_hidSudObj) — State and display management for Hidden+ / Sudden+
+* [g_msgInfoObj](./obj-v0024-g_msgInfoObj) — Warning and information message definitions
+* [g_errMsgObj](./obj-v0026-g_errMsgObj) — Error message management by screen
+* [g_cssObj](./fnc-c0004-createCss2Button) — CSS class name constants
+* [g_hidSudObj / g_hidSudFunc](./obj-v0014-g_hidSudObj) — State and display management for Hidden+ / Sudden+
 * g_graphColorObj — Color definitions for graphs and gauges
 * g_emojiObj — Emoji constants
 
 ### Shortcuts & Button Control
 
-* **[[g_shortcutObj](./obj-v0017-g_shortcutObj)](./obj-v0017-g_shortcutObj)** — Shortcut key definitions by screen
-* **[[g_btnWaitFrame](./obj-v0020-g_btnWaitFrame)](./obj-v0020-g_btnWaitFrame)** — Timing validation for enabling buttons and shortcuts
-* [[g_btnPatterns](./obj-v0021-g_btnPatterns)](./obj-v0021-g_btnPatterns) — Major button lists by screen
+* **[g_shortcutObj](./obj-v0017-g_shortcutObj)** — Shortcut key definitions by screen
+* **[g_btnWaitFrame](./obj-v0020-g_btnWaitFrame)** — Timing validation for enabling buttons and shortcuts
+* [g_btnPatterns](./obj-v0021-g_btnPatterns) — Major button lists by screen
 * [**g_btnAddFunc** / **g_cxtAddFunc](./obj-v0018-g_btnAddFunc)** — Adding logic/processes to buttons
 * [**g_btnDeleteFlg** / **g_cxtDeleteFlg](./obj-v0019-g_btnDeleteFlg)** — Disable flags for button logic
 
 ### Custom Function Hooks
 
-* **[[g_customJsObj](./AboutCustomFunction)](./AboutCustomFunction)** — Insertion points for Custom JS (Title, Main, Results, etc.)
-* **[[g_skinJsObj](./AboutCustomFunction)](./AboutCustomFunction)** — Insertion points for Skin JS
+* **[g_customJsObj](./AboutCustomFunction)** — Insertion points for Custom JS (Title, Main, Results, etc.)
+* **[g_skinJsObj](./AboutCustomFunction)** — Insertion points for Skin JS
 
 ### Animation & Motion
 
@@ -105,13 +105,13 @@
 * setBoolVal (_val, _defaultVal) — Converts to a boolean type
 * setIntVal (_val, _defaultVal) — Converts to an integer
 * boolToSwitch (_condition) — Converts `true/false` to `"ON"/"OFF"`
-* [[toCapitalize (_str)](./fnc-c0015-toCapitalize)](./fnc-c0015-toCapitalize) — Capitalizes only the first letter
-* [[roundZero (_num, _init)](./fnc-c0016-roundZero)](./fnc-c0016-roundZero) — Rounds values less than 0 up to `_init`
+* [toCapitalize (_str)](./fnc-c0015-toCapitalize) — Capitalizes only the first letter
+* [roundZero (_num, _init)](./fnc-c0016-roundZero) — Rounds values less than 0 up to `_init`
 * nextPos (_basePos, _num, _length) — Calculates a circular index
 * **sumData** (_array) — Returns the sum total of an array
 * fillArray (_length, _val=0) — Creates an array filled with the specified value
 * makeDedupliArray (_array1, ..._arrays) — Creates a deduplicated array
-* [[checkDuplicatedObjects (_obj)](./fnc-c0038-checkDuplicatedObjects)](./fnc-c0038-checkDuplicatedObjects) — Creates a nested array if it doesn't exist; prevents duplicates if it does
+* [checkDuplicatedObjects (_obj)](./fnc-c0038-checkDuplicatedObjects) — Creates a nested array if it doesn't exist; prevents duplicates if it does
 * makeBaseArray (_array, _minLength, _defaultVal) — Creates an array ensuring a minimum length
 * [**listMatching** (_str, _list, { prefix, suffix })](./fnc-c0006-listMatching) — Partial match search
 * [**fuzzyListMatching** (_str, _headerList, _footerList)](./fnc-c0039-fuzzyListMatching) — Combined prefix and suffix match search
@@ -120,29 +120,29 @@
 * [**escapeHtmlForEnabledTag** (_str)](./fnc-c0032-escapeHtml) — Escapes HTML while allowing specific tags
 * [**unEscapeHtml** (_str)](./fnc-c0033-unEscapeHtml) — Unescapes escaped HTML strings
 * [**splitLF** (_str)](./fnc-c0045-splitLF) — Converts a string into an array split by line feeds
-* [**splitLF2** (_str, _delim)](./fnc-c0045-splitLF#splitlf2) — Converts line feeds into delimiters and outputs an array
+* [**splitLF2** (_str, _delim)](./fnc-c0045-splitLF%23splitlf2) — Converts line feeds into delimiters and outputs an array
 * getCurrentNo (_list, _target) — Returns the position within an array (returns 0 if not found)
 
 ### Files & Links
 
 * [**openLink** (_url)](./fnc-c0018-openLink) — Opens an external link in a new tab
 * [**loadScript2** (_url, _requiredFlg, _charset)](./fnc-c0010-loadScript) — Asynchronously loads a JavaScript file
-* [[importCssFile2 (_href)](./fnc-c0020-importCssFile)](./fnc-c0020-importCssFile) — Loads a CSS file
-* [[preloadFile (_as, _href, _type, _crossOrigin)](./fnc-c0019-preloadFile)](./fnc-c0019-preloadFile) — Preloads resources
+* [importCssFile2 (_href)](./fnc-c0020-importCssFile) — Loads a CSS file
+* [preloadFile (_as, _href, _type, _crossOrigin)](./fnc-c0019-preloadFile) — Preloads resources
 * [**getFilePath** (_fileName, _directory)](./fnc-c0037-getFilePath) — Deconstructs a string into file paths and directories
 * [**checkImage** (_str)](./fnc-c0026-checkImage) — Checks image file extensions
 
 ### Colors & Gradients
 
 * [**makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })](./fnc-c0036-makeColorGradation) — Generates gradient CSS/strings
-* [[colorToHex (_color)](./fnc-c0027-colorToHex)](./fnc-c0027-colorToHex) — Converts color names to color codes
-* [[colorNameToCode (_color)](./fnc-c0040-colorNameToCode)](./fnc-c0040-colorNameToCode) — Converts color names via Canvas
+* [colorToHex (_color)](./fnc-c0027-colorToHex) — Converts color names to color codes
+* [colorNameToCode (_color)](./fnc-c0040-colorNameToCode) — Converts color names via Canvas
 * [**checkLightOrDark** (_colorStr)](./fnc-c0041-checkLightOrDark) — Determines if a color is light or dark
 * isColorCd (_str) — Validates whether a string is a hex color code (starting with `#`)
 
 ### Fonts & Text
 
-* [[getBasicFont (_priorityFont)](./fnc-c0029-getBasicFont)](./fnc-c0029-getBasicFont) — Generates the basic game font string
+* [getBasicFont (_priorityFont)](./fnc-c0029-getBasicFont) — Generates the basic game font string
 * [**getFontSize2** (_str, _maxWidth, { font, maxSiz, minSiz })](./fnc-c0009-getFontSize) — Returns the maximum font size that fits the width
 * getStrWidth (_str, _fontsize, _font) — Gets the rendering width of a string
 * getStrHeight (_str, _fontsize, _font) — Gets the rendering height of a string
@@ -190,14 +190,14 @@
 ### Notifications & Messages
 
 * [**makeWarningWindow** (_text, { resetFlg, backBtnUse })](./fnc-c0013-makeWarningWindow) — Displays a warning window
-* [[makeInfoWindow (_text, _animationName, { _backColor, _textColor, _pointerEvents })](./fnc-c0012-makeInfoWindow)](./fnc-c0012-makeInfoWindow) — Displays an info/notice window
+* [makeInfoWindow (_text, _animationName, { _backColor, _textColor, _pointerEvents })](./fnc-c0012-makeInfoWindow) — Displays an info/notice window
 * [**copyTextToClipboard** (_textVal, _msg)](./fnc-c0028-copyTextToClipboard) — Copies text to the clipboard
 
 ### Time & Frame Conversion
 
-* [[transFrameToTimer (_frame)](./fnc-c0030-transFrameToTimer)](./fnc-c0030-transFrameToTimer) — Converts frames to a `"MM:SS"` string
-* [[transTimerToFrame (_str)](./fnc-c0031-transTimerToFrame)](./fnc-c0031-transTimerToFrame) — Converts a timer string to a frame count
-* [[getQueryParamVal (_name)](./fnc-c0025-getQueryParamVal)](./fnc-c0025-getQueryParamVal) — Fetches URL query parameters
+* [transFrameToTimer (_frame)](./fnc-c0030-transFrameToTimer) — Converts frames to a `"MM:SS"` string
+* [transTimerToFrame (_str)](./fnc-c0031-transTimerToFrame) — Converts a timer string to a frame count
+* [getQueryParamVal (_name)](./fnc-c0025-getQueryParamVal) — Fetches URL query parameters
 
 ### Settings Screen Assistance
 
