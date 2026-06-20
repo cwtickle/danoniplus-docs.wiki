@@ -25,7 +25,7 @@ Due to the key layout and the influence of 11L, some players reverse the keys or
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c2662fe4-7b7a-41a6-833a-a20b959d8aa7" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5e89f0ca-4b5d-4a2b-9828-184a802f562c" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c2662fe4-7b7a-41a6-833a-a20b959d8aa7" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c895a7b5-2660-447d-974b-557617c32986" />|
 
 ## Options Specific to Keymode
 ### Scroll
