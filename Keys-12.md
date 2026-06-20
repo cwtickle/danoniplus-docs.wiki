@@ -31,10 +31,10 @@ Due to the complexity of the key types, you’ll also find charts that focus sol
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/028ede25-6f04-4158-bbb8-df2a01674abe" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e866c810-549f-40c0-8a74-346187f13fcc" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/958d8c04-1f04-4bdc-9199-5c95d62c584f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6434716f-2966-4388-a740-a5e182eeadad" />|
-|3|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f14c843f-76d7-49ec-8e56-dfb610fbca8f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eecee9d7-3696-4aaf-bcfc-ea635ffa83c9" />|
-|4|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b8f9ce1-f5c7-4274-9576-9172e704bf45" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8e697e28-e6f2-4683-b6c6-a8eb592c02cb" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/028ede25-6f04-4158-bbb8-df2a01674abe" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fdaa65bf-1b78-495a-b244-92208b1eaeeb" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/958d8c04-1f04-4bdc-9199-5c95d62c584f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7ad3d1e0-42ab-4561-b473-cd92238bb38d" />|
+|3|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f14c843f-76d7-49ec-8e56-dfb610fbca8f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9c39549a-d834-4c9a-9e2e-a58fba0eab97" />|
+|4|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b8f9ce1-f5c7-4274-9576-9172e704bf45" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3311f71d-6b15-426e-ad4a-c496013426be" />|
 
 ### Color group options
 
