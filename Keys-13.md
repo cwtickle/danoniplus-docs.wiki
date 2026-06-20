@@ -25,8 +25,8 @@
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/47495101-72d9-454d-8efc-39f1d13cf523" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d93fe83d-8a8e-418b-971f-1bc8397cee1d" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/08fe9ea1-7b65-468d-abe5-7c9f921db57d" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0d9539ed-cb6d-4f78-a066-77d69e8e330d" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/47495101-72d9-454d-8efc-39f1d13cf523" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5efe3951-4421-4a47-923a-9bd9eb1fc250" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/08fe9ea1-7b65-468d-abe5-7c9f921db57d" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/17c28c62-efc2-4b2d-8a01-47e797f662f4" />|
 
 ### Color group options
 
