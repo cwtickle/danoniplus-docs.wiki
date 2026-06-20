@@ -32,7 +32,7 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fdd52f97-3d39-4db7-a5a9-5d3f4a5377b7" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d03f2fe7-2de0-44b4-b276-fb504c0e88fa" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fdd52f97-3d39-4db7-a5a9-5d3f4a5377b7" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eb866c65-f710-4e0b-a5da-d2d764fe3f9d" />|
 
 ## Options Specific to Keymode
 ### Scroll
