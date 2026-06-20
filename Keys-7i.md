@@ -30,7 +30,7 @@ The ability to switch between 5-key and 7-key modes depending on the situation i
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bd9a75cd-ed33-4a04-82cc-00690eb5f99d" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2157e025-22c5-45b2-b8a7-3b8ad607285f" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bd9a75cd-ed33-4a04-82cc-00690eb5f99d" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3265d629-06b1-4a70-b771-533fd6b53b0c" />|
 
 ## Options Specific to Keymode
 ### Scroll
