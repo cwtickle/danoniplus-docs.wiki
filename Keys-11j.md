@@ -24,7 +24,7 @@ It incorporates skip keys on both sides, similar to the 8key layout, allowing fo
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/27c07f54-5c91-4afe-9de1-2419ba61551c" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/37e4d532-3851-473f-8e37-038a0c215b1e" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/27c07f54-5c91-4afe-9de1-2419ba61551c" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2c4a70a6-696f-4106-8efa-821887351ec0" />|
 
 ### Shuffle group options
 
