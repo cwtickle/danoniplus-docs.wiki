@@ -35,7 +35,7 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/531613e1-59ce-4bd6-99bd-68951be4f722" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8854083e-8780-493a-87f7-27c5d992e57a" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/531613e1-59ce-4bd6-99bd-68951be4f722" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/28900ceb-c2e7-4ef7-b377-3b014b92024b" />|
 
 ### Shuffle group options
 - Just like with 11Lkey, performing moves such as “Mirror” directly makes them more difficult to execute, so there is a shuffle group option to mitigate this.
