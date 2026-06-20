@@ -25,7 +25,7 @@ While it features ASCII art, like 7key, it does not assign a key to the space ba
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0000c925-40fd-483c-86eb-5b4edec01d7f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e9ee94b1-291a-46d4-86a6-bbd17f6ada57" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0000c925-40fd-483c-86eb-5b4edec01d7f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d0395281-24dc-4154-b54e-885a2813a012" />|
 
 ## Options Specific to Keymode
 ### Scroll
