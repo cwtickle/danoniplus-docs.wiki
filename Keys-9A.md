@@ -27,8 +27,8 @@ It was originally developed as an extension of the 5key, and retains the key pat
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eac62da3-01df-4538-bc1a-8fad6e1a1f4f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bf794852-da9d-4919-8b0e-0390b18fea75" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/76e54682-bc4f-458a-80ba-59f238f124e6" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8235e7d3-ee5d-4c4d-81e8-87f6611eb1ef" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eac62da3-01df-4538-bc1a-8fad6e1a1f4f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/dfdd30d3-0911-4d31-904a-2e9be34565bb" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/76e54682-bc4f-458a-80ba-59f238f124e6" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fa69a8f4-aaea-40a5-864a-5e91c4494ff6" />|
 
 ### Color group options
 
