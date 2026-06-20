@@ -24,7 +24,7 @@
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/00635a7c-6685-4757-a4e5-95c17d9c4120" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a83911ea-1926-4875-9e3b-42573df49f2b" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/00635a7c-6685-4757-a4e5-95c17d9c4120" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f4beaab1-5ba8-427b-8ea1-565aa989ddbd" />|
 
 ## Options Specific to Keymode
 ### Scroll
