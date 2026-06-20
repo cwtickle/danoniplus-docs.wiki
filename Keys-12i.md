@@ -25,8 +25,8 @@
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b0743158-e756-4ff3-9a08-3408f59a3df4" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0313179a-fb92-44dc-aabb-190aa35e3818" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/21bea6a5-e20b-4d66-a372-cda786cff465" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6fd4c32f-a7f6-451c-bb7f-eb5437159e82" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b0743158-e756-4ff3-9a08-3408f59a3df4" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7f766b41-f045-4aed-94fe-7084a41dd665" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/21bea6a5-e20b-4d66-a372-cda786cff465" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9c33a78e-4cb2-4b50-867f-a1624f3b6e4e" />|
 
 
 ### Shuffle group options
