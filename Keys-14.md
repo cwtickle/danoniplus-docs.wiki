@@ -25,10 +25,10 @@
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/39d1d620-607a-49f4-9fcc-d515934394bc" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b7544901-a116-4d1d-b928-d2fc83c5a1e6" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b0379cc-a863-4387-9c35-09c5a9234c84" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fc533ea9-3c67-4fa8-81a9-0d24de6f4bf9" />|
-|3|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/725488e1-8945-4581-a856-b32f22ac2d6f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/dd8ea180-268c-4fa7-9b8d-46e91d8d7a7f" />|
-|4|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8116c2db-d7c1-4b51-8019-4d860ae59628" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bf5e9b7f-4277-44b3-b381-a69f56807154" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/39d1d620-607a-49f4-9fcc-d515934394bc" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/353a7ea7-e30c-4e65-9280-8c80df6dc66c" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b0379cc-a863-4387-9c35-09c5a9234c84" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/300481e1-8fb8-46ee-ae66-bd342101dc9f" />|
+|3|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/725488e1-8945-4581-a856-b32f22ac2d6f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/184d2b7f-bc27-4907-aa8e-e0fc804fc36f" />|
+|4|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8116c2db-d7c1-4b51-8019-4d860ae59628" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6db0b5c4-54cf-4025-a16a-c38ada86c437" />|
 
 ### Color group options
 
