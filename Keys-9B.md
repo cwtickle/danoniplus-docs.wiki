@@ -26,7 +26,7 @@ It allows for more dynamic expression than the 7key and is commonly used in pian
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f1c9813d-57dc-4337-ac1f-d1e6a2d95923" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/27489f89-138d-42b0-8416-8e9d54e9a760" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f1c9813d-57dc-4337-ac1f-d1e6a2d95923" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/595b949e-305d-4655-afd0-1cb698852b3b" />|
 
 ### Color group options
 
