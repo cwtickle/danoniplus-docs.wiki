@@ -24,7 +24,7 @@ The down key is unique compared to other keymodes.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a08cdcbe-0489-44c2-9540-ae46b94b512b" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ea2d3423-b05e-40c4-81ed-ca4c486cf408" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a08cdcbe-0489-44c2-9540-ae46b94b512b" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ec68096a-9c90-4f63-b74e-17e3f1d3725f" />|
 
 ### Shuffle group options
 
