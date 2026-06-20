@@ -45,8 +45,8 @@ They are not dependent on the chart’s difficulty but focus on whether finger-m
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3df8a109-10c6-46fc-bd84-8d73e3dde8a5" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/18506c44-5d43-4ec0-879b-8f348d2a60bf" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/276720db-729b-44d7-81b6-303d8cbfd88e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/11465b0c-a772-4cf7-b4a4-f106300226ad" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3df8a109-10c6-46fc-bd84-8d73e3dde8a5" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c0f236c3-7511-4ab2-8d3f-0e7629160e25" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/276720db-729b-44d7-81b6-303d8cbfd88e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/628bd145-f573-4bec-94de-a73e03b0733c" />|
 
 ### Shuffle group options
 - In 11-key mode, simply using the Mirror function increases the difficulty of moving, so a Shuffle Group option is provided to mitigate this.
