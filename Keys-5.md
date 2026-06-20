@@ -33,9 +33,9 @@ On the other hand, it is said to be unsuitable for charts with many â€œOnigiriâ€
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2d57536b-1138-4c06-bd95-bc59674df465" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/10b47ccc-7c66-4645-822d-380422f74d4e" />|
-|2|<img width="100%" src="https://github.com/user-attachments/assets/fbe4446a-34b0-457c-b07a-1d279a26a2f0" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/909ded27-2428-4d60-9c1d-a5ff3a222549" />|
-|3|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/af2e69a3-24db-40f5-8266-692ef1740ae1" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1ced4029-d802-4212-aa25-ac466fcd7985" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/28b1010f-8350-403c-978f-33108f330ad0" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a33c4db6-b646-4044-b6d2-b12ee74acb27" />|
+|2|<img width="100%" src="https://github.com/user-attachments/assets/fbe4446a-34b0-457c-b07a-1d279a26a2f0" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c4114077-4345-4d27-a33b-72cdabd9c3ca" />|
+|3|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/af2e69a3-24db-40f5-8266-692ef1740ae1" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5d01b2f2-d07e-491b-95eb-97d36b72f858" />|
 
 ## Options Specific to Keymode
 ### Scroll
