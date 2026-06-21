@@ -26,11 +26,11 @@ It allows for more dynamic expression than the 7key and is commonly used in pian
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f1c9813d-57dc-4337-ac1f-d1e6a2d95923" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/595b949e-305d-4655-afd0-1cb698852b3b" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3586b25d-479c-4fe2-a969-96bfd73642fa" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/595b949e-305d-4655-afd0-1cb698852b3b" />|
 
 ### Color group options
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/bbbf9e7d-1bff-441e-940d-ec9186128faf" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/49f1392f-bb98-41b1-b384-52d91cc29395" />
 
 ## Options Specific to Keymode
 ### Scroll
