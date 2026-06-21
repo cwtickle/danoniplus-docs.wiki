@@ -21,6 +21,7 @@
 - Step spacing: 55px
 
 ## Key Patterns
+The CW Edition supports 15Akey alternate mode.
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
