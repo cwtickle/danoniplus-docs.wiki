@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v48.5.0**](./Changelog-latest#4850-2026-06-14)
+- Base Version: [**v48.5.0**](./Changelog-v48#4850-2026-06-14)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">

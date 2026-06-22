@@ -322,10 +322,10 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [v48.5.0](./Changelog-latest#v4850-2026-06-14)|- Added a shortcut key for displaying keymode links as specified in the Difficulty section of the settings screen.|
-| [v48.4.0](./Changelog-latest#v4840-2026-06-02)|- Added a shortcut key to change the HitPosition value in the display preview.|
-| [v48.3.0](./Changelog-latest#v4830-2026-05-31)|- Added a shortcut key to reset the judgment character and shortcut display positions in the display preview.|
-| [v48.1.0](./Changelog-latest#v4810-2026-05-20)|- Added a shortcut key for previewing the display screen; separated the preview page.<br>- Due to the consolidation of certain Display settings, the assigned keys have been changed.|
+| [v48.5.0](./Changelog-v48#v4850-2026-06-14)|- Added a shortcut key for displaying keymode links as specified in the Difficulty section of the settings screen.|
+| [v48.4.0](./Changelog-v48#v4840-2026-06-02)|- Added a shortcut key to change the HitPosition value in the display preview.|
+| [v48.3.0](./Changelog-v48#v4830-2026-05-31)|- Added a shortcut key to reset the judgment character and shortcut display positions in the display preview.|
+| [v48.1.0](./Changelog-v48#v4810-2026-05-20)|- Added a shortcut key for previewing the display screen; separated the preview page.<br>- Due to the consolidation of certain Display settings, the assigned keys have been changed.|
 | [v47.5.0](./Changelog-v47#v4750-2026-05-02)|- Separated the page displayed in the shortcut menu of the chart details sub-screen.|
 | [v47.0.0](./Changelog-v47#v4700-2026-04-19)|- Added a shortcut key for displaying the chart minimap on the chart details screen.|
 | [v46.0.0](./Changelog-v46#v4600-2026-03-12)|- Added a shortcut key for advanced settings in the Camoufrage sections of the Ex-Settings screen.|

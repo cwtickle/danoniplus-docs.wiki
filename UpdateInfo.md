@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v48 ([Changelog](./Changelog-latest))
+## ⭐ v48 ([Changelog](./Changelog-v48))
 
 - Added lane number as an argument to custom functions in the evaluation system.
 - Added a feature to partially display the color at frame 0 of the color transition (ncolor_data) on the key configuration screen.

@@ -319,7 +319,7 @@ Gradient notation cannot be used for custom property names ending in "-x".
 
 |Version|Change details|
 |----|----|
-|[v48.0.0](./Changelog-latest#v4800-2026-05-17)|- Added colors for the FrzReturn gauge and the chart details sub-screen (High Score).|
+|[v48.0.0](./Changelog-v48#v4800-2026-05-17)|- Added colors for the FrzReturn gauge and the chart details sub-screen (High Score).|
 |[v39.0.0](./Changelog-v39#v3900-2025-02-01)|- Added first character color for PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgeRange, AutoRetry settings|
 |[v36.4.1](./Changelog-v36#v3641-2024-05-18)|- Added color (`--button-bgHover-discord`) when hovering Discord links.|
 |[v36.4.0](./Changelog-v36#v3640-2024-05-12)|- Added keyconfig ColorGr./ShuffleGr./StepRtnGr. colors. (`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x`, `--keyconfig-stepRtnGr-x`)|

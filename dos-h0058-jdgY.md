@@ -32,7 +32,7 @@ Default is `0px` for each.
 
 |Version|Change details|
 |----|----|
-|[v48.3.0](./Changelog-latest#v4830-2026-05-31)|- Implemented arrowJdgX, frzJdgX, shortcutX and shortcutY.|
+|[v48.3.0](./Changelog-v48#v4830-2026-05-31)|- Implemented arrowJdgX, frzJdgX, shortcutX and shortcutY.|
 |[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|- Initial implementation (arrowJdgY, frzJdgY)|
 
 | [<- stepYR](dos-h0049-stepYR) | **arrowJdgX/Y, frzJdgX/Y, shortcutX/Y** | [jdgPosReset ->](dos-h0065-jdgPosReset) |

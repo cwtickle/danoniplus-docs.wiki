@@ -43,7 +43,7 @@ In addition, settings that cancel each other or specify identical ones as shown 
 
 |Version|Change details|
 |----|----|
-|[v48.1.0](./Changelog-latest#v4810-2026-05-20)|- Due to the integration of the FastSlow and Lyrics features, fastSlowChainOFF and lyricsChainOFF have been removed.|
+|[v48.1.0](./Changelog-v48#v4810-2026-05-20)|- Due to the integration of the FastSlow and Lyrics features, fastSlowChainOFF and lyricsChainOFF have been removed.|
 |[v45.0.0](./Changelog-v45#v4500-2026-02-26)|- Due to a name change, "speedChainOFF" has been changed to "velocityChainOFF".|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Initial implementation|
 

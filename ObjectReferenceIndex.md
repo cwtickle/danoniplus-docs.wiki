@@ -4,7 +4,7 @@
 
 # Object Reference
 
-* Base Version: **[v48.5.1](./Changelog-latest#v4851-2026-06-15)**
+* Base Version: **[v48.5.1](./Changelog-v48#v4851-2026-06-15)**
 
 > This document covers the major objects and functions available via custom JS (through `g_customJsObj`). In principle, internal-only processes are omitted.
 
