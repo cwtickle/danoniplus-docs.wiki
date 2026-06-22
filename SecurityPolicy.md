@@ -8,8 +8,8 @@
 
 - The modified versions are below.
 - Basically, the latest versions of the same major version are supported.
-- from v1 to v43, and v45 are **no longer updated**.  
-Support for v46 is scheduled to end at the start of v49 release. 
+- from v1 to v43, and v45 to v46 are **no longer updated**.  
+Support for v47 is scheduled to end at the start of v50 release. 
 - The current status of updatability by version follows the [LifecyclePolicy](LifecyclePolicy).
 - An overview of each version is available at [Changelog](Changelog-latest).
 
@@ -20,9 +20,9 @@ Support for v46 is scheduled to end at the start of v49 release.
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
 | v49 :anchor: | ー | ー         | ー | ー    | (At Release **v58**) |
-| v48          | :heavy_check_mark: | [v48.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.1)         | [:memo:](./Changelog-latest) | 2026-05-17    | (At Release v51) |
-| v47          | :heavy_check_mark: | [v47.6.5](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.5)         | [:memo:](./Changelog-v47) | 2026-04-19    | (At Release v50) |
-| v46          | :warning:          | [v46.7.3](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.3)         | [:memo:](./Changelog-v46) | 2026-03-12    | (At Release v49) |
+| v48          | :heavy_check_mark: | [v48.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.2)         | [:memo:](./Changelog-v48) | 2026-05-17    | (At Release v51) |
+| v47          | :warning:          | [v47.6.5](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.5)         | [:memo:](./Changelog-v47) | 2026-04-19    | (At Release v50) |
+| v46          | :x:                | [v46.7.3 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.3)         | [:memo:](./Changelog-v46) | 2026-03-12    | (At Release v49) |
 | v45          | :x:                | [v45.5.13 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.13)         | [:memo:](./Changelog-v45) | 2026-02-26    | 2026-05-17 / Launched v48 |
 | v44 :anchor: | :heavy_check_mark: | [v44.5.17](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.17)         | [:memo:](./Changelog-v44) | 2026-02-07    | (At Release **v53**) |
 
