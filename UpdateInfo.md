@@ -8,6 +8,21 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v49 ([Changelog](./Changelog-latest))
+
+- Added a mode to disable key assignments on the key configuration screen.
+- Changed the Enter key in 8-key (Pattern: 2) to the Tab key.
+- Support for Multiple Lines and Resizing of chart names. 
+
+### 💡 Feature Updates
+
+- [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+
+### 📔 Documentation
+
+- [ID Reference](./IdReferenceIndex)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v48 ([Changelog](./Changelog-v48))
 
 - Added lane number as an argument to custom functions in the evaluation system.
