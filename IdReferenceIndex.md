@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v48.5.0**](./Changelog-v48#4850-2026-06-14)
+- Base Version: [**v49.0.0**](./Changelog-latest#4900-2026-06-23)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -644,6 +644,7 @@
 - btnPtnChangeRR
 - btnPtnChangeLL
 - btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj)]
+- btnKeyLock
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
 
 ## loading screen
