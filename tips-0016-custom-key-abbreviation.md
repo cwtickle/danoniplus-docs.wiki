@@ -15,6 +15,8 @@
 |----|----|----|
 |keyNameX|Key type's name and unit name|X,key|
 |minWidthX|Minimum width of target key type|600(px)|
+|movLockX|Movement Control|false (**Enable** scrolling based on speed settings, etc.)|
+|initManualX|Initial Position Control|false (**Enable** position specification based on the initial position corresponding to the step zone)|
 |charaX|Prefix of chart variable|1a,2a,3a, ... |
 |colorX|Arrow color group|0,0,0,... (all in the same group)|
 |stepRtnX|Angle/AA type|0,0,0,... (all in the same direction)|
