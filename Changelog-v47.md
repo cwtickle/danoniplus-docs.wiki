@@ -10,8 +10,8 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.5/danoni_main.js)      | **v47.6.5**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/danoni_constants.js) | [v47.6.1](./Changelog-v47#v4761-2026-05-13)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.6/danoni_main.js)      | **v47.6.6**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.6/danoni_constants.js) | **v47.6.6**  |
 
 <details>
 <summary>Changed file list before v46</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v47.6.6 ([2026-07-04](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.6))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.6/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.6/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.6/support/v47?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.6...support/v47#files_bucket)
+
+- 🐞 **B)** Fixed an issue where sound did not play during gameplay only on iPadOS using Safari. ( PR [#2163](https://github.com/cwtickle/danoniplus/pull/2163) ) <- :boom: [**v10.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1010-2019-11-10)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.6.6)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.6.5...v47.6.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.6.6)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.6/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.6/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.6.6/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.6.6/js/lib/danoni_constants.js)
+> / 🎣 [**v49.1.1**](./Changelog-latest#v4911-2026-07-04)
 
 ## v47.6.5 ([2026-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.5))
 
