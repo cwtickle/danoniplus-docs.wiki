@@ -13,10 +13,11 @@
 - Added a mode to disable key assignments on the key configuration screen.
 - Changed the Enter key in 8-key (Pattern: 2) to the Tab key.
 - Support for Multiple Lines and Resizing of chart names. 
+- Implemented parallelization of music loading and chart data loading processes.
 
 ### 💡 Feature Updates
 
-- [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
 
 ### 📔 Documentation
 
