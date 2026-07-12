@@ -14,10 +14,11 @@
 - Changed the Enter key in 8-key (Pattern: 2) to the Tab key.
 - Support for Multiple Lines and Resizing of chart names. 
 - Implemented parallelization of music loading and chart data loading processes.
+- Added a feature to specify aliases for custom gauge names.
 
 ### 💡 Feature Updates
 
-- [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
 
 ### 📔 Documentation
 
