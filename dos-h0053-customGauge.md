@@ -10,7 +10,7 @@
 
 ### Usage
 ```
-|customGauge=Original::F,Normal::V,Escape::V|
+|customGauge=_Original::F::Original,_Normal::V::Normal,Escape::V|
 |customGauge2=Original::F,Normal::V,Escape::V,SuddenDeath::F|
 |customGauge3=customDefault| // Inherits the list set in "g_presetObj.gaugeList" from the common settings file
 |customGauge4=survival|      // Inherits life-based gauge settings
@@ -28,6 +28,10 @@ Set up by combination of "gauge name::recovery/damage amount setting".
 The recovery/damage amount setting is fixed regardless of the number of arrows for "F" and varies depending on the number of arrows for "V".  
 - The distinction between life-based and quota-based is made in each individual gauge setting ([gaugeX](dos-h0022-gaugeX)).  
 This makes it possible to set a fixed amount of recovery/damage while using a quota system.  
+- By specifying a 3rd element as "gauge name::recovery/damage amount setting**::display name**", you can rename the gauge as shown in the settings screen.
+Original, Light, Normal, and Easy are internally special gauges, and defining a custom gauge with the same name may conflict with existing settings.
+Using the 3rd element allows you to use a different internal name while displaying the same label.  
+(e.g., _Original::F::Original → internal name: _Original, display name: Original)
 
 #### Special designation methods
 - It is possible to set up a gauge that inherits the existing gauge setting list.
@@ -71,6 +75,7 @@ g_presetObj.gaugeCustom = {
 
 |Version|Change details|
 |----|----|
+|[v49.3.0](./Changelog-latest#v4930-2026-07-12)|- Added optional 3rd element (display name) to gauge name definition.|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|- Supports individual settings for the second chart and beyond, and settings for inheritance from existing lists|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|- Initial implementation|
 
