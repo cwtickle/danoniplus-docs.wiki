@@ -32,8 +32,8 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest#v4930-2026-07-12)
 
-- ⭐ Added a feature to specify aliases for custom gauge names ( PR [#2169](https://github.com/cwtickle/danoniplus/pull/2169) )
-- 🛠️ Improved key configuration screen to allow keySwitch even when keyboard map preview is displayed ( PR [#2170](https://github.com/cwtickle/danoniplus/pull/2170) )
+- ⭐ Added a feature to specify aliases for custom gauge names. ( PR [#2169](https://github.com/cwtickle/danoniplus/pull/2169) )
+- 🛠️ Improved key configuration screen to allow keySwitch even when keyboard map preview is displayed. ( PR [#2170](https://github.com/cwtickle/danoniplus/pull/2170) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.3.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.2.0...v49.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.3.0)
