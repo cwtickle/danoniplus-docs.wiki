@@ -32,8 +32,8 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.7/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.7/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.7/support/v47?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-v47#v4767-2026-07-18)
 
-- 🐞 Fixed an issue where the font size on the Ex-Setting screen did not change based on the presence of the extension button when the setting name is short. ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) )
-- 🐞 Fixed an issue where long setting names would not fit within the label width of the normal button when an extension setting button is present. ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) )
+- 🐞 **C)** Fixed an issue where the font size on the Ex-Setting screen did not change based on the presence of the extension button when the setting name is short. ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-04-10)
+- 🐞 **C)** Fixed an issue where long setting names would not fit within the label width of the normal button when an extension setting button is present .( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-04-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.6.7)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.6.6...v47.6.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.6.7)
