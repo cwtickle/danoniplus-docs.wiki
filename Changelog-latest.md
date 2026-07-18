@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.0/danoni_main.js) | **v49.3.0** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/danoni_main.js) | **v49.3.1** |
 | /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.1/danoni_constants.js) | [v49.1.1](./Changelog-latest#v4911-2026-07-04)  |
 
 <details>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.3.1 ([2026-07-18](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.3.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest#v4930-2026-07-12)
+
+- 🐞 **C)** Fixed an issue on the Ex-Setting screen where, when the setting name was short, the font size failed to change depending on whether the extended button was present ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-03-12)
+- 🐞 **C)** Fixed an issue where, when an extended setting button was present, a long setting name would not fit within the label width of the regular button ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-03-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.3.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.3.0...v49.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.3.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.3.1/js/danoni_main.js)
 
 ## v49.3.0 ([2026-07-12](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0))
 
