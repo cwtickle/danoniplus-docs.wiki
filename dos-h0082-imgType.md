@@ -13,6 +13,7 @@
 |imgType=classic,png|
 |imgType=classic,png$classic-thin,png|
 |imgType=$classic,png$classic-thin,png$note,svg,false,10|
+|imgType=kirizma,svg,true,0,https://cdn.jsdelivr.net/gh/cwtickle/kirizma-cw@v2/|
 ```
 
 ### Overview
@@ -47,6 +48,7 @@ For details, please refer to the Related Items page.
 
 |Version|Change details|
 |----|----|
+|[v40.6.0](./Changelog-v40#v4060-2025-03-16)|- Support for specifying CDN sites (jsdelivr, unpkg).|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v23.1.0](Changelog-v23#v2310-2021-09-11)|- Supports unspecified (default) designation<br>- Add third and fourth items|
 |[v23.0.0](Changelog-v23#v2300-2021-09-04)|- Supports multiple designations separated by $.|
