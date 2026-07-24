@@ -12,6 +12,7 @@
 ```
 |customCss=danoni_custom.css,(..)special.css| // The second refers to the same directory as the work page
 |customCss=*,special.css|  // The first applies the file specified in "g_presetObj.customCss"
+|customCss=https://cdn.jsdelivr.net/gh/cwtickle/kirizma-cw@v2/css/kstyle.css| // CDN site
 ```
 ### Overview
 Specify a css file to be loaded separately from the existing css file. 
@@ -48,6 +49,7 @@ it has the same meaning as the following definition.
 
 |Version|Change details|
 |----|----|
+|[v40.6.0](./Changelog-v40#v4060-2025-03-16)|- Full URL display is supported exclusively on CDN sites (jsdelivr, unpkg).|
 |[v32.7.0](Changelog-v32#v3270-2023-07-17)|- Supports for camel notation designation.<br>- Support for language-specific settings.|
 |[v27.1.0](Changelog-v27#v2710-2022-03-25)|- Implemented the ability to specify abbreviations for contents specified in the common settings file.|
 |[v25.3.0](Changelog-v25#v2530-2022-01-16)|- Initial implementation|
