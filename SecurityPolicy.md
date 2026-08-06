@@ -19,7 +19,7 @@ Support for v47 is scheduled to end at the start of v50 release.
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
-| v49 :anchor: | :heavy_check_mark: | [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3)         | [:memo:](./Changelog-latest) | 2026-06-23     | (At Release **v58**) |
+| v49 :anchor: | :heavy_check_mark: | [v49.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1)         | [:memo:](./Changelog-latest) | 2026-06-23     | (At Release **v58**) |
 | v48          | :heavy_check_mark: | [v48.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.6)         | [:memo:](./Changelog-v48) | 2026-05-17    | (At Release v51) |
 | v47          | :warning:          | [v47.6.10](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.10)         | [:memo:](./Changelog-v47) | 2026-04-19    | (At Release v50) |
 | v46          | :x:                | [v46.7.3 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.3)         | [:memo:](./Changelog-v46) | 2026-03-12    | 2026-06-23 / Launched v49 |
