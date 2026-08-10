@@ -15,10 +15,12 @@
 - Support for Multiple Lines and Resizing of chart names. 
 - Implemented parallelization of music loading and chart data loading processes.
 - Added a feature to specify aliases for custom gauge names.
+- Added a feature to display each lane's variable name on the key configuration screen during debug mode.
+- Implemented a feature to load the key configuration of the corresponding key type when in another key mode.
 
 ### 💡 Feature Updates
 
-- [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [v49.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1) / [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
 
 ### 📔 Documentation
 
