@@ -1,13 +1,13 @@
 **English | [Japanese](https://github.com/cwtickle/kirizma-cw/wiki/kirizma-Changelog-latest)**
 
 | **v3** | [**v2 ->**](./kirizma-Changelog-v2)  
-(**🔖 [2 Releases](https://github.com/cwtickle/kirizma-cw/releases?q=tag%3Av3)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/kirizma-cw/releases?q=tag%3Av3)** )
 
 ## 🔃 Files changed (v3)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | kstyle.js           | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v3.0.1/kstyle.js)           | **v3.0.1**   |
+| /js       | kstyle.js           | [📥](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v3.0.2/kstyle.js)           | **v3.0.2**   |
 
 <details>
 <summary>Changed file list before v2</summary>
@@ -22,6 +22,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ kstyle.js / 🔴 kstyle.css )
+
+## v3.0.2 ([2026-08-11](https://github.com/cwtickle/kirizma-cw/releases/tag/v3.0.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/kirizma-cw/v3.0.2/)](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v3.0.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/kirizma-cw/v3.0.2/release?style=social)](https://github.com/cwtickle/kirizma-cw/compare/v3.0.2...release#files_bucket)
+
+- 🛠️ Re-enable the option that was disabled in Kirizma. ( PR [#19](https://github.com/cwtickle/kirizma-cw/pull/19) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v3.0.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v3.0.1...v3.0.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v3.0.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v3.0.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v3.0.2/js/kstyle.js)
 
 ## v3.0.1 ([2026-08-11](https://github.com/cwtickle/kirizma-cw/releases/tag/v3.0.1))
 
