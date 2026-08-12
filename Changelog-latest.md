@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/danoni_main.js) | **v49.4.1** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/danoni_constants.js) | **v49.4.1** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.2/danoni_main.js) | **v49.4.2** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/danoni_constants.js) | [v49.4.1](./Changelog-latest#v4941-2026-08-07) |
 
 <details>
 <summary>Changed file list before v48</summary>
@@ -27,6 +27,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.4.2 ([2026-08-12](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.4.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.4.2...master#files_bucket)
+
+- 🐞 **C)** Fixed an issue where, when applying the layerTransX custom key definition, the sign conversion process was partially incorrect ( PR [#2189](https://github.com/cwtickle/danoniplus/pull/2189) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.4.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.4.1...v49.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.4.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.4.2/js/danoni_main.js)
 
 ## v49.4.1 ([2026-08-07](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1))
 
