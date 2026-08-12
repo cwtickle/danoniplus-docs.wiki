@@ -10,13 +10,13 @@ In addition, there is a possibility that other problems other than those listed 
 
 ## v46
 - In certain alternative key modes for 11key and 11Lkey, the assigned music data becomes corrupted. -> ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
-- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - On the Ex-Setting screen, when a setting name is short, the font size does not adjust based on whether the expansion button is present, so the text may appear smaller than expected or overflow. -> ( [v49.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2174) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
 - In certain alternative key modes for 11key and 11Lkey, the assigned music data becomes corrupted. -> ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
-- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 
@@ -25,7 +25,7 @@ In addition, there is a possibility that other problems other than those listed 
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v43
-- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - There is a possibility of an error in the default value of the Excessive setting. -> ( [v47.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2095) )
@@ -35,7 +35,7 @@ In addition, there is a possibility that other problems other than those listed 
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v42
-- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - When changing shortcut keys for the game screen in the key configuration screen, combinations that cannot be assigned may sometimes be recognized. -> ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
@@ -46,7 +46,7 @@ In addition, there is a possibility that other problems other than those listed 
 - The definition of the getTransform function is incorrect and cannot be used. -> ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
-- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - When changing shortcut keys for the game screen in the key configuration screen, combinations that cannot be assigned may sometimes be recognized. -> ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
@@ -60,7 +60,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
-- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - When changing shortcut keys for the game screen in the key configuration screen, combinations that cannot be assigned may sometimes be recognized. -> ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
@@ -76,7 +76,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
-- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
