@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v49.0.0**](./Changelog-latest#4900-2026-06-23)
+- Base Version: [**v49.5.0**](./Changelog-latest#4950-2026-08-13)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -591,9 +591,11 @@
 - kcShuffleDesc - Description area in the lower left corner of the key configuration screen
 - keyconSprite
   - color*N*
-  - arrowShadow*N*
-  - arrow*N*
+  - keyGroup*N*
+    - arrowShadow*N*
+    - arrow*N*
   - sArrow*N*
+  - arrowChara*N*
   - keycon*N*_*P*
   - cursor
 - scMsg - Shortcut key description area
@@ -646,6 +648,7 @@
 - btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj)]
 - btnKeyLock
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+- btnPtnSelf
 
 ## loading screen
 - divBack
