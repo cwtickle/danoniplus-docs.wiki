@@ -33,6 +33,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.3.4)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.3.2...v2.3.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.3.4/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.3.4/archive.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.3.4/js/kstyle.js)
+> / 🎣 [**v3.0.4**](./kirizma-Changelog-latest#v304-2026-08-15)
 
 ## v2.3.3 ([2026-08-11](https://github.com/cwtickle/kirizma-cw/releases/tag/v2.3.3))
 
@@ -43,6 +44,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/kirizma-cw/tree/v2.3.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/kirizma-cw/compare/v2.3.2...v2.3.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.3.3/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/kirizma-cw/v2.3.3/archive.tar.gz) ) [⚪](https://github.com/cwtickle/kirizma-cw/blob/v2.3.3/js/kstyle.js)
+> / 🎣 [**v3.0.1**](./kirizma-Changelog-latest#v304-2026-08-11)
 
 ---
 
