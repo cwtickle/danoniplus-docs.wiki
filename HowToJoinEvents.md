@@ -86,10 +86,15 @@ There is no need to submit in bulk. We recommend submitting your work as it is c
 ### 2. Until the work revision deadline
 - This will only be set for a few days after the work submission deadline has passed. No work can be added at this time.
 
-### 3. Submission of entries with unofficial participants
-- If you wish to submit your work after the event date, you may do so via Twitter.
+### 3. Submission of In-Event Entries
+- At the V-Keys Festival '26, please submit In-Event entries using the designated form, as a general rule.
+- There are time limits for submissions, so please check the event page.
+
+<!--
+- If you wish to submit your work midst  the submission deadline, you may do so via the dedicated form.
 Please check the event page for the time limit on when you can submit your work.
 - We may accept entries in advance during the modification period. Please check the event page.
+
 - The template for submissions will be used as a reference. The hashtag portion will vary depending on the event.
 ```
 【#danoni #festa7_26】
@@ -99,5 +104,6 @@ Chart written by:
 URL:
 Comment:
 ```
+-->
 
 | [< Source hierarchy](./AboutSource) | **Participation Guidelines for Online Events (Festivals)** || [How to upgrade >](./HowToUpdate) |
