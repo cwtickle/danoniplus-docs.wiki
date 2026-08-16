@@ -18,10 +18,12 @@
 - Added a feature to display each lane's variable name on the key configuration screen during debug mode.
 - Implemented a feature to load the key configuration of the corresponding key type when in another key mode.
 - Adapted the key configuration screen so that key display rotates and its vertical position adjusts according to the layer group (layerGroup) settings.
+- Added support for specifying lane numbers for color objects in background/mask motion.
+- Added a feature to specify transform settings (including transformId) per layer in background/mask motion.
 
 ### 💡 Feature Updates
 
-- [v49.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.5.0) / [v49.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1) / [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [**v49.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.0) / [v49.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.5.0) / [v49.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1) / [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
 
 ### 📔 Documentation
 
