@@ -88,7 +88,7 @@ Each is comma-separated and can be omitted except for the first two.
 |----|----|----|----|
 |1|Frame|200|Specifies the number of timing frames to be changed.|
 |2|Depth|0|Specifies the depth of the background as a number; a value greater than or equal to 0. The depth can be increased, but this will increase the number of background sprites, which may make it heavier.|
-|3|**ColorObject/Color**|[c]giko/#ff9999|Specify in the format `[c]color object name:rotation amount/color code`. The color object name is the property name of `g_imgObj` (arrow, giko, c, etc.).|
+|3|**ColorObject/Color**|[c]giko/#ff9999|Specify in the format `[c]color object name:rotation amount/color code`. The color object name is the property name of `g_imgObj` (arrow, giko, c, etc.).<br>Note that if you specify a lane number after [c], it will be automatically assigned to the corresponding arrow and rotation amount.|
 |4|**ColorObject Class**|imgMotion|Sets the Class to be added to the color object. This is used when there are not enough settings below.|
 |5|Left(X)|25|Specifies the X coordinate at which to display the color object.|
 |6|Top(Y)|30|Specifies the Y coordinate at which to display the color object.|
@@ -99,7 +99,26 @@ Each is comma-separated and can be omitted except for the first two.
 |11|Animation-Duration|120|Specify the interval between CSS animations in frames.|
 |12|Animation-Fill-Mode|forwards|Sets how the CSS animation is displayed at the end of the animation.<br>- `forwards`: Apply "100%(to)" style of the last @keyframes at the end of the animation<br>- `backwards`: Apply the style of the first @keyframes "0%(from)" after the animation is completed<br>Default is unspecified.|
 
-#### 4. Clear Display
+
+#### 4. Specifying the `transform` property for layers
+
+```
+|back_data=
+7520,0,[t]rotate(30deg) translateX(-30px),newId,400
+8500,0,[t],newId    // Specify the `transformId` after `[t]` to remove the corresponding transform
+|
+```
+
+|No|Logical name|Example|Description|
+|----|----|----|----|
+|1|Frame|200|Specifies the number of timing frames to be changed.|
+|2|Depth|0|Specifies the depth of the background as a number; a value greater than or equal to 0. The depth can be increased, but this will increase the number of background sprites, which may make it heavier.|
+|3|**Transform**|[t]translateX(50px) translateY(50px)|Specify it using the `[t]transform attribute` format. <br>To apply two or more `transform` attributes, separate them with a space or specify them using different `transformId` values.|
+|4|**TransformId**|back4_newId|transformId. Independent for each layer. If the value and layer are the same, the existing value is overwritten. The default is `back or mask + the layer value`.|
+|5|**Priority**|20|Transform priority setting. The lower the value, the further forward the object is positioned. The default is 1000. <br> If values are the same, the order of insertion determines the priority.|
+
+
+#### 5. Clear Display
 ```
 |backtitle_data=
 200,0,../img/c_600.png,,20,20,200,200,0.5,leftToRightFade,120,forwards
@@ -113,7 +132,7 @@ Each is comma-separated and can be omitted except for the first two.
 |2|Depth|0|Specifies the background depth as a number, 0 or greater. "ALL" will clear the display set at all depths.|
 |3|Display||Empty to erase images and text. No further specification is required.|
 
-#### 5. Comments
+#### 6. Comments
 ```
 |back_data=
 200,-,"This is a comment."
@@ -125,7 +144,7 @@ Each is comma-separated and can be omitted except for the first two.
 |2|Position|-|Hyphen fixed.|
 |3|Comment|<Comment input>|Comment text can be freely entered.|
 
-#### 6. Loop and Frame Jump (Title and Results only)
+#### 7. Loop and Frame Jump (Title and Results only)
 ```
 |backtitle_data=
 200,0,../img/c_600.png,,20,20,200,200,0.5,leftToRightFade,120,forwards
@@ -152,7 +171,7 @@ Each is comma-separated and can be omitted except for the first two.
 |4|gotoAndPlay|1200|Specifies the destination frame. By specifying a colon (:), you can branch by probability which frame to jump to.<br>例）Example: 300:1500 → 300 frames at 1/2 probability, 1500 frames at 1/2 probability<br>Example: 300:300:1200 → 300 frames with 2/3 probability, 1200 frames with 1/3 probability|
 |5|LoopCondition|2|Only [jump] is specified. If the loop has completed the number of times specified here, it moves to the frame specified in 4.|
 
-#### 7. Redirection of other preferences (Except for "Title motion")
+#### 8. Redirection of other preferences (Except for "Title motion")
 
 ```
 |backCross_data=backRev_data|
@@ -240,6 +259,7 @@ Specify in the form `{variable}`. Mathematical expressions can be inserted as lo
 
 |Version|Change details|
 |----|----|
+|[v49.6.0](./Changelog-latest#v4960-2026-08-16)|- Implemented transform specifications for layers <br>- Added support for specifying lane numbers when defining color objects.|
 |[v36.0.0](./Changelog-v36#v3600-2024-04-15)|- Changed to automatically remove tabs, and half-width spaces before and after commas.|
 |[v34.0.0](Changelog-v34#v3400-2023-09-24)|- Added the ability to combine individual background and mask motion settings while referencing data from other charts.<br>- Implemented background and mask motion settings by key types and key patterns.|
 |[v31.2.0](Changelog-v31#v3120-2023-04-01)|- Added the ability to specify the data name of another background or mask motion to refer to the settings of that data name.|
