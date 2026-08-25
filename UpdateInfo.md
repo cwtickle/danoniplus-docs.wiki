@@ -8,7 +8,19 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v49 ([Changelog](./Changelog-latest))
+## ⭐ v50 ([Changelog](./Changelog-latest))
+
+- Added a mechanism (registerKeyFamily/resolveKeyFamily) that automatically swaps out and restores related settings when switching to a specific custom key type family.
+
+### 💡 Feature Updates
+
+- [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
+
+### 📔 Documentation
+
+- [Migration Guide](./MigrationGuide)
+
+## ⭐ v49 ([Changelog](./Changelog-v49))
 
 - Added a mode to disable key assignments on the key configuration screen.
 - Changed the Enter key in 8-key (Pattern: 2) to the Tab key.
