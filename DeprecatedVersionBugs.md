@@ -8,6 +8,9 @@ We will include the information so that you can deal with the situation even in 
 - When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
+## v47
+- (Nothing)
+
 ## v46
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - In certain alternative key modes for 11key and 11Lkey, the assigned music data becomes corrupted. -> ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
