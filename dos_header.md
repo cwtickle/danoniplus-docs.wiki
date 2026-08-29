@@ -85,7 +85,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [readyColor](dos-h0075-readyColor) [:pencil:](dos-h0075-readyColor/_edit) First color setting for "Ready?" text
 - [readyHtml](dos-h0080-readyHtml) [:pencil:](dos-h0080-readyHtml/_edit) Text setting for "Ready?" text
 - [finishView](dos-h0023-finishView) [:pencil:](dos-h0023-finishView/_edit) Full Combo Staging
-- [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) Setting shortcut keys for retries
+- [keyRetry / keyPause](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) Setting shortcut keys for retries or pause
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) Setting shortcut key to return to title screen
 
 ## ⚓️ Initial settings for title and result screens
