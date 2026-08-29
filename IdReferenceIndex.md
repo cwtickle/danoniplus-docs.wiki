@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v49.5.0**](./Changelog-v49#4950-2026-08-13)
+- Base Version: [**v50.1.0**](./Changelog-latest#5010-2026-08-29)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -487,6 +487,8 @@
       - lblRetrySc
       - lblTitleBack
       - lblTitleBackSc
+      - lblPause
+      - lblPauseSc
 
 \*A: Displayed when the setting is disabled  
 \*B: Displayed when the setting is enabled
@@ -601,6 +603,7 @@
 - scMsg - Shortcut key description area
 - scTitleBack - Shortcut key change button on title back
 - scRetry - Shortcut key change button for retry
+- scPause - Shortcut key change button for pause
 - kcMsg - Description area for Another key mode
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj)]
 - lnkColorType
@@ -708,6 +711,8 @@
   - lblRetrySc \*
   - lblTitleBack \*
   - lblTitleBackSc \*
+  - lblPause \*
+  - lblPauseSc \*
   - charaJ - Judgment character (arrow)
   - comboJ - Number of combos (arrow)
   - diffJ - Fast/Slow display area (arrow)
@@ -720,6 +725,7 @@
   - maskSprite*N*
 - lblFrame - Current frame count
 - lblReady - Ready display
+- lblPauseMark - Pause display
 
 \* Show only if the play shortcut key is different from the default.
 
