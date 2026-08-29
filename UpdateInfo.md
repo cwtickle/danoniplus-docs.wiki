@@ -21,6 +21,7 @@
 ### 📔 Documentation
 
 - [Shortcuts](./Shortcut)
+- [ID Reference](./IdReferenceIndex)
 - [Key type's specification](./keys)
 - Chart settings specification ( [keyPause](./dos-h0039-keyRetry) )
 - [Migration Guide](./MigrationGuide)
