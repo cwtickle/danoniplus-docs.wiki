@@ -22,6 +22,7 @@
 
 - [Shortcuts](./Shortcut)
 - [Key type's specification](./keys)
+- Chart settings specification ( [keyPause](./dos-h0039-keyRetry) )
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v49 ([Changelog](./Changelog-v49))
