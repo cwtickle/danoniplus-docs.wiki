@@ -11,13 +11,17 @@
 ## ⭐ v50 ([Changelog](./Changelog-latest))
 
 - Added a mechanism (registerKeyFamily/resolveKeyFamily) that automatically swaps out and restores related settings when switching to a specific custom key type family.
+- Added support for pausing the currently playing audio and objects while the tab is in the background.
+- Added support for pausing via the Pause key (changeable).
 
 ### 💡 Feature Updates
 
-- [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
+- [**v50.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0) / [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
 
 ### 📔 Documentation
 
+- [Shortcuts](./Shortcut)
+- [Key type's specification](./keys)
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v49 ([Changelog](./Changelog-v49))
