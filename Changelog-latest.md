@@ -1,7 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)**
 
 [^ Back to All Version List (Security Policy)](./SecurityPolicy)  
-[^ Back to Update Info](./UpdateInfo#-v49-changelog)
+[^ Back to Update Info](./UpdateInfo#-v50-changelog)
 
 | **v50** | [**v49 ->**](./Changelog-v49)  
 (**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
