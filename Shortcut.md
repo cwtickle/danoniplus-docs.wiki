@@ -282,6 +282,7 @@
 | -------------------- | ----------------------------------------------------------------------------------- |
 | <kbd>Delete</kbd>    | Return to title (<kbd>Shift</kbd>+<kbd>Delete</kbd> in MacOS, iPad)                 |
 | <kbd>Backspace</kbd> | Play again (<kbd>Delete</kbd> in MacOS, iPad)                                       |
+| <kbd>Pause</kbd>     | Pause and Resume                                                                    |
 | <kbd>PageUp</kbd>    | When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the far side.   |
 | <kbd>PageDown</kbd>  | When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the front side. |
 |<kbd>Shift</kbd>+<kbd>PageUp</kbd>/<kbd>PageDown</kbd>| Toggle lane cover boundaries when Hidden+, Sudden+. (Direction of movement is the same as <kbd>PageUp</kbd>/<kbd>PageDown</kbd>)|
@@ -322,6 +323,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v50.1.0](./Changelog-latest#v5010-2026-08-29)|- Added a shortcut key for pause and resume in the play screen.|
 | [v48.5.0](./Changelog-v48#v4850-2026-06-14)|- Added a shortcut key for displaying keymode links as specified in the Difficulty section of the settings screen.|
 | [v48.4.0](./Changelog-v48#v4840-2026-06-02)|- Added a shortcut key to change the HitPosition value in the display preview.|
 | [v48.3.0](./Changelog-v48#v4830-2026-05-31)|- Added a shortcut key to reset the judgment character and shortcut display positions in the display preview.|
