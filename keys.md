@@ -38,6 +38,7 @@ pos<b>11</b>_<b>0</b>
 |flatModeX_Y|Flat mode|If true, the step zone is always flattened. Default is false (no flattening).|
 |keyRetryX_Y|Retry key|Specify the key code of the key on which retries can be performed in the playing shortcut. Default is 8 (BackSpace).|
 |keyTitleBackX_Y|Title-back key|Specify the key code of the key on which the title back can be performed in the playing shortcut. Default is 46 (Delete).|
+|keyPauseX_Y|Pause and resume key|Specify the key code of the key on which the pause and resume can be performed in the playing shortcut. Default is 19 (Pause).|
 |layerGroupX_Y|Layer group number|Specifies the layer group number to be assigned to each lane. The default is 0. There are two levels of layer, normal scroll and reverse scroll, and the two levels are counted as one set.|
 |layerTransX_Y|CSS Transition settings by layer|Specifies CSS Transition by layer. Default is empty. **Specify two layers of normal scrolling and reverse scrolling individually**, not in hierarchical groups (if there are three layers of hierarchical groups, then specify six layers).|
 
@@ -204,6 +205,7 @@ If there are multiple key patterns, separate them with "$".
 |transKeyX|transKey6=$6i|
 |keyRetryX|keyRetry6=9|
 |keyTitleBackX|keyTitleBack6=46|
+|keyPauseX|keyPause6=AltLeft|
 
 ### Examples of Use (key change types)
 - Here we use a newline delimiter to make it easier to read. The newline delimiter can be used instead of the "$" delimiter.
@@ -413,6 +415,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
+|[v50.1.0](./Changelog-latest#v5010-2026-08-29)|- Added shortcut key settings (keyPauseX_Y) for pause and resume.|
 |[v48.5.0](./Changelog-v48#v4850-2026-06-14)|- Added keyHelpX, keyHelpJaX and keyHelpEnX.|
 |[v45.3.0](./Changelog-v45#v4530-2026-03-01)|- Removed the prerequisite for specifying movLockX in initManualX.|
 |[v45.2.0](./Changelog-v45#v4520-2026-02-27)|- Added movLockX, initManualX.|
