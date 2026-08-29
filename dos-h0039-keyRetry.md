@@ -4,7 +4,7 @@
 
 | [<- finishView](dos-h0023-finishView) | **keyRetry / keyPause** | [keyTitleBack ->](dos-h0040-keyTitleBack) |
 
-## keyRetry
+## keyRetry / keyPause
 - Set shortcut keys for retries or pause
 
 ### Usage
