@@ -32,6 +32,23 @@ However, there are cases where the Web Audio API specification does not allow fo
 |Fade-out volume|:heavy_check_mark:<br>No issue|:heavy_check_mark: (Windows) No issue<br>:x: (Mac / iPad) No fade-out|
 |Decimal Adjustment|:heavy_check_mark:<br>valid|:x:<br>invalid|
 
+
+### Comparison
+
+| Item | AudioPlayer Class | Standard Audio Instance |
+| --- | --- | --- |
+| **Internal Implementation** | Custom class wrapping Web Audio API's AudioContext/AudioBufferSourceNode | Browser-standard HTMLAudioElement |
+| **Target Use** | Encoded audio sources (.js/.txt, base64) | Standard audio files (URL specified, unencoded) |
+| **Audio Loading** | Calls `decodeAudioData` via `init(_arrayBuffer)` to decode the buffer | Sets URL to `.src` and waits for `loadedmetadata` event |
+| **Playback Start** | `play(_adjustmentTime)`: Schedules playback by adding `g_scheduleLead` + adjustment time to `AudioContext.currentTime` | `.play()` (Standard API, immediate) |
+| **Stop** | `pause()` stops the `AudioBufferSourceNode` (`stop(0)`), and `close()` destroys the node itself | `.pause()` + resets via `removeAttribute('src')`/`.load()` |
+| **Seeking (`currentTime`)** | Setting `currentTime` only updates `_fadeinPosition`; requires a restart via `pause()` -> `play()` to apply | Can seek directly as a native property (also fires `timeupdate` event) |
+| **Elapsed Time Retrieval** | `elapsedTime` getter: Calculated from the difference between `AudioContext.currentTime` and `_scheduledTime` (accounting for `playbackRate`, `g_scheduleLead`, and fade-in position) | `.currentTime` (Managed by the browser) |
+| **Loop End & Interval Monitoring** | Uses a poll function to monitor `elapsedTime` because the `timeupdate` event does not fire (`repeatBGM`) | Determines via `timeupdate` event when `currentTime >= musicEnd` |
+| **Mute** | Custom implementation switching `_gain.gain.value` between 0 and the saved value (retains volume via `_savedVolume`) | Native `.muted` property |
+| **Other Interface Compatibility** | Provides stub or custom implementations for `addEventListener`/`removeEventListener`/`load`/`dispatchEvent`, mimicking the `Audio` interface | Native implementation |
+
+
 ## Differences in how to start playing on iOS
 - In the case of iOS, it is not possible to automatically play a music without user operation. For this reason, a start confirmation button is added just before the start only for iOS.
 
