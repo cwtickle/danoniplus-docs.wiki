@@ -726,6 +726,7 @@
 - lblFrame - Current frame count
 - lblReady - Ready display
 - lblPauseMark - Pause display
+- lblResumeCountdown
 
 \* Show only if the play shortcut key is different from the default.
 
