@@ -13,10 +13,11 @@
 - Added a mechanism (registerKeyFamily/resolveKeyFamily) that automatically swaps out and restores related settings when switching to a specific custom key type family.
 - Added support for pausing the currently playing audio and objects while the tab is in the background.
 - Added support for pausing via the Pause key (changeable).
+- Added a custom hook to allow inserting custom JavaScript when an “Excessive” judgment is occured.
 
 ### 💡 Feature Updates
 
-- [**v50.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0) / [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
+- [v50.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0) / [**v50.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0) / [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
 
 ### 📔 Documentation
 
@@ -24,6 +25,7 @@
 - [ID Reference](./IdReferenceIndex)
 - [Key type's specification](./keys)
 - Chart settings specification ( [keyPause](./dos-h0039-keyRetry) )
+- [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v49 ([Changelog](./Changelog-v49))
