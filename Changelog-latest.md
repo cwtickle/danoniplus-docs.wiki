@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v50-changelog)
 
 | **v50** | [**v49 ->**](./Changelog-v49)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
 
 ## 🔃 Files changed (v50)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.2/danoni_main.js) | **v50.1.2** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.2/danoni_constants.js) | **v50.1.2** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.2.0/danoni_main.js) | **v50.2.0** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.2.0/danoni_constants.js) | **v50.2.0** |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-latest#v5010-2026-08-29) |
 
 <details>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v50.2.0 ([2026-09-02](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.2.0...master#files_bucket)
+
+- ⭐ Added a custom hook allowing custom JS to be inserted during Excessive judgment ( PR [#2213](https://github.com/cwtickle/danoniplus/pull/2213) )
+- 🐞 **C)** Fixed an issue where the first function value found in resolveKeyFamily was applied regardless of the applicable pattern ( PR [#2211](https://github.com/cwtickle/danoniplus/pull/2211) ) <- :boom: [**v50.0.0**](./Changelog-latest#v5000-2026-08-25)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.2.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.1.2...v50.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.2.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.2.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.2.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.2.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.2.0/js/lib/danoni_constants.js)
 
 ## v50.1.2 ([2026-08-31](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.2))
 
