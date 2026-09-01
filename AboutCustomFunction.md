@@ -60,6 +60,7 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |judg_uwan|When judging "Miss"|customJudgeUwan|_difFrame, _j|
 |judg_kita|When judging "O.K."|customJudgeKita|_difFrame, _j|
 |judg_iknai|When judging "N.G."|customJudgeIknai|_difFrame, _j|
+|judg_excessive|When judging "Excessive"|-|_difFrame, _j|
 |judg_frzHit|When hitting normal freeze-arrows|-|_difFrame, _j|
 |judg_dummyFrzHit|When hitting dummy freeze-arrows|-|_difFrame, _j|
 |mainEnterFrame|Playing screen (process per frame)|customMainEnterFrame||
@@ -131,6 +132,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v50.2.0](./Changelog-latest#v5020-2026-09-02)|- Added interrupt processing for excessive judgment.<br>　(g_customJsObj.judg_excessive)|
 |[v48.2.0](./Changelog-v48#v4820-2026-05-30)|- Added interrupt processing for display preview.<br>　(g_customJsObj.displayPreview)|
 |[v48.0.0](./Changelog-v48#v4800-2026-05-17)|- Added lane numbers to evaluation-type custom functions.|
 |[v45.5.0](./Changelog-v45#v4550-2026-03-05)|- Added interrupt handling for setting summary display.<br>　(g_customJsObj.settingSummary)|
