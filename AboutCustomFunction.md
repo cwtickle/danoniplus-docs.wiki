@@ -48,6 +48,8 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |loading|Loading screen|customLoadingInit||
 |progress|Operation during sound source loading|customLoadingProgress|_event|
 |main|Playing screen (initial)|customMainInit||
+|preMakeArrow|Before the arrow is generated (after `g_attrObj` is defined)|-|_attrs, _arrowName, _name, _arrowCnt|
+|preMakeFrzArrow|Before the freeze-arrow is generated (after `g_attrObj` is defined)|-|_attrs, _arrowName, _name, _arrowCnt|
 |makeArrow|When generating arrows|-|_attrs, _arrowName, _name, _arrowCnt|
 |makeFrzArrow|When generating freeze arrows|-|_attrs, _arrowName, _name, _arrowCnt|
 |dummyArrow|When judging dummy arrows|customJudgeDummyArrow||
@@ -64,6 +66,7 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |judg_frzHit|When hitting normal freeze-arrows|-|_difFrame, _j|
 |judg_dummyFrzHit|When hitting dummy freeze-arrows|-|_difFrame, _j|
 |mainEnterFrame|Playing screen (process per frame)|customMainEnterFrame||
+|mainBeforeFrameTimer|Playing screen (process per frame) \* Just before the timer goes off||{arrowCnts, frzCnts. dummyArrowCnts, dummyFrzCnts}|
 |result|Result screen (initial)|customResultInit||
 |resultEnterFrame|Result screen (process per frame)|customResultEnterFrame||
 
@@ -95,7 +98,7 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |_playingWidth|Width of the game screen|
 |_playingHeight|Height of the game screen|
 
-### Arguments available for g_customJsObj.makeArrow / makeFrzArrow
+### Arguments available for g_customJsObj.makeArrow / makeFrzArrow / preMakeArrow / preMakeFrzArrow
 
 |Argument name|Description|
 |----|----|
@@ -110,6 +113,12 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |----|----|
 |_topNum|The number of the mainSprite corresponding to the filter at the top.|
 |_bottomNum|The number of the mainSprite corresponding to the filter at the bottom.|
+
+### Arguments available for g_customJsObj.mainBeforeFrameTimer
+
+|Argument name|Description|
+|----|----|
+|(object)|arrowCnts (number[]): Current final arrow count by lane <br>frzCnts (number[]): Current final freeze arrow count by lane <br>dummyArrowCnts (number[]): Current final dummy arrow count by lane <br>dummyFrzCnts (number[]): Current final number of dummy freeze arrows per lane|
 
 ## g_skinJsObj
 - This object stores functions defined in skinJs.
@@ -132,6 +141,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v50.3.0](./Changelog-latest#v5030-2026-09-08)|- Added custom functions to the second half of each frame and the first half of arrow and freeze arrow generation in the gameplay screen <br>　(g_customJsObj.mainBeforeFrameTimer, g_customJsObj.preMakeArrow, g_customJsObj.preMakeFrzArrow)|
 |[v50.2.0](./Changelog-latest#v5020-2026-09-02)|- Added interrupt processing for excessive judgment.<br>　(g_customJsObj.judg_excessive)|
 |[v48.2.0](./Changelog-v48#v4820-2026-05-30)|- Added interrupt processing for display preview.<br>　(g_customJsObj.displayPreview)|
 |[v48.0.0](./Changelog-v48#v4800-2026-05-17)|- Added lane numbers to evaluation-type custom functions.|
