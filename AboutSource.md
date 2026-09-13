@@ -25,6 +25,13 @@ Please see below for information on setting up a chart.
 |img|onigiri.svg(png)|*|AA(onigiri)|
 |img|aaShadow.svg(png)|*|For drawing the back side of AA characters. Used with Freeze Arrow.|
 |js|---|*|Many of the sources for *Dancing Onigiri* "CW Edition" are listed here. "danoni_main.js" is required. Other custom files can be renamed or configured for each work. You can configure them in [chart settings#customjs](dos-h0019-customjs).|
+|js|lib/dosConverter.js|*|A set of processes for splitting chart data and storing it in global variables|
+|js|lib/title.js|*|Title Screen (including music selection), Data Management Screen, Precondition Screen|
+|js|lib/settings.js|*|Settings, Display and Ex-Settings screens|
+|js|lib/keyconfig.js|*|Key config screen|
+|js|lib/dataLoader.js|*|Loading and converting chart and music data|
+|js|lib/playWindow.js|*|Play screen|
+|js|lib/result.js|*|Result screen|
 |js|lib/danoni_constants.js|*|Constant management file, which may be updated as a set with "danoni_main.js".|
 |js|lib/legacy_functions.js||Past compatibility function, not needed unless used in custom.|
 |js|lib/danoni_localbinary.js||Default image set for local startup. This file does not need to be uploaded to the server.|
