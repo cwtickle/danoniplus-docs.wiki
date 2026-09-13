@@ -9,9 +9,14 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v47
-- (Nothing)
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- On the music selection screen, the old music may play briefly when switching musics, and repeatedly pressing the key settings button may cause detached preview resources to remain. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 
 ## v46
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- On the music selection screen, the old music may play briefly when switching musics, and repeatedly pressing the key settings button may cause detached preview resources to remain. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - In certain alternative key modes for 11key and 11Lkey, the assigned music data becomes corrupted. -> ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
 - Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
@@ -19,6 +24,9 @@ In addition, there is a possibility that other problems other than those listed 
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- On the music selection screen, the old music may play briefly when switching musics, and repeatedly pressing the key settings button may cause detached preview resources to remain. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - In certain alternative key modes for 11key and 11Lkey, the assigned music data becomes corrupted. -> ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
 - Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
@@ -30,6 +38,9 @@ In addition, there is a possibility that other problems other than those listed 
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v43
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- On the music selection screen, the old music may play briefly when switching musics, and repeatedly pressing the key settings button may cause detached preview resources to remain. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -41,6 +52,9 @@ In addition, there is a possibility that other problems other than those listed 
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v42
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- On the music selection screen, the old music may play briefly when switching musics, and repeatedly pressing the key settings button may cause detached preview resources to remain. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -53,6 +67,9 @@ In addition, there is a possibility that other problems other than those listed 
 - The definition of the getTransform function is incorrect and cannot be used. -> ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- On the music selection screen, the old music may play briefly when switching musics, and repeatedly pressing the key settings button may cause detached preview resources to remain. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -68,6 +85,8 @@ In addition, there is a possibility that other problems other than those listed 
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -85,6 +104,8 @@ In addition, there is a possibility that other problems other than those listed 
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Regarding `layerTransX` in custom key definitions, step zones and arrows are displayed in an unexpected direction when the "Reverse" setting is enabled. -> ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -93,6 +114,8 @@ In addition, there is a possibility that other problems other than those listed 
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v38
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -108,6 +131,8 @@ In addition, there is a possibility that other problems other than those listed 
 - Gauge settings do not work as expected when splitting chart files. -> ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -121,6 +146,8 @@ In addition, there is a possibility that other problems other than those listed 
 - If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )- (Nothing)
 
 ## v36
+- An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -136,6 +163,7 @@ In addition, there is a possibility that other problems other than those listed 
 - In-playing shortcut keys do not change when the key pattern is in a different key mode and the default in-playing shortcut is different -> ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
 ## v35
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -150,6 +178,7 @@ In addition, there is a possibility that other problems other than those listed 
 - There is a problem with the way the number of motion frames to be added is calculated, and depending on the Motion option, it may shift from the position on the step zone. ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v34
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -157,6 +186,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v33
+- If no arguments are provided to `makeInfoWindow`, the position of the message when there is no sound may differ from what is expected. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - Audio offset issues occur in certain situations, such as when playing the game for the first time or when returning from another tab. -> ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - Specifying `speedUse=false` in the score header disables both the Speed and Velocity settings within the Display settings. -> ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
