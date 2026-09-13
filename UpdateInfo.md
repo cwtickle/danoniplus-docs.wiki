@@ -17,10 +17,11 @@
 - Added custom hooks in the latter half of each frame and before the generation of arrows/freeze arrows.
 - Introduced control wrappers (g_timerHandler / g_rafHandler) for setInterval/setTimeout/requestAnimationFrame.
 - Addressed cases where speed changes (reverse scroll) disrupted the generation order of per-note color changes, motion data, and scroll reversal.
+- Split danoni_main.js into multiple files by screen and role.
 
 ### 💡 Feature Updates
 
-- [v50.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.4.0) / [v50.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.0) / [v50.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0) / [**v50.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0) / [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
+- [**v50.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [v50.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.4.0) / [v50.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.0) / [v50.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0) / [**v50.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0) / [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
 
 ### 📔 Documentation
 
