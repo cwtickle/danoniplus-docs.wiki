@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 [**<- v50**](./Changelog-latest) | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
-| Directory | FileName            |                                                                                            | Last Updated |
-| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.1/danoni_main.js) | **v49.6.1** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.0/danoni_constants.js) | [v49.6.0](./Changelog-v49#v4960-2026-08-16) |
+| Directory | FileName |  | Last Updated |
+| :--- | :--- | :--- | :--- |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.2/danoni_main.js) | **v49.6.2** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.2/danoni_constants.js) | **v49.6.2** |
 
 <details>
 <summary>Changed file list before v48</summary>
@@ -27,6 +27,23 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.6.2 ([2026-09-13](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.6.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.6.2/support/v49?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.6.2...support/v49#files_bucket)
+
+- 🛠️ Added a guard for cases where copying the result image on the result screen fails ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) )
+- 🛠️ Changed so disposal happens explicitly when leaving the key configuration screen ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) )
+- 🐞 **C)** Fixed an issue where the color picker creation process could error when the setColor input value exceeded 10 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v36.3.0**](./Changelog-v36#v3630-2024-05-08)
+- 🐞 **C)** Fixed an issue where, because makeInfoWindow had no arguments, the message position during silence differed from what was intended ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224), [#2225](https://github.com/cwtickle/danoniplus/pull/2225) ) <- :boom: [**v33.4.0**](./Changelog-v33#v3340-2023-08-27) / [**v33.6.0**](./Changelog-v33#v3360-2023-09-07)
+- 🐞 **C)** Fixed an issue on the song select screen where old music could temporarily keep playing when switching songs, and repeated key setting operations could leave detached preview resources behind ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.6.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.6.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.6.2/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v49.6.2/js/lib/danoni_constants.js)
+> / 🎣 [**v50.5.0**](./Changelog-latest#v5050-2026-09-13)
+
+---
 
 ## v49.6.1 ([2026-08-20](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1))
 
