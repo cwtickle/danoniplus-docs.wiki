@@ -6,6 +6,181 @@
 - For the latest information, please visit [Changelog](./Changelog-v46) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v50 -> v51
+
+See the "Files Changed" section of the "Changelog".
+
+### 1. Specification Changes for Gauge Settings (`g_gaugeOptionObj`)
+
+- The role of `g_gaugeOptionObj`, which stores gauge settings, has changed starting from v51.
+
+#### 1-1. Default Order Settings for Life / Norm-based Gauges
+- No changes.
+
+```js
+const g_gaugeOptionObj = {
+    survival: [`Original`, `Heavy`, `NoRecovery`, `SuddenDeath`, `Practice`, `Light`],
+    border: [`Normal`, `Hard`, `SuddenDeath`, `Easy`],
+}
+```
+
+#### 1-2. Order Settings for Custom Gauges
+- The corresponding object has changed to `g_gaugeSelObj`.
+- In `g_gaugeSelObj`, chart-specific display orders and recovery/damage settings are configured together.
+
+##### Before
+```js
+const g_gaugeOptionObj = {
+    // Created dynamically in custom gauge definition processing
+
+    // Common
+    custom: [`Original`, `Escape`, `NoRecovery`],
+
+    // Chart-specific
+    custom0: [`Original`, `Escape`, `NoRecovery`],
+    custom1: [`Normal`, `Hard`, `ExHard`],
+    custom2: [`Normal`, `Hard`, `ExHard`],
+}
+```
+
+##### After
+```js
+const g_gaugeSelObj = {
+    // Created dynamically in custom gauge definition processing
+
+    // Common (Settings specified by customGauge)
+    default: {
+        __order: [`Original`, `Escape`, `NoRecovery`],
+        Original: { Variable: "OFF" },
+        Escape: { Variable: "ON" },
+        NoRecovery: { Variable: "OFF" },
+    },
+
+    // Chart-specific
+    0: {
+        __order: [`Original`, `Escape`, `NoRecovery`],
+        Original: {
+            Border: `x`, Recovery: 2, Damage: 20, Init: 25, Variable: "OFF",
+        },
+        Escape: {
+            Border: 0, Recovery: 2, Damage: 100, Init: 100, Variable: "ON",
+        },
+        NoRecovery: {
+            Variable: "OFF",
+        },
+    },
+    1: {},
+    2: {},
+}
+```
+
+#### 1-3. Default Values for Gauge Types (Recovery, Damage, etc.)
+- The corresponding object has changed to `g_gaugeDefObj`.
+- Data structure has changed from order-based to item-based property lookup.
+
+##### Before
+```js
+const g_gaugeOptionObj = {
+    initSurvival: [25, 50, 100, 100, 50, 25],
+    rcvSurvival: [6, 2, 0, 0, 0, 12],
+    dmgSurvival: [40, 50, 50, C_LFE_MAXLIFE, 0, 40],
+    typeSurvival: [C_LFE_SURVIVAL, C_LFE_SURVIVAL, C_LFE_SURVIVAL, C_LFE_SURVIVAL, C_LFE_SURVIVAL, C_LFE_SURVIVAL],
+    varSurvival: [C_FLG_OFF, C_FLG_OFF, C_FLG_OFF, C_FLG_OFF, C_FLG_OFF, C_FLG_OFF],
+    clearSurvival: [0, 0, 0, 0, 0, 0],
+
+    initBorder: [25, 100, 100, 25],
+    rcvBorder: [2, 1, 0, 4],
+    dmgBorder: [7, 50, C_LFE_MAXLIFE, 7],
+    typeBorder: [C_LFE_BORDER, C_LFE_BORDER, C_LFE_SURVIVAL, C_LFE_BORDER],
+    varBorder: [C_FLG_ON, C_FLG_ON, C_FLG_OFF, C_FLG_ON],
+    clearBorder: [70, 0, 0, 70],
+```
+
+##### After
+```js
+const g_gaugeDefObj = {
+    Original: { Border: `x`, Recovery: 6, Damage: 40, Init: 25, Variable: C_FLG_OFF, headerOverridable: true },
+    Heavy: { Border: `x`, Recovery: 2, Damage: 50, Init: 50, Variable: C_FLG_OFF },
+    NoRecovery: { Border: `x`, Recovery: 0, Damage: 50, Init: 100, Variable: C_FLG_OFF },
+    SuddenDeath: { Border: `x`, Recovery: 0, Damage: C_LFE_MAXLIFE, Init: 100, Variable: C_FLG_OFF },
+    Practice: { Border: `x`, Recovery: 0, Damage: 0, Init: 50, Variable: C_FLG_OFF },
+    Light: { Border: `x`, Recovery: 12, Damage: 40, Init: 25, Variable: C_FLG_OFF, headerOverridable: true, deriveRecoveryFrom: `Original` },
+
+    Normal: { Border: 70, Recovery: 2, Damage: 7, Init: 25, Variable: C_FLG_ON, headerOverridable: true },
+    Hard: { Border: 0, Recovery: 1, Damage: 50, Init: 100, Variable: C_FLG_ON },
+    Easy: { Border: 70, Recovery: 4, Damage: 7, Init: 25, Variable: C_FLG_ON, headerOverridable: true, deriveRecoveryFrom: `Normal` },
+};
+```
+
+#### 1-4. Chart-Specific Settings for Recovery and Damage per Gauge Type
+- The corresponding object has changed to `g_gaugeSelObj`.
+- Each setting in `g_gaugeSelObj` should now specify values to be overridden.
+- If unspecified, values are applied following the traditional precedence order using sources such as `g_presetObj.gauge/gaugeCustom` or `difData`.  
+If none of these apply, values in `g_gaugeDefObj` are used as fallbacks.
+
+##### Before
+```js
+const g_gaugeOptionObj = {
+    gaugeNormals = {
+        lifeBorders: [50, 70, 80],
+        lifeRecoverys: [2, 1, 0.5],
+        lifeDamages: [10, 10, 20],
+        lifeInits: [25, 25, 0],
+    },
+    gaugeHards: {},
+    gaugeNoRecoverys: {},
+}
+```
+##### After
+```js
+const g_gaugeSelObj = {
+    // Created dynamically in custom gauge definition processing
+
+    // Common (Settings specified by customGauge)
+    default: {
+        __order: [`Original`, `Escape`, `NoRecovery`],
+        Original: { Variable: "OFF" },
+        Escape: { Variable: "ON" },
+        NoRecovery: { Variable: "OFF" },
+    },
+
+    // Chart-specific
+    0: {
+        __order: [`Original`, `Escape`, `NoRecovery`],
+        Original: {
+            Border: `x`, Recovery: 2, Damage: 20, Init: 25, Variable: "OFF",
+        },
+        Escape: {
+            Border: 0, Recovery: 2, Damage: 100, Init: 100, Variable: "ON",
+        },
+        NoRecovery: {
+            ...,
+        },
+    },
+    1: {},
+    2: {},
+}
+```
+#### 🛠 Required Fixes
+
+- If your existing custom JS directly rewrites values, update it to follow the above specification or use compatibility functions to handle it.
+- There are two compatibility functions available: `restoreLegacyGaugeReference` and `applyLegacyGaugeOverride`.
+- The intended usage pattern is as follows:
+```js
+g_customJsObj.preTitle.push(() => {
+    // Expand default values of initXXX/rcvXXX/dmgXXX/clearXXX/typeXXX/varXXX into g_gaugeOptionObj
+    restoreLegacyGaugeReference();
+
+    // Insert script logic for gauge calculation here
+    // Finally set recovery/damage amounts per gauge name such as g_gaugeOptionObj.gaugeNormals/gaugeHards
+
+    // Through this process, values are exported to the new format (g_gaugeSelObj[scoreId][_name])
+    applyLegacyGaugeOverride();
+});
+```
+- Note that properties like `custom/custom0/custom1/...` previously created dynamically will no longer be generated.  
+If your code retrieves data from `custom/custom0/custom1/...`, please replace references with `g_gaugeSelObj.default` or `g_gaugeSelObj[scoreId]`.
+
 ## ⭐ v49 -> v50
 
 See the "Files Changed" section of the "Changelog".
