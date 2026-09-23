@@ -19,6 +19,7 @@
 
 ### 📔 Documentation
 
+- Chart settings specification ( [customGauge](./dos-h0053-customGauge) / [gaugeX](./dos-h0022-gaugeX) )
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v50 ([Changelog](./Changelog-v50))
