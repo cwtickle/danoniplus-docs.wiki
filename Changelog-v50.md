@@ -46,6 +46,8 @@
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.5.2/js/danoni_main.js)
 > / 🎣 [**v51.0.0**](./Changelog-latest#v5100-2026-09-23)
 
+---
+
 ## v50.5.1 ([2026-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.1))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.1/support/v50?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.1...support/v50#files_bucket)
