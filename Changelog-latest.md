@@ -46,7 +46,7 @@
 - 🛠️ Added legacy-compatibility functions for gauges ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
 - 🛠️ Changed so that, when Original and Normal are mixed in a custom gauge, the one that appears first is retrieved from difData ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
 - 🛠️ Changed part of the format of danoni_custom.js ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
-- 🐞 **C)** Fixed an issue where, when Original and Normal were mixed in a custom gauge, Normal would still display even when ordered Original -> Normal ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232), [#2235](https://github.com/cwtickle/danoniplus/pull/2235) ) <- :boom: [**v9.4.0**](./Changelog-v9#v940-2019-10-20)
+- 🐞 **C)** Fixed an issue where, when Original and Normal were mixed in a custom gauge, Normal would still display even when ordered Original -> Normal ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232), [#2235](https://github.com/cwtickle/danoniplus/pull/2235) ) <- :boom: [**v9.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v940-2019-10-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v51.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.1...v51.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v51.0.0)
