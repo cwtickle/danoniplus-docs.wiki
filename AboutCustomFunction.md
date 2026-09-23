@@ -141,8 +141,8 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
-|[v50.3.0](./Changelog-latest#v5030-2026-09-08)|- Added custom functions to the second half of each frame and the first half of arrow and freeze arrow generation in the gameplay screen <br>　(g_customJsObj.mainBeforeFrameTimer, g_customJsObj.preMakeArrow, g_customJsObj.preMakeFrzArrow)|
-|[v50.2.0](./Changelog-latest#v5020-2026-09-02)|- Added interrupt processing for excessive judgment.<br>　(g_customJsObj.judg_excessive)|
+|[v50.3.0](./Changelog-v50#v5030-2026-09-08)|- Added custom functions to the second half of each frame and the first half of arrow and freeze arrow generation in the gameplay screen <br>　(g_customJsObj.mainBeforeFrameTimer, g_customJsObj.preMakeArrow, g_customJsObj.preMakeFrzArrow)|
+|[v50.2.0](./Changelog-v50#v5020-2026-09-02)|- Added interrupt processing for excessive judgment.<br>　(g_customJsObj.judg_excessive)|
 |[v48.2.0](./Changelog-v48#v4820-2026-05-30)|- Added interrupt processing for display preview.<br>　(g_customJsObj.displayPreview)|
 |[v48.0.0](./Changelog-v48#v4800-2026-05-17)|- Added lane numbers to evaluation-type custom functions.|
 |[v45.5.0](./Changelog-v45#v4550-2026-03-05)|- Added interrupt handling for setting summary display.<br>　(g_customJsObj.settingSummary)|

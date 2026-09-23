@@ -415,7 +415,7 @@ Please do not use these names as they will have different meanings.
 
 |Version|Change details|
 |----|----|
-|[v50.1.0](./Changelog-latest#v5010-2026-08-29)|- Added shortcut key settings (keyPauseX_Y) for pause and resume.|
+|[v50.1.0](./Changelog-v50#v5010-2026-08-29)|- Added shortcut key settings (keyPauseX_Y) for pause and resume.|
 |[v48.5.0](./Changelog-v48#v4850-2026-06-14)|- Added keyHelpX, keyHelpJaX and keyHelpEnX.|
 |[v45.3.0](./Changelog-v45#v4530-2026-03-01)|- Removed the prerequisite for specifying movLockX in initManualX.|
 |[v45.2.0](./Changelog-v45#v4520-2026-02-27)|- Added movLockX, initManualX.|

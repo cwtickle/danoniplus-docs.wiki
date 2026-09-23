@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v50 ([Changelog](./Changelog-latest))
+## ⭐ v50 ([Changelog](./Changelog-v50))
 
 - Added a mechanism (registerKeyFamily/resolveKeyFamily) that automatically swaps out and restores related settings when switching to a specific custom key type family.
 - Added support for pausing the currently playing audio and objects while the tab is in the background.

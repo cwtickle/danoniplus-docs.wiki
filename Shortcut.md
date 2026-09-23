@@ -323,7 +323,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [v50.1.0](./Changelog-latest#v5010-2026-08-29)|- Added a shortcut key for pause and resume in the play screen.|
+| [v50.1.0](./Changelog-v50#v5010-2026-08-29)|- Added a shortcut key for pause and resume in the play screen.|
 | [v48.5.0](./Changelog-v48#v4850-2026-06-14)|- Added a shortcut key for displaying keymode links as specified in the Difficulty section of the settings screen.|
 | [v48.4.0](./Changelog-v48#v4840-2026-06-02)|- Added a shortcut key to change the HitPosition value in the display preview.|
 | [v48.3.0](./Changelog-v48#v4830-2026-05-31)|- Added a shortcut key to reset the judgment character and shortcut display positions in the display preview.|
