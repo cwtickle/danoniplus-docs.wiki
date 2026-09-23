@@ -8,6 +8,19 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v51 ([Changelog](./Changelog-latest))
+
+- Added headers that let custom gauge and per-gauge individual settings apply to only the first chart.
+- Refactored gauge-setting-related code and revised the structure of g_gaugeOptionObj.
+
+### 💡 Feature Updates
+
+- [**v51.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0)
+
+### 📔 Documentation
+
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v50 ([Changelog](./Changelog-v50))
 
 - Added a mechanism (registerKeyFamily/resolveKeyFamily) that automatically swaps out and restores related settings when switching to a specific custom key type family.
