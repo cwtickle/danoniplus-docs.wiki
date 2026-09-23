@@ -1,31 +1,31 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)**
 
 [^ Back to All Version List (Security Policy)](./SecurityPolicy)  
-[^ Back to Update Info](./UpdateInfo#-v50-changelog)
+[^ Back to Update Info](./UpdateInfo#-v51-changelog)
 
-| **v50** | [**v49 ->**](./Changelog-v49)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+| **v51** | [**v50 ->**](./Changelog-v50)  
+(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av51)** )
 
-## 🔃 Files changed (v50)
+## 🔃 Files changed (v51)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/danoni_main.js) | **v50.5.1** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dosConverter.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
-| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/title.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/settings.js) | **v50.5.1** |
-| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/keyconfig.js) | **v50.5.1** |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dataLoader.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
-| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/mainWindow.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
-| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/result.js) | **v50.5.1** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/danoni_constants.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
-| /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-latest#v5010-2026-08-29) |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/danoni_main.js) | **v51.0.0** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/dosConverter.js) | **v51.0.0** |
+| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/title.js) | **v51.0.0** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/settings.js) | **v51.0.0** |
+| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/keyconfig.js) | **v51.0.0** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/dataLoader.js) | **v51.0.0** |
+| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/mainWindow.js) | **v51.0.0** |
+| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/result.js) | **v51.0.0** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/danoni_constants.js) | **v51.0.0** |
 
 <details>
-<summary>Changed file list before v49</summary>
+<summary>Changed file list before v50</summary>
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
+| /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-latest#v5010-2026-08-29) |
 | /js/lib | danoni_localbinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 | /img | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
@@ -34,126 +34,26 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+## v51.0.0 ([2026-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0))
 
-## v50.5.1 ([2026-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.1))
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v51.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v51.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v51.0.0...master#files_bucket)
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.1...master#files_bucket)
+- ⭐ Added headers that let custom gauge and per-gauge individual settings apply to only the first chart ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
+- 🛠️ Cleaned up processing in the key configuration screen's keyboard preview ( PR [#2230](https://github.com/cwtickle/danoniplus/pull/2230) )
+- 🛠️ Wrapped long lines and cleaned up variables with long repeated patterns ( PR [#2231](https://github.com/cwtickle/danoniplus/pull/2231) )
+- 🛠️ Refactored gauge-setting-related code and revised the structure of g_gaugeOptionObj ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
+- 🛠️ Added g_gaugeDefObj and g_gaugeSelObj to the Precondition screen's displayed targets ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
+- 🛠️ Added legacy-compatibility functions for gauges ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
+- 🛠️ Changed so that, when Original and Normal are mixed in a custom gauge, the one that appears first is retrieved from difData ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
+- 🛠️ Changed part of the format of danoni_custom.js ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232) )
+- 🐞 **C)** Fixed an issue where, when Original and Normal were mixed in a custom gauge, Normal would still display even when ordered Original -> Normal ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232), [#2235](https://github.com/cwtickle/danoniplus/pull/2235) ) <- :boom: [**v9.4.0**](./Changelog-v9#v940-2019-10-20)
 
-- 🛠️ Refactored common processing around canvas creation and added helper functions (createCanvas/setCtxProp/applyCanvasSize/fillCanvasTextRaw/fillCanvasText) ( PR [#2227](https://github.com/cwtickle/danoniplus/pull/2227) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.5.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.0...v50.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.5.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.5.1/js/danoni_main.js)
-
-## v50.5.0 ([2026-09-13](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.0...master#files_bucket)
-
-- ⭐ Split danoni_main.js into multiple files by screen and role ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) )
-- 🛠️ Added a guard for cases where copying the result image on the result screen fails ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) )
-- 🛠️ Changed so disposal happens explicitly when leaving the key configuration screen ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) )
-- 🐞 **C)** Fixed an issue where the color picker creation process could error when the setColor input value exceeded 10 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v36.3.0**](./Changelog-v36#v3630-2024-05-08)
-- 🐞 **C)** Fixed an issue where, because makeInfoWindow had no arguments, the message position during silence differed from what was intended ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224), [#2225](https://github.com/cwtickle/danoniplus/pull/2225) ) <- :boom: [**v33.4.0**](./Changelog-v33#v3340-2023-08-27) / [**v33.6.0**](./Changelog-v33#v3360-2023-09-07)
-- 🐞 **B)** Fixed an issue where the process to remove CSS during pause was not working ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v50.3.1**](./Changelog-latest#v5031-2026-09-11)
-- 🐞 **C)** Fixed an issue on the song select screen where old music could temporarily keep playing when switching songs, and repeated key setting operations could leave detached preview resources behind ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.5.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.4.0...v50.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.5.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.5.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.5.0/js/lib/danoni_constants.js)
-
-## v50.4.0 ([2026-09-12](https://github.com/cwtickle/danoniplus/releases/tag/v50.4.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.4.0...master#files_bucket)
-
-- ⭐ Addressed cases where speed changes (reverse scroll) disrupted the generation order of per-note color changes, motion data, and scroll reversal ( PR [#2222](https://github.com/cwtickle/danoniplus/pull/2222) )
-- 🛠️ Cleaned up variables that became unnecessary from the handling of arrow generation/arrival order disruption caused by speed changes (reverse scroll) ( PR [#2222](https://github.com/cwtickle/danoniplus/pull/2222) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.4.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.3.1...v50.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.4.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.4.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.4.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.4.0/js/danoni_main.js)
-
-## v50.3.1 ([2026-09-11](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.1))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.3.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.3.1...master#files_bucket)
-
-- 🐞 **B)** Fixed an issue where judgment would fail after pausing and resuming during a freeze arrow hit ( PR [#2220](https://github.com/cwtickle/danoniplus/pull/2220) ) <- :boom: [**v50.1.0**](./Changelog-latest#v5010-2026-08-29)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.3.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.3.0...v50.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.3.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.3.1/js/danoni_main.js)
-
-## v50.3.0 ([2026-09-08](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.3.0...master#files_bucket)
-
-- ⭐ Added custom hooks in the latter half of each frame and before the generation of arrows/freeze arrows ( PR [#2216](https://github.com/cwtickle/danoniplus/pull/2216) )
-- 🛠️ Introduced control wrappers (g_timerHandler / g_rafHandler) for setInterval/setTimeout/requestAnimationFrame ( PR [#2218](https://github.com/cwtickle/danoniplus/pull/2218) )
-- 🛠️ Added support for batch removal and removal-of-all under a specified element to the existing event listener wrapper (g_handler) ( PR [#2218](https://github.com/cwtickle/danoniplus/pull/2218) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.3.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.2.0...v50.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.3.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.3.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.3.0/js/lib/danoni_constants.js)
-
-## v50.2.0 ([2026-09-02](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.2.0...master#files_bucket)
-
-- ⭐ Added a custom hook allowing custom JS to be inserted during Excessive judgment ( PR [#2213](https://github.com/cwtickle/danoniplus/pull/2213) )
-- 🐞 **C)** Fixed an issue where the first function value found in resolveKeyFamily was applied regardless of the applicable pattern ( PR [#2211](https://github.com/cwtickle/danoniplus/pull/2211) ) <- :boom: [**v50.0.0**](./Changelog-latest#v5000-2026-08-25)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.2.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.1.2...v50.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.2.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.2.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.2.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.2.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.2.0/js/lib/danoni_constants.js)<br>:heart: apoi
-
-## v50.1.2 ([2026-08-31](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.2))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.1.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.1.2...master#files_bucket)
-
-- 🛠️ Changed `registerKeyFamily`'s match callback to optionally accept additional information (context) such as scoreId ( PR [#2209](https://github.com/cwtickle/danoniplus/pull/2209) )
-- 🐞 **C)** Fixed an issue where an inapplicable value could be assigned during the per-key-type setting swap process (resolveKeyFamily) ( PR [#2209](https://github.com/cwtickle/danoniplus/pull/2209) ) <- :boom: [**v50.0.0**](./Changelog-latest#v5000-2026-08-25)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.1.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.1.1...v50.1.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.1.2)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.1.2/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.1.2/js/lib/danoni_constants.js)
-
-## v50.1.1 ([2026-08-30](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.1))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.1.1...master#files_bucket)
-
-- 🐞 **C)** Fixed an issue where the FrzReturn setting kept operating while Pause was in effect ( PR [#2207](https://github.com/cwtickle/danoniplus/pull/2207) ) <- :boom: [**v50.1.0**](./Changelog-latest#v5010-2026-08-29)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.1.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.1.0...v50.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.1.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.1.1/js/danoni_main.js)
-
-## v50.1.0 ([2026-08-29](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.1.0...master#files_bucket)
-
-- ⭐ Added support for pausing the currently playing audio and objects while the tab is in the background ( PR [#2205](https://github.com/cwtickle/danoniplus/pull/2205) )
-- ⭐ Added support for pausing via the Pause key (changeable) ( PR [#2205](https://github.com/cwtickle/danoniplus/pull/2205) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.1.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.0.0...v50.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.1.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.1.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.1.0/js/lib/danoni_constants.js) [🔴](https://github.com/cwtickle/danoniplus/blob/v50.1.0/css/danoni_main.css)
-
-## v50.0.0 ([2026-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.0.0...master#files_bucket)
-
-- ⭐ Added a mechanism (registerKeyFamily/resolveKeyFamily) that automatically swaps out and restores related settings when switching to a specific custom key type family ( PR [#2203](https://github.com/cwtickle/danoniplus/pull/2203) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.0.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v50.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.0.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.0.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.0.0/js/lib/danoni_constants.js)
-
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v51.0.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.1...v51.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v51.0.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v51.0.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v51.0.0/js/lib/danoni_constants.js)
 
 ## 📔 Documentation
 
-- [Shortcuts](./Shortcut)
-- [ID Reference](./IdReferenceIndex)
-- [Key type's specification](./keys)
-- Chart settings specification ( [keyPause](./dos-h0039-keyRetry) )
 - [Migration Guide](./MigrationGuide)
 
-| **v50** | [**v49 ->**](./Changelog-v49)  
+| **v51** | [**v50 ->**](./Changelog-v50)  
