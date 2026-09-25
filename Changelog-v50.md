@@ -50,7 +50,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.3/support/v50?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.3...support/v50#files_bucket)
 
-- 🛠️ Changed so that, only once all arrows and freeze arrows have finished passing, pause caused by switching to another tab is skipped ( PR [#2237](https://github.com/cwtickle/danoniplus/pull/2237) )
+- 🛠️ Changed so that, only once all arrows and freeze arrows have finished passing, pause caused by switching to another tab is skipped ( PR [#2236](https://github.com/cwtickle/danoniplus/pull/2236) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.5.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.2...v50.5.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.5.3)
