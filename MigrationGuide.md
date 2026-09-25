@@ -112,7 +112,28 @@ const g_gaugeDefObj = {
 };
 ```
 
-#### 1-4. Chart-Specific Settings for Recovery and Damage per Gauge Type
+#### 1-4. Gauge Settings in Chart Headers (`difData`) and `g_presetObj.gauge`
+- The corresponding object has changed to `g_gaugeHeaderObj`.
+- As with other configurations, the structure has changed from "gauge type array → chart array" to "chart ID → gauge type object."
+
+##### Before
+```js
+g_headerObj.lifeBorders = [`x`, 70, 80];
+g_headerObj.lifeRecoverys = [4, 2, 1];
+g_headerObj.lifeDamages = [40, 10, 8];
+g_headerObj.lifeInits = [25, 25, 25];
+```
+
+##### After
+```js
+g_gaugeHeaderObj = {
+    0: { Border: `x`, Recovery: 4, Damage: 40, Init: 25 },
+    1: { Border: 70, Recovery: 2, Damage: 10, Init: 25 },
+    2: { Border: 80, Recovery: 1, Damage: 8, Init: 25 },
+};
+```
+
+#### 1-5. Chart-Specific Settings for Recovery and Damage per Gauge Type
 - The corresponding object has changed to `g_gaugeSelObj`.
 - Each setting in `g_gaugeSelObj` should now specify values to be overridden.
 - If unspecified, values are applied following the traditional precedence order using sources such as `g_presetObj.gauge/gaugeCustom` or `difData`.  
