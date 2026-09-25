@@ -163,16 +163,19 @@ const g_gaugeSelObj = {
 ```
 #### 🛠 Required Fixes
 
-- If your existing custom JS directly rewrites values, update it to follow the above specification or use compatibility functions to handle it.
-- There are two compatibility functions available: `restoreLegacyGaugeReference` and `applyLegacyGaugeOverride`.
+- If your existing custom JS directly rewrites values, update it to align with the specification above or handle it using compatibility functions.
+- There are three compatibility functions in total: `restoreLegacyGaugeReference` and `restoreLegacyGaugeHeaderReference` for reading reference values, and `applyLegacyGaugeOverride` for applying updates.
 - The intended usage pattern is as follows:
 ```js
 g_customJsObj.preTitle.push(() => {
     // Expand default values of initXXX/rcvXXX/dmgXXX/clearXXX/typeXXX/varXXX into g_gaugeOptionObj
     restoreLegacyGaugeReference();
 
+    // Expand lifeBorders/lifeRecoverys/lifeDamages/lifeInits into g_headerObj * Available in v51.0.2 and later
+    restoreLegacyGaugeHeaderReference();
+
     // Insert script logic for gauge calculation here
-    // Finally set recovery/damage amounts per gauge name such as g_gaugeOptionObj.gaugeNormals/gaugeHards
+    // Finally set recovery and damage amounts per gauge name, such as g_gaugeOptionObj.gaugeNormals/gaugeHards
 
     // Through this process, values are exported to the new format (g_gaugeSelObj[scoreId][_name])
     applyLegacyGaugeOverride(`Normal`);        // g_gaugeOptionObj.gaugeNormals
