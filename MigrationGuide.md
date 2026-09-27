@@ -199,9 +199,7 @@ g_customJsObj.preTitle.push(() => {
     // Finally set recovery and damage amounts per gauge name, such as g_gaugeOptionObj.gaugeNormals/gaugeHards
 
     // Through this process, values are exported to the new format (g_gaugeSelObj[scoreId][_name])
-    applyLegacyGaugeOverride(`Normal`);        // g_gaugeOptionObj.gaugeNormals
-    applyLegacyGaugeOverride(`Hard`);          // g_gaugeOptionObj.gaugeHards
-    applyLegacyGaugeOverride(`NoRecovery`);    // g_gaugeOptionObj.gaugeNoRecoverys
+    applyLegacyGaugeOverrides();
 });
 ```
 - Note that properties like `custom/custom0/custom1/...` previously created dynamically will no longer be generated.  
