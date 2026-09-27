@@ -14,6 +14,15 @@ See the "Files Changed" section of the "Changelog".
 
 - The role of `g_gaugeOptionObj`, which stores gauge settings, has changed starting from v51.
 
+| Object | Role |
+|----|----|
+| g_gaugeOptionObj | Default definition order for Life / Norm-based gauges |
+| g_gaugeDefObj | Default values when nothing is defined (all fallback to default values except for maximum life) |
+| g_gaugeHeaderObj | Chart-specific definitions originating from chart headers (`difData`) and `g_presetObj.gauge` (Target is dynamic; replaces gauge settings in earlier display order that have `headerOverridable = true` in `g_gaugeDefObj`) |
+| g_gaugeSelObj.default | Definitions originating from custom gauge configurations and `g_presetObj.gaugeCustom` |
+| g_gaugeSelObj[scoreId] | Chart-specific gauge definitions (has the highest priority) |
+| g_gaugeResolvedObj[scoreId] | Chart-specific gauge definitions (final resolved version) |
+
 #### 1-1. Default Order Settings for Life / Norm-based Gauges
 - No changes.
 
