@@ -12,10 +12,11 @@
 
 - Added headers that let custom gauge and per-gauge individual settings apply to only the first chart.
 - Refactored gauge-setting-related code and revised the structure of g_gaugeOptionObj.
+- Added support for saving shortcut keys to local storage.
 
 ### 💡 Feature Updates
 
-- [v51.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.0) / [v51.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.1.0) / [**v51.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0)
+- [v51.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.3.0) / [v51.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.0) / [v51.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.1.0) / [**v51.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0)
 
 ### 📔 Documentation
 
