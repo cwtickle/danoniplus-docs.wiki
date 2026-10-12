@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v50.1.0**](./Changelog-v50#5010-2026-08-29)
+- Base Version: [**v51.4.0**](./Changelog-latest#5140-2026-10-13)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -347,8 +347,8 @@
   - scKeyConfig
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
   - scPlay
-- btnDisplay
-  - scDisplay
+- btnNextSetting
+  - scNextSetting
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
@@ -429,8 +429,8 @@
   - scKeyConfig
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
   - scPlay
-- btnSettings
-  - scSettings
+- btnNextSetting
+  - scNextSetting
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
@@ -565,8 +565,8 @@
   - scKeyConfig
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
   - scPlay
-- btnexSetting
-  - scexSetting
+- btnNextSetting
+  - scNextSetting
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
