@@ -13,6 +13,8 @@
 - Added headers that let custom gauge and per-gauge individual settings apply to only the first chart.
 - Refactored gauge-setting-related code and revised the structure of g_gaugeOptionObj.
 - Added support for saving shortcut keys to local storage.
+- Added a feature to color-code the keyboard preview by color group.
+- Added settings to disable the Display and Ex-Settings screens themselve.
 
 ### 💡 Feature Updates
 
