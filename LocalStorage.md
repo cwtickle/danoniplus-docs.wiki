@@ -90,6 +90,7 @@ Data is stored by domain and is not shared across domains.
 |setShadowColorX|["#66666660", "#6666ff60", "#3366cc60", "#99339960", "#99333360"]|Arrow color code per color number (shadow arrow) in custom key type|
 |frzColorX|[<br>　["#cccccc","#999999","#cccc33","#999933"],<br>　["#ff66e3","#0011ff","#cccc33","#999933"],<br>　["#66ffff","#6600ff","#cccc33","#999933"],<br>　["#cc99cc","#ff99ff","#cccc33","#999933"],<br>　["#ff6666","#ff9999","#cccc33","#999933"]<br>]|Freeze-arrow color code for each color number (body and band for normal, body and band for hit) in custom key type|
 |frzShadowColorX|ー|Freeze-arrow color code for each color number (shadow arrow) in custom key type *currently unused|
+|shortcutX|{ Retry: 144, TitleBack: 27 }|Shortcut Information (Only if there have been changes)|
 
 ## Localstorage by key types (excluding key types specified in "keyExtraList" defined on chart side)
 - Key: danonicw-Nk (N is the number of keys)
@@ -106,11 +107,13 @@ Data is stored by domain and is not shared across domains.
 |setShadowColor|["#66666660", "#6666ff60", "#3366cc60", "#99339960", "#99333360"]|Arrow color code per color number (shadow arrow)|
 |frzColor|[<br>　["#cccccc","#999999","#cccc33","#999933"],<br>　["#ff66e3","#0011ff","#cccc33","#999933"],<br>　["#66ffff","#6600ff","#cccc33","#999933"],<br>　["#cc99cc","#ff99ff","#cccc33","#999933"],<br>　["#ff6666","#ff9999","#cccc33","#999933"]<br>]|Freeze-arrow color code for each color number (body and band for normal, body and band for hit)|
 |frzShadowColor|ー|Freeze-arrow color code for each color number (shadow arrow)|
+|shortcut|{ Retry: 144, TitleBack: 27 }|Shortcut Information (Only if there have been changes)|
 
 ### Changelog
 
 |Version|Change details|
 |----|----|
+|[v51.4.0](./Changelog-latest#v5140-2026-10-13)|- Added shortcut keys to items by key mode and to custom key items by work.|
 |[v48.3.0](./Changelog-v48#v4830-2026-05-31)|- Added the judgment character position and shortcut display position for keys by work.|
 |[v41.3.0](./Changelog-v41#v4130-2025-05-10)|- Added BGM volume for song selection to locale (common) settings.|
 |[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Changed the key of each work so that it can be distinguished for the music selection mode.|
