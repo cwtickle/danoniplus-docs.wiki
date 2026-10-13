@@ -22,7 +22,9 @@
 
 ### 📔 Documentation
 
-- Chart settings specification ( [customGauge](./dos-h0053-customGauge) / [gaugeX](./dos-h0022-gaugeX) )
+- [ID Reference](./IdReferenceIndex)
+- Chart settings specification ( [customGauge](./dos-h0053-customGauge) / [gaugeX](./dos-h0022-gaugeX) / [displayWindowUse / exSettingWindowUse](./dos-h0106-displayWindowUse) )
+- [Local storage specification](./LocalStorage)
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v50 ([Changelog](./Changelog-v50))
