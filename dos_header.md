@@ -38,6 +38,7 @@ Settings that are frequently used or may be used at key points are bolded.
    - motionUse, scrollUse, shuffleUse, ... etc
 - [displayUse](dos-h0057-displayUse) ([🔧](dos-s0006-settingUse)) [:pencil:](dos-h0057-displayUse/_edit) Availability of Display item, initial value setting
    - stepZoneUse, judgmentUse, fastSlowUse, ... etc
+- [displayWindowUse / exSettingWindowUse](./dos-h0106-displayWindowUse) [:pencil:](./dos-h0106-displayWindowUse/_edit) Settings to hide the Display screen and Ex-Settings screen
 - [displayChainOFF](dos-h0064-displayChainOFF) [:pencil:](dos-h0064-displayChainOFF/_edit) Linkage OFF setting of Display item
    - backgroundChainOFF, arrowEffectChainOFF, specialChainOFF, ... etc
 - [transKeyUse](dos-h0024-transKeyUse) (◇) [:pencil:](dos-h0024-transKeyUse/_edit) Availability of another key mode
