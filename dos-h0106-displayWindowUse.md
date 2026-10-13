@@ -1,4 +1,4 @@
-**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0057-displayUse)**
+**English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos-h0106-displayWindowUse)**
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 
@@ -20,7 +20,7 @@ Set the value to "false" to hide the screen. The default is "true" (show).
 ### Related pages
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) Availability of configuration items
    - motionUse, scrollUse, shuffleUse, ... etc
-- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Availability of Display item, initial value setting
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0057-displayUse/_edit) Availability of Display item, initial value setting
   - stepZoneUse, judgmentUse, fastSlowUse, ... etc
 
 ### Changelog
