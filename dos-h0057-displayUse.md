@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 
-| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
+| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayWindowUse / exSettingWindowUse ->](dos-h0106-displayWindowUse) |
 
 ## displayUse<br>(stepZone, judgment, lifeGauge, score, musicInfo, filterLine, velocity, color, background, arrowEffect, special)
 - Availability of Display item, initial value setting
@@ -67,4 +67,4 @@ If both are specified, the chart settings side (displayUse) takes precedence.
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|- Addition of items due to subdivision of "Judgment"|
 |[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|- Initial implementation|
 
-| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
+| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayWindowUse / exSettingWindowUse ->](dos-h0106-displayWindowUse) |
