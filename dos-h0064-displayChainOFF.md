@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings in settings screen](dos_header#-initial-settings-in-settings-screen)
 
-| [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
+| [<- displayWindowUse / exSettingWindowUse](dos-h0106-displayWindowUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
 
 ## displayChainOFF<br>(stepZone, judgment, lifeGauge, score, musicInfo, filterLine, velocity, color, background, arrowEffect, special)
 - Linkage "OFF" setting of Display item
@@ -47,4 +47,4 @@ In addition, settings that cancel each other or specify identical ones as shown 
 |[v45.0.0](./Changelog-v45#v4500-2026-02-26)|- Due to a name change, "speedChainOFF" has been changed to "velocityChainOFF".|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|- Initial implementation|
 
-| [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
+| [<- displayWindowUse / exSettingWindowUse](dos-h0106-displayWindowUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
