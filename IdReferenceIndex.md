@@ -639,6 +639,7 @@
 - key*N*
 - btnKbPreview
 - kbPreviewArea
+  - btnKbLane
   - kbCanvasBase
   - kbCanvasMap
 - btnBack
