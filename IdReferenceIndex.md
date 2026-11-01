@@ -628,10 +628,10 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
   - btnHelpPrev - For keyboard shortcuts only (hidden). Go back one option in the preview
   - btnHelpNext - For keyboard shortcuts only (hidden). Go forward one option in the preview
 
-\*A: Settings that include a preview only (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)
-\*B: Same ID as the main screen. Since it does not exist in the settings screen, it is created only while the preview is displayed
-\*C: Only options containing `Flat` in Scroll
-\*D: Only when the freeze arrow is displayed
+\*A: Settings that include a preview only (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)  
+\*B: Same ID as the main screen. Since it does not exist in the settings screen, it is created only while the preview is displayed  
+\*C: Only options containing `Flat` in Scroll  
+\*D: Only when the freeze arrow is displayed  
 \*E: Appearance only
 
 ## Key configuration screen
