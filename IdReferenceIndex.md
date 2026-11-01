@@ -623,7 +623,7 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
           - pvCombo - Combo count
     - pvChip*N* - Option buttons (created according to the number of options in the settings)
   - lblHelpTitle
-  - btnHelpClose [[lbl.b_back](obj-v0015-g_lblNameObj#Screen Navigation Buttons)]
+  - btnHelpClose [[lbl.b_back](./obj-v0015-g_lblNameObj)]
     - scHelpClose
   - btnHelpPrev - For keyboard shortcuts only (hidden). Go back one option in the preview
   - btnHelpNext - For keyboard shortcuts only (hidden). Go forward one option in the preview
