@@ -42,6 +42,8 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |settingsDisplay|Display screen (initial)|customSettingsDisplayInit||
 |displayPreview|Display Preview|-|_parent, _playingWidth, _playingHeight|
 |exSetting|Ex-Settings screen (initial)|-||
+|helpOverlay|Initial Display of Detailed Help|-||
+|helpPreview|Toggle Detailed Help Preview|-|_key, selected, { pvFrame, mainSprite, stepSprites, arrowSprites, playW, playH }|
 |settingSummary|Settings Summary Display|-||
 |keyconfig|Key configuration screen (initial)|customKeyConfigInit||
 |preloading|At the start of loading|customPreloadingInit||
@@ -98,6 +100,19 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |_playingWidth|Width of the game screen|
 |_playingHeight|Height of the game screen|
 
+### Arguments available for g_customJsObj.helpPreview
+
+|Argument Name|Description|
+|----|----|
+|_key|Setting Name|
+|_selected|Option Name|
+|options.pvFrame|Mini-game Screen|
+|options.mainSprite|Main sprite in the mini-game screen|
+|options.stepSprites|Step sprites in the mini-game screen|
+|options.arrowSprites|Arrow sprites in the mini-game screen|
+|options.playW|Width of the mini-game screen|
+|options.playH|Height of the mini-game screen|
+
 ### Arguments available for g_customJsObj.makeArrow / makeFrzArrow / preMakeArrow / preMakeFrzArrow
 
 |Argument name|Description|
@@ -141,6 +156,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v52.0.0](./Changelog-latest#v5200-2026-11-01)|- Added custom functions related to the detailed help screen <br> (g_customJsObj.helpOverlay, helpPreview)|
 |[v50.3.0](./Changelog-v50#v5030-2026-09-08)|- Added custom functions to the second half of each frame and the first half of arrow and freeze arrow generation in the gameplay screen <br>　(g_customJsObj.mainBeforeFrameTimer, g_customJsObj.preMakeArrow, g_customJsObj.preMakeFrzArrow)|
 |[v50.2.0](./Changelog-v50#v5020-2026-09-02)|- Added interrupt processing for excessive judgment.<br>　(g_customJsObj.judg_excessive)|
 |[v48.2.0](./Changelog-v48#v4820-2026-05-30)|- Added interrupt processing for display preview.<br>　(g_customJsObj.displayPreview)|
