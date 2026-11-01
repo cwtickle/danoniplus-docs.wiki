@@ -55,6 +55,7 @@
 ## 📔 Documentation
 
 - [ID Reference](./IdReferenceIndex)
+- [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
 
 | **v52** | [**v51 ->**](./Changelog-v51)  
