@@ -8,6 +8,21 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v52 ([Changelog](./Changelog-latest))
+
+- Added a "settings preview screen" that shows a description for each setting item and a screen preview for some settings.
+- Added custom hooks (helpOverlay, helpPreview) to the settings preview screen. 
+
+### 💡 Feature Updates
+
+- [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+
+### 📔 Documentation
+
+- [ID Reference](./IdReferenceIndex)
+- [Custom functions specification](./AboutCustomFunction)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v51 ([Changelog](./Changelog-v51))
 
 - Added headers that let custom gauge and per-gauge individual settings apply to only the first chart.
