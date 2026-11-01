@@ -75,7 +75,7 @@ g_presetObj.gaugeCustom = {
 
 |Version|Change details|
 |----|----|
-|[v51.0.0](./Changelog-latest#v5100-2026-09-23)|- Changed so that customGauge1 can be used as an individual setting for the first chart.|
+|[v51.0.0](./Changelog-v51#v5100-2026-09-23)|- Changed so that customGauge1 can be used as an individual setting for the first chart.|
 |[v49.3.0](./Changelog-v49#v4930-2026-07-12)|- Added optional 3rd element (display name) to gauge name definition.|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|- Supports individual settings for the second chart and beyond, and settings for inheritance from existing lists|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|- Initial implementation|

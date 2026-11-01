@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v51 ([Changelog](./Changelog-latest))
+## ⭐ v51 ([Changelog](./Changelog-v51))
 
 - Added headers that let custom gauge and per-gauge individual settings apply to only the first chart.
 - Refactored gauge-setting-related code and revised the structure of g_gaugeOptionObj.

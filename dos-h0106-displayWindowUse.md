@@ -27,6 +27,6 @@ Set the value to "false" to hide the screen. The default is "true" (show).
 
 |Version|Change details|
 |----|----|
-|[v51.4.0](./Changelog-latest#v5140-2026-10-13)|- Initial implementation|
+|[v51.4.0](./Changelog-v51#v5140-2026-10-13)|- Initial implementation|
 
 | [<- displayUse](dos-h0057-displayUse) | **displayWindowUse / exSettingWindowUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |

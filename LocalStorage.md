@@ -113,7 +113,7 @@ Data is stored by domain and is not shared across domains.
 
 |Version|Change details|
 |----|----|
-|[v51.4.0](./Changelog-latest#v5140-2026-10-13)|- Added shortcut keys to items by key mode and to custom key items by work.|
+|[v51.4.0](./Changelog-v51#v5140-2026-10-13)|- Added shortcut keys to items by key mode and to custom key items by work.|
 |[v48.3.0](./Changelog-v48#v4830-2026-05-31)|- Added the judgment character position and shortcut display position for keys by work.|
 |[v41.3.0](./Changelog-v41#v4130-2025-05-10)|- Added BGM volume for song selection to locale (common) settings.|
 |[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Changed the key of each work so that it can be distinguished for the music selection mode.|

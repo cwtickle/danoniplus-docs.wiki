@@ -96,7 +96,7 @@ As for the number of arrows and freeze arrows, the values will change according 
 
 |Version|Change details|
 |----|----|
-|[v51.0.0](./Changelog-latest#v5100-2026-09-23)|- Changed so that gaugeXXX1 can be used as an individual setting for the first chart.|
+|[v51.0.0](./Changelog-v51#v5100-2026-09-23)|- Changed so that gaugeXXX1 can be used as an individual setting for the first chart.|
 |[v38.0.0](Changelog-v38#v3800-2024-11-04)|- Support for writing mathematical expressions and special variables.|
 |[v27.5.0](Changelog-v27#v2750-2022-05-21)|- Supports newline delimitation as an alternative to "$" delimitation|
 |[v21.1.0](Changelog-v27#v2710-2022-03-25)|- Supports split formatting from the second chart onward|
