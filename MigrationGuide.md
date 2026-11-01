@@ -6,6 +6,16 @@
 - For the latest information, please visit [Changelog](./Changelog-v46) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+### 1. Changes to Explanatory Text Due to the Addition of the Settings Preview Screen
+
+- With the implementation of the settings preview screen, the messages for each setting in `g_msgObj` (`g_lang_msgObj`) have become more detailed.
+- If you have simply overwritten the files, the explanatory text on the settings preview screen will also be replaced with this new content.
+
+#### 🛠 Required Fixes
+
+- If you have made custom modifications based on the content of `g_lang_msgObj` defined in `danoni_constants.js`, please review them.
+- If a message is three lines or longer, or exceeds 120 characters, it will be subject to the setting preview screen’s line-breaking mechanism.
+
 ## ⭐ v50 -> v51
 
 See the "Files Changed" section of the "Changelog".
