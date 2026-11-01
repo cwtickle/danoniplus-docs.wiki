@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v51.4.0**](./Changelog-v51#5140-2026-10-13)
+- Base Version: [**v52.0.0**](./Changelog-latest#5200-2026-11-01)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -582,6 +582,57 @@
   - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
+
+## Detailed Help Screen
+<!-- Screenshot to be added later -->
+
+This is a full-screen overlay that opens when you click a setting label (such as “Motion” or “Shaking”) on the Settings, Display, or Advanced Settings screens.
+For settings that include a preview (\*A), a mini-play screen and option buttons are displayed below the main text.
+
+- helpOverlay
+  - helpBody - Description area (No IDs on individual lines)
+  - helpPreview - Preview area (\*A)
+    - pvScale
+      - pvFrame - Mini-play screen frame
+        - mainSprite (\*B)
+          - mainSprite*N*
+            - stepSprite*N*
+              - pvStep*N* - Step zone
+              - pvStepHit*N* - Object when hit
+              - pvFlatBar*N*_*K* - Replaces the step zone during “Flat” (\*C)
+            - arrowSprite*N*
+              - pvNote*C* - Arrow body, Freeze Arrow body
+                - pvSub*C*
+                  - pvNoteTop*C* - Arrow
+                  - pvBar*C* - Freeze Arrow bar (\*D)
+                  - pvTopRoot*C* (\*D)
+                    - pvTop*C*
+                  - pvBtmRoot*C* (\*D)
+                    - pvBtm*C*
+            - frzHitSprite*N*
+              - pvFrzHit*N* - Freeze Arrow hit portion
+                - pvFrzHitShadow*N* - Only for steps with a specified arrow name
+                - pvFrzHitTop*N*
+          - pvFilterBar*N* - Appearance border filter (\*E)
+          - pvFilterView - Appearance display percentage (\*E)
+        - infoSprite (\*B)
+          - pvLifeBack
+          - pvLifeBar
+        - judgeSprite (\*B)
+          - pvChara - Judgment character
+          - pvCombo - Combo count
+    - pvChip*N* - Option buttons (created according to the number of options in the settings)
+  - lblHelpTitle
+  - btnHelpClose [[lbl.b_back](obj-v0015-g_lblNameObj#Screen Navigation Buttons)]
+    - scHelpClose
+  - btnHelpPrev - For keyboard shortcuts only (hidden). Go back one option in the preview
+  - btnHelpNext - For keyboard shortcuts only (hidden). Go forward one option in the preview
+
+\*A: Settings that include a preview only (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)
+\*B: Same ID as the main screen. Since it does not exist in the settings screen, it is created only while the preview is displayed
+\*C: Only options containing `Flat` in Scroll
+\*D: Only when the freeze arrow is displayed
+\*E: Appearance only
 
 ## Key configuration screen
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
