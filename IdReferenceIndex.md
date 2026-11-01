@@ -449,23 +449,31 @@
 - displayPreviewOverlay
   - lblDisplayPreview
   - btnDisplayPreview2
+  - btnDisplayReset
+    - scDisplayPreviewReset
   - lblDisplayPreviewMsg
+  - lblDisplayPreviewMsg2 (\*C)
   - previewFrame
     - previewDisableBox_StepZone (\*A)
     - previewDisableBox_StepZone_Rev (\*A)
     - previewStep*N* (\*B)
     - previewStepR*N* (\*B)
+    - previewHitPosLine - HitPosition Detection Threshold (Normal scroll)
+      - previewHitPosTitle
+      - previewHitPosTitle2
+      - previewHitPosText
+    - previewHitPosLineRev - HitPosition Detection Threshold (Reverse)
     - previewDisableBox_Judgment (\*A)
-    - previewGrp_jdgJ (\*B)
-      - previewChara_jdgJ (\*B)
-      - previewCombo_jdgJ (\*B)
-      - previewDiff_jdgJ (\*B)
-      - lblHandle_jdgJ (\*B)
-    - previewGrp_jdgFJ (\*B)
-      - previewChara_jdgFJ (\*B)
-      - previewCombo_jdgFJ (\*B)
-      - previewDiff_jdgFJ (\*B)
-      - lblHandle_jdgFJ (\*B)
+    - previewGrp_arrowJdg (\*B)
+      - previewChara_arrowJdg (\*B)
+      - previewCombo_arrowJdg (\*B)
+      - previewDiff_arrowJdg (\*B)
+      - lblHandle_arrowJdg (\*B)
+    - previewGrp_frzJdg (\*B)
+      - previewChara_frzJdg (\*B)
+      - previewCombo_frzJdg (\*B)
+      - previewDiff_frzJdg (\*B)
+      - lblHandle_frzJdg (\*B)
     - previewDisableBox_LifeGauge (\*A)
     - previewLifeBack (\*B)
     - previewLifeBar (\*B)
@@ -489,9 +497,11 @@
       - lblTitleBackSc
       - lblPause
       - lblPauseSc
+- previewToast - Toast (temporary notification) displayed when updating the coordinates for the judgment character and shortcut display
 
 \*A: Displayed when the setting is disabled  
 \*B: Displayed when the setting is enabled
+\*C: Display only when `scAreaWidth` is greater than 0
 
 ## Expansion settings
 
