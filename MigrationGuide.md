@@ -6,6 +6,8 @@
 - For the latest information, please visit [Changelog](./Changelog-v46) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v51 -> v52
+
 ### 1. Changes to Explanatory Text Due to the Addition of the Settings Preview Screen
 
 - With the implementation of the settings preview screen, the messages for each setting in `g_msgObj` (`g_lang_msgObj`) have become more detailed.
