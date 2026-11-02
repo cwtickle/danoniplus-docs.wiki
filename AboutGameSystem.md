@@ -324,7 +324,7 @@ Positive values change the position to the front side, and negative values chang
 
 ## Screen Transition Diagram
 
-<img width="100%" alt="danoniplus_screen_flow_en" src="https://github.com/user-attachments/assets/00fc4e55-6101-4073-81b3-f42260e5affe" />
+<img width="100%" alt="danoniplus_screen_flow_en" src="https://github.com/user-attachments/assets/cebd01dd-5f0a-49a4-8409-2d5103bb3078" />
 
 <img width="80%" alt="danoniplus_screen_flow_sub_en" src="https://github.com/user-attachments/assets/3b073469-c763-49bd-b9bd-908d247fa0de" />
 
