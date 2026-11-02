@@ -324,6 +324,8 @@ Positive values change the position to the front side, and negative values chang
 
 ## Screen Transition Diagram
 
-<img width="100%" alt="danoniplus_screen_flow_en" src="https://github.com/user-attachments/assets/1d3e4d17-0ff5-49dd-aecf-59f665cbbbf3" />
+<img width="100%" alt="danoniplus_screen_flow_en" src="https://github.com/user-attachments/assets/00fc4e55-6101-4073-81b3-f42260e5affe" />
+
+<img width="80%" alt="danoniplus_screen_flow_sub_en" src="https://github.com/user-attachments/assets/3b073469-c763-49bd-b9bd-908d247fa0de" />
 
 | [< Access Map by Usage](./AccessMap) | **About game system** | [Shortcuts >](./Shortcut) |
