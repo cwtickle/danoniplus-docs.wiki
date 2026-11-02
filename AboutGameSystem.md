@@ -324,59 +324,6 @@ Positive values change the position to the front side, and negative values chang
 
 ## Screen Transition Diagram
 
-```mermaid
- graph LR;
-   GameTitle--ClickHere-->Settings/Display/ExSettings;
-   GameTitle--DataManagement-->DataManagement;
-   DataManagement--Back-->GameTitle;
-   Settings/Display/ExSettings--Back-->GameTitle;
-   Settings/Display/ExSettings--KeyConfig-->KeyConfig;
-   Settings/Display/ExSettings--Play-->Main;
-   Settings/Display/ExSettings--DataManagement-->DataManagement;
-   DataManagement--Back-->Settings/Display/ExSettings;
-   KeyConfig--Play-->Main;
-   KeyConfig--ToSettings-->Settings/Display/ExSettings;
-   Main-->Result;
-   Result--Retry-->Main;
-   Result--Back-->GameTitle;
-   Result--CopyResult-->Result;
-```
-
-### Settings screen details
-
-```mermaid
- graph LR;
-   GameTitle--ClickHere-->Settings;
-   Settings--&gt;-->Display;
-   Display--&gt;-->ExSettings;
-   ExSettings--&gt;-->Settings;
-   Settings--Back-->GameTitle;
-   Display--Back-->GameTitle;
-   ExSettings--Back-->GameTitle;
-   Settings--KeyConfig-->KeyConfig;
-   Display--KeyConfig-->KeyConfig;
-   ExSettings--KeyConfig-->KeyConfig;
-   Settings--PLAY-->Main;
-   Display--PLAY-->Main;
-   ExSettings--PLAY-->Main;
-   KeyConfig--PLAY-->Main;
-   Settings--i-->VelocityGraph;
-   VelocityGraph--Density-->DensityGraph;
-   VelocityGraph--DifLevel-->DifficultyLevel;
-   VelocityGraph--Highscore-->HighscoreView;
-   VelocityGraph--i-->Settings;
-   DensityGraph--Velocity-->VelocityGraph;
-   DensityGraph--DifLevel-->DifficultyLevel;
-   DensityGraph--Highscore-->HighscoreView;
-   DensityGraph--i-->Settings;
-   DifficultyLevel--Velocity-->VelocityGraph;
-   DifficultyLevel--Density-->DensityGraph;
-   DifficultyLevel--Highscore-->HighscoreView;
-   DifficultyLevel--i-->Settings;
-   HighscoreView--Velocity-->VelocityGraph;
-   HighscoreView--Density-->DensityGraph;
-   HighscoreView--DifLevel-->DifficultyLevel;
-   HighscoreView--i-->Settings;
-```
+<img width="100%" alt="danoniplus_screen_flow_en" src="https://github.com/user-attachments/assets/1d3e4d17-0ff5-49dd-aecf-59f665cbbbf3" />
 
 | [< Access Map by Usage](./AccessMap) | **About game system** | [Shortcuts >](./Shortcut) |
