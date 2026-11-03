@@ -3,6 +3,9 @@
 | [< Interrupt processing by custom js (skin js)](./AboutCustomJs) | **Custom functions specification** | [Colored objects specification >](./AboutColorObject) |
 
 # Custom functions specification
+
+<img width="100%" alt="danoniplus_hook_map_en" src="https://github.com/user-attachments/assets/65973faa-cb72-4d40-8ad5-f7fa66c485a8" />
+
 ## How to add a custom function (optional)
 ```javascript
 function anotherCustomFunction() {
@@ -151,8 +154,6 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 |preloading|At the start of loading|skinPreloadingInit|
 |main|Playing screen (initial)|skinMainInit|
 |result|Result screen (initial)|skinResultInit|
-
-<img width="100%" alt="danoniplus_hook_map_en" src="https://github.com/user-attachments/assets/65973faa-cb72-4d40-8ad5-f7fa66c485a8" />
 
 ## 更新履歴
 
