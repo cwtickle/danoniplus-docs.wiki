@@ -152,6 +152,8 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 |main|Playing screen (initial)|skinMainInit|
 |result|Result screen (initial)|skinResultInit|
 
+<img width="100%" alt="danoniplus_hook_map_en" src="https://github.com/user-attachments/assets/65973faa-cb72-4d40-8ad5-f7fa66c485a8" />
+
 ## 更新履歴
 
 |Version|変更内容|
