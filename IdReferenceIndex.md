@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v52.0.0**](./Changelog-latest#5200-2026-11-01)
+- Base Version: [**v52.1.0**](./Changelog-latest#5210-2026-11-03)
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -631,12 +631,17 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
         - judgeSprite (\*B)
           - pvChara - Judgment character
           - pvCombo - Combo count
-    - pvChip*N* - Option buttons (created according to the number of options in the settings)
+    - pvColMain
+      - pvChip*N* - Option buttons (created according to the number of options in the settings)
+    - pvColSub
+      - pvSubChip*N* - Option buttons (created according to the number of options in the settings)
   - lblHelpTitle
   - btnHelpClose [[lbl.b_back](./obj-v0015-g_lblNameObj)]
     - scHelpClose
   - btnHelpPrev - For keyboard shortcuts only (hidden). Go back one option in the preview
   - btnHelpNext - For keyboard shortcuts only (hidden). Go forward one option in the preview
+  - btnHelpLeft - For keyboard shortcuts only (hidden). Go main side one option in the preview
+  - btnHelpRight - For keyboard shortcuts only (hidden). Go sub side one option in the preview
 
 \*A: Settings that include a preview only (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)  
 \*B: Same ID as the main screen. Since it does not exist in the settings screen, it is created only while the preview is displayed  
