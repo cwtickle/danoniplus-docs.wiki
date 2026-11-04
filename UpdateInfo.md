@@ -21,6 +21,7 @@
 ### 📔 Documentation
 
 - [ID Reference](./IdReferenceIndex)
+- [Shortcuts](./Shortcut)
 - [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
 
