@@ -256,6 +256,16 @@
 |<kbd>Tab</kbd>|Go to settings screen|
 |<kbd>U</kbd>|Toggle showing/hiding the settings summary|
 
+### Help Preview
+
+|Corresponding key|Action when shortcut key is pressed|
+|----|----|
+|<kbd>Escape</kbd>|Close window|
+|<kbd>↑</kbd>|Go back one option in the preview|
+|<kbd>↓</kbd>|Go forward one option in the preview|
+|<kbd>←</kbd>|Go main side one option in the preview|
+|<kbd>→</kbd>|Go sub side one option in the preview|
+
 ## KeyConfig
 
 <img width="70%" alt="image" src="https://github.com/user-attachments/assets/aa94d8fa-0627-4a9c-873b-5687492bd420" />
@@ -323,6 +333,8 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v52.1.0](./Changelog-latest#v5110-2026-11-03)|- Added a shortcut to toggle between the main and sub previews on the help preview screen|
+| [v52.0.0](./Changelog-latest#v5100-2026-11-01)|- Added keyboard shortcuts in conjunction with the addition of the help preview screen|
 | [v50.1.0](./Changelog-v50#v5010-2026-08-29)|- Added a shortcut key for pause and resume in the play screen.|
 | [v48.5.0](./Changelog-v48#v4850-2026-06-14)|- Added a shortcut key for displaying keymode links as specified in the Difficulty section of the settings screen.|
 | [v48.4.0](./Changelog-v48#v4840-2026-06-02)|- Added a shortcut key to change the HitPosition value in the display preview.|
