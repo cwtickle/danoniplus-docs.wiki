@@ -22,6 +22,8 @@
 |excessiveUse=false|
 |excessiveUse=false,ON$true,OFF| // Only Excessive allows per-chart and default settings (v43 and later)
 |appearanceUse=false|
+|ringSpeedUse=false|
+|ringGuideUse=false|
 
 |playWindowUse=false|
 |stepAreaUse=false|
@@ -54,6 +56,8 @@
 |gaugeUse|Gauge|`true`: Enable Gauge<br>`false`: Disable Gauge|
 |excessiveUse|Excessive|`true`: Enable Excessive<br>`false`: Disable Excessive|
 |appearanceUse|Appearance|`true`: Enable Appearance<br>`false`: Disable Appearance|
+|ringSpeedUse|RingSpeed|`true`: Enable RingSpeed<br>`false`: Disable RingSpeed|
+|ringGuideUse|RingGuide|`true`: Enable RingGuide<br>`false`: Disable RingGuide|
 |playWindowUse|PlayWindow|`true`: Enable PlayWindow<br>`false`: Disable PlayWindow|
 |stepAreaUse|StepArea|`true`: Enable StepArea<br>`false`: Disable StepArea|
 |frzReturnUse|FrzReturn|`true`: Enable FrzReturn<br>`false`: Disable FrzReturn|
@@ -90,6 +94,7 @@
 
 | Version                                                                | Change details                                                                               |
 | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| [v52.2.1](./Changelog-latest#v5221-2026-11-08) |- Added "RingSpeed" and "RingGuide" availability setting. |
 | [v46.0.0](./Changelog-v46#v4600-2026-03-13) | - Added "Camoufrage" (Expanded setting) availability setting. |
 | [v45.0.0](./Changelog-v45#v4500-2025-02-26) | - Added "Speed" availability setting. |
 | [v43.0.0](./Changelog-v43#v4300-2025-09-15) | - Added extension settings in Excessive. |
