@@ -13,21 +13,21 @@
 - backTitleSprite - background motion (title)
   - backTitleSprite*N*
 - lblTitle
-- lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - music title
+- lblmusicTitle [[musicTitle](./dos-h0001-musicTitle)] - music title
   - lblmusicTitle1 - music title (first line)
   - lblmusicTitle2 - music title (second line)
 - lblWarning - Warning message area
-- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - start button
+- btnStart [[lbl.clickHere](./obj-v0015-g_lblNameObj)] - start button
   - scStart
 - btnReset - button to move data management screen
 - btnReload - Reload button (switched language)
 - btnHelp - Link button to game screen description *since ver 18.8.0
-- lnkMaker [[tuning](dos-h0017-tuning)] - link to creator
-- lnkArtist [[musicTitle](dos-h0001-musicTitle)]- artist link
-- lnkVersion [[releaseDate](dos-h0036-releaseDate)]- version number, GitHub link
+- lnkMaker [[tuning](./dos-h0017-tuning)] - link to creator
+- lnkArtist [[musicTitle](./dos-h0001-musicTitle)]- artist link
+- lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- version number, GitHub link
 - lnkComparison - security policy link
-- lblComment [[commentVal](dos-h0066-commentVal)] - comment area
-- btnComment [[lbl.comment](obj-v0015-g_lblNameObj)] - button to show or hide comment area
+- lblComment [[commentVal](./dos-h0066-commentVal)] - comment area
+- btnComment [[lbl.comment](./obj-v0015-g_lblNameObj)] - button to show or hide comment area
 - maskTitleSprite - mask motion (title)
   - maskTitleSprite*N*
 
@@ -49,7 +49,7 @@
   - btnKeyTitle*N*
 - lblMusicSelect
 - lblMusicSelectDetail
-- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - start button
+- btnStart [[lbl.clickHere](./obj-v0015-g_lblNameObj)] - start button
   - scStart
 - btnMusicSelectPrev
 - btnMusicSelectNext
@@ -60,7 +60,7 @@
   - lblDiffiInfoM
   - lblNotesInfoM
   - lblCommentInfoM
-- lblComment [[commentVal](dos-h0066-commentVal)] - comment area
+- lblComment [[commentVal](./dos-h0066-commentVal)] - comment area
 - lblBgmVolume
 - btnBgmMute
 - btnBgmVolume
@@ -68,13 +68,13 @@
 - btnBgmVolumeR
 - mSelectTitleSprite
   - lblArrow
-  - lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - music title
+  - lblmusicTitle [[musicTitle](./dos-h0001-musicTitle)] - music title
     - lblmusicTitle1 - music title (first line)
     - lblmusicTitle2 - music title (second line)
 - btnReset - button to move data management screen
 - btnReload - Reload button (switched language)
 - btnHelp - Link button to game screen description
-- lnkVersion [[releaseDate](dos-h0036-releaseDate)]- version number, GitHub link
+- lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- version number, GitHub link
 - lnkComparison - security policy link
 - maskTitleSprite - mask motion (title)
   - maskTitleSprite*N*
@@ -132,14 +132,15 @@
 - lblTitle
 - optionsprite - Configuration drawing area
   - difficultySprite
-    - lblDifficulty [[lbl.Difficulty](obj-v0015-g_lblNameObj)]
+    - lblDifficulty [[lbl.Difficulty](./obj-v0015-g_lblNameObj)]
     - lnkDifficulty
     - lnkDifficultyR
     - lnkDifficultyL
     - scDifficulty
+    - scDifficultyList
     - btnKeymodeHelp
   - speedSprite
-    - lblSpeed [[lbl.Speed](obj-v0015-g_lblNameObj)]
+    - lblSpeed [[lbl.Speed](./obj-v0015-g_lblNameObj)]
     - lnkSpeed
     - lnkSpeedR
     - lnkSpeedL
@@ -150,48 +151,49 @@
     - scSpeed
     - btnGraph - Button to open/close the chart detail child screen
       - scGraph
+    - btnGraphB
     - scDifficulty
   - motionSprite
-    - lblMotion [[lbl.Motion](obj-v0015-g_lblNameObj)]
+    - lblMotion [[lbl.Motion](./obj-v0015-g_lblNameObj)]
     - lnkMotion
     - lnkMotionR
     - lnkMotionL
     - scMotion
   - reverseSprite - Reverse setting area: used instead of scrollSprite when the extended scroll setting (Scroll) is disabled
-    - lblReverse [[lbl.Reverse](obj-v0015-g_lblNameObj)]
+    - lblReverse [[lbl.Reverse](./obj-v0015-g_lblNameObj)]
     - lnkReverse
     - lnkReverseR
     - lnkReverseL
     - scReverse
   - scrollSprite - Scroll setting area
-    - lblScroll [[lbl.Scroll](obj-v0015-g_lblNameObj)]
+    - lblScroll [[lbl.Scroll](./obj-v0015-g_lblNameObj)]
     - lnkScroll
     - lnkScrollR
     - lnkScrollL
     - btnReverse
     - scScroll
   - shuffleSprite
-    - lblShuffle [[lbl.Shuffle](obj-v0015-g_lblNameObj)]
+    - lblShuffle [[lbl.Shuffle](./obj-v0015-g_lblNameObj)]
     - lnkShuffle
     - lnkShuffleR
     - lnkShuffleL
     - scShuffle
   - autoPlaySprite
-    - lblAutoPlay [[lbl.AutoPlay](obj-v0015-g_lblNameObj)]
+    - lblAutoPlay [[lbl.AutoPlay](./obj-v0015-g_lblNameObj)]
     - lnkAutoPlay
     - lnkAutoPlayR
     - lnkAutoPlayL
     - scAutoPlay
   - gaugeSprite
-    - lblGauge [[lbl.Gauge](obj-v0015-g_lblNameObj)]
+    - lblGauge [[lbl.Gauge](./obj-v0015-g_lblNameObj)]
     - lblGauge2
        - gaugeDivCover
          - lblGaugeDivTable - gauge detail screen header
-           - lblGaugeStart [[lbl.g_start](obj-v0015-g_lblNameObj)]
-           - lblGaugeBorder [[lbl.g_border](obj-v0015-g_lblNameObj)]
-           - lblGaugeRecovery [[lbl.g_recovery](obj-v0015-g_lblNameObj)]
-           - lblGaugeDamage [[lbl.g_damage](obj-v0015-g_lblNameObj)]
-           - lblGaugeRate [[lbl.g_damage](obj-v0015-g_lblNameObj)]
+           - lblGaugeStart [[lbl.g_start](./obj-v0015-g_lblNameObj)]
+           - lblGaugeBorder [[lbl.g_border](./obj-v0015-g_lblNameObj)]
+           - lblGaugeRecovery [[lbl.g_recovery](./obj-v0015-g_lblNameObj)]
+           - lblGaugeDamage [[lbl.g_damage](./obj-v0015-g_lblNameObj)]
+           - lblGaugeRate [[lbl.g_damage](./obj-v0015-g_lblNameObj)]
          - dataGaugeDivTable - Gauge detail screen numeric portion
            - dataGaugeStart
            - dataGaugeBorder
@@ -204,8 +206,9 @@
     - scGauge
     - lblExcessive
     - lnkExcessive - Excessive miss judgment setting
+      - scExcessive
   - adjustmentSprite
-    - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj)]
+    - lblAdjustment [[lbl.Adjustment](./obj-v0015-g_lblNameObj)]
     - lnkAdjustment
     - lnkAdjustment1 - where playbackRate is not equal to 1
     - lnkAdjustment2 - where playbackRate is not equal to 1
@@ -219,14 +222,14 @@
     - lnkAdjustmentHL - for shortcut keys only (hidden)
     - scAdjustment
   - fadeinSprite
-    - lblFadein [[lbl.Fadein](obj-v0015-g_lblNameObj)]
+    - lblFadein [[lbl.Fadein](./obj-v0015-g_lblNameObj)]
     - lnkFadein
     - lnkFadeinR
     - lnkFadeinL
     - lblFadeinBar
     - fadeinSlider
   - volumeSprite
-    - lblVolume [[lbl.Volume](obj-v0015-g_lblNameObj)]
+    - lblVolume [[lbl.Volume](./obj-v0015-g_lblNameObj)]
     - lnkVolume
     - lnkVolumeR
     - lnkVolumeL
@@ -247,16 +250,12 @@
     - detailSpeed - graph area for speed variation
       - graphSpeed
       - graphSpeed2
-      - lblspeedS [[lbl.s_speed](obj-v0015-g_lblNameObj)]
+      - lblspeedS [[lbl.s_speed](./obj-v0015-g_lblNameObj)]
       - dataspeedS
-      - lblboostS [[lbl.s_boost](obj-v0015-g_lblNameObj)]
+      - lblboostS [[lbl.s_boost](./obj-v0015-g_lblNameObj)]
       - databoostS
-      - lblavgS [[lbl.s_avg](obj-v0015-g_lblNameObj)]
+      - lblavgS [[lbl.s_avg](./obj-v0015-g_lblNameObj)]
       - dataavgS
-      - lblavgDspeed [[lbl.s_avgDspeed](obj-v0015-g_lblNameObj)]
-      - dataavgDspeed
-      - lblavgDboost [[lbl.s_avgDboost](obj-v0015-g_lblNameObj)]
-      - dataavgDboost
       - lblSpdHeader
       - lblSpdBase
       - lblSpdOverall
@@ -267,26 +266,28 @@
       - btnSpdCursorR
     - detailDensity - graph density graph drawing area
       - graphDensity
-      - lblAPM [[lbl.s_apm](obj-v0015-g_lblNameObj)]
+      - lblAPM [[lbl.s_apm](./obj-v0015-g_lblNameObj)]
       - dataAPM
-      - lblTime [[lbl.s_time](obj-v0015-g_lblNameObj)]
+      - lblTime [[lbl.s_time](./obj-v0015-g_lblNameObj)]
       - dataTime
-      - lblArrow [[lbl.s_arrow](obj-v0015-g_lblNameObj)]
+      - lblArrow [[lbl.s_arrow](./obj-v0015-g_lblNameObj)]
       - dataArrow
-      - lblFrz [[lbl.s_frz](obj-v0015-g_lblNameObj)]
+      - lblFrz [[lbl.s_frz](./obj-v0015-g_lblNameObj)]
       - dataFrz
+      - lblRing [[lbl.s_ring](./obj-v0015-g_lblNameObj)]
+      - dataRing
     - detailToolDif - level calculation tool value drawing area
-      - lblToolDif [[lbl.s_level](obj-v0015-g_lblNameObj)]
-      - dataToolDif
-      - lblDouji [[lbl.s_douji](obj-v0015-g_lblNameObj)]
-      - lblTate [[lbl.s_tate](obj-v0015-g_lblNameObj)]
+      - lblTooldif [[lbl.s_level](./obj-v0015-g_lblNameObj)]
+      - dataTooldif
+      - lblDouji [[lbl.s_douji](./obj-v0015-g_lblNameObj)]
+      - lblTate [[lbl.s_tate](./obj-v0015-g_lblNameObj)]
       - dataDouji
       - dataTate
-      - lblArrowInfo [[lbl.s_cnts](obj-v0015-g_lblNameObj)]
+      - lblArrowInfo [[lbl.s_cnts](./obj-v0015-g_lblNameObj)]
       - dataArrowInfo
-      - lblArrowInfo2 [[lbl.s_linecnts](obj-v0015-g_lblNameObj)]
+      - lblArrowInfo2 [[lbl.s_linecnts](./obj-v0015-g_lblNameObj)]
       - dataArrowInfo2
-      - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj)]
+      - lnkDifInfo [[lbl.s_print](./obj-v0015-g_lblNameObj)]
         - scDifInfo
     - detailHighScore - highscore view drawing area
       - lblHIi
@@ -322,14 +323,14 @@
       - lblHDateTime
       - lblHMarks
       - lblHClearLamps
-      - lblHShuffle
-      - lblHAssist
-      - lblHAnother
+      - lblHShuffleS
+      - lblHAssistS
+      - lblHAnotherS
       - lnkResetHighScore - Reset button [[lbl.s_resetResult](./obj-v0015-g_lblNameObj)]
       - lnkHighScore - CopyResult button [[lbl.s_result](./obj-v0015-g_lblNameObj)]
     - detailMiniMap - Chart MiniMap Display Area
-      - detailMiniMapHeader
-      - detailMiniMapSub
+      - detailMiniMapHeader - Key name heading (for charts containing ring notes, adds a `Ring` heading banner to the right edge)
+      - detailMiniMapSub - Chart body (for ring notes, displays appearance positions only on the dedicated right-edge banner)
   - difList - Selector for chart selection (right side)
     - dif*N* 
   - difCover - Selector for chart selection (left side)
@@ -341,15 +342,15 @@
   - btnDifU
   - btnDifD
 - lblBaseSpd
-- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+- btnBack [[lbl.b_back](./obj-v0015-g_lblNameObj)]
   - scBack
-- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
+- btnKeyConfig [[lbl.b_keyConfig](./obj-v0015-g_lblNameObj)]
   - scKeyConfig
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj)]
   - scPlay
 - btnNextSetting
   - scNextSetting
-- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
+- btnSave [[lbl.dataSave](./obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
 - btnPrecond
@@ -372,7 +373,7 @@
 - lblTitle
 - optionsprite - Setting drawing area
   - appearanceSprite
-    - lblAppearance [[lbl.Appearance](obj-v0015-g_lblNameObj)]
+    - lblAppearance [[lbl.Appearance](./obj-v0015-g_lblNameObj)]
     - lnkAppearance
     - lnkAppearanceR
     - lnkAppearanceL
@@ -381,57 +382,73 @@
     - lblAppearanceBar
     - lnkLockBtn
   - opacitySprite
-    - lblOpacity [[lbl.Opacity](obj-v0015-g_lblNameObj)]
+    - lblOpacity [[lbl.Opacity](./obj-v0015-g_lblNameObj)]
     - lnkOpacity
     - lnkOpacityR
     - lnkOpacityL
     - scOpacity
   - hitPositionSprite
-    - lblHitPosition [[lbl.Opacity](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lblHitPosition [[lbl.Opacity](./obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkHitPosition
     - lnkHitPositionR
     - lnkHitPositionL
     - lnkHitPositionRR
     - lnkHitPositionLL
     - scHitPosition
+  - ringSpeedSprite - Ring notes only
+    - lblRingSpeed [[lbl.RingSpeed](./obj-v0015-g_lblNameObj)]
+    - lnkRingSpeed
+    - lnkRingSpeedR
+    - lnkRingSpeedL
+    - lnkRingSpeedRR
+    - lnkRingSpeedLL
+    - scRingSpeed
+  - ringGuideSprite - Ring notes only
+    - lblRingGuide [[lbl.RingGuide](./obj-v0015-g_lblNameObj)]
+    - lnkRingGuide
+    - lnkRingGuideR
+    - lnkRingGuideL
+    - scRingGuide
   - displaySprite
-    - lnkstepZone [[lbl.d_StepZone](obj-v0015-g_lblNameObj)]
+    - lnkstepZone [[lbl.d_StepZone](./obj-v0015-g_lblNameObj)]
       - scstepZone
     - lnkstepZoneR
-    - lnkjudgment [[lbl.d_Judgment](obj-v0015-g_lblNameObj)]
+    - lnkjudgment [[lbl.d_Judgment](./obj-v0015-g_lblNameObj)]
       - scjudgment
-    - lnklifeGauge [[lbl.d_LifeGauge](obj-v0015-g_lblNameObj)]
+    - lnkjudgmentR
+    - lnklifeGauge [[lbl.d_LifeGauge](./obj-v0015-g_lblNameObj)]
       - sclifeGauge
-    - lnkscore [[lbl.d_Score](obj-v0015-g_lblNameObj)]
+    - lnkscore [[lbl.d_Score](./obj-v0015-g_lblNameObj)]
       - scscore
-    - lnkmusicInfo [[lbl.d_MusicInfo](obj-v0015-g_lblNameObj)]
+    - lnkmusicInfo [[lbl.d_MusicInfo](./obj-v0015-g_lblNameObj)]
       - scmusicInfo
-    - lnkfilterLine [[lbl.d_FilterLine](obj-v0015-g_lblNameObj)]
+    - lnkfilterLine [[lbl.d_FilterLine](./obj-v0015-g_lblNameObj)]
       - scfilterLine
-    - lnkvelocity [[lbl.d_Velocity](obj-v0015-g_lblNameObj)]
+    - lnkvelocity [[lbl.d_Velocity](./obj-v0015-g_lblNameObj)]
       - scvelocity
     - lnkvelocityR
-    - lnkcolor [[lbl.d_Color](obj-v0015-g_lblNameObj)]
+    - lnkcolor [[lbl.d_Color](./obj-v0015-g_lblNameObj)]
       - sccolor
-    - lnkbackground [[lbl.d_Background](obj-v0015-g_lblNameObj)]
+    - lnkbackground [[lbl.d_Background](./obj-v0015-g_lblNameObj)]
       - scbackground
-    - lnkarrowEffect [[lbl.d_ArrowEffect](obj-v0015-g_lblNameObj)]
+    - lnkbackgroundR
+    - lnkarrowEffect [[lbl.d_ArrowEffect](./obj-v0015-g_lblNameObj)]
       - scarrowEffect
-    - lnkspecial [[lbl.d_Special](obj-v0015-g_lblNameObj)]
+    - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj)]
       - scspecial
 - sdDesc - Display screen description area
 - scMsg - Attention display area on Display screen
 - btnDisplayPreview
   - scDisplayPreview
-- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+- btnBack [[lbl.b_back](./obj-v0015-g_lblNameObj)]
   - scBack
-- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
+- btnKeyConfig [[lbl.b_keyConfig](./obj-v0015-g_lblNameObj)]
   - scKeyConfig
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj)]
   - scPlay
 - btnNextSetting
   - scNextSetting
-- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
+- btnSave [[lbl.dataSave](./obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
 - btnPrecond
@@ -468,12 +485,12 @@
       - previewChara_arrowJdg (\*B)
       - previewCombo_arrowJdg (\*B)
       - previewDiff_arrowJdg (\*B)
-      - lblHandle_arrowJdg (\*B)
+      - handle_previewGrp_arrowJdg (\*B)
     - previewGrp_frzJdg (\*B)
       - previewChara_frzJdg (\*B)
       - previewCombo_frzJdg (\*B)
       - previewDiff_frzJdg (\*B)
-      - lblHandle_frzJdg (\*B)
+      - handle_previewGrp_frzJdg (\*B)
     - previewDisableBox_LifeGauge (\*A)
     - previewLifeBack (\*B)
     - previewLifeBar (\*B)
@@ -491,6 +508,7 @@
     - previewTime2 (\*B)
     - previewGauge (\*B)
     - previewScGroup
+      - handle_previewScGroup
       - lblRetry
       - lblRetrySc
       - lblTitleBack
@@ -569,15 +587,15 @@
     - lnkAutoRetryR
     - lnkAutoRetryL
     - scAutoRetry
-- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+- btnBack [[lbl.b_back](./obj-v0015-g_lblNameObj)]
   - scBack
-- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
+- btnKeyConfig [[lbl.b_keyConfig](./obj-v0015-g_lblNameObj)]
   - scKeyConfig
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj)]
   - scPlay
 - btnNextSetting
   - scNextSetting
-- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
+- btnSave [[lbl.dataSave](./obj-v0015-g_lblNameObj)]
   - scSave
 - btnReset - button to move data management screen
 - btnPrecond
@@ -597,12 +615,12 @@
 <!-- Screenshot to be added later -->
 
 This is a full-screen overlay that opens when you click a setting label (such as “Motion” or “Shaking”) on the Settings, Display, or Advanced Settings screens.
-For settings that include a preview (\*A), a mini-play screen and option buttons are displayed below the main text.
+For settings that include a preview (\*A, \*F), a mini-play screen and option buttons are displayed below the main text.
 
 - helpOverlay
   - helpBody - Description area (No IDs on individual lines)
-  - helpPreview - Preview area (\*A)
-    - pvScale
+  - helpPreview - Preview area (\*A, \*F)
+    - pvScale (\*A)
       - pvFrame - Mini-play screen frame
         - mainSprite (\*B)
           - mainSprite*N*
@@ -631,10 +649,17 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
         - judgeSprite (\*B)
           - pvChara - Judgment character
           - pvCombo - Combo count
-    - pvColMain
-      - pvChip*N* - Option buttons (created according to the number of options in the settings)
-    - pvColSub
-      - pvSubChip*N* - Option buttons (created according to the number of options in the settings)
+    - pvRingScale (\*F)
+      - pvRingFrame - Mini play screen frame for the ring
+       - pvRingSprite
+         - pvRingGuideN* - Guide circle (created upon appearance, deleted upon arrival)
+         - pvRingBodyN - Converging body circle (created upon appearance, deleted upon arrival)
+     - pvColMain
+       - pvChip*N* - Choice button (created based on the number of setting choices) (A)
+       - pvRingChip*N* - Choice button (RingSpeed uses representative values in 0.5x increments only) (*F)
+       - pvRingInfo - Display for current RingSpeed and frames from appearance to arrival (F, text exists for RingSpeed only)
+     - pvColSub (\*A, for settings with a Type)
+       - pvSubChip*N* - Choice button (created based on the number of setting choices)
   - lblHelpTitle
   - btnHelpClose [[lbl.b_back](./obj-v0015-g_lblNameObj)]
     - scHelpClose
@@ -647,7 +672,8 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
 \*B: Same ID as the main screen. Since it does not exist in the settings screen, it is created only while the preview is displayed  
 \*C: Only options containing `Flat` in Scroll  
 \*D: Only when the freeze arrow is displayed  
-\*E: Appearance only
+\*E: Appearance only  
+\*F : Ring note settings preview (RingSpeed, RingGuide). Applicable only to charts containing ring notes. Scales down and reproduces the ring rendering from the game side.
 
 ## Key configuration screen
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
@@ -671,23 +697,23 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
 - scRetry - Shortcut key change button for retry
 - scPause - Shortcut key change button for pause
 - kcMsg - Description area for Another key mode
-- lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj)]
+- lblcolorType [[lbl.ColorType](./obj-v0015-g_lblNameObj)]
 - lnkColorType
 - lnkColorTypeL
 - lnkColorTypeR
-- lblImgType [[lbl.ImgType](obj-v0015-g_lblNameObj)]
+- lblImgType [[lbl.ImgType](./obj-v0015-g_lblNameObj)]
 - lnkImgType
 - lnkImgTypeL
 - lnkImgTypeR
-- lblcolorGroup [[lbl.ColorGroup](obj-v0015-g_lblNameObj)]
+- lblcolorGroup [[lbl.ColorGroup](./obj-v0015-g_lblNameObj)]
 - lnkColorGroup
 - lnkColorGroupL
 - lnkColorGroupR
-- lblshuffleGroup [[lbl.ShuffleGroup](obj-v0015-g_lblNameObj)]
+- lblshuffleGroup [[lbl.ShuffleGroup](./obj-v0015-g_lblNameObj)]
 - lnkShuffleGroup
 - lnkShuffleGroupL
 - lnkShuffleGroupR
-- lblstepRtnGroup [[lbl.StepRtnGroup](obj-v0015-g_lblNameObj)]
+- lblstepRtnGroup [[lbl.StepRtnGroup](./obj-v0015-g_lblNameObj)]
 - lnkStepRtnGroup
 - lnkStepRtnGroupL
 - lnkStepRtnGroupR
@@ -710,21 +736,22 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
   - kbCanvasMap
 - btnBack
   - scBack
-- lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj)]
+- lblPattern [[lbl.KeyPattern](./obj-v0015-g_lblNameObj)]
 - btnPtnChangeR
 - btnPtnChangeL
 - btnPtnChangeRR
 - btnPtnChangeLL
-- btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj)]
+- btnReset [[lbl.b_reset](./obj-v0015-g_lblNameObj)]
 - btnKeyLock
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj)]
 - btnPtnSelf
 
 ## loading screen
 - divBack
 - lblLoading
+- loader
 - lblWarning - Warning message area
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj)]
 
 ## Play screen
 - divBack
@@ -734,6 +761,7 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
   - filterView - Appearance (Hidden+/Sudden+) display rate
   - mainSprite*N*
     - filterBar*N* - Boundary filter for Appearance
+    - filterBar*N*_HS - Filter bar added when using Hide&Sudden+ or StepArea
     - stepSprite*N*
       - stepRoot*N* - Step zone
         - stepShadow*N* - Shadow part of the main body
@@ -767,9 +795,6 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
   - lifeBorderObj - Life gauge quota display location
   - lifeBackFrzObj - Life background for FrzReturn. Created only when FrzReturn is enabled.
   - lifeBarFrz - The main body of the FrzReturn. Created only when FrzReturn is active.
-- judgeSprite
-  - wordSprite - Lyrics display area
-    - lblword*N*
   - lblCredit - Music Credits
   - lblDifName - Name of chart (some music credits)
   - lblTime1 - Current elapsed time
@@ -780,13 +805,19 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
   - lblTitleBackSc \*
   - lblPause \*
   - lblPauseSc \*
+  - lbl*Judge* - Number by Judgment
+- ringSprite - Ring note display area (only for charts containing ring notes)
+  - ringGuide*N* - Guide circle (sequential number in order of appearance; deleted after judgment)
+  - ringBody*N* - Converging body circle (sequential number in order of appearance; deleted after judgment)
+- judgeSprite
+  - wordSprite - Lyrics display area
+    - lblword*N*
   - charaJ - Judgment character (arrow)
   - comboJ - Number of combos (arrow)
   - diffJ - Fast/Slow display area (arrow)
   - charaFJ - Judgment character (Freeze-arrow)
   - comboFJ - Number of combos (Freeze-arrow)
   - diffFJ - Fast/Slow display area (freeze-arrow starting point)
-  - lbl*Judge* - Number by Judgment
   - finishView - Direction at the end
 - maskSprite - Mask motion (main)
   - maskSprite*N*
@@ -816,13 +847,13 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
   - lblDisplayData - Display settings (Setting, Line 1)
   - lblDisplay2Data - Display settings (Setting, Line 2)
 - resultWindow
-  - lbl*Judge* [[lbl.j_ii, ...](obj-v0015-g_lblNameObj)] - Judgment character
+  - lbl*Judge* [[lbl.j_ii, ...](./obj-v0015-g_lblNameObj)] - Judgment character
   - lbl*Judge*S - Number of judgments for judgment character
-  - lblFast [[lbl.j_fast](obj-v0015-g_lblNameObj)] - Fast (label)
-  - lblSlow [[lbl.j_slow](obj-v0015-g_lblNameObj)] - Slow (Label)
+  - lblFast [[lbl.j_fast](./obj-v0015-g_lblNameObj)] - Fast (label)
+  - lblSlow [[lbl.j_slow](./obj-v0015-g_lblNameObj)] - Slow (Label)
   - lblFastS - Fast count
   - lblSlowS - Slow count
-  - lblAdj [[lbl.j_adj](obj-v0015-g_lblNameObj)] - Estimated "Adjustment" value (Label)
+  - lblAdj [[lbl.j_adj](./obj-v0015-g_lblNameObj)] - Estimated "Adjustment" value (Label)
   - lblAdjS - Estimated "Adjustment" 
   - lblExcessive [[lbl.j_excessive](./obj-v0015-g_lblNameObj)] - Excessive miss (Label)
   - lblExcessiveS - Excessive miss count
@@ -839,15 +870,15 @@ For settings that include a preview (\*A), a mini-play screen and option buttons
   - graphGaugeTransition2
   - btnGaugeTrL
   - btnGaugeTrR
-- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+- btnBack [[lbl.b_back](./obj-v0015-g_lblNameObj)]
   - scBack
-- btnCopy [[lbl.b_copy](obj-v0015-g_lblNameObj)] - Button to copy result data to clipboard
+- btnCopy [[lbl.b_copy](./obj-v0015-g_lblNameObj)] - Button to copy result data to clipboard
   - scCopy
-- btnTweet [[lbl.b_tweet](obj-v0015-g_lblNameObj)] - Button to transfer result data to Twitter
+- btnTweet [[lbl.b_tweet](./obj-v0015-g_lblNameObj)] - Button to transfer result data to Twitter
   - scTweet
-- btnGitter [[lbl.b_gitter](obj-v0015-g_lblNameObj)] - Link button to Gitter (for score reporting) *From ver. 18.8.0
+- btnGitter [[lbl.b_gitter](./obj-v0015-g_lblNameObj)] - Link button to Gitter (for score reporting) *From ver. 18.8.0
   - scGitter
-- btnRetry [[lbl.b_retry](obj-v0015-g_lblNameObj)] - Retry button
+- btnRetry [[lbl.b_retry](./obj-v0015-g_lblNameObj)] - Retry button
   - scRetry
 - btnCopyImage - Result image copy button
 - maskResultSprite - Mask motion (main)
