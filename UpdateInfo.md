@@ -13,15 +13,19 @@
 - Added a "settings preview screen" that shows a description for each setting item and a screen preview for some settings.
 - Added custom hooks (helpOverlay, helpPreview) to the settings preview screen. 
 - Added support for previewing the sub-settings of the PlayWindow and FrzReturn settings on the settings preview screen.
+- Implemented ring notes.
+- Added settings for ring notes (RingSpeed, RingGuide).
+- Added judgment-specific custom hooks for ring notes (judg_ring\_\*\*).
 
 ### 💡 Feature Updates
 
-- [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+- [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
 
 ### 📔 Documentation
 
 - [ID Reference](./IdReferenceIndex)
 - [Shortcuts](./Shortcut)
+- Screen effects specification ( [Ring notes](./dos-e0008-ring-note) )
 - [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
 
