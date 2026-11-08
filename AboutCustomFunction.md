@@ -65,6 +65,11 @@ Introduced in ver25.3.0, existing functions are also defined here.
 |judg_matari|When judging "Good"|customJudgeMatari|_difFrame, _j|
 |judg_shobon|When judging "Bad"|customJudgeShobon|_difFrame, _j|
 |judg_uwan|When judging "Miss"|customJudgeUwan|_difFrame, _j|
+|judg_ring_ii|When judging "Perfect" (for ring notes)||_difFrame, _j|
+|judg_ring_shakin|When judging "Great" (for ring notes)||_difFrame, _j|
+|judg_ring_matari|When judging "Good" (for ring notes)||_difFrame, _j|
+|judg_ring_shobon|When judging "Bad" (for ring notes)||_difFrame, _j|
+|judg_ring_uwan|When judging "Miss" (for ring notes)||_difFrame, _j|
 |judg_kita|When judging "O.K."|customJudgeKita|_difFrame, _j|
 |judg_iknai|When judging "N.G."|customJudgeIknai|_difFrame, _j|
 |judg_excessive|When judging "Excessive"|-|_difFrame, _j|
@@ -159,6 +164,7 @@ Introduced in ver25.3.0, existing functions are also defined here.　　
 
 |Version|変更内容|
 |----|----|
+|[v52.2.1](./Changelog-latest#v5221-2026-11-08)|- Added a custom judgment function for ring notes<br>　(g_customJsObj.judg_ring_ii / judg_ring_shakin / judg_ring_matari / judg_ring_shobon / judg_ring_uwan)|
 |[v52.0.0](./Changelog-latest#v5200-2026-11-01)|- Added custom functions related to the detailed help screen <br> (g_customJsObj.helpOverlay, helpPreview)|
 |[v50.3.0](./Changelog-v50#v5030-2026-09-08)|- Added custom functions to the second half of each frame and the first half of arrow and freeze arrow generation in the gameplay screen <br>　(g_customJsObj.mainBeforeFrameTimer, g_customJsObj.preMakeArrow, g_customJsObj.preMakeFrzArrow)|
 |[v50.2.0](./Changelog-v50#v5020-2026-09-02)|- Added interrupt processing for excessive judgment.<br>　(g_customJsObj.judg_excessive)|
