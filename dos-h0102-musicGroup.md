@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
-| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [musicFolder ->](./dos-h0013-musicFolder) |
+| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [ringSound ->](./dos-h0107-ringSound) |
 
 ## musicGroup
 - Music group setting in music selection mode
@@ -46,4 +46,4 @@ If the destination of application is the same, the following can be omitted. The
 |----|----|
 |[v41.1.0](./Changelog-v41#v4110-2025-05-05)|・初回実装|
 
-| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [musicFolder ->](./dos-h0013-musicFolder) |
+| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [ringSound ->](./dos-h0107-ringSound) |
