@@ -2,7 +2,7 @@
 
 [↑ Back to Chart Effect Specifications](./dos_effect)
 
-| [< Scroll reversal &amp; layer shift](./dos-e0007-scrollchData) | **Ring Note** || [Speed Change >](./dos-e0001-speedData) |
+| [< Scroll reversal &amp; layer shift](./dos-e0007-scrollchData) | **Ring Notes** || [Speed Change >](./dos-e0001-speedData) |
 
 ## Ring Notes ( ring_data, ringspeed_data )
 ### Overview
@@ -67,4 +67,4 @@
 |----|----|
 |[v52.2.1](./Changelog-latest#v5221-2026-11-08)|・Initial implementation|
 
-| [< Scroll reversal &amp; layer shift](./dos-e0007-scrollchData) | **Ring Note** || [Speed Change >](./dos-e0001-speedData) |
+| [< Scroll reversal &amp; layer shift](./dos-e0007-scrollchData) | **Ring Notes** || [Speed Change >](./dos-e0001-speedData) |
