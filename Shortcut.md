@@ -196,6 +196,10 @@
 | <kbd>T</kbd>                                       | HitPosition (Previous item, every 1px)                                   |
 | <kbd>Shift</kbd>+<kbd>B</kbd>                      | HitPosition (Next item, every 5px)                                       |
 | <kbd>Shift</kbd>+<kbd>T</kbd>                      | HitPosition (Previous item, every 5px)                                   |
+|<kbd>S</kbd>|RingSpeed ( Next item)|
+|<kbd>Shift</kbd>+<kbd>S</kbd>|RingSpeed (Previous item)|
+|<kbd>G</kbd>|RingGuide (Next item)|
+|<kbd>Shift</kbd>+<kbd>G</kbd>|RingGuide (Previous item)|
 | <kbd>P</kbd>                                       | Display preview                                                          |
 | <kbd>Z</kbd>                                       | Switch with or without save                                              |
 | <kbd>Escape</kbd>                                  | Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>) |
@@ -333,7 +337,8 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [v52.1.0](./Changelog-latest#v5110-2026-11-03)|- Added a shortcut to toggle between the main and sub previews on the help preview screen|
+| [v52.2.1](./Changelog-latest#v5221-2026-11-08)|- Added shortcuts for configuring RingSpeed and RingGuide.|
+| [v52.1.0](./Changelog-latest#v5210-2026-11-03)|- Added a shortcut to toggle between the main and sub previews on the help preview screen|
 | [v52.0.0](./Changelog-latest#v5100-2026-11-01)|- Added keyboard shortcuts in conjunction with the addition of the help preview screen|
 | [v50.1.0](./Changelog-v50#v5010-2026-08-29)|- Added a shortcut key for pause and resume in the play screen.|
 | [v48.5.0](./Changelog-v48#v4850-2026-06-14)|- Added a shortcut key for displaying keymode links as specified in the Difficulty section of the settings screen.|
