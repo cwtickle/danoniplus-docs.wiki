@@ -4,7 +4,7 @@
 
 | [< Scroll reversal &amp; layer shift](./dos-e0007-scrollchData) | **Ring Note** || [Speed Change >](./dos-e0001-speedData) |
 
-## Ring Note ( ring_data, ringspeed_data )
+## Ring Notes ( ring_data, ringspeed_data )
 ### Overview
 - You can place ring notes that can be collected with the mouse cursor when they overlap with the guide ring.
 - If you want to change the ring speed mid-way, you can use ringspeed_data.
