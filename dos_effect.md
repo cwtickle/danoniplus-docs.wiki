@@ -15,5 +15,6 @@ Compatible with ParaFla version specifications.
 - [Arrow and freeze-arrow motion (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
 - [Key types change (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit) 
 - [Scroll reversal (scrollch_data)](dos-e0007-scrollchData) [:pencil:](dos-e0007-scrollchData/_edit) 
+- [Ring notes (ring_data / ringspeed_data)](dos-e0008-ring-note) [:pencil:](dos-e0008-ring-note/_edit)
 
 | [< Chart body specification](./dos_score) | **Screen effects specification** | [Gradation specification >](./dos-c0001-gradation) |
