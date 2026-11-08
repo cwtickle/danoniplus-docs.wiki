@@ -25,6 +25,8 @@
 
 - [ID Reference](./IdReferenceIndex)
 - [Shortcuts](./Shortcut)
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [ringSound](./dos-h0107-ringSound) )
+- Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
 - Screen effects specification ( [Ring notes](./dos-e0008-ring-note) )
 - [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
