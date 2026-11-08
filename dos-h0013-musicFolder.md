@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Music & chart information](dos_header#-music--chart-information)
 
-| [<- musicGroup](./dos-h0102-musicGroup) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
+| [<- ringSound](./dos-h0107-ringSound) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
 
 ## musicFolder
 - Music file directory location
@@ -26,4 +26,4 @@ Specify the name of the directory where the music files will be stored. The defa
 |[v19.3.0](Changelog-v19#v1930-2021-01-30)|- Support for specifying the current directory|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|- Initial implementation|
 
-| [<- musicGroup](./dos-h0102-musicGroup) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
+| [<- ringSound](./dos-h0107-ringSound) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
