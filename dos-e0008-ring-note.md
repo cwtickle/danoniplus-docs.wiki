@@ -61,9 +61,9 @@
 |1|Frame|1436|*|Specifies the frame count at which the speed changes. This varies based on the arriving ring.|
 |2|Speed Multiplier|1.5|*|Specifies the speed change multiplier.|
 
-### Update History
+### Changelog
 
-|Version|Changes|
+|Version|Change details|
 |----|----|
 |[v52.2.1](./Changelog-latest#v5221-2026-11-08)|・Initial implementation|
 
