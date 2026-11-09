@@ -4,7 +4,7 @@
 
 | [< Scroll reversal &amp; layer shift](./dos-e0007-scrollchData) | **Ring Notes** || [Speed Change >](./dos-e0001-speedData) |
 
-## Ring Notes ( ring_data, ringspeed_data )
+## Ring Notes ( ring_data )
 ### Overview
 - You can place ring notes that can be collected with the mouse cursor when they overlap with the guide ring.
 - If you want to change the ring speed mid-way, you can use ringspeed_data.
@@ -30,10 +30,15 @@
 1020,250,250,4,80,#ffff66
 |
  
-|ringspeed_data=
+|ring_speed_data=
 0,1
 700,2
 1000,0.5
+|
+
+|ring_boost_data=
+400,2
+800,1
 |
 
 |ring2_data=
@@ -53,8 +58,8 @@
 |6|Ring Color|#9999ff||Specifies the color of the ring. If not specified, it is white (or black on a light background).|
 |7|Frames to Arrival|80||The number of frames from when the ring appears until it arrives.<br>If not specified, it is automatically determined based on the ring radius.|
 
-### Format Specifications (ringspeed_data)
-- Speed changes here correspond to individual acceleration in terms of arrows.
+### Format Specifications (ring_speed_data / ring_boost_data)
+- `ring_speed_data` represents overall acceleration, and `ring_boost_data` represents individual acceleration.
 
 |No.|Logical Name|Example|Required|Description|
 |----|----|----|----|----|
