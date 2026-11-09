@@ -161,7 +161,7 @@
 
 ## Display Settings
 
-<img width="70%" alt="image" src="https://github.com/user-attachments/assets/b68acec6-99b4-4900-9a8b-8061d58f06a1" />
+<img width="55%" alt="image" src="https://github.com/user-attachments/assets/b68acec6-99b4-4900-9a8b-8061d58f06a1" /><img width="40%" alt="image" src="https://github.com/user-attachments/assets/71b54994-476b-4656-bd78-2a9fae9679bc" />
 
 | Corresponding key                                  | Action when shortcut key is pressed                                      |
 | -------------------------------------------------- | ------------------------------------------------------------------------ |
