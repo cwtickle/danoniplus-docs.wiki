@@ -70,6 +70,7 @@
 
 |Version|Change details|
 |----|----|
-|[v52.2.1](./Changelog-latest#v5221-2026-11-08)|・Initial implementation|
+|[v52.3.0](./Changelog-latest#v5230-2026-11-09)|- Implemented mid-run speed changes for Ring Note (ring_speed_data)<br>- Renamed the individual acceleration parameter for Ring Note (ringspeed_data → ring_boost_data)|
+|[v52.2.1](./Changelog-latest#v5221-2026-11-08)|- Initial implementation|
 
 | [< Scroll reversal &amp; layer shift](./dos-e0007-scrollchData) | **Ring Notes** || [Speed Change >](./dos-e0001-speedData) |
