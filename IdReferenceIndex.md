@@ -6,7 +6,7 @@
 - Base Version: [**v52.4.0**](./Changelog-latest#5240-2026-11-11) 
 
 ## Title screen (Normal mode)
-<img src="./wiki/id01_title.png" width="100%">
+<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
 
 - divBack
 - lblArrow
