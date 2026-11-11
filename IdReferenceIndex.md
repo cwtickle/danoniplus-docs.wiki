@@ -3,10 +3,10 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v52.1.0**](./Changelog-latest#5210-2026-11-03)
+- Base Version: [**v52.4.0**](./Changelog-latest#5240-2026-11-11) 
 
 ## Title screen (Normal mode)
-<img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
+<img src="../wiki/id01_title.png" width="100%">
 
 - divBack
 - lblArrow
@@ -20,7 +20,7 @@
 - btnStart [[lbl.clickHere](./obj-v0015-g_lblNameObj)] - start button
   - scStart
 - btnReset - button to move data management screen
-- btnReload - Reload button (switched language)
+- btnReload - Reload button
 - btnHelp - Link button to game screen description *since ver 18.8.0
 - lnkMaker [[tuning](./dos-h0017-tuning)] - link to creator
 - lnkArtist [[musicTitle](./dos-h0001-musicTitle)]- artist link
@@ -355,6 +355,7 @@
 - btnReset - button to move data management screen
 - btnPrecond
 - btnSettingSummary
+  - scSettingSummary 
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
@@ -453,6 +454,7 @@
 - btnReset - button to move data management screen
 - btnPrecond
 - btnSettingSummary
+  - scSettingSummary 
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
@@ -600,6 +602,7 @@
 - btnReset - button to move data management screen
 - btnPrecond
 - btnSettingSummary
+  - scSettingSummary 
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
@@ -646,14 +649,20 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
         - infoSprite (\*B)
           - pvLifeBack
           - pvLifeBar
+        - ringSprite
+          - pvRingGuide*N* - ガイド円 (出現のたびに作成、到達後に削除)
+          - pvRingRoot*N*
+            - pvRingBody*N* - 収束する本体円 (出現のたびに作成、到達後に削除)
+          - pvRingFx*N*
         - judgeSprite (\*B)
           - pvChara - Judgment character
           - pvCombo - Combo count
     - pvRingScale (\*F)
       - pvRingFrame - Mini play screen frame for the ring
        - pvRingSprite
-         - pvRingGuideN* - Guide circle (created upon appearance, deleted upon arrival)
-         - pvRingBodyN - Converging body circle (created upon appearance, deleted upon arrival)
+         - pvRingGuide*N* - Guide circle (created upon appearance, deleted upon arrival)
+         - pvRingRoot*N*
+           - pvRingBody*N* - Converging body circle (created upon appearance, deleted upon arrival)
      - pvColMain
        - pvChip*N* - Choice button (created based on the number of setting choices) (A)
        - pvRingChip*N* - Choice button (RingSpeed uses representative values in 0.5x increments only) (*F)
@@ -808,7 +817,9 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
   - lbl*Judge* - Number by Judgment
 - ringSprite - Ring note display area (only for charts containing ring notes)
   - ringGuide*N* - Guide circle (sequential number in order of appearance; deleted after judgment)
-  - ringBody*N* - Converging body circle (sequential number in order of appearance; deleted after judgment)
+  - ringEffect*N*
+    - ringBody*N* - Converging body circle (sequential number in order of appearance; deleted after judgment)
+  - ringFx*N*
 - judgeSprite
   - wordSprite - Lyrics display area
     - lblword*N*
@@ -821,8 +832,9 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
   - finishView - Direction at the end
 - maskSprite - Mask motion (main)
   - maskSprite*N*
-- lblFrame - Current frame count
+- lblframe - Current frame count
 - lblReady - Ready display
+- lblRingHint
 - lblPauseMark - Pause display
 - lblResumeCountdown
 
