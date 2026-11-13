@@ -18,10 +18,11 @@
 - Added judgment-specific custom hooks for ring notes (judg_ring\_\*\*).
 - Added `ring_speed_data` to support mid-run speed changes in Ring Note, and changed the settings for individual acceleration to `ring_boost_data`.
 - Added a hit motion for ring notes.
+- Added a feature to switch the target of the speed change graph between arrows/freeze arrows and ring notes for charts that contain ring notes.
 
 ### 💡 Feature Updates
 
-- [v52.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.4.0) / [**v52.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0) / [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+- [v52.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.5.0) / [v52.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.4.0) / [**v52.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0) / [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
 
 ### 📔 Documentation
 
