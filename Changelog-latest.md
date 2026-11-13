@@ -4,19 +4,19 @@
 [^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
 | **v52** | [**v51 ->**](./Changelog-v51)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
 
 ## 🔃 Files changed (v52)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.4.1/danoni_main.js) | **v52.4.1** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.4.1/settings.js) | **v52.4.1** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.3.0/dosConverter.js) | [v52.3.0](./Changelog-latest#v5230-2026-11-09) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.3.0/dataLoader.js) | [v52.3.0](./Changelog-latest#v5230-2026-11-09) |
-| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.4.1/mainWindow.js) | **v52.4.1** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/danoni_main.js) | **v52.5.0** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/settings.js) | **v52.5.0** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/dosConverter.js) | **v52.5.0** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/dataLoader.js) | **v52.5.0** |
+| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.4.1/mainWindow.js) | [v52.4.1](./Changelog-latest#v5241-2026-11-12) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/result.js) | [v52.2.1](./Changelog-latest#v5221-2026-11-08) |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.4.1/danoni_constants.js) | **v52.4.1** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/danoni_constants.js) | **v52.5.0** |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/danoni_main.css) | [v52.2.1](./Changelog-latest#v5221-2026-11-08) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/skin_css.zip) | [v52.2.1](./Changelog-latest#v5221-2026-11-08) |
 
@@ -34,6 +34,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v52.5.0 ([2026-11-13](https://github.com/cwtickle/danoniplus/releases/tag/v52.5.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.5.0...master#files_bucket)
+
+- ⭐ Added a feature to switch the target of the speed change graph between arrows/freeze arrows and ring notes for charts that contain ring notes. ( PR [#2298](https://github.com/cwtickle/danoniplus/pull/2298) )
+- 🛠️ Revised the processing so that individual acceleration (ring_boost_data) is applied to ring notes even when a fixed number of frames is specified. ( PR [#2298](https://github.com/cwtickle/danoniplus/pull/2298) )
+- 🛠️ Removed the mouse-over message on the setting switch buttons in the settings preview. ( PR [#2297](https://github.com/cwtickle/danoniplus/pull/2297) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.5.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.4.1...v52.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.5.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.5.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v52.5.0/js/lib/danoni_constants.js)
 
 ## v52.4.1 ([2026-11-12](https://github.com/cwtickle/danoniplus/releases/tag/v52.4.1))
 
