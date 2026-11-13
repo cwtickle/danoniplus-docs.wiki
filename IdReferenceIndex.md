@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v52.4.0**](./Changelog-latest#5240-2026-11-11) 
+- Base Version: [**v52.5.0**](./Changelog-latest#5250-2026-11-13) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -264,6 +264,7 @@
       - lblSpdFrame
       - btnSpdCursorL
       - btnSpdCursorR
+      - lnkSpeedTarget
     - detailDensity - graph density graph drawing area
       - graphDensity
       - lblAPM [[lbl.s_apm](./obj-v0015-g_lblNameObj)]
