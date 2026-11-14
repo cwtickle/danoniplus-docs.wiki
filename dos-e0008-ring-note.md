@@ -58,6 +58,18 @@
 |6|Ring Color|#9999ff||Specifies the color of the ring. If not specified, it is white (or black on a light background).|
 |7|Frames to Arrival|80||The number of frames from when the ring appears until it arrives.<br>If not specified, it is automatically determined based on the ring radius.|
 
+#### Regarding Scroll-Specific Designations and Priorities
+
+- You can separate ring note charts for Reverse or extended scrolling.
+- The priority order is as follows:
+- By specifying `|ringRev_data=ring_data|`, you can apply the values of `ring_data` directly to Reverse.
+- If `XXX` is not specified in `ringXXX{chart_number}_data`, the ring notes will automatically rotate on the X-axis during Reverse.
+
+| Application Order | Applied Motion | Meaning |
+|----|----|----|
+| 1 | ringRev2_data | 2nd chart during Reverse |
+| 2 | ring2_data | 2nd chart during normal play |
+
 ### Format Specifications (ring_speed_data / ring_boost_data)
 - `ring_speed_data` represents overall acceleration, and `ring_boost_data` represents individual acceleration.
 
@@ -70,6 +82,7 @@
 
 |Version|Change details|
 |----|----|
+|[v52.6.0](./Changelog-latest#v5260-2026-11-14)|- Added support for chart designations for Reverse and extended scrolling of ring notes.|
 |[v52.3.0](./Changelog-latest#v5230-2026-11-09)|- Implemented mid-run speed changes for Ring Note (ring_speed_data)<br>- Renamed the individual acceleration parameter for Ring Note (ringspeed_data → ring_boost_data)|
 |[v52.2.1](./Changelog-latest#v5221-2026-11-08)|- Initial implementation|
 
