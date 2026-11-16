@@ -25,6 +25,6 @@
 
 |Version|Change details|
 |----|----|
-|[v52.2.1](./Changelog-latest#v5221-2026-11-08)|・Initial implementation|
+|[v52.2.1](./Changelog-v52#v5221-2026-11-08)|・Initial implementation|
 
 | [<- musicGroup](./dos-h0102-musicGroup) | **ringSound** | [musicFolder ->](./dos-h0013-musicFolder) |

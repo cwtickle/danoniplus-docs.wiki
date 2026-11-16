@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](./SecurityPolicy)  
 [^ Back to Update Info](./UpdateInfo#-v51-changelog)
 
-[**<- v52**](./Changelog-latest) | **v51** | [**v50 ->**](./Changelog-v50)  
+[**<- v52**](./Changelog-v52) | **v51** | [**v50 ->**](./Changelog-v50)  
 (**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av51)** )
 
 ## 🔃 Files changed (v51)
@@ -195,4 +195,4 @@
 - [Local storage specification](./LocalStorage)
 - [Migration Guide](./MigrationGuide)
 
-[**<- v52**](./Changelog-latest) | **v51** | [**v50 ->**](./Changelog-v50)  
+[**<- v52**](./Changelog-v52) | **v51** | [**v50 ->**](./Changelog-v50)  
