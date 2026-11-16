@@ -654,9 +654,9 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
           - pvLifeBack
           - pvLifeBar
         - ringSprite (\*I)
-          - pvRingGuide*N* - ガイド円 (出現のたびに作成、到達後に削除)
+          - pvRingGuide*N* - Guide Circle (Created each time it appears; deleted upon reaching it)
           - pvRingRoot*N*
-            - pvRingBody*N* - 収束する本体円 (出現のたびに作成、到達後に削除)
+            - pvRingBody*N* - Converging Main Circle (Created each time it appears; deleted upon arrival)
           - pvRingFx*N*
         - judgeSprite (\*B)
           - pvChara - Judgment character
