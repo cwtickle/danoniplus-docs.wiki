@@ -522,7 +522,7 @@
 - previewToast - Toast (temporary notification) displayed when updating the coordinates for the judgment character and shortcut display
 
 \*A: Displayed when the setting is disabled  
-\*B: Displayed when the setting is enabled
+\*B: Displayed when the setting is enabled  
 \*C: Display only when `scAreaWidth` is greater than 0
 
 ## Expansion settings
