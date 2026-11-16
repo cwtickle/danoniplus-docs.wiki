@@ -55,4 +55,4 @@
 - [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
 
-| **v52** | [**v51 ->**](./Changelog-v51)  
+| **v53** | [**v52 ->**](./Changelog-v52)  
