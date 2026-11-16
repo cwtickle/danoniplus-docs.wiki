@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v52.5.0**](./Changelog-latest#5250-2026-11-13) 
+- Base Version: [**v52.7.0**](./Changelog-latest#5270-2026-11-16) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -265,6 +265,7 @@
       - btnSpdCursorL
       - btnSpdCursorR
       - lnkSpeedTarget
+        - scSpeedTarget
     - detailDensity - graph density graph drawing area
       - graphDensity
       - lblAPM [[lbl.s_apm](./obj-v0015-g_lblNameObj)]
@@ -413,31 +414,31 @@
     - scRingGuide
   - displaySprite
     - lnkstepZone [[lbl.d_StepZone](./obj-v0015-g_lblNameObj)]
-      - scstepZone
+      - scStepZone
     - lnkstepZoneR
     - lnkjudgment [[lbl.d_Judgment](./obj-v0015-g_lblNameObj)]
-      - scjudgment
+      - scJudgment
     - lnkjudgmentR
     - lnklifeGauge [[lbl.d_LifeGauge](./obj-v0015-g_lblNameObj)]
-      - sclifeGauge
+      - scLifeGauge
     - lnkscore [[lbl.d_Score](./obj-v0015-g_lblNameObj)]
-      - scscore
+      - scScore
     - lnkmusicInfo [[lbl.d_MusicInfo](./obj-v0015-g_lblNameObj)]
-      - scmusicInfo
+      - scMusicInfo
     - lnkfilterLine [[lbl.d_FilterLine](./obj-v0015-g_lblNameObj)]
-      - scfilterLine
+      - scFilterLine
     - lnkvelocity [[lbl.d_Velocity](./obj-v0015-g_lblNameObj)]
-      - scvelocity
+      - scVelocity
     - lnkvelocityR
     - lnkcolor [[lbl.d_Color](./obj-v0015-g_lblNameObj)]
-      - sccolor
+      - scColor
     - lnkbackground [[lbl.d_Background](./obj-v0015-g_lblNameObj)]
-      - scbackground
+      - scBackground
     - lnkbackgroundR
     - lnkarrowEffect [[lbl.d_ArrowEffect](./obj-v0015-g_lblNameObj)]
-      - scarrowEffect
+      - scArrowEffect
     - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj)]
-      - scspecial
+      - scSpecial
 - sdDesc - Display screen description area
 - scMsg - Attention display area on Display screen
 - btnDisplayPreview
@@ -645,12 +646,14 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
               - pvFrzHit*N* - Freeze Arrow hit portion
                 - pvFrzHitShadow*N* - Only for steps with a specified arrow name
                 - pvFrzHitTop*N*
+            - pvSrc*N* (\*G)
+            - pvKey*N*
           - pvFilterBar*N* - Appearance border filter (\*E)
           - pvFilterView - Appearance display percentage (\*E)
         - infoSprite (\*B)
           - pvLifeBack
           - pvLifeBar
-        - ringSprite
+        - ringSprite (\*I)
           - pvRingGuide*N* - ガイド円 (出現のたびに作成、到達後に削除)
           - pvRingRoot*N*
             - pvRingBody*N* - 収束する本体円 (出現のたびに作成、到達後に削除)
@@ -678,12 +681,15 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
   - btnHelpLeft - For keyboard shortcuts only (hidden). Go main side one option in the preview
   - btnHelpRight - For keyboard shortcuts only (hidden). Go sub side one option in the preview
 
-\*A: Settings that include a preview only (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)  
+\*A: Settings that include a preview only (Motion, Scroll, Shuffle, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Camoufrage, Swapping)  
 \*B: Same ID as the main screen. Since it does not exist in the settings screen, it is created only while the preview is displayed  
 \*C: Only options containing `Flat` in Scroll  
 \*D: Only when the freeze arrow is displayed  
 \*E: Appearance only  
-\*F : Ring note settings preview (RingSpeed, RingGuide). Applicable only to charts containing ring notes. Scales down and reproduces the ring rendering from the game side.
+\*F: Ring note settings preview (RingSpeed, RingGuide). Applicable only to charts containing ring notes. Scales down and reproduces the ring rendering from the game side.  
+\*G: Shuffle only  
+\*H: Swapping and Camoufrage only
+\*I: Create chart containing only ring notebooks using Motion, PlayWindow, Shaking and Effect
 
 ## Key configuration screen
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
