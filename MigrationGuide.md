@@ -6,7 +6,13 @@
 - For the latest information, please visit [Changelog](./Changelog-v46) for the latest information.
 - See also [UpdateInfo](./UpdateInfo) for an overview of updates.
 
+## ⭐ v52 -> v53
+
+See the "Files Changed" section of the "Changelog".
+
 ## ⭐ v51 -> v52
+
+See the "Files Changed" section of the "Changelog".
 
 ### 1. Changes to Explanatory Text Due to the Addition of the Settings Preview Screen
 
@@ -17,6 +23,16 @@
 
 - If you have made custom modifications based on the content of `g_lang_msgObj` defined in `danoni_constants.js`, please review them.
 - If a message is three lines or longer, or exceeds 120 characters, it will be subject to the setting preview screen’s line-breaking mechanism.
+
+### 2. Introduction of Custom Judgment Functions for Ring Notes (ver52.2.1 and later)
+
+- With the implementation of ring notes, custom JavaScript functions for judgments specific to ring notes have been added.
+  - judg_ring_ii / judg_ring_shakin / judg_ring_matari / judg_ring_shobon / judg_ring_uwan
+- While the judgment logic reuses the same one as arrows, please note that the custom functions are different. The arguments are the same. The lane number is fixed to -1.
+
+#### 🛠 Required Fixes
+
+- When creating charts with ring notes and using custom judgment functions, please insert the above custom JavaScript as needed.
 
 ## ⭐ v50 -> v51
 
