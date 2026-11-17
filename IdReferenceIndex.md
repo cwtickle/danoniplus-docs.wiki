@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v52.7.0**](./Changelog-v52#5270-2026-11-16) 
+- Base Version: [**v53.0.0**](./Changelog-latest#5300-2026-11-17) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -21,6 +21,7 @@
   - scStart
 - btnReset - button to move data management screen
 - btnReload - Reload button
+- btnFullscreen - Pseudo full screen switch button
 - btnHelp - Link button to game screen description *since ver 18.8.0
 - lnkMaker [[tuning](./dos-h0017-tuning)] - link to creator
 - lnkArtist [[musicTitle](./dos-h0001-musicTitle)]- artist link
@@ -117,8 +118,10 @@
 - divBack
 - lblTitle
 - lblPrecondView
+- btnPrecondView
 - btnPrecond*N*
 - btnPrecondNext
+- btnReset
 - btnBack
   - scBack
 
@@ -713,6 +716,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 - scRetry - Shortcut key change button for retry
 - scPause - Shortcut key change button for pause
 - kcMsg - Description area for Another key mode
+- kcMsg2
 - lblcolorType [[lbl.ColorType](./obj-v0015-g_lblNameObj)]
 - lnkColorType
 - lnkColorTypeL
@@ -721,6 +725,10 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 - lnkImgType
 - lnkImgTypeL
 - lnkImgTypeR
+- lblLaneSpread [[lbl.LaneSpread](./obj-v0015-g_lblNameObj)]
+- lnkLaneSpread
+- lnkLaneSpreadL
+- lnkLaneSpreadR
 - lblcolorGroup [[lbl.ColorGroup](./obj-v0015-g_lblNameObj)]
 - lnkColorGroup
 - lnkColorGroupL
@@ -751,7 +759,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
   - kbCanvasBase
   - kbCanvasMap
 - btnBack
-  - scBack
+  - scKeyConfigBack
 - lblPattern [[lbl.KeyPattern](./obj-v0015-g_lblNameObj)]
 - btnPtnChangeR
 - btnPtnChangeL
@@ -760,6 +768,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 - btnReset [[lbl.b_reset](./obj-v0015-g_lblNameObj)]
 - btnKeyLock
 - btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj)]
+  - scPlay
 - btnPtnSelf
 
 ## loading screen
@@ -902,5 +911,16 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 - btnCopyImage - Result image copy button
 - maskResultSprite - Mask motion (main)
   - maskResultSprite*N*
+
+## Pseudo-Fullscreen
+
+It is created directly under `body` (not under `divRoot`). While active, the `danoni-pseudo-fullscreen` class is added to `html`.
+
+- danoniPseudoFullscreenBackdrop - Background
+- danoniPseudoFullscreenExit - Exit button
+- danoniPseudoFullscreenControls - Button group for the play screen (displayed on the main screen only)
+  - danoniPseudoFullscreenBack - Title back
+  - danoniPseudoFullscreenRetry - Retry
+  - danoniPseudoFullscreenPause - Pause
 
 | [< Runtime Error List](./ErrorList) || **ID Reference** | [Object Reference >](./ObjectReferenceIndex) |
