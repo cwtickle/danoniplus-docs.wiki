@@ -8,6 +8,21 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v53 ([Changelog](./Changelog-v53))
+
+- Added a pseudo-fullscreen feature.
+- Added touch judgment around the step zone so that regular notes can be judged by tapping.
+- Added the LaneSpread setting, which changes the lane width, to the KeyConfig screen.
+
+### 💡 Feature Updates
+
+- [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+
+### 📔 Documentation
+
+- [ID Reference](./IdReferenceIndex)
+- [Migration Guide](./MigrationGuide)
+
 ## ⭐ v52 ([Changelog](./Changelog-v52))
 
 - Added a "settings preview screen" that shows a description for each setting item and a screen preview for some settings.
