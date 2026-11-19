@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v53.0.0**](./Changelog-latest#5300-2026-11-17) 
+- Base Version: [**v53.1.0**](./Changelog-latest#5310-2026-11-19) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -852,9 +852,14 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 - lblReady - Ready display
 - lblRingHint
 - lblPauseMark - Pause display
+- pauseMenu - Pause menu (※2)
+  - btnPauseBack - Go to title
+  - btnPauseResume - resume
+  - btnPauseRetry - retry
 - lblResumeCountdown
 
-\* Show only if the play shortcut key is different from the default.
+\*1 Show only if the play shortcut key is different from the default.
+\*2 Displayed only when paused during pseudo-full-screen mode.
 
 ## Result screen
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id07_result.png" width="100%">
@@ -917,10 +922,10 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 It is created directly under `body` (not under `divRoot`). While active, the `danoni-pseudo-fullscreen` class is added to `html`.
 
 - danoniPseudoFullscreenBackdrop - Background
-- danoniPseudoFullscreenExit - Exit button
-- danoniPseudoFullscreenControls - Button group for the play screen (displayed on the main screen only)
-  - danoniPseudoFullscreenBack - Title back
-  - danoniPseudoFullscreenRetry - Retry
-  - danoniPseudoFullscreenPause - Pause
+- danoniPseudoFullscreenExit - Top-right button (function varies depending on the screen)
+  - Title screen: Exit pseudo-full-screen mode
+  - Gameplay screen: Pause
+  - While paused: Resume gameplay
+  - Any other screen: Hide
 
 | [< Runtime Error List](./ErrorList) || **ID Reference** | [Object Reference >](./ObjectReferenceIndex) |
