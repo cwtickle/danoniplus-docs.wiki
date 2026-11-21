@@ -13,10 +13,11 @@
 - Added a pseudo-fullscreen feature.
 - Added touch judgment around the step zone so that regular notes can be judged by tapping.
 - Added the LaneSpread setting, which changes the lane width, to the KeyConfig screen.
+- Added a feature that visualizes elements with IDs, available only during debugging.
 
 ### 💡 Feature Updates
 
-- [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+- [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
 
 ### 📔 Documentation
 
