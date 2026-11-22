@@ -17,6 +17,7 @@ Settings that are frequently used or may be used at key points are bolded.
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) Music file directory location
 - [ringSound](dos-h0107-ringSound) [:pencil:](dos-h0107-ringSound/_edit) Settings for sound effects applied to ring sounds (overriding the default sounds)
 - [dummyId](dos-h0042-dummyId) (◇) [:pencil:](dos-h0042-dummyId/_edit) Specify chart number to assign to dummy chart
+- [scoreIdOrder](dos-h0108-scoreIdOrder) (◇) [:pencil:](dos-h0108-scoreIdOrder/_edit) Display order setting of charts
 - [difColor](./dos-h0104-difColor) [:pencil:](./dos-h0104-difColor/_edit) Color settings by difficulty level for the music selection screen
 - [difCustomLink](./dos-h0105-difCustomLink) [:pencil:](./dos-h0105-difCustomLink/_edit) Configuring the URL linked from the chart on the music selection screen
 
