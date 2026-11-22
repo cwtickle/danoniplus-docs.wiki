@@ -26,6 +26,7 @@
 
 - [ID Reference](./IdReferenceIndex)
 - Chart settings specification ( [scoreIdOrder](./dos-h0108-scoreIdOrder) )
+- [Query parameter specification for work URL](./QueryParameter)
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v52 ([Changelog](./Changelog-v52))
