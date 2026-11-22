@@ -4,22 +4,22 @@
 [^ Back to Update Info](./UpdateInfo#-v53-changelog)
 
 | **v53** | [**v52 ->**](./Changelog-v52)  
-(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av53)** )
+(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av53)** )
 
 ## 🔃 Files changed (v53)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.2.0/danoni_main.js) | **v53.2.0** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/dosConverter.js) | [v53.0.0](./Changelog-latest#v5300-2026-11-17) |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/danoni_main.js) | **v53.3.1** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/dosConverter.js) | **v53.3.1** |
 | /js/lib | pseudoFullscreen.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/pseudoFullscreen.js) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
-| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/title.js) | [v53.0.0](./Changelog-latest#v5300-2026-11-17) |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.2.0/settings.js) | **v53.2.0** |
+| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/title.js) | **v53.3.1** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/settings.js) | **v53.3.1** |
 | /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/dataLoader.js) | [v53.0.0](./Changelog-latest#v5300-2026-11-17) |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/keyconfig.js) | [v53.0.0](./Changelog-latest#v5300-2026-11-17) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/mainWindow.js) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
-| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.2.0/result.js) | **v53.2.0** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.2.0/danoni_constants.js) | **v53.2.0** |
+| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/result.js) | **v53.3.1** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/danoni_constants.js) | **v53.3.1** |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/danoni_main.css) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
 
 <details>
@@ -35,6 +35,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v53.3.1 ([2026-11-22](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.3.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.3.1...master#files_bucket)
+
+- ⭐ Added the chart setting scoreIdOrder, which allows setting the order of charts and excluding charts for which a non-numeric value is specified. ( PR [#2323](https://github.com/cwtickle/danoniplus/pull/2323), [#2324](https://github.com/cwtickle/danoniplus/pull/2324) )
+- ⭐ Added the dif URL query so that a chart can be identified by its key type, chart name, and creator name. ( PR [#2324](https://github.com/cwtickle/danoniplus/pull/2324), [#2326](https://github.com/cwtickle/danoniplus/pull/2326) )
+- ⭐ Changed the URL built when copying results to use the dif query in principle. ( PR [#2324](https://github.com/cwtickle/danoniplus/pull/2324), [#2326](https://github.com/cwtickle/danoniplus/pull/2326) )
+- 🛠️ Improved the music selection mode to skip a whole song when it has no charts available. ( PR [#2324](https://github.com/cwtickle/danoniplus/pull/2324) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.3.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.2.0...v53.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.3.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v53.3.1/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v53.3.1/js/lib/danoni_constants.js)<br>:heart: イトトン ( @ittn-exe ), すずめ ( @suzme ), apoi
 
 ## v53.2.0 ([2026-11-21](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0))
 
