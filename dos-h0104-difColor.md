@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](./dos_header) &gt; [Music & chart information](./dos_header#-music--chart-information)
 
-| [<- dummyId](./dos-h0042-dummyId) | **difColor** | [difCustomLink ->](dos-h0105-difCustomLink) |
+| [<- scoreIdOrder](./dos-h0108-scoreIdOrder) | **difColor** | [difCustomLink ->](./dos-h0105-difCustomLink) |
 
 ## difColor
 - Color settings by difficulty level for the music selection screen
@@ -44,4 +44,4 @@ g_headerObj.difColorList = [
 |----|----|
 |[v46.6.0](./Changelog-v46#v4660-2026-04-07)|- initial implementation|
 
-| [<- dummyId](./dos-h0042-dummyId) | **difColor** | [difCustomLink ->](dos-h0105-difCustomLink) |
+| [<- scoreIdOrder](./dos-h0108-scoreIdOrder) | **difColor** | [difCustomLink ->](./dos-h0105-difCustomLink) |
