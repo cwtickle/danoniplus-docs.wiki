@@ -14,14 +14,18 @@
 - Added touch judgment around the step zone so that regular notes can be judged by tapping.
 - Added the LaneSpread setting, which changes the lane width, to the KeyConfig screen.
 - Added a feature that visualizes elements with IDs, available only during debugging.
+- Added the chart setting scoreIdOrder, which allows setting the order of charts and excluding charts for which a non-numeric value is specified.
+- Added the dif URL query so that a chart can be identified by its key type, chart name, and creator name.
+- Changed the URL built when copying results to use the dif query in principle.
 
 ### 💡 Feature Updates
 
-- [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+- [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
 
 ### 📔 Documentation
 
 - [ID Reference](./IdReferenceIndex)
+- Chart settings specification ( [scoreIdOrder](./dos-h0108-scoreIdOrder) )
 - [Migration Guide](./MigrationGuide)
 
 ## ⭐ v52 ([Changelog](./Changelog-v52))
