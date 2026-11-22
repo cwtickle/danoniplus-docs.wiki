@@ -90,7 +90,7 @@
 ## 📔 Documentation
 
 - [ID Reference](./IdReferenceIndex)
-- [Custom functions specification](./AboutCustomFunction)
+- Chart settings specification ( [scoreIdOrder](./dos-h0108-scoreIdOrder) )
 - [Migration Guide](./MigrationGuide)
 
 | **v53** | [**v52 ->**](./Changelog-v52)  
