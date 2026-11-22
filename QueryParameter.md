@@ -26,8 +26,31 @@ If "chart" is specified as the chart file name, the first score is created as "c
 |false|*|Change the chart number according to the chart|
 |true||Always fix the chart number at 1|
 
-## scoreNo
-- Specifies the number (0 or higher) of the chart to be initially displayed when accessed for the first time. Specify the number of the first chart: 0, the second chart: 1, the third chart: 2, ..., and so on.
+## scoreId
+- Specifies the number (0 or higher) of the chart to be initially displayed when accessed for the first time. Specify the number of the first chart: 0, the second chart: 1, the third chart: 2, ..., and so on.  
+If specified together with `dif`, `scoreId` takes precedence.
+
+## dif
+- Specifies the chart to be initially displayed by its name when accessed for the first time.  
+Since the specification does not change even if charts are added, it is suitable for links from difficulty tables and the like.  
+You can choose from the following formats. If multiple charts match, the first matching chart in the display order is selected.
+
+|Format|Example|Description|
+|----|----|----|
+|Key name|`?dif=11`|Chart whose key name matches|
+|Key name-Difficulty name|`?dif=11-Normal`|Chart whose key name and difficulty name match|
+|Key name-Difficulty name-Creator name|`?dif=11-Normal-Creator`|Chart whose key name, difficulty name and creator name match|
+
+- The value is matched starting from the lower row (the more specific format).
+- Specify the key name without the key unit (`k`). For custom keys, specify only the key name such as `11i` or `9A`.
+- Difficulty names and creator names that contain hyphens (`-`) can also be used.
+- If no chart matches, it is treated the same as when nothing is specified.
+- In music selection mode, only charts belonging to the music specified by `musicId` are searched.  
+Specify like `?dif=11-Normal&musicId=2`.
+- When `dif` is specified, as with `scoreId`, music selection mode becomes the single-music mode that displays only the specified music.
+- If the chart name contains Japanese characters or symbols, it may be URL-encoded by the browser.
+- URLs output for posting on the result screen or copying high scores from the chart details are, in principle, output in this `dif` format.  
+The shortest format that can uniquely identify the chart within the same music (Key name → Key name-Difficulty name → Key name-Difficulty name-Creator name) is used. `scoreId` is used only when none of these formats is unique.
 
 ## h
 - Changes the height of the screen window on first access.
@@ -42,12 +65,14 @@ Specify the number of the first music: 0, the second music: 1, the third music: 
 - Adds a screen that can be used for debugging. Specify "true" to display.
 
 ### Related pages
+- [scoreIdOrder](./dos-h0105-scoreIdOrder) Display order setting of charts
 - [How to make chart overview &gt; Reference: Other settings](./HowtoMake#reference-other-settings)
 
 ### Changelog
 
 |Version|Change details|
 |----|----|
+|[v53.3.1](./Changelog-v53#v5331-2026-11-22)|- Added "dif" setting.<br>- Changed URLs for posting on the result screen, etc. to be output in the "dif" format in principle.|
 |[v41.0.0](./Changelog-v41#v4100-2025-04-12)|- Added "musicId" setting.|
 |[v40.0.0](./Changelog-v40#v4000-2025-03-01)|- Added "debug" setting.|
 |[v35.0.0](./Changelog-v35#v3500-2024-01-28)|- Added "h" (height) setting.|
