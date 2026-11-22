@@ -50,9 +50,8 @@ If `scoreId` is not specified, the first chart after sorting is selected initial
 - Sorting is applied among the charts treated as the same song (by `musicNo` / `musicGroup`). The song title, BGM, etc. may be displayed based on the first chart after sorting.
 
 ### Related pages
-- [difData](dos-h0021-difData) [:pencil:](dos-h0021-difData/_edit) Chart information
-- [musicGroup](dos-h0102-musicGroup) [:pencil:](dos-h0102-musicGroup/_edit) Music group setting in music selection mode
-- [URL parameters](AboutGameSystem) URL parameters to specify a chart (`scoreId`, `dif`)
+- [difData](./dos-h0021-difData) [:pencil:](./dos-h0021-difData/_edit) Chart information
+- [musicGroup](./dos-h0102-musicGroup) [:pencil:](./dos-h0102-musicGroup/_edit) Music group setting in music selection mode
 
 ### Changelog
 
