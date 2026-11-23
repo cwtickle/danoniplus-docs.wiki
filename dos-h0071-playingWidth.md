@@ -6,7 +6,7 @@
 
 ## playingWidth / playingHeight / ringWidth
 - Width or height of game display area, and the width of the ring drawing area
-- **Common settings -> [g_presetObj.playingWidth, playingHeight](dos-s0007-viewControl)**
+- **Common settings -> [g_presetObj.playingWidth, playingHeight, ringWidth](dos-s0007-viewControl)**
 
 ### Usage
 ```
