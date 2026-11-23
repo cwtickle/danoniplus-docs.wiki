@@ -64,7 +64,7 @@ Settings that are frequently used or may be used at key points are bolded.
 
 ### Setting the play screen position
 - [playingX / playingY](dos-h0070-playingX) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0070-playingX/_edit) X, Y coordinate of game display area
-- [playingWidth / playingHeight](dos-h0071-playingWidth) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0071-playingWidth/_edit) Width or height of game display area
+- [playingWidth / playingHeight / ringWidth](dos-h0071-playingWidth) ([🔧](dos-s0007-viewControl)) [:pencil:](dos-h0071-playingWidth/_edit) Width or height of game display area, and the width of the ring drawing area
 - [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) Width of custom credit area
 - [scArea](dos-h0096-scArea) ([🔧](./dos-s0007-viewControl)) [:pencil:](dos-h0096-scArea/_edit) Shortcut key display width expansion setting
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) Y coordinate position of step zone
