@@ -30,6 +30,7 @@
 - Extend and override button processing
 - Copy of button processing
 - Add or remove event listeners
+- [How to use the ID Inspector (debug overlay)](./tips-0027-id-inspector) [:pencil:](./tips-0027-id-inspector/_edit)
 
 ## Play Screen Customization
 
