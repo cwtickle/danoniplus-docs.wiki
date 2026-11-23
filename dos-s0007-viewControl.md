@@ -99,14 +99,23 @@ g_presetObj.playingHeight = 570;
 
 <img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
 
+### g_presetObj.ringWidth -  Width of the ring drawing area
+⇒ If specified, the following chart header takes precedence: [ringWidth](dos-h0071-playingWidth)
+- Specifies the width of the ring drawing area on the play screen.
+The default is 600px; if the specified width is less than this, the width is limited to that value.
+```javascript
+g_presetObj.ringWidth = 550;
+```
+
 ## Changelog
 
 |Version|Change details|
 |----|----|
-|[v33.7.0](Changelog-v33#v3370-2023-09-08)|- Added X, Y coordinate of game display area settings (g_presetObj.playingX, g_presetObj.playingY) and Width or height of game display area settings (g_presetObj.playingWidth, g_presetObj.playingHeight).|
-|[v33.4.0](Changelog-v33#v3340-2023-08-27)|- Added shortcut key area width extension setting (g_presetObj.scAreaWidth) and play screen display layout setting (g_presetObj.playingLayout).|
-|[v26.3.1](Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　- g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　- g_presetStockForceDelList -> g_presetObj.stockForceDelList|
-|[v25.0.0](Changelog-v25#v2500-2022-01-04)|- Added settings to not keep data before fade-in (g_presetUnStockCategories, g_presetStockForceDelList).|
+|[v52.3.0](./Changelog-v52#v5230-2026-11-09)|- Added width of ring drawing area settings (g_presetObj.ringWidth).|
+|[v33.7.0](./Changelog-v33#v3370-2023-09-08)|- Added X, Y coordinate of game display area settings (g_presetObj.playingX, g_presetObj.playingY) and Width or height of game display area settings (g_presetObj.playingWidth, g_presetObj.playingHeight).|
+|[v33.4.0](./Changelog-v33#v3340-2023-08-27)|- Added shortcut key area width extension setting (g_presetObj.scAreaWidth) and play screen display layout setting (g_presetObj.playingLayout).|
+|[v26.3.1](./Changelog-v26#v2631-2022-02-23)|<< Variable name change >><br>　- g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　- g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　- g_presetStockForceDelList -> g_presetObj.stockForceDelList|
+|[v25.0.0](./Changelog-v25#v2500-2022-01-04)|- Added settings to not keep data before fade-in (g_presetUnStockCategories, g_presetStockForceDelList).|
 |[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|- Automatic reversal control setting of lyrics in reverse (g_presetWordAutoReverse) is implemented.|
 
 [ < Option Enable ](dos-s0006-settingUse) | **Play screen control** | [Results data > ](dos-s0008-resultVals)
