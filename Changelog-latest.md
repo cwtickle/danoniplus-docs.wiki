@@ -91,6 +91,8 @@
 
 - [ID Reference](./IdReferenceIndex)
 - Chart settings specification ( [scoreIdOrder](./dos-h0108-scoreIdOrder) )
+- [Query parameter specification for work URL](./QueryParameter)
 - [Migration Guide](./MigrationGuide)
+- [How to use the ID Inspector (debug overlay)](./tips-0027-id-inspector)
 
 | **v53** | [**v52 ->**](./Changelog-v52)  
