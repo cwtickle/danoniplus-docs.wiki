@@ -4,18 +4,20 @@
 
 | [<- playingX / playingY](dos-h0070-playingX) | **playingWidth / playingHeight** | [customCreditWidth ->](dos-h0083-customCreditWidth) |
 
-## playingWidth / playingHeight
-- Width or height of game display area
+## playingWidth / playingHeight / ringWidth
+- Width or height of game display area, and the width of the ring drawing area
 - **Common settings -> [g_presetObj.playingWidth, playingHeight](dos-s0007-viewControl)**
 
 ### Usage
 ```
 |playingWidth=600|
 |playingHeight=570|
+|ringWidth=550|
 ```
 
 ### Overview
-Specifies the width or height of the game display area of the play screen. Default is the width or height size of the play screen.
+Specifies the width or height of the game display area of the play screen. Default is the width or height size of the play screen.  
+The width of the ring drawing area can be specified using `ringWidth`. The default is 600px (or the actual width if it is less than 600px).
 
 <img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
 
@@ -29,7 +31,8 @@ Specifies the width or height of the game display area of the play screen. Defau
 
 |Version|Change details|
 |----|----|
-|[v33.6.0](Changelog-v33#v3360-2023-09-07)|- Initial implementation (playingHeight)|
+|[v52.3.0](./Changelog-v52#v5230-2026-11-09)|- Initial implementation (ringWidth)|
+|[v33.6.0](./Changelog-v33#v3360-2023-09-07)|- Initial implementation (playingHeight)|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|- Initial implementation (playingWidth)|
 
 | [<- playingX / playingY](dos-h0070-playingX) | **playingWidth / playingHeight** | [customCreditWidth ->](dos-h0083-customCreditWidth) |
