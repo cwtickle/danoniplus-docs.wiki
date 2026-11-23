@@ -50,8 +50,8 @@
 
 - [ID Reference](./IdReferenceIndex)
 - [Shortcuts](./Shortcut)
-- Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [ringSound](./dos-h0107-ringSound) )
-- Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) / [ringWidth](./dos-h0071-playingWidth) / [ringSound](./dos-h0107-ringSound) )
+- Common setting file specification ( [Option Enable](./dos-s0006-settingUse) / [Play screen control](./dos-s0007-viewControl) )
 - Screen effects specification ( [Ring notes](./dos-e0008-ring-note) )
 - [Custom functions specification](./AboutCustomFunction)
 - [Migration Guide](./MigrationGuide)
