@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [Chart settings specification](dos_header) &gt; [Initial settings during play](dos_header#-initial-settings-during-play) &gt; [Setting the play screen position](dos_header#setting-the-play-screen-position)
 
-| [<- playingWidth / playingHeight](dos-h0071-playingWidth) | **customCreditWidth** | [scArea ->](dos-h0096-scArea) |
+| [<- playingWidth / playingHeight / ringWidth](dos-h0071-playingWidth) | **customCreditWidth** | [scArea ->](dos-h0096-scArea) |
 
 ## customCreditWidth (customViewWidth)
 - Width of custom credit area
@@ -30,4 +30,4 @@ Before ver32.2.2, please set as "customViewWidth" due to misconfiguration.
 |----|----|
 |[v23.4.0](Changelog-v23#v2340-2021-10-02)|- Initial implementation|
 
-| [<- playingWidth / playingHeight](dos-h0071-playingWidth) | **customCreditWidth** | [scArea ->](dos-h0096-scArea) |
+| [<- playingWidth / playingHeight / ringWidth](dos-h0071-playingWidth) | **customCreditWidth** | [scArea ->](dos-h0096-scArea) |
