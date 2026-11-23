@@ -83,7 +83,7 @@
 - Verify the placement and hierarchy of parts created with `createEmptySprite`, etc.
 
 ## Supported version
-- Available in vXX.X.X or later. <!-- replace with the version that added it -->
+- Available in v53.2.0 or later. <!-- replace with the version that added it -->
 
 ## Author
 - tickle
