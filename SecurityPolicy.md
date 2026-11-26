@@ -19,9 +19,9 @@ Support for v51 is scheduled to end at the start of v54 release.
 
 | Version | Supported          | Latest Version | Logs | First Release | End of Support |
 | ------- | ------------------ |----------------|------|---------------|----------------|
-| v53          | :heavy_check_mark: | [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2)         | [:memo:](./Changelog-latest) | 2026-11-16    | (At Release v56) |
-| v52          | :heavy_check_mark: | [v52.7.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.1)         | [:memo:](./Changelog-v52) | 2026-11-01    | (At Release v55) |
-| v51          | :warning: | [v51.4.4](https://github.com/cwtickle/danoniplus/releases/tag/v51.4.4)         | [:memo:](./Changelog-v51) | 2026-09-23    | (At Release v54) |
+| v53          | :heavy_check_mark: | [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0)         | [:memo:](./Changelog-latest) | 2026-11-16    | (At Release v56) |
+| v52          | :heavy_check_mark: | [v52.7.2](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.2)         | [:memo:](./Changelog-v52) | 2026-11-01    | (At Release v55) |
+| v51          | :warning: | [v51.4.5](https://github.com/cwtickle/danoniplus/releases/tag/v51.4.5)         | [:memo:](./Changelog-v51) | 2026-09-23    | (At Release v54) |
 | v50          | :x: | [v50.5.8 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.8)         | [:memo:](./Changelog-v50) | 2026-08-25    | 2026-11-16 / Launched v53 |
 | v49 :anchor: | :heavy_check_mark: | [v49.6.8](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.8)         | [:memo:](./Changelog-v49) | 2026-06-23    | (At Release v58) |
 
