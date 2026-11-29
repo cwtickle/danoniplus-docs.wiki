@@ -40,8 +40,8 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.4.1...master#files_bucket)
 
-- 🛠️ ヘルプ詳細画面でデフォルトの表示を最初に表示するよう変更 ( PR [#2338](https://github.com/cwtickle/danoniplus/pull/2338) )
-- 🛠️ 詳細ヘルプ画面のタイトルに対応する絵文字を表示 ( PR [#2340](https://github.com/cwtickle/danoniplus/pull/2340) )
+- 🛠️ Changed the Help Details screen to display the default view first. ( PR [#2338](https://github.com/cwtickle/danoniplus/pull/2338) )
+- 🛠️ Display emojis corresponding to the titles on the Help Details screen. ( PR [#2340](https://github.com/cwtickle/danoniplus/pull/2340) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.4.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.4.0...v53.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.4.1)
