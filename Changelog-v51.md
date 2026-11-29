@@ -26,9 +26,9 @@
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-v50#v5010-2026-08-29) |
-| /js/lib | danoni_localbinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
+| /js/lib | danoni_localbinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
-| /img | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
+| /img | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip) | [v15.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21) |
 
 </details>
 
