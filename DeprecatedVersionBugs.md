@@ -9,13 +9,15 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v50
-- (Nothing)
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 
 ## v48
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 
 ## v47
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -23,6 +25,7 @@ In addition, there is a possibility that other problems other than those listed 
 - On the music selection screen, the old music may play briefly when switching musics, and repeatedly pressing the key settings button may cause detached preview resources to remain. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 
 ## v46
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -35,6 +38,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -47,10 +51,12 @@ In addition, there is a possibility that other problems other than those listed 
 - An infinite loop occurs when the partial key specified by `keyGroupOrder` is empty. -> ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 
 ## v44
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - In some StepArea settings, the Appearance filter position may be incorrect. -> ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v43
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -67,6 +73,7 @@ In addition, there is a possibility that other problems other than those listed 
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v42
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -84,6 +91,7 @@ In addition, there is a possibility that other problems other than those listed 
 - The definition of the getTransform function is incorrect and cannot be used. -> ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -104,6 +112,7 @@ In addition, there is a possibility that other problems other than those listed 
 - When right-clicking in the Display options, "undefined" is displayed. -> ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -125,6 +134,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Music playback may be delayed by several frames depending on the environment. -> ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -137,6 +147,7 @@ In addition, there is a possibility that other problems other than those listed 
 \* Due to differing coordinate calculation methods, similar corrections are not possible. The linked source is for reference only.
 
 ## v38
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -156,6 +167,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Gauge settings do not work as expected when splitting chart files. -> ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
@@ -173,6 +185,7 @@ In addition, there is a possibility that other problems other than those listed 
 - If the initial color is included in the individual color change, the color will change at an unintended time. -> ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )- (Nothing)
 
 ## v36
+- If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - An error may occur during the color picker creation process if the `setColor` input value exceeds 10. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1.. .v49.6.2) )
