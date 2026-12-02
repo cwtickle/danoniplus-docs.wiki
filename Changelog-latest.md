@@ -40,8 +40,8 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.4.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.4.2...master#files_bucket)
 
-- 🛠️ ID付き要素の可視化情報にfontsize, alignを追加 ( PR [#2347](https://github.com/cwtickle/danoniplus/pull/2347) )
-- 🛠️ ID付き要素の可視化情報で、サイズが取得できない場合に矩形情報から取得するよう変更 ( PR [#2347](https://github.com/cwtickle/danoniplus/pull/2347) )
+- 🛠️ Added `fontsize` and `align` to the visualization information for elements with IDs. ( PR [#2347](https://github.com/cwtickle/danoniplus/pull/2347) )
+- 🛠️ If the size cannot be obtained from the visualization data for elements with IDs, the system has been modified to retrieve it from the rectangle data instead. ( PR [#2347](https://github.com/cwtickle/danoniplus/pull/2347) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.4.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.4.1...v53.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.4.2)
