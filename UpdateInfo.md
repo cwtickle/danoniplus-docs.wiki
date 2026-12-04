@@ -17,10 +17,12 @@
 - Added the chart setting scoreIdOrder, which allows setting the order of charts and excluding charts for which a non-numeric value is specified.
 - Added the dif URL query so that a chart can be identified by its key type, chart name, and creator name.
 - Changed the URL built when copying results to use the dif query in principle.
+- Changed the behavior to display the setup screen guide only on the first use.
+- Added a "Reverse" setting to the detailed help display.
 
 ### 💡 Feature Updates
 
-- [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+- [v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0) / [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
 
 ### 📔 Documentation
 
