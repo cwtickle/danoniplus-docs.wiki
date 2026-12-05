@@ -262,6 +262,8 @@
 
 ### Help Preview
 
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/f6af99ca-ce1a-4ad0-9902-90ac1e161683" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/2411c6a3-64b1-4b22-bc48-8f5b33b9b7e4" />
+
 |Corresponding key|Action when shortcut key is pressed|
 |----|----|
 |<kbd>Escape</kbd>|Close window|
@@ -269,6 +271,16 @@
 |<kbd>↓</kbd>|Go forward one option in the preview|
 |<kbd>←</kbd>|Go main side one option in the preview|
 |<kbd>→</kbd>|Go sub side one option in the preview|
+
+### Settings Guide
+
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/467a1e36-e74b-49ec-92ac-def0201ebc6d" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/a0a1e9e4-eb88-42ac-90b3-ef603c07eb67" />
+
+|Corresponding key|Action when shortcut key is pressed|
+|----|----|
+|<kbd>Escape</kbd>|Close window|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd><br>or<kbd>→</kbd>|Go forward guide|
+|<kbd>←</kbd>|Go backward guide|
 
 ## KeyConfig
 
@@ -337,6 +349,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v53.5.0](./Changelog-latest#v5350-2026-12-04)|- Added a guide for the settings screen and a shortcut to display the guide.|
 | [v52.2.1](./Changelog-v52#v5221-2026-11-08)|- Added shortcuts for configuring RingSpeed and RingGuide.|
 | [v52.1.0](./Changelog-v52#v5210-2026-11-03)|- Added a shortcut to toggle between the main and sub previews on the help preview screen|
 | [v52.0.0](./Changelog-v52#v5100-2026-11-01)|- Added keyboard shortcuts in conjunction with the addition of the help preview screen|
