@@ -19,10 +19,12 @@
 - Changed the URL built when copying results to use the dif query in principle.
 - Changed the behavior to display the setup screen guide only on the first use.
 - Added a "Reverse" setting to the detailed help display.
+- Added a first-time setup guide for the key configuration screen.
+- Added a first-time guide for the Display screen.
 
 ### 💡 Feature Updates
 
-- [v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0) / [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+- [v53.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.6.0) / [v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0) / [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
 
 ### 📔 Documentation
 
@@ -30,6 +32,7 @@
 - Chart settings specification ( [scoreIdOrder](./dos-h0108-scoreIdOrder) )
 - [Query parameter specification for work URL](./QueryParameter)
 - [Migration Guide](./MigrationGuide)
+- [Shortcuts](./Shortcut)
 - [How to use the ID Inspector (debug overlay)](./tips-0027-id-inspector)
 
 ## ⭐ v52 ([Changelog](./Changelog-v52))
