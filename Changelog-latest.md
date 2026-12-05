@@ -40,10 +40,12 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.6.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.6.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.6.0...master#files_bucket)
 
-- ⭐ キーコンフィグ画面用の初回ガイドを追加 ( PR [#2362](https://github.com/cwtickle/danoniplus/pull/2362) )
-- ⭐ Display画面用の初回ガイドを追加 ( PR [#2363](https://github.com/cwtickle/danoniplus/pull/2363) )
-- 🛠️ ガイド管理用のコード整理 ( PR [#2362](https://github.com/cwtickle/danoniplus/pull/2362) )
-- 🛠️ キーコンフィグ画面のガイドポップアップについてスマホ・タブレット時にメッセージ内容を切り替えるよう変更 ( PR [#2364](https://github.com/cwtickle/danoniplus/pull/2364) )
+- ⭐ Added a first-time setup guide for the key configuration screen. ( PR [#2362](https://github.com/cwtickle/danoniplus/pull/2362) )
+- ⭐ Added a first-time guide for the Display screen. ( PR [#2363](https://github.com/cwtickle/danoniplus/pull/2363) )
+- 🛠️ Cleaned up the code for guide management. ( PR [#2362](https://github.com/cwtickle/danoniplus/pull/2362) )
+- 🛠️ Modified the guide pop-up on the key configuration screen to switch the message content depending on whether the device is a smartphone or tablet. ( PR [#2364](https://github.com/cwtickle/danoniplus/pull/2364) )
+
+Translated with DeepL.com (free version)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.6.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.5.0...v53.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.6.0)
