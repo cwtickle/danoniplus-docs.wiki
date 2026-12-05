@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v53.1.0**](./Changelog-latest#v5310-2026-11-19) 
+- Base Version: [**v53.5.0**](./Changelog-latest#v5350-2026-12-04) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -371,6 +371,7 @@
   - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
+- btnGuide
 
 ## Display screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -693,6 +694,18 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 \*G: Shuffle only  
 \*H: Swapping and Camoufrage only
 \*I: Create chart containing only ring notebooks using Motion, PlayWindow, Shaking and Effect
+
+## Guide screen
+
+- settingGuide
+  - guideSpot
+  - guidePopup
+    - guideMessage
+    - guideControls
+      - lblGuideCount
+      - btnGuideSkip
+      - btnGuideBack
+      - btnGuideNext
 
 ## Key configuration screen
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
