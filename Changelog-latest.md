@@ -45,8 +45,6 @@
 - 🛠️ Cleaned up the code for guide management. ( PR [#2362](https://github.com/cwtickle/danoniplus/pull/2362) )
 - 🛠️ Modified the guide pop-up on the key configuration screen to switch the message content depending on whether the device is a smartphone or tablet. ( PR [#2364](https://github.com/cwtickle/danoniplus/pull/2364) )
 
-Translated with DeepL.com (free version)
-
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.6.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.5.0...v53.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.6.0)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.6.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.6.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v53.6.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v53.6.0/js/lib/danoni_constants.js)
