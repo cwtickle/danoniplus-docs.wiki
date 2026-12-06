@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/dos_header)** 
 
-| [< Security Policy (Changelog)](./SecurityPolicy) || **Chart settings specification** | [Chart body specification >](./dos_score) |
+| [< Structure of Release Information](./AboutReleaseInfo) || **Chart settings specification** | [Chart body specification >](./dos_score) |
 
 # Chart settings specification
 (🔧)[Common setting](dos_setting) available / (🌎)Multilingual support / (◇)Setting by chart / (◆)Split format by chart  
@@ -144,4 +144,4 @@ Settings that are frequently used or may be used at key points are bolded.
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) Work release date
 
 
-| [< Security Policy (Changelog)](./SecurityPolicy) || **Chart settings specification** | [Chart body specification >](./dos_score) |
+| [< Structure of Release Information](./AboutReleaseInfo) || **Chart settings specification** | [Chart body specification >](./dos_score) |
