@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/security/policy)** 
 
-| [< Defect information for unsupported versions](./DeprecatedVersionBugs) | **Security Policy (Changelog)** || [Chart settings specification >](./dos_header) |
+| [< Defect information for unsupported versions](./DeprecatedVersionBugs) | **Security Policy** | [Structure of Release Information >](./AboutReleaseInfo) |
 
 # Security Policy
 
@@ -85,4 +85,4 @@ Support for v51 is scheduled to end at the start of v54 release.
 - See [Changelog](Changelog-v46) for details of the fixes.
 - Please note that there may be remaining bugs in the version that has been finished updating.  
 
-| [< Defect information for unsupported versions](./DeprecatedVersionBugs) | **Security Policy (Changelog)** || [Chart settings specification >](./dos_header) |
+| [< Defect information for unsupported versions](./DeprecatedVersionBugs) | **Security Policy** | [Structure of Release Information >](./AboutReleaseInfo) |
