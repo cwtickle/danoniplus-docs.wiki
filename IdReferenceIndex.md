@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v53.5.0**](./Changelog-latest#v5350-2026-12-04) 
+- Base Version: [**v53.6.0**](./Changelog-latest#v5360-2026-12-05) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -523,6 +523,7 @@
       - lblTitleBackSc
       - lblPause
       - lblPauseSc
+- btnGuide
 - previewToast - Toast (temporary notification) displayed when updating the coordinates for the judgment character and shortcut display
 
 \*A: Displayed when the setting is disabled  
@@ -780,6 +781,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 - btnPtnChangeLL
 - btnReset [[lbl.b_reset](./obj-v0015-g_lblNameObj)]
 - btnKeyLock
+- btnGuide
 - btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj)]
   - scPlay
 - btnPtnSelf
