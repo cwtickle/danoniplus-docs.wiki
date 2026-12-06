@@ -97,6 +97,7 @@
 | <kbd>Enter</kbd> or <kbd>NumEnter</kbd>      | Go to next screen                                                                                                                        |
 | <kbd>Tab</kbd>                               | Go to display setting screen                                                                                                             |
 | <kbd>U</kbd>                                 | Toggle showing/hiding the settings summary|
+|<kbd>H</kbd>|Show guide|
 
 #### Obsolete Shortcut Keys
 
@@ -157,7 +158,7 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|Go to next screen|
 |<kbd>Tab</kbd>|Go to display setting screen|
 |<kbd>U</kbd>|Toggle showing/hiding the settings summary|
-
+|<kbd>H</kbd>|Show guide|
 
 ## Display Settings
 
@@ -349,6 +350,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v53.6.0](./Changelog-latest#v5360-2026-12-05)|- Added a guide for the display screen.|
 | [v53.5.0](./Changelog-latest#v5350-2026-12-04)|- Added a guide for the settings screen and a shortcut to display the guide.|
 | [v52.2.1](./Changelog-v52#v5221-2026-11-08)|- Added shortcuts for configuring RingSpeed and RingGuide.|
 | [v52.1.0](./Changelog-v52#v5210-2026-11-03)|- Added a shortcut to toggle between the main and sub previews on the help preview screen|
