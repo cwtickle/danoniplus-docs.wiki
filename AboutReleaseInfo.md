@@ -1,5 +1,7 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/AboutReleaseInfo)** 
 
+| [< Security Policy](./SecurityPolicy) | **Structure of Release Information** || [Chart settings specification >](./dos_header) |
+
 # Structure of Release Information
 
 - Since updates for Dancing☆Onigiri (CW Edition) are released at irregular intervals, you may not always be able to keep up with them.
@@ -34,3 +36,5 @@
 - This guide outlines important considerations for upgrading, primarily for users who rely on custom JavaScript.
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/e798f5c1-f308-47f4-a2b4-cbd2151e628c" />
+
+| [< Security Policy](./SecurityPolicy) | **Structure of Release Information** || [Chart settings specification >](./dos_header) |
