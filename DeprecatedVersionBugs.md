@@ -1,6 +1,6 @@
 **English | [Japanese](https://github.com/cwtickle/danoniplus/wiki/DeprecatedVersionBugs)** 
 
-| [< Update Info](./UpdateInfo) | **Defect information for unsupported versions** | [Security Policy (Changelog) >](./SecurityPolicy) |
+| [< Update Info](./UpdateInfo) | **Defect information for unsupported versions** | [Security Policy >](./SecurityPolicy) |
 
 # Defect information for unsupported versions
 - If possible, we recommend updating to the supported version with the help of [Migration guide](MigrationGuide), but this may not be possible depending on the status of changes in the work.
@@ -528,4 +528,4 @@ In addition, there is a possibility that other problems other than those listed 
 - Timing may deviate from step zone position when speed changes violently. -> ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged. -> ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
-| [< Update Info](./UpdateInfo) | **Defect information for unsupported versions** | [Security Policy (Changelog) >](./SecurityPolicy) |
+| [< Update Info](./UpdateInfo) | **Defect information for unsupported versions** | [Security Policy >](./SecurityPolicy) |
