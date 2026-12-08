@@ -59,6 +59,7 @@ g_presetObj.settingUse = {
 
 | Version                                                                | Change details                                                                                                                      |
 | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| [v54.0.0](./Changelog-latest#v5400-2026-12-08)      | - Added an option to enable or disable in-play speed changes in the "Enable Option" setting (g_presetObj.settingUse).                                                    |
 | [v52.2.1](./Changelog-v52#v5221-2026-11-08)      | - Added RingSpeed and RingGuide settings for option activation settings (g_presetObj.settingUse).                                                    |
 | [v48.1.0](./Changelog-v48#v4810-2026-05-20)     | - Removed FastSlow and Lyrics setting (fastSlow, lyrics) for option activation settings (g_presetObj.settingUse).                                                    |
 | [v46.0.0](./Changelog-v46#v4600-2026-03-12)     | - Added Camoufrage expanded setting (camoufrageType) for option activation settings (g_presetObj.settingUse).                                                    |
