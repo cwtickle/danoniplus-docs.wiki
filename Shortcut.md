@@ -59,6 +59,7 @@
 | <kbd>Shift</kbd>+<kbd>←</kbd>                | Speed (Previous item, every 1x)                                                                                                          |
 | <kbd>Alt</kbd>+<kbd>→</kbd>                  | Speed (Next item, every 0.05x)                                                                                                           |
 | <kbd>Alt</kbd>+<kbd>←</kbd>                  | Speed (Previous item, every 0.05x)                                                                                                       |
+| <kbd>Y</kbd>                                 | Speed in-play                                                                                                                                                                                        |
 | <kbd>M</kbd>                                 | Motion (Next item)                                                                                                                       |
 | <kbd>Shift</kbd>+<kbd>M</kbd>                | Motion (Previous item)                                                                                                                   |
 | <kbd>R</kbd>                                 | Reverse                                                                                                                                  |
