@@ -350,6 +350,7 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [v54.0.0](./Changelog-latest#v5400-2026-12-08) |- Added a shortcut to toggle the "Enable/Disable" option for changing the "Speed in-play" setting.|
 | [v53.6.0](./Changelog-v53#v5360-2026-12-05)|- Added a guide for the display screen.|
 | [v53.5.0](./Changelog-v53#v5350-2026-12-04)|- Added a guide for the settings screen and a shortcut to display the guide.|
 | [v52.2.1](./Changelog-v52#v5221-2026-11-08)|- Added shortcuts for configuring RingSpeed and RingGuide.|
