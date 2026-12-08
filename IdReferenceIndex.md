@@ -680,9 +680,9 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
        - pvChip*N* - Choice button (created based on the number of setting choices) (A)
        - pvRingChip*N* - Choice button (RingSpeed uses representative values in 0.5x increments only) (*F)
        - pvRingInfo - Display for current RingSpeed and frames from appearance to arrival (F, text exists for RingSpeed only)
-      - lblPvSpeed (Speed option only)
-      - btnPvSpeedUp (Speed option only)
-      - btnPvSpeedDown (Speed option only)
+       - lblPvSpeed (Speed option only)
+       - btnPvSpeedUp (Speed option only)
+       - btnPvSpeedDown (Speed option only)
      - pvColSub (\*A, for settings with a Type)
        - pvSubChip*N* - Choice button (created based on the number of setting choices)
   - lblHelpTitle
