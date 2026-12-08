@@ -8,6 +8,14 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
+## ⭐ v54 ([Changelog](./Changelog-latest))
+
+- Added a feature that allows individual speed adjustments of up to 2x during gameplay (Home/End).
+
+### 💡 Feature Updates
+
+- [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
+
 ## ⭐ v53 ([Changelog](./Changelog-v53))
 
 - Added a pseudo-fullscreen feature.
