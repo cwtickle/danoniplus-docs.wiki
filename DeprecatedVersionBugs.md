@@ -8,6 +8,9 @@ We will include the information so that you can deal with the situation even in 
 - When a bug is fixed in [supported versions](./SecurityPolicy), it is listed as a bug if the same problem can occur in the last patch version at the end of the update. Therefore, version-specific bugs have not been investigated. Please be aware of this.
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
+## v51
+- (Nothing)
+
 ## v50
 - When a setting forced by the `registerKeyFamily` function is intended to be saved to local storage, that forced setting is saved to local storage. ⇒ ( [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2333) )
 - If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
