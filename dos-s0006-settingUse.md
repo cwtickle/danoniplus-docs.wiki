@@ -18,6 +18,7 @@
 ```javascript
 g_presetObj.settingUse = {
   speed: `true`,
+  speedChange: `true`,
   motion: `true`,
   scroll: `true`,
   reverse: `true`,
