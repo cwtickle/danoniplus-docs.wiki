@@ -14,6 +14,12 @@ Data is stored by domain and is not shared across domains.
 |locale|Ja|language(Ja: Japanese, En: English)|
 |safeMode|OFF|Safe mode (ON to not use local storage information when reading)|
 |bgmVolume|50|BGM volume on song selection screen (in %)|
+|GuideSeenOptionJa|true|Show/Hide Guides on the Settings Screen (Ja)|
+|GuideSeenSettingsDisplayJa|true|Show/Hide Guides on the Display Screen (Ja)|
+|GuideSeenKeyConfigJa|true|Show/Hide Guides on the Key configuration Screen (Ja)|
+|GuideSeenOptionEn|true|Show/Hide Guides on the Settings Screen (En)|
+|GuideSeenSettingsDisplayEn|true|Show/Hide Guides on the Display Screen (En)|
+|GuideSeenKeyConfigEn|true|Show/Hide Guides on the Key configuration Screen (En)|
 
 ## Localstorage by works
 - Key: work URL (`https://.../.html?musicId=x`)  
@@ -28,6 +34,7 @@ Data is stored by domain and is not shared across domains.
 
 |Key|Example configurations|Description|
 |----|----|----|
+|speedChange|0|Default speed in-play by works|
 |adjustment|0|Default adjustment by works|
 |volume|75|Initial value of volume by works|
 |appearance|Visible|Initial value of Appearance|
