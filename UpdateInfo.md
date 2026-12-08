@@ -8,7 +8,7 @@
 - Please use Changelog (links by version below) for the latest information.
 - For more information on upgrading, see also [Migration Guide](./MigrationGuide).
 
-## ⭐ v53 ([Changelog](./Changelog-latest))
+## ⭐ v53 ([Changelog](./Changelog-v53))
 
 - Added a pseudo-fullscreen feature.
 - Added touch judgment around the step zone so that regular notes can be judged by tapping.

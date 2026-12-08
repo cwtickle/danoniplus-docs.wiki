@@ -120,7 +120,7 @@ Data is stored by domain and is not shared across domains.
 
 |Version|Change details|
 |----|----|
-|[v53.6.0](./Changelog-latest#v5360-2026-12-05)|- Added guide display status to locale (common) settings.|
+|[v53.6.0](./Changelog-v53#v5360-2026-12-05)|- Added guide display status to locale (common) settings.|
 |[v51.4.0](./Changelog-v51#v5140-2026-10-13)|- Added shortcut keys to items by key mode and to custom key items by work.|
 |[v48.3.0](./Changelog-v48#v4830-2026-05-31)|- Added the judgment character position and shortcut display position for keys by work.|
 |[v41.3.0](./Changelog-v41#v4130-2025-05-10)|- Added BGM volume for song selection to locale (common) settings.|

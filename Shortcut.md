@@ -350,8 +350,8 @@
 
 | Version                                   | Change details                                                                                                                                                                                                                                |
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [v53.6.0](./Changelog-latest#v5360-2026-12-05)|- Added a guide for the display screen.|
-| [v53.5.0](./Changelog-latest#v5350-2026-12-04)|- Added a guide for the settings screen and a shortcut to display the guide.|
+| [v53.6.0](./Changelog-v53#v5360-2026-12-05)|- Added a guide for the display screen.|
+| [v53.5.0](./Changelog-v53#v5350-2026-12-04)|- Added a guide for the settings screen and a shortcut to display the guide.|
 | [v52.2.1](./Changelog-v52#v5221-2026-11-08)|- Added shortcuts for configuring RingSpeed and RingGuide.|
 | [v52.1.0](./Changelog-v52#v5210-2026-11-03)|- Added a shortcut to toggle between the main and sub previews on the help preview screen|
 | [v52.0.0](./Changelog-v52#v5100-2026-11-01)|- Added keyboard shortcuts in conjunction with the addition of the help preview screen|
