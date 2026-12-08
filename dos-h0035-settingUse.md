@@ -96,6 +96,7 @@
 
 | Version                                                                | Change details                                                                               |
 | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| [v54.0.0](./Changelog-latest#v5400-2026-12-08) |- Added "Speed in-play" availability setting. |
 | [v52.2.1](./Changelog-v52#v5221-2026-11-08) |- Added "RingSpeed" and "RingGuide" availability setting. |
 | [v46.0.0](./Changelog-v46#v4600-2026-03-13) | - Added "Camoufrage" (Expanded setting) availability setting. |
 | [v45.0.0](./Changelog-v45#v4500-2025-02-26) | - Added "Speed" availability setting. |
