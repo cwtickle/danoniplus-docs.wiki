@@ -16,6 +16,15 @@
 
 - [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
 
+### 📔 Documentation
+
+- Chart settings specification ( [settingUse](./dos-h0035-settingUse) )
+- Common setting file specification ( [Option Enable](./dos-s0006-settingUse) )
+- [ID Reference](./IdReferenceIndex)
+- [Local storage specification](./LocalStorage)
+- [Migration Guide](./MigrationGuide)
+- [Shortcuts](./Shortcut)
+
 ## ⭐ v53 ([Changelog](./Changelog-v53))
 
 - Added a pseudo-fullscreen feature.
