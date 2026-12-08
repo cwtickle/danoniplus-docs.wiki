@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v53.6.0**](./Changelog-v53#v5360-2026-12-05) 
+- Base Version: [**v54.0.0**](./Changelog-latest#v5400-2026-12-08) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -156,6 +156,10 @@
       - scGraph
     - btnGraphB
     - scDifficulty
+  - speedChangeSprite
+    - lblSpeedChange
+    - lnkSpeedChange
+    - scSpeedChange
   - motionSprite
     - lblMotion [[lbl.Motion](./obj-v0015-g_lblNameObj)]
     - lnkMotion
@@ -676,6 +680,9 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
        - pvChip*N* - Choice button (created based on the number of setting choices) (A)
        - pvRingChip*N* - Choice button (RingSpeed uses representative values in 0.5x increments only) (*F)
        - pvRingInfo - Display for current RingSpeed and frames from appearance to arrival (F, text exists for RingSpeed only)
+      - lblPvSpeed (Speed option only)
+      - btnPvSpeedUp (Speed option only)
+      - btnPvSpeedDown (Speed option only)
      - pvColSub (\*A, for settings with a Type)
        - pvSubChip*N* - Choice button (created based on the number of setting choices)
   - lblHelpTitle
