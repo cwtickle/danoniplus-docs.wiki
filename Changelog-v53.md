@@ -40,7 +40,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.6.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.6.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.6.1/support/v53?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.6.1...support/v53#files_bucket)
 
-- 🐞 **C)** サブ設定の無効設定がヘッダーから読み込まれず機能していなかった問題を修正 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
+- 🐞 **C)** Fixed an issue where the sub-settings deactivation configuration was not being loaded from the header and was therefore not functioning. ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.6.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.6.1)
