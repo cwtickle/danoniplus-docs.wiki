@@ -40,11 +40,11 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v54.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v54.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v54.1.0...master#files_bucket)
 
-- ⭐ 速度の曲中変更表示をDisplay設定のプレビューで調整できる機能を実装 ( PR [#2371](https://github.com/cwtickle/danoniplus/pull/2371) )
-- 🛠️ 共通ボタンの支援技術対応と、無効状態の表現の統一 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
-- 🛠️ 設定項目・Display の無効化表示の統一 (xxxUse=false / リングのみ譜面) ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
-- 🛠️ ヘルプのプレビュー Speed の境界処理を整理 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
-- 🐞 **C)** サブ設定の無効設定がヘッダーから読み込まれず機能していなかった問題を修正 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
+- ⭐ Implemented a feature that allows users to adjust the display of real-time tempo changes in the Preview section of the Display settings. ( PR [#2371](https://github.com/cwtickle/danoniplus/pull/2371) )
+- 🛠️ Accessibility Support for Common Buttons and Standardization of the "Disabled" State. ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
+- 🛠️ Unifying the Display for Disabling Settings (xxxUse=false / Sheet Music with Rings Only). ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
+- 🛠️ Help Preview: Organizing Speed Boundary Handling. ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
+- 🐞 **C)** Fixed an issue where the sub-settings deactivation configuration was not being loaded from the header and was therefore not functioning. ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v54.1.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v54.0.0...v54.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v54.1.0)
