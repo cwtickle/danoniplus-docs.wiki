@@ -40,7 +40,7 @@ Support for v52 is scheduled to end at the start of v55 release.
 | v42          | :x: | [v42.5.13 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.13)         | [:memo:](./Changelog-v42) | 2025-05-24    | 2026-02-26 / Launched v45 |
 | v41          | :x: | [v41.4.16 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.16)         | [:memo:](./Changelog-v41) | 2025-04-12    | 2026-02-07 / Launched v44 |
 | v40          | :x: | [v40.7.7 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.7)         | [:memo:](./Changelog-v40) | 2025-03-01    | 2025-09-15 / Launched v43 |
-| v39 :anchor: | :x: | [v39.8.22 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.22)         | [:memo:](./Changelog-v39) | 2025-02-01    | 2026-05-17 / Launched **v48** |
+| v39 :anchor: | :x: | [v39.8.23 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.23)         | [:memo:](./Changelog-v39) | 2025-02-01    | 2026-05-17 / Launched **v48** |
 | v38          | :x:                | [v38.3.4 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.4)         | [:memo:](./Changelog-v38) | 2024-11-04    | 2025-04-12 / Launched v41 |
 | v37          | :x:                | [v37.8.9 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.9)         | [:memo:](./Changelog-v37)    | 2024-06-15    | 2025-03-01 / Launched v40 |
 | v36     | :x: |[v36.6.11 (final)](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.11)          |[:memo:](./Changelog-v36)|2024-04-15|2025-02-01 / Launched v39|
