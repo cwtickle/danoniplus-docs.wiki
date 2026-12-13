@@ -9,18 +9,21 @@ We will include the information so that you can deal with the situation even in 
 In addition, there is a possibility that other problems other than those listed here may still exist in versions prior to the last patch version.  
 
 ## v51
-- (Nothing)
+- The setting to disable sub-settings is not being loaded from the header and is not functioning. ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 
 ## v50
+- The setting to disable sub-settings is not being loaded from the header and is not functioning. ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - When a setting forced by the `registerKeyFamily` function is intended to be saved to local storage, that forced setting is saved to local storage. ⇒ ( [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2333) )
 - If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 
 ## v48
+- The setting to disable sub-settings is not being loaded from the header and is not functioning. ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 
 ## v47
+- The setting to disable sub-settings is not being loaded from the header and is not functioning. ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
@@ -29,6 +32,7 @@ In addition, there is a possibility that other problems other than those listed 
 - On the music selection screen, the old music may play briefly when switching musics, and repeatedly pressing the key settings button may cause detached preview resources to remain. -> ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 
 ## v46
+- The setting to disable sub-settings is not being loaded from the header and is not functioning. ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
@@ -42,6 +46,7 @@ In addition, there is a possibility that other problems other than those listed 
 - Sound does not play during gameplay only on iPadOS using Safari. -> ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
+- The setting to disable sub-settings is not being loaded from the header and is not functioning. ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - If you clear a level with 1 or more notes and a score of 0 without having registered a high score, the game will freeze on the results screen. ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - After changing a key in the key configuration screen, if you retry and return to the previous screen, the changed key reverts to its original setting. -> ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - When the screen is reset, the gauge settings revert to their default values. -> ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
