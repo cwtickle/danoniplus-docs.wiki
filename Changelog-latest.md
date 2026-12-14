@@ -40,8 +40,8 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v54.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v54.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v54.1.1...master#files_bucket)
 
-- 🛠️ danoni_localbinary.jsの呼び出しをファイル起動時に限定するよう変更 ( PR [#2382](https://github.com/cwtickle/danoniplus/pull/2382) )
-- 🛠️ リングノートのみの場合の結果画面の速度表記を変更 ( PR [#2383](https://github.com/cwtickle/danoniplus/pull/2383) )
+- 🛠️ Modified the code to limit calls to `danoni_localbinary.js` to when the file is launched. ( PR [#2382](https://github.com/cwtickle/danoniplus/pull/2382) )
+- 🛠️ Changed the speed notation on the results screen when only ring-bound notebooks are selected. ( PR [#2383](https://github.com/cwtickle/danoniplus/pull/2383) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v54.1.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v54.1.0...v54.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v54.1.1)
