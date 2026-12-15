@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v54.0.0**](./Changelog-latest#v5400-2026-12-08) 
+- Base Version: [**v54.1.1**](./Changelog-latest#v5411-2026-12-14) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -29,6 +29,7 @@
 - lnkComparison - security policy link
 - lblComment [[commentVal](./dos-h0066-commentVal)] - comment area
 - btnComment [[lbl.comment](./obj-v0015-g_lblNameObj)] - button to show or hide comment area
+  - scComment
 - maskTitleSprite - mask motion (title)
   - maskTitleSprite*N*
 
@@ -55,7 +56,10 @@
 - btnMusicSelectPrev
 - btnMusicSelectNext
 - btnMusicSelectRandom
+  - scMusicSelectRandom
 - lblMusicCnt
+- btnComment
+  - scComment
 - lblCommentM
   - lblDifNameInfoM
   - lblDiffiInfoM
@@ -74,6 +78,7 @@
     - lblmusicTitle2 - music title (second line)
 - btnReset - button to move data management screen
 - btnReload - Reload button (switched language)
+- btnFullscreen
 - btnHelp - Link button to game screen description
 - lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- version number, GitHub link
 - lnkComparison - security policy link
@@ -158,7 +163,7 @@
     - scDifficulty
   - speedChangeSprite
     - lblSpeedChange
-    - lnkSpeedChange
+    - btnSpeedChange
     - scSpeedChange
   - motionSprite
     - lblMotion [[lbl.Motion](./obj-v0015-g_lblNameObj)]
@@ -376,6 +381,7 @@
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 - btnGuide
+  - scGuide
 
 ## Display screen
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -391,6 +397,7 @@
     - scAppearance
     - lblAppearancePos
     - lblAppearanceBar
+      - appearanceSlider
     - lnkLockBtn
   - opacitySprite
     - lblOpacity [[lbl.Opacity](./obj-v0015-g_lblNameObj)]
@@ -424,29 +431,40 @@
     - lnkstepZone [[lbl.d_StepZone](./obj-v0015-g_lblNameObj)]
       - scStepZone
     - lnkstepZoneR
+    - lnkstepZoneDisabled
     - lnkjudgment [[lbl.d_Judgment](./obj-v0015-g_lblNameObj)]
       - scJudgment
     - lnkjudgmentR
+    - lnkjudgmentDisabled
     - lnklifeGauge [[lbl.d_LifeGauge](./obj-v0015-g_lblNameObj)]
       - scLifeGauge
+    - lnklifeGaugeDisabled
     - lnkscore [[lbl.d_Score](./obj-v0015-g_lblNameObj)]
       - scScore
+    - lnkscoreDisabled
     - lnkmusicInfo [[lbl.d_MusicInfo](./obj-v0015-g_lblNameObj)]
       - scMusicInfo
+    - lnkmusicInfoDisabled
     - lnkfilterLine [[lbl.d_FilterLine](./obj-v0015-g_lblNameObj)]
       - scFilterLine
+    - lnkfilterLineDisabled
     - lnkvelocity [[lbl.d_Velocity](./obj-v0015-g_lblNameObj)]
       - scVelocity
     - lnkvelocityR
+    - lnkvelocityDisabled
     - lnkcolor [[lbl.d_Color](./obj-v0015-g_lblNameObj)]
       - scColor
+    - lnkcolorDisabled
     - lnkbackground [[lbl.d_Background](./obj-v0015-g_lblNameObj)]
       - scBackground
     - lnkbackgroundR
+    - lnkbackgroundDisabled
     - lnkarrowEffect [[lbl.d_ArrowEffect](./obj-v0015-g_lblNameObj)]
       - scArrowEffect
+    - lnkarrowEffectDisabled
     - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj)]
       - scSpecial
+    - lnkspecialDisabled
 - sdDesc - Display screen description area
 - scMsg - Attention display area on Display screen
 - btnDisplayPreview
@@ -527,7 +545,11 @@
       - lblTitleBackSc
       - lblPause
       - lblPauseSc
+    - previewSpeedGroup
+      - handle_previewSpeedGroup
+      - lblSpeedChange0
 - btnGuide
+  - scGuide
 - previewToast - Toast (temporary notification) displayed when updating the coordinates for the judgment character and shortcut display
 
 \*A: Displayed when the setting is disabled  
@@ -705,7 +727,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 
 ## Guide screen
 
-- settingGuide
+- settingsGuide
   - guideSpot
   - guidePopup
     - guideMessage
@@ -732,6 +754,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
   - arrowChara*N*
   - keycon*N*_*P*
   - cursor
+    - cursorimg
 - scMsg - Shortcut key description area
 - scTitleBack - Shortcut key change button on title back
 - scRetry - Shortcut key change button for retry
@@ -772,7 +795,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
   - pickarrowShadow*N*
   - pickfrz*N*
   - pickfrzBar*N*
-- lblKey
+- lblkey
 - key*N*
 - btnKbPreview
 - kbPreviewArea
@@ -879,6 +902,9 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
   - btnPauseResume - resume
   - btnPauseRetry - retry
 - lblResumeCountdown
+- pauseSpeedMenu
+  - btnPauseSpdDown
+  - btnPauseSpdUp
 
 \*1 Show only if the play shortcut key is different from the default.
 \*2 Displayed only when paused during pseudo-full-screen mode.
@@ -920,6 +946,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
 - lblResultPre - Clear/Failed indication (with motion)
 - lblResultPre2 - Clear/Failed indication (fixed)
 - btnGaugeTransition
+  - scGaugeTransition
 - gaugeTransitionWindow
   - graphGaugeTransition
   - graphGaugeTransition2
