@@ -465,6 +465,10 @@
     - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj)]
       - scSpecial
     - lnkspecialDisabled
+    - btnHelpVelocity
+    - btnHelpColor
+    - btnHelpBackground
+    - btnHelpArrowEffect
 - sdDesc - Display screen description area
 - scMsg - Attention display area on Display screen
 - btnDisplayPreview
@@ -707,6 +711,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
        - btnPvSpeedDown (Speed option only)
      - pvColSub (\*A, for settings with a Type)
        - pvSubChip*N* - Choice button (created based on the number of setting choices)
+    - helpPreviewCanvas (Display options only)
   - lblHelpTitle
   - btnHelpClose [[lbl.b_back](./obj-v0015-g_lblNameObj)]
     - scHelpClose
