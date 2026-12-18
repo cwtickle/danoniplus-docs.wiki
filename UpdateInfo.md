@@ -12,10 +12,11 @@
 
 - Added a feature that allows individual speed adjustments of up to 2x during gameplay (Home/End).
 - Implemented a feature that allows users to adjust the display of real-time tempo changes in the Preview section of the Display settings.
+- Added detailed help for Velocity, Color, Background, and ArrowEffect in the Display settings.
 
 ### 💡 Feature Updates
 
-- [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
+- [v54.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.2.0) / [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
 
 ### 📔 Documentation
 
