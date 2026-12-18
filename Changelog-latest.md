@@ -40,7 +40,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v54.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v54.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v54.2.0...master#files_bucket)
 
-- ⭐ Display設定のVelocity / Color / Background / ArrowEffectに詳細ヘルプを追加 ( PR [#2392](https://github.com/cwtickle/danoniplus/pull/2392), [#2393](https://github.com/cwtickle/danoniplus/pull/2393), [#2395](https://github.com/cwtickle/danoniplus/pull/2395) )
+- ⭐ Added detailed help for Velocity, Color, Background, and ArrowEffect in the Display settings. ( PR [#2392](https://github.com/cwtickle/danoniplus/pull/2392), [#2393](https://github.com/cwtickle/danoniplus/pull/2393), [#2395](https://github.com/cwtickle/danoniplus/pull/2395) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v54.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v54.1.1...v54.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v54.2.0)
