@@ -3,7 +3,7 @@
 | [< Runtime Error List](./ErrorList) || **ID Reference** |  [Object Reference >](./ObjectReferenceIndex) |
 
 # ID Reference
-- Base Version: [**v54.2.0**](./Changelog-latest#v5420-2026-12-18) 
+- Base Version: [**v54.3.0**](./Changelog-latest#v5430-2026-12-26) 
 
 ## Title screen (Normal mode)
 <img src="https://github.com/cwtickle/danoniplus/wiki/wiki/id01_title.png" width="100%">
@@ -23,6 +23,7 @@
 - btnReload - Reload button
 - btnFullscreen - Pseudo full screen switch button
 - btnHelp - Link button to game screen description *since ver 18.8.0
+- btnSkinType - Skin switch button (shown only when multiple skin candidates are specified in skinType)
 - lnkMaker [[tuning](./dos-h0017-tuning)] - link to creator
 - lnkArtist [[musicTitle](./dos-h0001-musicTitle)]- artist link
 - lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- version number, GitHub link
@@ -80,6 +81,7 @@
 - btnReload - Reload button (switched language)
 - btnFullscreen
 - btnHelp - Link button to game screen description
+- btnSkinType - Skin switch button (shown only when multiple skin candidates are specified in skinType)
 - lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- version number, GitHub link
 - lnkComparison - security policy link
 - maskTitleSprite - mask motion (title)
@@ -498,6 +500,7 @@
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 - displayPreviewOverlay
+  - displayPreviewPane - Display preview area
   - lblDisplayPreview
   - btnDisplayPreview2
   - btnDisplayReset
@@ -712,6 +715,7 @@ For settings that include a preview (\*A, \*F), a mini-play screen and option bu
      - pvColSub (\*A, for settings with a Type)
        - pvSubChip*N* - Choice button (created based on the number of setting choices)
     - helpPreviewCanvas (Display options only)
+    - pvDisplayChip*N* - Choice button (Display options only, created based on the number of setting choices)
   - lblHelpTitle
   - btnHelpClose [[lbl.b_back](./obj-v0015-g_lblNameObj)]
     - scHelpClose
