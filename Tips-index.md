@@ -40,6 +40,7 @@
 - Temporarily hide step zones or entire arrows
 - How to create Score Drum Roles
 - How to create custom screens
+- [How the sidemenu skin uses the setting components](./tips-0028-sidemenu-setting-components) [:pencil:](./tips-0028-sidemenu-setting-components/_edit)
 
 ## Other tips
 
