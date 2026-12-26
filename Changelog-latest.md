@@ -40,12 +40,12 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v54.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v54.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v54.3.0...master#files_bucket)
 
-- ⭐ スキンJSにレイアウト調整用フック(g_skinJsObj.layout)を追加 ( PR [#2405](https://github.com/cwtickle/danoniplus/pull/2405) )
-- ⭐ 設定項目の横位置・幅・非表示を g_settingPos で指定可能に変更 ( PR [#2405](https://github.com/cwtickle/danoniplus/pull/2405) )
-- ⭐ Display設定の詳細ヘルプの選択肢をボタンにし、設定へ反映できるように変更 ( PR [#2404](https://github.com/cwtickle/danoniplus/pull/2404), [#2414](https://github.com/cwtickle/danoniplus/pull/2414) )
-- ⭐ 設定リスト部品 `createSettingList` を追加 ( PR [#2405](https://github.com/cwtickle/danoniplus/pull/2405), [#2407](https://github.com/cwtickle/danoniplus/pull/2407), [#2408](https://github.com/cwtickle/danoniplus/pull/2408), [#2411](https://github.com/cwtickle/danoniplus/pull/2411), [#2416](https://github.com/cwtickle/danoniplus/pull/2416), [#2417](https://github.com/cwtickle/danoniplus/pull/2417), [#2418](https://github.com/cwtickle/danoniplus/pull/2418), [#2420](https://github.com/cwtickle/danoniplus/pull/2420), [#2421](https://github.com/cwtickle/danoniplus/pull/2421) )
-- ⭐ サイドメニュー型のサンプルスキン (sidemenu) を追加 ( PR [#2421](https://github.com/cwtickle/danoniplus/pull/2421) )
-- ⭐ タイトル画面でスキンを切り替えられるようにする ( PR [#2421](https://github.com/cwtickle/danoniplus/pull/2421) )
+- ⭐ Added a layout adjustment hook (`g_skinJsObj.layout`) for skin JS. ( PR [#2405](https://github.com/cwtickle/danoniplus/pull/2405) )
+- ⭐ Made it possible to specify the horizontal position, width, and visibility of setting items via `g_settingPos`. ( PR [#2405](https://github.com/cwtickle/danoniplus/pull/2405) )
+- ⭐ Changed the options in the Display settings detail help into buttons that can be reflected in the settings. ( PR [#2404](https://github.com/cwtickle/danoniplus/pull/2404), [#2414](https://github.com/cwtickle/danoniplus/pull/2414) )
+- ⭐ Added the setting list component `createSettingList`. ( PR [#2405](https://github.com/cwtickle/danoniplus/pull/2405), [#2407](https://github.com/cwtickle/danoniplus/pull/2407), [#2408](https://github.com/cwtickle/danoniplus/pull/2408), [#2411](https://github.com/cwtickle/danoniplus/pull/2411), [#2416](https://github.com/cwtickle/danoniplus/pull/2416), [#2417](https://github.com/cwtickle/danoniplus/pull/2417), [#2418](https://github.com/cwtickle/danoniplus/pull/2418), [#2420](https://github.com/cwtickle/danoniplus/pull/2420), [#2421](https://github.com/cwtickle/danoniplus/pull/2421) )
+- ⭐ Added a side-menu style sample skin (sidemenu). ( PR [#2421](https://github.com/cwtickle/danoniplus/pull/2421) )
+- ⭐ Made it possible to switch skins on the title screen. ( PR [#2421](https://github.com/cwtickle/danoniplus/pull/2421) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v54.3.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v54.2.0...v54.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v54.3.0)
