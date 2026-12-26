@@ -13,10 +13,16 @@
 - Added a feature that allows individual speed adjustments of up to 2x during gameplay (Home/End).
 - Implemented a feature that allows users to adjust the display of real-time tempo changes in the Preview section of the Display settings.
 - Added detailed help for Velocity, Color, Background, and ArrowEffect in the Display settings.
+- Added a layout adjustment hook (`g_skinJsObj.layout`) for skin JS.
+- Made it possible to specify the horizontal position, width, and visibility of setting items via `g_settingPos`.
+- Changed the options in the Display settings detail help into buttons that can be reflected in the settings.
+- Added the setting list component `createSettingList`.
+- Added a side-menu style sample skin (sidemenu).
+- Made it possible to switch skins on the title screen.
 
 ### 💡 Feature Updates
 
-- [v54.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.2.0) / [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
+- [v54.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.3.0) / [v54.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.2.0) / [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
 
 ### 📔 Documentation
 
